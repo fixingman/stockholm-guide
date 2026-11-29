@@ -1,7 +1,7 @@
 """Regression tests for the owner-alert release watchdog."""
 import unittest
 from datetime import datetime, timezone
-from release_watchdog import assess
+from release_watchdog import assess, failure_target_week
 
 
 class ReleaseWatchdogTests(unittest.TestCase):
@@ -32,6 +32,12 @@ class ReleaseWatchdogTests(unittest.TestCase):
     def test_monday_recheck_targets_yesterday_not_next_week(self):
         monday = datetime(2026, 11, 30, 8, tzinfo=timezone.utc)
         self.assertEqual(assess(self.new_issue, self.manifest, now=monday)["issue_week"], "2026-11-29")
+
+    def test_source_failure_before_sunday_alerts_on_upcoming_edition(self):
+        saturday = datetime(2026, 11, 28, 20, tzinfo=timezone.utc)
+        self.assertEqual(failure_target_week(saturday).isoformat(), "2026-11-29")
+        monday = datetime(2026, 11, 30, 8, tzinfo=timezone.utc)
+        self.assertEqual(failure_target_week(monday).isoformat(), "2026-11-29")
 
     def test_test_release_never_qualifies(self):
         issue = dict(self.new_issue, rehearsal=True)
