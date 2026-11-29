@@ -27,6 +27,7 @@ jobs:
       - name: Run safe offline unit regressions
         run: python -m unittest test_owner_issue_preflight test_editorial_pool_audit test_source_coverage
       - name: Try full 49-source and 006-only verified event pool preflight
+        if: github.event_name != 'pull_request'
         run: |
           mkdir -p release
           python owner_issue_preflight.py --issue issues/next-draft.json --registry discovery_sources.json --previous issues/current.json --output release/owner-issue006-preflight.json
