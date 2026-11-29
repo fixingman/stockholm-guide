@@ -62,8 +62,8 @@ jobs:
             python - <<'PY'
           import json, os
           from datetime import datetime, timezone
-          from release_watchdog import sunday_of_week
-          week = sunday_of_week(datetime.now(timezone.utc)).isoformat()
+          from release_watchdog import failure_target_week
+          week = failure_target_week(datetime.now(timezone.utc)).isoformat()
           report = {
               "issue_week": week,
               "status": "alert",
