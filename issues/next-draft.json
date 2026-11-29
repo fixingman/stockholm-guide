@@ -1119,7 +1119,17 @@
         "finding": "Organizer explicitly reports no upcoming events; complete visible 2026 archive ends with Tove Styrke Nov 20. No eligible event in Nov 29–Dec 12.",
         "reviewer": "ChatGPT editorial researcher",
         "review_method": "public_organizer_calendar",
-        "candidate_urls": []
+        "candidate_urls": [],
+        "window_review": {
+          "window_start": "2026-11-29",
+          "window_end": "2026-12-12",
+          "listing_pages": [
+            "https://www.varmeverket.com/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Official homepage explicitly states no upcoming events, and the visible complete 2026 archive (14/14) ends November 20, before this issue."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1261,9 +1271,9 @@
   "published_at": "2026-11-29T18:10:50+01:00",
   "draft_created_at": "2026-11-29T16:21:51.981Z",
   "draft_notes": [
-    "All remaining registered public indexes were attempted during this session; per-source partial evidence and exact follow-up requirements are saved in review_progress.index_checks. This is NOT full editorial completion.",
-    "Värmeverket no-fit review completed. Keep all other unresolved source records pending until actual event-level review is complete.",
-    "Issue 006 remains owner-only. No email permitted until full coverage and existing strict gates pass."
+    "All 49 registered sources have an initial public-calendar attempt or a saved earlier source record. Initial contact and partial event evidence do not prove full-window coverage.",
+    "One source has documented full-window completion under the strengthened scope contract. The previous 11 records remain useful evidence but must be checked for complete calendar coverage before being counted. All event candidates are retained for actual organizer recheck.",
+    "Issue 006 remains owner-only. No production publication or subscriber email."
   ],
   "review_progress": {
     "reviewed_source_ids": [
@@ -1656,7 +1666,11 @@
       "additional_index_attempts": 38,
       "covered": 49,
       "note": "Initial source contact only; not complete editorial research. Large and JS-rendered calendars require further review."
-    }
+    },
+    "full_window_confirmed_ids": [
+      "varmeverket"
+    ],
+    "full_window_review_pending": 48
   },
   "release_mode": "owner_only"
 }
