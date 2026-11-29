@@ -979,17 +979,30 @@
       {
         "source_id": "weld",
         "status": "reviewed_leads",
-        "checked_at": "2026-11-29T16:21:51.981Z",
+        "checked_at": "2026-11-29T19:53:47.684Z",
         "checked_urls": [
           "https://www.weld.se/",
-          "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/"
+          "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://www.weld.se/program/nov-29-workshop-listening-together-alice-chauchat-valentina-desideri/sv/"
         ],
-        "finding": "Original Weld installation page independently confirms free Nemeton event Dec 4–6 with specific daily visiting hours and artist talk.",
-        "reviewer": "ChatGPT editorial researcher",
-        "review_method": "public_original_pages",
+        "finding": "Full autumn programme and homepage inspected: November 29 Listening Together ran 13:00–15:00 and has ended at review time; retain only December 4–6 Nemeton, free entry, Friday 17–21 with 18:00 artist talk and weekend 11–16. Next programme is December 18–19, outside window.",
+        "reviewer": "Codex editorial researcher",
+        "review_method": "public_browser",
         "candidate_urls": [
           "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/"
-        ]
+        ],
+        "window_review": {
+          "window_start": "2026-11-29",
+          "window_end": "2026-12-12",
+          "listing_pages": [
+            "https://www.weld.se/",
+            "https://www.weld.se/program/weld-autumn-2026/sv/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Complete unpaginated autumn 2026 programme cross-checked against updated homepage: only Nov 29 and Dec 4–6 intersect the issue; Nov 29 finished before review. Programme continues directly to Dec 18–19. Both intersecting original pages read."
+        }
       },
       {
         "source_id": "dansens-hus",
@@ -1162,6 +1175,34 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Official homepage explicitly states no upcoming events, and the visible complete 2026 archive (14/14) ends November 20, before this issue."
         }
+      },
+      {
+        "source_id": "mdt",
+        "status": "reviewed_leads",
+        "candidate_urls": [
+          "https://mdtsthlm.se/first-run-stockholm-autumn-26"
+        ],
+        "checked_at": "2026-11-29T19:53:47.684Z",
+        "checked_urls": [
+          "https://mdtsthlm.se/kalender",
+          "https://mdtsthlm.se/kommande",
+          "https://mdtsthlm.se/first-run-stockholm-autumn-26",
+          "https://mdtsthlm.se/cultural-policy-gathering-iii"
+        ],
+        "finding": "Calendar and full upcoming programme contain two December dates only. First Run on December 2 at MDT, 19:30–21:00, free, offers works-in-progress by Omry Hefetz and Stina Ehn with audience conversation. December 9 cultural-policy symposium at Höjden is professional dance-sector advocacy, excluded for editorial fit.",
+        "reviewer": "Codex editorial researcher",
+        "review_method": "public_browser",
+        "window_review": {
+          "window_start": "2026-11-29",
+          "window_end": "2026-12-12",
+          "listing_pages": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Rendered Calendar and unpaginated Upcoming programme both list Dec 2 and Dec 9 only. Read both original pages and resolved date, venue, price and relevance; no additional listed events or unresolved date-window leads."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1295,6 +1336,12 @@
         "source_id": "accelerator",
         "title": "Lucia weekend exhibition introduction",
         "url": "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "mdt",
+        "title": "First Run Stockholm — Omry Hefetz & Stina Ehn",
+        "url": "https://mdtsthlm.se/first-run-stockholm-autumn-26",
         "verification_status": "verified_eligible"
       }
     ],
