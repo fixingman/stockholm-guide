@@ -11,7 +11,6 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 STOCKHOLM = ZoneInfo("Europe/Stockholm")
-MAX_LEADS_PER_SOURCE = 18
 
 
 def target_sunday(moment):
@@ -51,7 +50,7 @@ def build_handoff(registry, probe, checklist, current_issue, *, now=None):
         for src in sources[i:i + 7]:
             observed = probed[src["id"]]
             choices = []
-            for link in observed.get("candidate_links", [])[:MAX_LEADS_PER_SOURCE]:
+            for link in observed.get("candidate_links", []):
                 url = link.get("url") if isinstance(link, dict) else None
                 if isinstance(url, str) and url.startswith("https://"):
                     choices.append({"url": url,
@@ -63,6 +62,7 @@ def build_handoff(registry, probe, checklist, current_issue, *, now=None):
                 "official_calendar_url": src["official_calendar_url"],
                 "additional_discovery_urls": src.get("additional_discovery_urls", []),
                 "probe_status": observed.get("probe_status"),
+                "index_followup_required": bool(observed.get("index_followup_required")),
                 "checked_urls_required": reviewed[src["id"]].get("required_urls", []),
                 "unverified_candidates": choices,
                 "review_status": "NOT_REVIEWED",
