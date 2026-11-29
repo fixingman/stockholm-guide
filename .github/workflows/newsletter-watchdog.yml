@@ -35,8 +35,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Test watchdog logic offline
-        run: python -m unittest test_release_watchdog
+      - name: Test watchdog and research handoff offline
+        run: python -m unittest test_release_watchdog test_editorial_handoff
       - name: Assess health without touching recipients or email
         id: decision
         env:
