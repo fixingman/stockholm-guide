@@ -6,12 +6,12 @@ The official organizer pages still require genuine editorial inspection.
 """
 import argparse
 import json
+import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 STOCKHOLM = ZoneInfo("Europe/Stockholm")
-MAX_LEADS_PER_SOURCE = 18
 
 
 def target_sunday(moment):
@@ -51,7 +51,7 @@ def build_handoff(registry, probe, checklist, current_issue, *, now=None):
         for src in sources[i:i + 7]:
             observed = probed[src["id"]]
             choices = []
-            for link in observed.get("candidate_links", [])[:MAX_LEADS_PER_SOURCE]:
+            for link in observed.get("candidate_links", []):
                 url = link.get("url") if isinstance(link, dict) else None
                 if isinstance(url, str) and url.startswith("https://"):
                     choices.append({"url": url,
@@ -63,6 +63,7 @@ def build_handoff(registry, probe, checklist, current_issue, *, now=None):
                 "official_calendar_url": src["official_calendar_url"],
                 "additional_discovery_urls": src.get("additional_discovery_urls", []),
                 "probe_status": observed.get("probe_status"),
+                "index_followup_required": bool(observed.get("index_followup_required")),
                 "checked_urls_required": reviewed[src["id"]].get("required_urls", []),
                 "unverified_candidates": choices,
                 "review_status": "NOT_REVIEWED",
@@ -137,6 +138,39 @@ def empty_draft_scaffold(packet):
     }
 
 
+
+def write_source_packets(packet, directory):
+    """Independent source-sized inputs avoid a giant agent context payload."""
+    root = Path(directory)
+    root.mkdir(parents=True, exist_ok=True)
+    manifest = []
+    for batch in packet["batches"]:
+        for row in batch["sources"]:
+            key = row["source_id"]
+            if not re.fullmatch(r"[\w-]+", key):
+                raise ValueError("Unsafe source ID for packet filename")
+            name = key + ".json"
+            data = {
+                "target_issue_number": packet["target_issue_number"],
+                "window_start": packet["window_start"],
+                "window_end": packet["window_end"],
+                "generated_at": packet["generated_at"],
+                **row,
+            }
+            (root / name).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            manifest.append({"source_id": key, "file": name,
+                             "unverified_links": len(row["unverified_candidates"]),
+                             "review_status": "NOT_REVIEWED",
+                             "index_followup_required": row.get("index_followup_required", False)})
+    assert len(manifest) == packet["registry_count"]
+    (root / "manifest.json").write_text(json.dumps({
+        "target_issue_number": packet["target_issue_number"],
+        "window_start": packet["window_start"], "window_end": packet["window_end"],
+        "generated_at": packet["generated_at"], "sources": manifest,
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--registry", default="discovery_sources.json")
@@ -146,6 +180,7 @@ def main():
     p.add_argument("--output", required=True)
     p.add_argument("--summary", required=True)
     p.add_argument("--scaffold", required=True)
+    p.add_argument("--per-source-dir", help="Write independent complete source packets and manifest")
     args = p.parse_args()
     data = build_handoff(
         json.loads(Path(args.registry).read_text()),
@@ -161,6 +196,8 @@ def main():
         dest = Path(path)
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(content, encoding="utf-8")
+    if args.per_source_dir:
+        write_source_packets(data, args.per_source_dir)
     print(f"Issue {data['target_issue_number']} handoff: {data['registry_count']} sources, "
           f"{data['candidate_links']} UNVERIFIED links, zero editorial reviews")
 

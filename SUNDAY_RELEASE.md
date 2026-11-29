@@ -1,5 +1,12 @@
 # Sunday release integration, subscriber privacy and scanning cues
 
+## Complete source-window review — required for every edition
+
+Every registered source is mandatory, including every configured discovery URL. The discovery sweep retains all extracted candidate links and publishes individual source packets under `source-audit:research/source-packets/`. A source packet is not evidence that a source has been reviewed. Examine the complete issue date window, including relevant pagination, date selectors, additional categories and browser-rendered listings; verify suitable candidates against original organizer pages. Do not stop after finding one event or after any fixed sample size. Save partial findings and unresolved relevant leads without promoting the source to complete.
+
+Each successful `source_scans` row includes `window_review`: `window_start`, `window_end` matching the issue; `listing_pages` actually examined (also in `checked_urls`); `pagination_status` equal to `not_applicable` or `window_exhausted` only when justified; `unresolved_relevant_leads: []` only after resolving them; and specific `completion_evidence` explaining how the complete window was covered. If the calendar is incomplete, truncated, paginated or inaccessible, continue or retry. An inaccessible source must retain the documented blocked status rather than count as a successful review. Use a source-specific approach when a public listing needs a browser or has substantial results; record actual evidence, not manufactured completion fields. The existing source audit checks this contract; it cannot independently prove the truth of a reviewer assertion. No owner-only or subscriber send with missing required source evidence.
+
+
 ## Critical: source review accounting is NOT a reviewed event pool
 
 A test which uses the same newsletter events as an already delivered issue and merely attaches 49 `source_scans` rows is **NOT a full-source-to-output rehearsal**. This exact false positive occurred in the 22 Nov Issue 005 owner tests: the email body was identical despite new source leads. Never call that successful editorial integration.

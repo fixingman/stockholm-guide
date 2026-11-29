@@ -22,6 +22,8 @@ def checked_issue(reg=None):
     now = datetime.now(timezone.utc)
     issue = {
         "issue_number": "006",
+        "window_start": "2026-11-29",
+        "window_end": "2026-12-12",
         "published_at": now.isoformat(),
         "research_coverage": {"source_scans": []}
     }
@@ -34,6 +36,10 @@ def checked_issue(reg=None):
             "review_method": "public_organizer_calendar",
             "reviewer": "Stockholm editorial agent",
             "checked_urls": checked,
+            "window_review": {"window_start":issue["window_start"],"window_end":issue["window_end"],
+                              "pagination_status":"window_exhausted","listing_pages":checked,
+                              "unresolved_relevant_leads":[],
+                              "completion_evidence":"Test fixture covers the entire issue-window listing."},
             "finding": f"Reviewed {src['name']} upcoming public programme; no suitable unique event found in this fixture."
         })
     return issue
@@ -67,6 +73,16 @@ class CoverageTests(unittest.TestCase):
         result = audit(issue, reg, strict=True)
         self.assertFalse(result["ready_for_source_coverage"])
         self.assertTrue(any("Boilerplate" in e for e in result["errors"]))
+
+    def test_partial_window_or_unresolved_event_does_not_count_as_reviewed(self):
+        reg = registry()
+        issue = checked_issue(reg)
+        row = issue["research_coverage"]["source_scans"][0]
+        row["window_review"]["unresolved_relevant_leads"] = ["https://example.org/event"]
+        result = audit(issue, reg, strict=True)
+        self.assertFalse(result["ready_for_source_coverage"])
+        self.assertEqual(result["reviewed_count"], len(reg["sources"])-1)
+        self.assertTrue(any("unresolved relevant leads" in e for e in result["errors"]))
 
     def test_http_probe_only_is_never_an_editorial_review(self):
         reg = registry()

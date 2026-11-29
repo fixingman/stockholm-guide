@@ -46,9 +46,11 @@ def build(registry, probe):
             "finding": None,
             "candidate_urls": [],
             "probe_status": p.get("probe_status"),
+            "index_followup_required": bool(p.get("index_followup_required")),
+            "review_scope": "Entire issue date window, including relevant pagination, categories and original event pages; no sample quota.",
             "probe_http_attempts": p.get("attempts", []),
             "probe_browser_attempts": p.get("browser_attempts", []),
-            "unverified_candidate_leads": [link for link in raw if isinstance(link, dict) and https(link.get("url"))][:18],
+            "unverified_candidate_leads": [link for link in raw if isinstance(link, dict) and https(link.get("url"))],
             "note": "These are UNVERIFIED leads; this row must be reviewed and completed by the editorial agent. Do not copy status NOT_REVIEWED into a released issue.",
         })
     return {
