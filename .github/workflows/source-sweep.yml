@@ -4,6 +4,8 @@ on:
     # GitHub scheduled jobs can start hours late. Run Thursday/Friday/Saturday
     # backups so the editorial packet exists before Sunday even when delayed.
     # UTC cron is deliberately early in both CET and CEST.
+    - cron: '20 6 * * 2'
+    - cron: '20 6 * * 3'
     - cron: '20 6 * * 4'
     - cron: '20 6 * * 5'
     - cron: '20 6 * * 6'
@@ -83,7 +85,7 @@ jobs:
           PY
       - name: Build a complete next-issue research packet (NOT editorial approval)
         run: |
-          python editorial_handoff.py --registry discovery_sources.json --probe /tmp/source-probe.json --checklist /tmp/source-review-checklist.json --current-issue issues/current.json --output /tmp/editorial-handoff.json --summary /tmp/editorial-handoff.md
+          python editorial_handoff.py --registry discovery_sources.json --probe /tmp/source-probe.json --checklist /tmp/source-review-checklist.json --current-issue issues/current.json --output /tmp/editorial-handoff.json --summary /tmp/editorial-handoff.md --scaffold /tmp/next-issue-scaffold.json
           python - <<'PY'
           import json
           p=json.load(open('/tmp/editorial-handoff.json'))
@@ -122,6 +124,7 @@ jobs:
             /tmp/source-review-checklist.json
             /tmp/editorial-handoff.json
             /tmp/editorial-handoff.md
+            /tmp/next-issue-scaffold.json
           retention-days: 21
       - name: Update separate public source-audit branch for Saturday and Sunday editorial agents
         run: |
@@ -134,7 +137,8 @@ jobs:
           cp /tmp/source-review-checklist.json research/source-review-checklist.json
           cp /tmp/editorial-handoff.json research/editorial-handoff.json
           cp /tmp/editorial-handoff.md research/editorial-handoff.md
-          git add research/source-probe.json research/source-review-checklist.json research/editorial-handoff.json research/editorial-handoff.md
+          cp /tmp/next-issue-scaffold.json research/next-issue-scaffold.json
+          git add research/source-probe.json research/source-review-checklist.json research/editorial-handoff.json research/editorial-handoff.md research/next-issue-scaffold.json
           if ! git diff --cached --quiet; then
             git commit -m "Public sweep of all registered source calendars [skip ci]"
             git push origin HEAD:source-audit
