@@ -50,7 +50,7 @@ def update_archive(issue, previous=None):
         window = event.get("visit_window")
         row = reviewed.get(event["url"], {})
         review = row.get("final_review") or {}
-        if not window or not event["url"].startswith("https://"):
+        if not window or not event.get("is_ongoing_exhibition") or not event["url"].startswith("https://"):
             continue
         if (review.get("organizer_source_url") != event["url"]
                 or review.get("event_status") != "scheduled"
