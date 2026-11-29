@@ -1,9 +1,8 @@
-name: Owner-only current Sunday issue preflight (NO EMAIL)
+name: Owner-only Issue 006 preflight (NO EMAIL)
 on:
   push:
     branches: [main]
     paths:
-      - issues/next-draft.json
       - owner_issue_preflight.py
       - test_owner_issue_preflight.py
       - .github/workflows/owner-issue006-preflight.yml
