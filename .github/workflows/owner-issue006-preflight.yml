@@ -1,45 +1,133 @@
-name: Owner-only Issue 006 preflight (NO EMAIL)
+name: Editorial draft progress and owner-only validation (NO EMAIL)
 on:
   push:
     branches: [main]
     paths:
+      - issues/next-draft.json
+      - editorial_queue.py
       - owner_issue_preflight.py
+      - test_editorial_queue.py
       - test_owner_issue_preflight.py
+      - discovery_sources.json
       - .github/workflows/owner-issue006-preflight.yml
   pull_request:
     paths:
+      - editorial_queue.py
       - owner_issue_preflight.py
+      - test_editorial_queue.py
       - test_owner_issue_preflight.py
       - .github/workflows/owner-issue006-preflight.yml
   workflow_dispatch:
+    inputs:
+      require_ready:
+        description: Fail if editorial draft is not ready
+        type: boolean
+        default: false
 permissions:
   contents: read
+concurrency:
+  group: draft-progress-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  source-to-owner-release-preflight:
+  inspect-draft:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      ready: ${{ steps.status.outputs.ready }}
+      owner_only: ${{ steps.status.outputs.owner_only }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Run safe offline unit regressions
-        run: python -m unittest test_owner_issue_preflight test_editorial_pool_audit test_source_coverage
-      - name: Try full 49-source and 006-only verified event pool preflight
-        if: github.event_name != 'pull_request'
+      - name: Test queue continuation and existing strict gates
+        run: python -m unittest test_editorial_queue test_owner_issue_preflight test_editorial_pool_audit test_source_coverage
+      - name: Determine the next action from the committed draft
+        id: status
         run: |
           mkdir -p release
-          python owner_issue_preflight.py --issue issues/next-draft.json --registry discovery_sources.json --previous issues/current.json --output release/owner-issue006-preflight.json
-      - name: Preserve exact evidence and blocked gates even after failure
+          python editorial_queue.py --output release/editorial-queue.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from owner_issue_preflight import assess
+          load=lambda p: json.loads(Path(p).read_text())
+          draft=load('issues/next-draft.json')
+          q=load('release/editorial-queue.json')
+          p=assess(draft,load('discovery_sources.json'),previously_sent=load('issues/current.json'))
+          Path('release/owner-preflight.json').write_text(json.dumps(p,indent=2))
+          ready=q['coverage_complete'] and p['preflight_ready_for_strict_release_validation']
+          owner_only=draft.get('release_mode')=='owner_only'
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write(f"ready={str(ready).lower()}\nowner_only={str(owner_only).lower()}\n")
+          summary=[f"## Issue {q['issue_number']} — {'READY FOR VALIDATION' if ready else 'IN PROGRESS'}",
+                   f"**{q['reviewed_count']}/{q['registry_count']} reviewed; {q['blocked_count']} documented blocked; {q['pending_count']} still require work.**",
+                   f"Next action: {'validate' if ready else q['stage'].lower()}",
+                   "Next sources: "+', '.join(x['source_id'] for x in q['next_sources']),
+                   *['- '+e for e in p['errors']],
+                   "This workflow does not send email or authorize subscriber delivery."]
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('\n'.join(summary)+'\n')
+          print('\n'.join(summary))
+          if not ready and os.environ.get('REQUIRE_READY')=='true':
+              raise SystemExit('Explicit readiness check: incomplete draft')
+          PY
+        env:
+          REQUIRE_READY: ${{ inputs.require_ready }}
+      - name: Preserve actionable queue and validation status
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: issue006-owner-only-preflight-report
-          path: release/owner-issue006-preflight.json
-          if-no-files-found: warn
+          name: next-issue-progress
+          path: release/
           retention-days: 14
-      - name: Confirm NO email tools, recipients, credentials or subscriber lists
-        if: always()
+  validate-owner-draft:
+    needs: inspect-draft
+    if: github.ref == 'refs/heads/main' && needs.inspect-draft.outputs.ready == 'true' && needs.inspect-draft.outputs.owner_only == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate the exact draft in isolation without changing the public issue
         run: |
-          echo "PREVIEW ONLY: This workflow never sends Gmail or subscriber messages."
-          echo "A full separate production validation and Gmail owner-inbox receipt are prerequisites to any actual email."
+          python -m pip install 'Jinja2>=3.1.6,<4' 'Pillow>=11,<14' 'playwright>=1.55,<2'
+          python -m playwright install --with-deps chromium
+          mkdir -p release
+          python source_coverage.py --issue issues/next-draft.json --registry discovery_sources.json --strict --report release/source-coverage.json
+          python editorial_pool_audit.py --issue issues/next-draft.json --comparison issues/current.json --report release/editorial-pool.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          issue=json.loads(Path('issues/next-draft.json').read_text())
+          assert issue['release_mode']=='owner_only'
+          issue['rehearsal']=True
+          issue['visual_test']=True
+          Path('release/owner-input.json').write_text(json.dumps(issue))
+          PY
+          python optimize_issue_images.py --data release/owner-input.json --output release/issue.json --report release/image-optimization.json
+          python render_minimal.py --data release/issue.json --output release/outgoing.html
+          python delivery_guard.py --data release/issue.json --html release/outgoing.html --manifest release/delivery-manifest.json --network --editorial-strict --freshness-strict --history issues/featured-history.json --require-featured-photos
+          python email_client_qa.py --html release/outgoing.html --browser --report release/client-qa.json --screenshots release/screenshots
+          python email_client_qa.py --html release/outgoing.html --visual --report release/visual-qa.json --screenshots release/screenshots
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          m=json.loads(Path('release/delivery-manifest.json').read_text())
+          assert m['ready_for_delivery'] and len(m['featured_images'])==3 and m['inline_fallbacks']==0
+          assert m['editorial_quality']['ready_for_editorial_release'] and m['freshness']['ready_for_send']
+          for file,key,n in [('client-qa.json','browser_scenarios',6),('visual-qa.json','visual_scenarios',3)]:
+              q=json.loads(Path('release',file).read_text())
+              assert q['ok'] and len(q[key])==n and all(r['ok'] for r in q[key])
+          PY
+      - uses: actions/upload-artifact@v6
+        with:
+          name: fully-validated-owner-draft
+          path: release/
+          retention-days: 14
+      - name: Publish only isolated owner-test artifacts
+        run: bash publish_verified_release.sh release smoke
