@@ -1,0 +1,132 @@
+name: Stockholm Guide release watchdog (owner alert)
+on:
+  # GitHub scheduled workflows can be delayed; Monday is a fallback check.
+  schedule:
+    - cron: '15 16 * * 0'
+    - cron: '10 7 * * 1'
+  workflow_run:
+    workflows:
+      - 'Sweep every registered public source (no email)'
+      - 'Validate fresh Sunday newsletter (no sending)'
+    types: [completed]
+  pull_request:
+    paths:
+      - release_watchdog.py
+      - test_release_watchdog.py
+      - .github/workflows/newsletter-watchdog.yml
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Do not create issues or send GitHub failure notifications'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  issues: write
+jobs:
+  watch:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test watchdog logic offline
+        run: python -m unittest test_release_watchdog
+      - name: Assess health without touching recipients or email
+        id: decision
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          WATCH_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          WATCH_URL: ${{ github.event.workflow_run.html_url }}
+          WATCH_NAME: ${{ github.event.workflow_run.name }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/stockholm-watchdog
+          if [[ "$EVENT_NAME" == "pull_request" ]]; then
+            echo 'alert=false' >> "$GITHUB_OUTPUT"
+            echo "PR: tests only" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [[ "$EVENT_NAME" == "workflow_run" ]]; then
+            if [[ "$WATCH_CONCLUSION" == "success" ]]; then
+              echo 'alert=false' >> "$GITHUB_OUTPUT"
+              echo 'Upstream workflow succeeded; no alert.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from release_watchdog import sunday_of_week
+          week = sunday_of_week(datetime.now(timezone.utc)).isoformat()
+          report = {
+              "issue_week": week,
+              "status": "alert",
+              "errors": [
+                  f"GitHub workflow failed: {os.environ.get('WATCH_NAME', 'unknown')}",
+                  f"Conclusion: {os.environ.get('WATCH_CONCLUSION', 'unknown')}",
+              ],
+              "workflow_run_url": os.environ.get("WATCH_URL", ""),
+              "email_delivery": "NOT_VERIFIABLE_FROM_GITHUB",
+          }
+          open("/tmp/stockholm-watchdog/report.json", "w").write(json.dumps(report, indent=2))
+          PY
+          else
+            # A fresh issue without a validated production manifest is not an
+            # approved release. GitHub cannot inspect private Gmail Sent.
+            git fetch origin validated-sunday || true
+            git show origin/validated-sunday:verified/delivery-manifest.json \
+              > /tmp/stockholm-watchdog/validated.json || true
+            python release_watchdog.py --issue issues/current.json \
+              --manifest /tmp/stockholm-watchdog/validated.json \
+              --output /tmp/stockholm-watchdog/report.json || true
+          fi
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          r=json.loads(Path('/tmp/stockholm-watchdog/report.json').read_text())
+          with open(os.environ['GITHUB_OUTPUT'],'a') as fh:
+              fh.write('alert=' + ('true' if r['status']=='alert' else 'false') + '\n')
+              fh.write('week=' + r['issue_week'] + '\n')
+          lines=['# Stockholm Guide watchdog',
+                 f"Week: {r['issue_week']}",
+                 f"Status: {r['status']}",
+                 *['- '+str(s) for s in r.get('errors',[])],
+                 'Gmail delivery is verified separately, never inferred from CI.']
+          Path('/tmp/stockholm-watchdog/message.md').write_text('\n'.join(lines)+'\n')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as fh:
+              fh.write('\n'.join(lines)+'\n')
+          PY
+      - name: Notify repository owner through an assigned GitHub issue
+        if: steps.decision.outputs.alert == 'true' && github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEEK: ${{ steps.decision.outputs.week }}
+        run: |
+          set -euo pipefail
+          title="[Stockholm Guide] Newsletter release alert — week of ${WEEK}"
+          existing=$(gh issue list --state open --limit 100 --json number,title | \
+            python -c 'import json,sys,os; rows=json.load(sys.stdin); name="[Stockholm Guide] Newsletter release alert — week of "+os.environ["WEEK"]; print(next((x["number"] for x in rows if x["title"]==name),""))')
+          {
+            echo ""
+            echo 'This is a public workflow failure alert, not a newsletter or subscriber email.'
+            echo 'Check the editorial handoff and source audit before retrying.'
+            echo 'Do not resend an uncertain Gmail delivery. Verify Gmail Sent first.'
+            echo "Workflow: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          } >> /tmp/stockholm-watchdog/message.md
+          if [[ -n "$existing" ]]; then
+            gh issue comment "$existing" --body-file /tmp/stockholm-watchdog/message.md
+          else
+            gh issue create --title "$title" \
+              --body-file /tmp/stockholm-watchdog/message.md \
+              --assignee fixingman
+          fi
+      - name: Fail the watcher to trigger GitHub's owner email notification
+        if: steps.decision.outputs.alert == 'true' && github.event.inputs.dry_run != 'true'
+        run: |
+          echo 'The weekly release requires attention. See the assigned GitHub issue.'
+          exit 1
