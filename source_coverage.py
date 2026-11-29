@@ -111,16 +111,33 @@ def audit(issue, registry, *, strict=True, as_of=None):
         primary = index[source_id]["official_calendar_url"]
         if primary not in checked_urls:
             errors.append(source_id + ": official source calendar not checked")
-        if source_id == "luma-stockholm":
-            extras = index[source_id].get("additional_discovery_urls", [])
-            for extra in extras:
-                if extra not in checked_urls:
-                    errors.append(source_id + ": mandatory Luma category not attempted: " + extra)
+        for extra in index[source_id].get("additional_discovery_urls", []):
+            if extra not in checked_urls:
+                category = "Luma category" if source_id == "luma-stockholm" else "source page"
+                errors.append(source_id + ": mandatory " + category + " not attempted: " + extra)
 
         finding = row.get("finding", "")
         if not isinstance(finding, str) or len(finding.strip()) < 18:
             errors.append(source_id + ": missing specific editorial finding/obstacle")
         if status in REVIEWED:
+            before_scope = len(errors)
+            scope = row.get("window_review")
+            if not isinstance(scope, dict):
+                errors.append(source_id + ": missing full-window review evidence")
+            else:
+                start, end = issue.get("window_start"), issue.get("window_end")
+                if not start or not end or scope.get("window_start") != start or scope.get("window_end") != end:
+                    errors.append(source_id + ": review scope does not match the issue date window")
+                if scope.get("pagination_status") not in ("not_applicable", "window_exhausted"):
+                    errors.append(source_id + ": relevant calendar pagination not completed")
+                pages = scope.get("listing_pages")
+                if not isinstance(pages, list) or not pages or any(p not in checked_urls for p in pages):
+                    errors.append(source_id + ": missing examined listing-page URLs")
+                if scope.get("unresolved_relevant_leads") != []:
+                    errors.append(source_id + ": unresolved relevant leads remain")
+                reason = scope.get("completion_evidence")
+                if not isinstance(reason, str) or len(reason.strip()) < 20:
+                    errors.append(source_id + ": no specific evidence for full-window completion")
             if isinstance(finding, str):
                 substantive_findings.append(re.sub(r"\s+", " ", finding.casefold()).strip())
             reviewer = row.get("reviewer")
@@ -132,7 +149,8 @@ def audit(issue, registry, *, strict=True, as_of=None):
                 urls = row.get("candidate_urls")
                 if not isinstance(urls, list) or not urls or not all(https(url) for url in urls):
                     errors.append(source_id + ": reviewed_leads must have real public HTTPS candidate URLs")
-            reviewed += 1
+            if len(errors) == before_scope:
+                reviewed += 1
         else:
             blocked += 1
             attempts = row.get("attempts")
@@ -171,7 +189,7 @@ def audit(issue, registry, *, strict=True, as_of=None):
         "max_blocked_count": max_blocked,
         "errors": errors,
         "warnings": warnings,
-        "note": "Machine verifies coverage provenance fields, not truth of real-world events. Reachable HTML alone is never a review.",
+        "note": "Machine checks full-window scope and provenance fields, not the truth of real-world events. Reachable HTML, partial calendars, and unresolved relevant leads never count as full reviews.",
     }
 
 
