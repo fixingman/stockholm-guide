@@ -627,6 +627,32 @@
         "reviewer": "ChatGPT editorial researcher",
         "review_method": "public_original_pages",
         "candidate_urls": []
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-11-29T17:53:24+01:00",
+        "checked_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "finding": "Official 2026 festival program runs 19–22 November, before the 29 November–12 December edition window. No current-window event in the published program.",
+        "reviewer": "ChatGPT editorial researcher",
+        "review_method": "public_organizer_calendar",
+        "candidate_urls": []
+      },
+      {
+        "source_id": "lumen-project",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-11-29T17:53:24+01:00",
+        "checked_urls": [
+          "https://lumenproject.se/events/",
+          "https://lumenproject.se/events/lumen-project-autumn-1511/",
+          "https://lumenproject.se/events/lumen-project-spring-282/"
+        ],
+        "finding": "Organizer event archive and original pages confirm the last 2026 event was November 15; next public event is February 28, 2027 at Eric Ericsonhallen, 15:00–21:00. No current-window event; future lead only, more information TBA.",
+        "reviewer": "ChatGPT editorial researcher",
+        "review_method": "public_original_pages",
+        "candidate_urls": []
       }
     ],
     "eligible_verified_events": [
@@ -705,13 +731,12 @@
     ],
     "registry_count": 49
   },
-  "published_at": "2026-11-29T16:21:51.981Z",
+  "published_at": "2026-11-29T17:53:24+01:00",
   "draft_created_at": "2026-11-29T16:21:51.981Z",
   "draft_notes": [
-    "Only first source batch attempted: 6 of 49 have substantive reviews, MDT and all other sources remain unreviewed.",
-    "12 source-reviewed eligible events staged as calendar-only research candidates, NOT curated final newsletter sections; no Top Picks or photo identity checks.",
-    "Follow-up needed: Fylkingen Firestarter original page inaccessible; MDT original calendar over size limit; Reimersholme Beat Poet Society intermittently times out.",
-    "Cannot pass strict 49-source coverage, editorial Top 3/photography, or production authorization. Do not send this as a newsletter."
+    "Resumable research draft. 8 sources reviewed with real findings, 41 pending; 12 verified candidates retained. MDT retry recorded; prioritize unattempted sources instead of stopping there.",
+    "Owner-only mode: no subscriber delivery or current-issue publication. Full source coverage, event-pool reconciliation, three new featured picks and image identity checks remain mandatory.",
+    "Lumen Project: future lead 28 February 2027, Eric Ericsonhallen, 15:00–21:00, more information TBA; not an event in the current issue."
   ],
   "review_progress": {
     "reviewed_source_ids": [
@@ -720,13 +745,23 @@
       "fotografiska",
       "weld",
       "dansens-hus",
-      "kontrar"
+      "kontrar",
+      "sound-of-stockholm",
+      "lumen-project"
     ],
-    "unreviewed_total": 43,
+    "unreviewed_total": 41,
     "unresolved_first_batch": [
       "mdt"
     ],
     "verified_candidate_count": 12,
-    "no_subscriber_send_authorized": true
-  }
+    "no_subscriber_send_authorized": true,
+    "attempts": {
+      "mdt": {
+        "count": 2,
+        "last_obstacle": "Original English calendar exceeded tool size limit; linked Dec 2 and Dec 9 pages unreadable/unavailable. Indexed official calendar contains date leads but not sufficient event-level evidence.",
+        "last_attempt_at": "2026-11-29T17:47:36+01:00"
+      }
+    }
+  },
+  "release_mode": "owner_only"
 }
