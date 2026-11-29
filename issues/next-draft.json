@@ -1108,6 +1108,18 @@
           "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
           "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/"
         ]
+      },
+      {
+        "source_id": "varmeverket",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "checked_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "finding": "Organizer explicitly reports no upcoming events; complete visible 2026 archive ends with Tove Styrke Nov 20. No eligible event in Nov 29–Dec 12.",
+        "reviewer": "ChatGPT editorial researcher",
+        "review_method": "public_organizer_calendar",
+        "candidate_urls": []
       }
     ],
     "eligible_verified_events": [
@@ -1246,11 +1258,12 @@
     ],
     "registry_count": 49
   },
-  "published_at": "2026-11-29T18:03:12+01:00",
+  "published_at": "2026-11-29T18:10:50+01:00",
   "draft_created_at": "2026-11-29T16:21:51.981Z",
   "draft_notes": [
-    "11/49 genuine source reviews; 22 eligible candidates. Owner-only partial draft; not ready for delivery.",
-    "Filmform, Mint and Accelerator original programs and event pages reviewed; additional source attempts at MDT remain unresolved. FRIM index has additional candidate leads requiring direct organizer verification; festival and Richter Holtermann pages still need complete date-window checks."
+    "All remaining registered public indexes were attempted during this session; per-source partial evidence and exact follow-up requirements are saved in review_progress.index_checks. This is NOT full editorial completion.",
+    "Värmeverket no-fit review completed. Keep all other unresolved source records pending until actual event-level review is complete.",
+    "Issue 006 remains owner-only. No email permitted until full coverage and existing strict gates pass."
   ],
   "review_progress": {
     "reviewed_source_ids": [
@@ -1264,9 +1277,10 @@
       "lumen-project",
       "filmform",
       "mint",
-      "accelerator"
+      "accelerator",
+      "varmeverket"
     ],
-    "unreviewed_total": 38,
+    "unreviewed_total": 37,
     "unresolved_first_batch": [
       "mdt"
     ],
@@ -1278,6 +1292,370 @@
         "last_obstacle": "Original English calendar exceeded tool size limit; linked Dec 2 and Dec 9 pages unreadable/unavailable. Indexed official calendar contains date leads but not sufficient event-level evidence.",
         "last_attempt_at": "2026-11-29T17:47:36+01:00"
       }
+    },
+    "index_checks": {
+      "mdt": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://mdtsthlm.se/kalender",
+          "https://mdtsthlm.se/first-run-stockholm-autumn-26",
+          "https://mdtsthlm.se/cultural-policy-gathering-iii"
+        ],
+        "finding": "Official calendar exceeds 16 MB web extraction limit; First Run original returned no readable lines; Cultural Policy Gathering page inaccessible. Retry using browser/organizer alternative.",
+        "editorial_complete": false
+      },
+      "kulturhuset": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "finding": "Homepage lists Omfamnad, Arne Lygre Dec 8, Ge mig handen Dec 10 and other performances; full date-filtered programme and original pages needed.",
+        "editorial_complete": false
+      },
+      "bonniers-konsthall": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/kalender/",
+          "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+          "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026/",
+          "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/"
+        ],
+        "finding": "Homepage and calendar indicate new grant exhibition Dec 9–Feb 14; jury tour Dec 11 confirmed on original page, exhibition URL variants inaccessible; inspect canonical exhibition link and remaining relevant listings.",
+        "editorial_complete": false
+      },
+      "fargfabriken": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/sv/pa-gang/",
+          "https://fargfabriken.se/sv/pa-gang/julmarknad-3/"
+        ],
+        "finding": "Homepage and activities index show Dec 5–6 Christmas market; check full current activities and original market details.",
+        "editorial_complete": false
+      },
+      "stockholm-filmfestival": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "finding": "Festival page explicitly says JavaScript disabled and programme unavailable in text extraction; use rendered official programme.",
+        "editorial_complete": false
+      },
+      "andētāg": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://www.andetag.museum/en/stockholm/",
+          "https://www.andetag.museum/en/stockholm/listening-evenings/",
+          "https://www.andetag.museum/en/stockholm/art-yoga/"
+        ],
+        "finding": "Official page lists Dec 4 Sigur Rós and Dec 11 Howard Blake listening evenings at 20:00 plus Wednesday art yoga; individual programme pages opened; verify session-specific details and availability.",
+        "editorial_complete": false
+      },
+      "visit-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "finding": "Large multi-category event index with date filters; full window/category traversal required; verify original organizers rather than tourism listings.",
+        "editorial_complete": false
+      },
+      "konstrhall-c": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://konsthallc.se/"
+        ],
+        "finding": "Registered homepage renders only Loading… in text extraction. Use public programme/browser.",
+        "editorial_complete": false
+      },
+      "index": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://indexfoundation.se/"
+        ],
+        "finding": "Homepage lists JJJJJerome Ellis exhibition Nov 20–Feb 14 and Nov 29 Sunday Read already ended by review time; full talks/exhibitions programme and original exhibition page still needed.",
+        "editorial_complete": false
+      },
+      "fallan": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "finding": "Date-sorted calendar lists Dec 3 Valter Nilsson, Dec 5 Mind Enterprises, Kelly and markets, Dec 11 Major League DJz, Dec 12 Jonas Lundqvist and market. Dec 4 Valter Nilsson shown sold out. Inspect each relevant original listing.",
+        "editorial_complete": false
+      },
+      "nattljud": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://nattljud.se/en"
+        ],
+        "finding": "Index shows December 547 listings; select date range Nov 29–Dec 12, all relevant genres and pages; verify original venue pages.",
+        "editorial_complete": false
+      },
+      "resident-advisor": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://ra.co/events/se/Stockholm"
+        ],
+        "finding": "Public index shows 54 upcoming events but event rows absent in text extraction; render date-filtered listings.",
+        "editorial_complete": false
+      },
+      "evenemangstockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "finding": "Map/index exposes date navigation, December and daily calendar, plus event categories; enumerate issue days, verify original venues.",
+        "editorial_complete": false
+      },
+      "slakthusguiden": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "finding": "Calendar has 2118 lines, venue and month sections with organizer links. Traverse the issue date range and deduplicate from Fållan and other venues.",
+        "editorial_complete": false
+      },
+      "luma-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "finding": "City, Arts, Tech and Stockholm Design calendar opened; Arts cache older, date selection and full event-level checks required. No private/login-only pages.",
+        "editorial_complete": false
+      },
+      "meetup-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://www.meetup.com/find/se--stockholm/"
+        ],
+        "finding": "Popular listing contains Dec 3 MLOps and museum visit, Dec 6 sketching, Dec 10 MLOps. Full date/category search and individual organizer listings required.",
+        "editorial_complete": false
+      },
+      "tickster-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "finding": "Index reports 892 Stockholm listings across future dates, begins Nov 26. Traverse pages for exact issue window; filter by fit and verify official organizer.",
+        "editorial_complete": false
+      },
+      "stockholm-events-cross-index": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://stockholm-events.com/"
+        ],
+        "finding": "Page returned no readable lines; try rendered public site and alternative official event pages.",
+        "editorial_complete": false
+      },
+      "kollektivet-livet": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/"
+        ],
+        "finding": "Upcoming list plus gallery pages, first listing Träden + Homegrown Nov 29; need entire date range and individual pages.",
+        "editorial_complete": false
+      },
+      "richter-holtermann": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://www.richterholtermann.com/"
+        ],
+        "finding": "Official homepage lists Charlie Malmqvist Postliminal, Nov 12 vernissage, address and opening hours, but no exhibition closing date; confirm current run.",
+        "editorial_complete": false
+      },
+      "stadsgardsterminalen": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "finding": "Public upcoming events index opened; overlap with Kollektivet Livet must be reconciled, not silently skipped.",
+        "editorial_complete": false
+      },
+      "bio-fagel-bla": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://biofagelbla.se/program/"
+        ],
+        "finding": "646-line cinema programme includes screenings, last-call and special presentations; review complete date range and individual booking links for distinctive screenings.",
+        "editorial_complete": false
+      },
+      "opi-lab": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://www.of-public-interest.com/calendar"
+        ],
+        "finding": "Calendar uses embedded eventscalendar iframe, main page contains no actual event rows; inspect public iframe/rendered listing.",
+        "editorial_complete": false
+      },
+      "nattoga": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://ra.co/promoters/131068"
+        ],
+        "finding": "Public promoter profile loaded but date-specific event rows absent in text extraction; use rendered promoter listings and public alternative.",
+        "editorial_complete": false
+      },
+      "the-well-zone": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "finding": "Winter 2026 events programme opened; inspect full list and dated session details, not class schedule promotions.",
+        "editorial_complete": false
+      },
+      "eken-marknad": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "unreadable",
+        "checked_urls": [
+          "https://www.ekenmarknad.se/"
+        ],
+        "finding": "Organizer homepage no readable text; Fållan lists Dec 5, 6, 12 markets, verify actual organizer pages via public alternative.",
+        "editorial_complete": false
+      },
+      "sthlm-baile": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://debaser.se/kalender"
+        ],
+        "finding": "Debaser programme has 3129 lines across months and categories; filter for specific club/promoter and date window.",
+        "editorial_complete": false
+      },
+      "varmeverket": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "reviewed_no_fit",
+        "checked_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "finding": "Organizer explicitly reports no upcoming events; complete visible 2026 archive ends with Tove Styrke Nov 20. No eligible event in Nov 29–Dec 12.",
+        "editorial_complete": true
+      },
+      "klubb-kaprifol": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "finding": "Homepage advertises a March 15 sold-out club night without year; confirm current schedule through public organizer alternative.",
+        "editorial_complete": false
+      },
+      "selam-music": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://selam.se/events/"
+        ],
+        "finding": "Official programme shows March 5–7 2027 opening weekend, November archive Nov 6/19; check December navigation or English listing to confirm no additional current-window event.",
+        "editorial_complete": false
+      },
+      "cyklopen": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "finding": "Public calendar opened; packet identifies Dec 1/8 open studio/library and Dec 7 gathering, verify actual dates and suitability from organizer pages.",
+        "editorial_complete": false
+      },
+      "ronnells-antikvariat": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "finding": "Archive is 2677 lines, search snapshot 3 weeks old and begins November; verify latest dated listings via current official index.",
+        "editorial_complete": false
+      },
+      "frim-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "finding": "FRIM concert calendar lists current dates, including Nov 30 music and December Sonic Practices leads; follow organizer links, review all current-window entries.",
+        "editorial_complete": false
+      },
+      "moderna-museet-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "finding": "648-line museum calendar includes exhibition and What's On sections; review date-window programmes and individual exhibition pages.",
+        "editorial_complete": false
+      },
+      "arkdes-events": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "finding": "Calendar indicates free admission and Unboxing status; review dated events and exhibitions, reconcile prior gingerbread exhibition.",
+        "editorial_complete": false
+      },
+      "cinemateket-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "finding": "Programme extraction is 3288 lines including site-wide navigation; isolate actual Cinemateket Stockholm programme and issue dates, verify individual films.",
+        "editorial_complete": false
+      },
+      "thirdplace-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_event_review",
+        "checked_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "finding": "Public ThirdPlace Luma calendar with December dates; inspect actual event list and organizer event links.",
+        "editorial_complete": false
+      },
+      "startskott-stockholm": {
+        "checked_at": "2026-11-29T18:10:50+01:00",
+        "status": "needs_pagination",
+        "checked_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "finding": "Public discovery page returned a three-week-old snapshot and links to all events; refresh date-filtered programme and follow original organizers.",
+        "editorial_complete": false
+      }
+    },
+    "index_pass_coverage": {
+      "registered": 49,
+      "prior_source_records": 11,
+      "additional_index_attempts": 38,
+      "covered": 49,
+      "note": "Initial source contact only; not complete editorial research. Large and JS-rendered calendars require further review."
     }
   },
   "release_mode": "owner_only"
