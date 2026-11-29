@@ -87,6 +87,7 @@ def audit(issue, registry, *, strict=True, as_of=None):
             errors.append("Duplicate source ID: " + source_id)
             continue
         seen.add(source_id)
+        row_error_start = len(errors)
         status = row.get("status")
         if status not in ALLOWED:
             errors.append(f"{source_id}: invalid, unchecked or probe-only status {status!r}")
@@ -120,7 +121,6 @@ def audit(issue, registry, *, strict=True, as_of=None):
         if not isinstance(finding, str) or len(finding.strip()) < 18:
             errors.append(source_id + ": missing specific editorial finding/obstacle")
         if status in REVIEWED:
-            before_scope = len(errors)
             scope = row.get("window_review")
             if not isinstance(scope, dict):
                 errors.append(source_id + ": missing full-window review evidence")
@@ -149,7 +149,7 @@ def audit(issue, registry, *, strict=True, as_of=None):
                 urls = row.get("candidate_urls")
                 if not isinstance(urls, list) or not urls or not all(https(url) for url in urls):
                     errors.append(source_id + ": reviewed_leads must have real public HTTPS candidate URLs")
-            if len(errors) == before_scope:
+            if len(errors) == row_error_start:
                 reviewed += 1
         else:
             blocked += 1
