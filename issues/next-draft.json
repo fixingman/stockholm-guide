@@ -914,6 +914,24 @@
       },
       "event_start": "2026-12-12T14:00:00+01:00",
       "session_end": "2026-12-12T14:15:00+01:00"
+    },
+    {
+      "source_id": "mdt",
+      "title": "First Run Stockholm — Omry Hefetz & Stina Ehn",
+      "url": "https://mdtsthlm.se/first-run-stockholm-autumn-26",
+      "dates": "2 Dec 2026 · 19:30–21:00",
+      "venue": "MDT Stage, Slupskjulsvägen 30, Stockholm",
+      "price": "Free",
+      "booking": "Free admission; capacity not verified",
+      "description": "Two works-in-progress followed by moderated audience conversation.",
+      "event_start": "2026-12-02T19:30:00+01:00",
+      "final_review": {
+        "checked_at": "2026-11-29T19:54:38.976Z",
+        "organizer_source_url": "https://mdtsthlm.se/first-run-stockholm-autumn-26",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Organizer confirms free admission and public audience format; no inventory claim."
+      }
     }
   ],
   "unavailable": [],
@@ -1203,6 +1221,29 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Rendered Calendar and unpaginated Upcoming programme both list Dec 2 and Dec 9 only. Read both original pages and resolved date, venue, price and relevance; no additional listed events or unresolved date-window leads."
         }
+      },
+      {
+        "source_id": "opi-lab",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-11-29T19:54:38.976Z",
+        "checked_urls": [
+          "https://www.of-public-interest.com/calendar",
+          "https://www.of-public-interest.com/opi-lab"
+        ],
+        "finding": "Rendered public Calendar has no event entries. Lab page lists Nov 30–Dec 4 as one of ten mandatory gatherings of a 16-person advanced course, not an open public event; next application call March/April 2027. Do not publish course dates as public workshops.",
+        "reviewer": "Codex editorial researcher",
+        "review_method": "public_browser",
+        "candidate_urls": [],
+        "window_review": {
+          "window_start": "2026-11-29",
+          "window_end": "2026-12-12",
+          "listing_pages": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Public Calendar rendered and link inventory checked: no date cards, pagination or load-more. Read full Lab programme; overlapping Nov 30–Dec 4 dates explicitly belong to mandatory advanced-course gatherings, not publicly bookable events. No unresolved public calendar lead."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1345,7 +1386,22 @@
         "verification_status": "verified_eligible"
       }
     ],
-    "registry_count": 49
+    "registry_count": 49,
+    "partial_reviews": [
+      {
+        "source_id": "filmform",
+        "checked_at": "2026-11-29T19:54:38.976Z",
+        "checked_urls": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/",
+          "https://www.filmform.com/calendar/business-as-usual-screening-at-filmform-on-thursday-december-3rd/"
+        ],
+        "finding": "Upcoming programme fully read: Vancouver Nov 30 excluded, Business as Usual Dec 3 retained and original reread. Current programme adds an overlooked Spårvägsmuseet film installation: index dates Oct 4 2025–Jan 24 2027 but body says one year. Resolve with museum original before claiming full-window completion. Other ongoing entries are Berlin, California, Malmö, London or online streaming.",
+        "unresolved_relevant_leads": [
+          "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+        ]
+      }
+    ]
   },
   "published_at": "2026-11-29T18:10:50+01:00",
   "draft_created_at": "2026-11-29T16:21:51.981Z",
