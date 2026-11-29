@@ -79,7 +79,7 @@ jobs:
             # A fresh issue without a validated production manifest is not an
             # approved release. GitHub cannot inspect private Gmail Sent.
             git fetch origin validated-sunday || true
-            git show origin/validated-sunday:verified/delivery-manifest.json \
+            git show FETCH_HEAD:verified/delivery-manifest.json \
               > /tmp/stockholm-watchdog/validated.json || true
             python release_watchdog.py --issue issues/current.json \
               --manifest /tmp/stockholm-watchdog/validated.json \
