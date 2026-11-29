@@ -8,6 +8,7 @@
   if (!source) return;
   const guide = JSON.parse(source.textContent);
   const events = guide.events;
+  const futureClosings = guide.future_closings || [];
   const $ = id => document.getElementById(id);
   const today = new Intl.DateTimeFormat("sv-SE", {
     timeZone: "Europe/Stockholm", year: "numeric", month: "2-digit", day: "2-digit"
@@ -164,15 +165,20 @@
 
   function card(e, selectedDate) {
     const article = text("article", "event-card");
+    const selectedClosing = futureClosings.some(c =>
+      c.origin_event_id === e.id && c.date === selectedDate);
     const tags = text("div", "tags");
     if (e.section === "top3") tags.append(text("span", "tag featured", "TOP PICK"));
     if (e.section === "calendar_only_events") tags.append(text("span", "tag", "ALSO DISCOVERED"));
     if (e.last_chance) tags.append(text("span", "tag closing", "LAST CHANCE"));
-    if (e.kind === "closing") tags.append(text("span", "tag", "CLOSING DAY"));
+    if (e.kind === "closing" || e.kind === "future_closing" || selectedClosing)
+      tags.append(text("span", "tag", "CLOSING DAY"));
     if (e.kind === "flexible") tags.append(text("span", "tag", "FLEXIBLE DATE"));
     if (tags.childNodes.length) article.append(tags);
     article.append(text("h4", "", e.title));
-    article.append(text("p", "when", e.dates || e.schedule_note || "Confirm organizer's dates"));
+    article.append(text("p", "when", selectedClosing
+      ? "Closes " + formatDate(selectedDate) + " · " + (e.dates || "")
+      : e.dates || e.schedule_note || "Confirm organizer's dates"));
     if (e.venue) article.append(text("p", "where", e.venue));
     if (e.description) article.append(text("p", "description", e.description));
     if (e.price || e.booking) article.append(text("p", "booking",
@@ -205,7 +211,22 @@
   function renderSelected() {
     $("day-heading").textContent = formatDate(selected);
     const matches = filtered().filter(e => e.date === selected ||
-      (e.sessions && e.sessions.some(session => session.date === selected)));
+      (e.sessions && e.sessions.some(session => session.date === selected)) ||
+      futureClosings.some(c => !c.archive && c.origin_event_id === e.id && c.date === selected));
+    if (category === "all") {
+      for (const closing of futureClosings.filter(c => c.archive && c.date === selected)) {
+        if (![closing.title, closing.venue].join(" ").toLocaleLowerCase().includes(search)) continue;
+        matches.push({
+          ...closing,
+          kind: "future_closing",
+          section: "historical_closing",
+          last_chance: false,
+          dates: "Closes " + formatDate(closing.date) +
+            " · Last reviewed " + formatDate(closing.last_verified),
+          ical_url: null,
+        });
+      }
+    }
     $("day-count").textContent = matches.length + (matches.length === 1 ? " EVENT" : " EVENTS");
     display($("day-events"), matches, "No matching events on this date. Select another day or change the filters.", selected);
   }
@@ -235,6 +256,59 @@
     });
   }
 
+  function calendarEntries() {
+    const visible = filtered();
+    const entries = toCalendar(visible);
+    const visibleIds = new Set(visible.map(e => e.id));
+    for (const closing of futureClosings) {
+      if (!closing.archive && !visibleIds.has(closing.origin_event_id)) continue;
+      if (closing.archive && (category !== "all" ||
+        ![closing.title, closing.venue].join(" ").toLocaleLowerCase().includes(search))) continue;
+      entries.push({
+        id: "closing-" + closing.id,
+        title: "Closes · " + closing.title,
+        start: closing.date,
+        allDay: true,
+        extendedProps: {
+          originalDate: closing.date,
+          section: "historical_closing",
+          last_chance: false,
+          original: {dates: "Closing " + closing.date, venue: closing.venue}
+        }
+      });
+    }
+    return entries;
+  }
+
+  function renderLaterClosings() {
+    const section = $("later-closings-section");
+    const list = $("later-closing-list");
+    if (!section || !list) return;
+    const closings = futureClosings.filter(c => c.date >= today &&
+      (category === "all" || (!c.archive &&
+        filtered().some(e => e.id === c.origin_event_id))) &&
+      [c.title, c.venue].join(" ").toLocaleLowerCase().includes(search));
+    section.hidden = closings.length === 0;
+    list.replaceChildren();
+    for (const closing of closings) {
+      const button = text("button", "later-closing-link",
+        formatDate(closing.date) + " · " + closing.title);
+      button.type = "button";
+      button.setAttribute("aria-label", "Jump to exhibition closing: " +
+        closing.title + ", " + formatDate(closing.date));
+      button.addEventListener("click", () => {
+        category = "all";
+        search = "";
+        $("search").value = "";
+        selected = closing.date;
+        if (calendar) calendar.gotoDate(selected);
+        refresh();
+        $("day-heading").scrollIntoView({behavior: "smooth", block: "start"});
+      });
+      list.append(button);
+    }
+  }
+
   let calendar = null;
   if (window.FullCalendar && window.FullCalendar.Calendar) {
     calendar = new window.FullCalendar.Calendar($("fullcalendar"), {
@@ -251,7 +325,7 @@
       eventOrder: "start,-duration,title",
       headerToolbar: { left: "prev,next today", center: "title", right: "" },
       buttonText: { today: "Today" },
-      events: toCalendar(filtered()),
+      events: calendarEntries(),
       dateClick: info => {
         selected = info.dateStr;
         renderSelected();
@@ -284,10 +358,11 @@
   function refresh() {
     if (calendar) {
       calendar.removeAllEvents();
-      calendar.addEventSource(toCalendar(filtered()));
+      calendar.addEventSource(calendarEntries());
       renderSelected();
     }
     renderFlexible();
+    renderLaterClosings();
     for (const button of document.querySelectorAll("[data-filter]")) {
       const active = category === button.dataset.filter;
       button.classList.toggle("active", active);

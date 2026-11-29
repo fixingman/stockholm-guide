@@ -182,7 +182,7 @@ def verified_sessions(entry):
     return sorted(choices, key=lambda row: row["start_utc"])[:20]
 
 
-def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events"):
+def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events", archived_closings=None):
     if not issue.get("issue_number") or not issue.get("published_at"):
         raise ValueError("A published issue with a dated publication time is required")
     publication = timestamp(issue["published_at"])
@@ -255,6 +255,50 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events")
             event["ical_url"] = "./" + events_dir + "/" + ical_filename(event) if date and kind in ("event", "closing") else None
             items.append(event)
     items.sort(key=lambda x: (x["date"] is None, x["date"] or "", x["time"] or "99:99", x["title"].casefold()))
+    # Website-only, single-day markers. Do not add these to 'events': that
+    # collection drives the subscription feed and 14-day issue event counts.
+    later_closings, closing_keys = [], set()
+    for event in items:
+        window = event.get("visit_window")
+        closing_day = window.get("end") if window else None
+        if closing_day and closing_day > end.isoformat() and closing_day >= publication.date().isoformat():
+            key = (event["url"], closing_day)
+            closing_keys.add(key)
+            later_closings.append({
+                "id": "future-" + event["id"],
+                "origin_event_id": event["id"],
+                "title": event["title"], "url": event["url"],
+                "venue": event["venue"], "date": closing_day,
+                "archive": False,
+            })
+    for entry in archived_closings or []:
+        if not isinstance(entry, dict):
+            continue
+        url, closing_day = entry.get("url"), entry.get("close_date")
+        if not (https_url(url) and isinstance(closing_day, str)):
+            continue
+        try:
+            calendar_date.fromisoformat(closing_day)
+        except ValueError:
+            continue
+        key = (url, closing_day)
+        if closing_day <= end.isoformat() or key in closing_keys:
+            continue
+        closing_keys.add(key)
+        last_reviewed = timestamp(entry.get("last_verified_at"))
+        if not last_reviewed:
+            continue
+        later_closings.append({
+            "id": "retained-" + str(len(later_closings)),
+            "origin_event_id": None,
+            "title": entry.get("title") or "Exhibition",
+            "url": url,
+            "venue": entry.get("venue", ""),
+            "date": closing_day,
+            "last_verified": last_reviewed.date().isoformat(),
+            "archive": True,
+        })
+    later_closings.sort(key=lambda x: (x["date"], x["title"].casefold()))
     return {
         "issue_number": issue["issue_number"],
         "date_range": issue.get("date_range", ""),
@@ -267,11 +311,15 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events")
         "download_feed_url": "./" + feed_file,
         "event_count": len(items),
         "events": items,
+        "future_closings": later_closings,
     }
 
 
-def render(source, output, *, feed_file="calendar.ics", events_dir="calendar-events"):
-    data = build_data(json.loads(Path(source).read_text(encoding="utf-8")), feed_file=feed_file, events_dir=events_dir)
+def render(source, output, *, feed_file="calendar.ics", events_dir="calendar-events", archive_file=None):
+    archive = json.loads(Path(archive_file).read_text(encoding="utf-8")) if archive_file and Path(archive_file).exists() else {}
+    data = build_data(json.loads(Path(source).read_text(encoding="utf-8")),
+                      feed_file=feed_file, events_dir=events_dir,
+                      archived_closings=archive.get("closings", []))
     # Protect inline JSON from breaking out of <script type=application/json>.
     # Safe text is created by calendar.js using textContent, never innerHTML.
     blob = json.dumps(data, ensure_ascii=True, separators=(",", ":"))
@@ -294,8 +342,10 @@ if __name__ == "__main__":
     parser.add_argument("--output", default="calendar.html")
     parser.add_argument("--feed-file", default="calendar.ics")
     parser.add_argument("--events-dir", default="calendar-events")
+    parser.add_argument("--archive-file", help="Optional public reviewed-exhibition closing archive")
     args = parser.parse_args()
-    result = render(args.data, args.output, feed_file=args.feed_file, events_dir=args.events_dir)
+    result = render(args.data, args.output, feed_file=args.feed_file,
+                    events_dir=args.events_dir, archive_file=args.archive_file)
     pinned = sum(x["date"] is not None for x in result["events"])
     print(f"Calendar #{result['issue_number']}: {pinned} dated, "
           f"{result['event_count']-pinned} flexible; no sending")
