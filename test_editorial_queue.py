@@ -19,6 +19,12 @@ class QueueTests(unittest.TestCase):
         return {"source_id": key, "status": "reviewed_no_fit",
                 "checked_at": self.now.isoformat(),
                 "checked_urls": [f"https://{key}.example/events"],
+                "window_review": {"window_start": self.draft["window_start"],
+                                  "window_end": self.draft["window_end"],
+                                  "pagination_status": "window_exhausted",
+                                  "listing_pages": [f"https://{key}.example/events"],
+                                  "unresolved_relevant_leads": [],
+                                  "completion_evidence": "Test fixture: entire issue-window calendar examined."},
                 "finding": f"{key} has no event within the dated issue window.",
                 "reviewer": "Test fixture only", "review_method": "public_original_pages"}
 
