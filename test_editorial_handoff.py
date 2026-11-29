@@ -2,7 +2,7 @@
 import unittest
 from datetime import datetime, timedelta, timezone
 
-from editorial_handoff import build_handoff, summarize
+from editorial_handoff import build_handoff, summarize, empty_draft_scaffold
 
 
 class EditorialHandoffTests(unittest.TestCase):
@@ -40,6 +40,12 @@ class EditorialHandoffTests(unittest.TestCase):
         self.assertEqual(data["batches"][0]["sources"][0]["review_status"], "NOT_REVIEWED")
         self.assertTrue(data["batches"][0]["sources"][0]["unverified_candidates"][0]["listed_in_previous_issue"])
         self.assertIn("UNVERIFIED", summarize(data))
+        scaffold = empty_draft_scaffold(data)
+        self.assertEqual(scaffold["issue_number"], "006")
+        self.assertEqual(scaffold["draft_status"], "editorial_research_required")
+        self.assertFalse(scaffold["top3"])
+        self.assertFalse(scaffold["research_coverage"]["source_scans"])
+        self.assertFalse(scaffold["research_coverage"]["eligible_verified_events"])
 
     def test_missing_source_or_implicitly_reviewed_probe_blocks_packet(self):
         self.probe["sources"].pop()
