@@ -9,13 +9,15 @@ import argparse
 import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from source_coverage import audit, BLOCKED
+from source_coverage import audit, BLOCKED, issue_index
 
 
 def plan(draft, registry, *, now=None, limit=5):
     now = now or datetime.now(timezone.utc)
     sources = registry["sources"]
     ids = [s["id"] for s in sources]
+    if not ids or len(set(ids)) != len(ids):
+        raise ValueError("Invalid or duplicate source registry")
     coverage = draft.get("research_coverage") or {}
     scans = coverage.get("source_scans") or []
     attempts = (draft.get("review_progress") or {}).get("attempts") or {}
@@ -28,7 +30,7 @@ def plan(draft, registry, *, now=None, limit=5):
         candidate = dict(draft, published_at=now.isoformat(),
                          research_coverage={"source_scans": rows})
         result = audit(candidate, {"sources": [src]}, strict=True, as_of=now)
-        if len(rows) == 1 and result["ready_for_source_coverage"] and int(draft.get("issue_number", 0)) >= 6:
+        if len(rows) == 1 and result["ready_for_source_coverage"] and (issue_index(draft) or 0) >= 6:
             (blocked if rows[0]["status"] == BLOCKED else reviewed).append(key)
             continue
         attempt = attempts.get(key) or {}
