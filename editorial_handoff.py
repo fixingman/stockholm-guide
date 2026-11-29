@@ -112,6 +112,31 @@ def summarize(packet):
     return "\n".join(lines) + "\n"
 
 
+def empty_draft_scaffold(packet):
+    """Safe starting point, NEVER an approved issue or completed review."""
+    start = date.fromisoformat(packet["window_start"])
+    end = date.fromisoformat(packet["window_end"])
+    year_end = f" {end.year}" if end.year == start.year else f" {start.year}–{end.year}"
+    return {
+        "schema_version": 1,
+        "draft_status": "editorial_research_required",
+        "issue_number": packet["target_issue_number"],
+        "date_range": f"{start.day} {start.strftime('%B')}–{end.day} {end.strftime('%B')}{year_end}",
+        "window_start": packet["window_start"],
+        "window_end": packet["window_end"],
+        "source_packet_created_at": packet["generated_at"],
+        "intro": "",
+        "disclaimer": "Incomplete editorial draft; NOT a verified event or delivery authorization.",
+        "top3": [], "new_discoveries": [], "worth_reconsidering": [],
+        "calendar_only_events": [], "unavailable": [],
+        "research_coverage": {
+            "source_scans": [],
+            "eligible_verified_events": [],
+            "registry_count": packet["registry_count"],
+        },
+    }
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--registry", default="discovery_sources.json")
@@ -120,6 +145,7 @@ def main():
     p.add_argument("--current-issue", default="issues/current.json")
     p.add_argument("--output", required=True)
     p.add_argument("--summary", required=True)
+    p.add_argument("--scaffold", required=True)
     args = p.parse_args()
     data = build_handoff(
         json.loads(Path(args.registry).read_text()),
@@ -130,6 +156,7 @@ def main():
     for path, content in (
         (args.output, json.dumps(data, ensure_ascii=False, indent=2) + "\n"),
         (args.summary, summarize(data)),
+        (args.scaffold, json.dumps(empty_draft_scaffold(data), ensure_ascii=False, indent=2) + "\n"),
     ):
         dest = Path(path)
         dest.parent.mkdir(parents=True, exist_ok=True)
