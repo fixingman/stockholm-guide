@@ -1,0 +1,45 @@
+name: Owner-only current Sunday issue preflight (NO EMAIL)
+on:
+  push:
+    branches: [main]
+    paths:
+      - issues/next-draft.json
+      - owner_issue_preflight.py
+      - test_owner_issue_preflight.py
+      - .github/workflows/owner-issue006-preflight.yml
+  pull_request:
+    paths:
+      - owner_issue_preflight.py
+      - test_owner_issue_preflight.py
+      - .github/workflows/owner-issue006-preflight.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-to-owner-release-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Run safe offline unit regressions
+        run: python -m unittest test_owner_issue_preflight test_editorial_pool_audit test_source_coverage
+      - name: Try full 49-source and 006-only verified event pool preflight
+        run: |
+          mkdir -p release
+          python owner_issue_preflight.py --issue issues/next-draft.json --registry discovery_sources.json --previous issues/current.json --output release/owner-issue006-preflight.json
+      - name: Preserve exact evidence and blocked gates even after failure
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: issue006-owner-only-preflight-report
+          path: release/owner-issue006-preflight.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Confirm NO email tools, recipients, credentials or subscriber lists
+        if: always()
+        run: |
+          echo "PREVIEW ONLY: This workflow never sends Gmail or subscriber messages."
+          echo "A full separate production validation and Gmail owner-inbox receipt are prerequisites to any actual email."
