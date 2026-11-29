@@ -1387,29 +1387,6 @@
         }
       },
       {
-        "source_id": "opi-lab",
-        "status": "reviewed_no_fit",
-        "checked_at": "2026-11-29T19:54:38.976Z",
-        "checked_urls": [
-          "https://www.of-public-interest.com/calendar",
-          "https://www.of-public-interest.com/opi-lab"
-        ],
-        "finding": "Rendered public Calendar has no event entries. Lab page lists Nov 30–Dec 4 as one of ten mandatory gatherings of a 16-person advanced course, not an open public event; next application call March/April 2027. Do not publish course dates as public workshops.",
-        "reviewer": "Codex editorial researcher",
-        "review_method": "public_browser",
-        "candidate_urls": [],
-        "window_review": {
-          "window_start": "2026-11-29",
-          "window_end": "2026-12-12",
-          "listing_pages": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "pagination_status": "not_applicable",
-          "unresolved_relevant_leads": [],
-          "completion_evidence": "Public Calendar rendered and link inventory checked: no date cards, pagination or load-more. Read full Lab programme; overlapping Nov 30–Dec 4 dates explicitly belong to mandatory advanced-course gatherings, not publicly bookable events. No unresolved public calendar lead."
-        }
-      },
-      {
         "source_id": "index",
         "status": "reviewed_leads",
         "checked_at": "2026-11-29T19:55:59.506Z",
@@ -1741,14 +1718,28 @@
       }
     ],
     "registry_count": 49,
-    "partial_reviews": []
+    "partial_reviews": [
+      {
+        "source_id": "opi-lab",
+        "checked_at": "2026-11-29T19:59:55.089Z",
+        "checked_urls": [
+          "https://www.of-public-interest.com/calendar",
+          "https://www.of-public-interest.com/opi-lab",
+          "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
+        ],
+        "finding": "Correction to earlier no-fit conclusion: empty rendered Calendar is not evidence of no events. Public source contains EventsCalendar embed; script replaces iframe with empty rendered container. Direct public embed also returns blank with no accessible elements. Course page confirms Nov 30–Dec 4 is enrolled course, but embedded public event calendar remains unreadable. Full-window review retracted, pending source-specific retry.",
+        "unresolved_relevant_leads": [
+          "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
+        ]
+      }
+    ]
   },
   "published_at": "2026-11-29T18:10:50+01:00",
   "draft_created_at": "2026-11-29T16:21:51.981Z",
   "draft_notes": [
-    "All 49 registered sources have an initial public-calendar attempt or a saved earlier source record. Initial contact and partial event evidence do not prove full-window coverage.",
-    "One source has documented full-window completion under the strengthened scope contract. The previous 11 records remain useful evidence but must be checked for complete calendar coverage before being counted. All event candidates are retained for actual organizer recheck.",
-    "Issue 006 remains owner-only. No production publication or subscriber email."
+    "Initial inspections preserved for all 49 sources. Source records without window_review remain incomplete under strict scope.",
+    "Fresh browser research is incremental; all 49 full-window reviews, fresh event/Top 3/photo checks and strict CI still required before owner-only test.",
+    "No subscriber delivery or public issue changes authorized."
   ],
   "review_progress": {
     "reviewed_source_ids": [
@@ -1763,19 +1754,25 @@
       "filmform",
       "mint",
       "accelerator",
-      "varmeverket"
+      "varmeverket",
+      "mdt",
+      "index",
+      "the-well-zone",
+      "andētāg",
+      "eken-marknad",
+      "cyklopen"
     ],
-    "unreviewed_total": 37,
-    "unresolved_first_batch": [
-      "mdt"
-    ],
-    "verified_candidate_count": 22,
+    "unreviewed_total": 31,
+    "unresolved_first_batch": [],
+    "verified_candidate_count": 31,
     "no_subscriber_send_authorized": true,
     "attempts": {
       "mdt": {
         "count": 2,
         "last_obstacle": "Original English calendar exceeded tool size limit; linked Dec 2 and Dec 9 pages unreadable/unavailable. Indexed official calendar contains date leads but not sufficient event-level evidence.",
-        "last_attempt_at": "2026-11-29T17:47:36+01:00"
+        "last_attempt_at": "2026-11-29T17:47:36+01:00",
+        "resolved_at": "2026-11-29T19:59:55.089Z",
+        "resolution": "Headless browser read full Upcoming and both original event pages; First Run retained, professional symposium excluded."
       }
     },
     "index_checks": {
@@ -2143,9 +2140,21 @@
       "note": "Initial source contact only; not complete editorial research. Large and JS-rendered calendars require further review."
     },
     "full_window_confirmed_ids": [
-      "varmeverket"
+      "weld",
+      "kontrar",
+      "sound-of-stockholm",
+      "lumen-project",
+      "filmform",
+      "mint",
+      "varmeverket",
+      "mdt",
+      "index",
+      "the-well-zone",
+      "andētāg",
+      "eken-marknad",
+      "cyklopen"
     ],
-    "full_window_review_pending": 48
+    "full_window_review_pending": 36
   },
   "release_mode": "owner_only"
 }
