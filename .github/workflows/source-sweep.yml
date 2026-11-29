@@ -19,10 +19,19 @@ on:
       - editorial_handoff.py
       - test_editorial_handoff.py
       - test_workflow_contract.py
+      - test_full_source_discovery.py
       - source_coverage.py
       - test_source_coverage.py
       - test_discovery_sources.py
       - discovery_sources.json
+      - .github/workflows/source-sweep.yml
+  pull_request:
+    paths:
+      - source_sweep.py
+      - source_browser_sweep.py
+      - source_review_checklist.py
+      - editorial_handoff.py
+      - test_full_source_discovery.py
       - .github/workflows/source-sweep.yml
   workflow_dispatch:
 permissions:
@@ -31,7 +40,20 @@ concurrency:
   group: registered-sources-probe
   cancel-in-progress: false
 jobs:
+  offline-regression:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test complete source discovery and packet handoff
+        run: python -m unittest test_full_source_discovery test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract
   public-index-probe:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
