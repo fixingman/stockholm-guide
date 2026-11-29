@@ -50,9 +50,10 @@ jobs:
           python email_client_qa.py --html minimal-experiment/index.html --report email-client-qa.json
       - name: Build the live issue calendar (public dates, no subscribers)
         run: |
-          python -m unittest test_calendar test_calendar_ical
+          python -m unittest test_calendar test_calendar_ical test_retain_exhibition_closings
           node --check calendar.js
-          python build_calendar.py --data issues/current.json --output calendar.html --feed-file calendar.ics --events-dir calendar-events
+          python retain_exhibition_closings.py --issue issues/current.json --archive issues/retained-exhibition-closings.json
+          python build_calendar.py --data issues/current.json --output calendar.html --feed-file calendar.ics --events-dir calendar-events --archive-file issues/retained-exhibition-closings.json
           python calendar_ical.py --data issues/current.json --output calendar.ics --events-dir calendar-events
           python build_calendar.py --data issues/owner-rehearsal-2026-11-22.json --output owner-issue-005-calendar.html --feed-file owner-issue-005-calendar.ics --events-dir owner-issue-005-events
           python calendar_ical.py --data issues/owner-rehearsal-2026-11-22.json --output owner-issue-005-calendar.ics --events-dir owner-issue-005-events
@@ -95,7 +96,7 @@ jobs:
           cp minimal-experiment/index.html latest-minimal-email.html
           git config user.name "stockholm-guide-bot"
           git config user.email "stockholm-guide-bot@users.noreply.github.com"
-          git add latest-minimal-email.html
+          git add latest-minimal-email.html issues/retained-exhibition-closings.json
           if ! git diff --cached --quiet; then
             git commit -m "Publish rendered minimal issue [skip ci]"
             git push origin HEAD:main
