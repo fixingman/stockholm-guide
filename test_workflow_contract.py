@@ -44,7 +44,8 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertIn("workflow_run:", text)
         self.assertIn("schedule:", text)
         self.assertNotIn("BCC", text)
-        self.assertNotIn("gmail", text.lower().replace("gmail delivery", ""))
+        self.assertNotIn("gmail.send", text.lower())
+        self.assertNotIn("smtp", text.lower())
 
     def test_source_sweep_publishes_dated_packet_and_scaffold(self):
         text = (ROOT / ".github/workflows/source-sweep.yml").read_text()
