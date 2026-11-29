@@ -1,6 +1,6 @@
 /* The Stockholm Guide calendar. FullCalendar Standard owns all date-grid
    and list-view behavior; these styles only adapt its look to the publication. */
-:root{--ink:#181817;--paper:#f2f0ea;--panel:#fcfaf5;--line:#d6d0c6;--muted:#64605a;--accent:#9d4936;color-scheme:light}
+:root{--ink:#181817;--paper:#f2f0ea;--panel:#fcfaf5;--line:#d6d0c6;--muted:#64605a;--accent:#9d4936;--expiry-bg:#f1d7ca;--expiry-hover:#e5c0ac;--expiry-ink:#692b1d;--expiry-border:var(--accent);color-scheme:light}
 *{box-sizing:border-box}
 html{font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
 body{margin:0}button,input{font:inherit}button{cursor:pointer}a{color:inherit}
@@ -42,7 +42,9 @@ body{margin:0}button,input{font:inherit}button{cursor:pointer}a{color:inherit}
 .fc .fc-event{border:none;background:#e4dfd5;color:#272422;border-radius:3px;margin:2px 4px;padding:2px 4px;font-size:11px;font-weight:700;cursor:pointer}
 .fc .fc-event:hover{background:#d4c9b9}
 .fc .fc-top-pick{background:#d8e0d3;color:#233529}.fc .fc-top-pick:hover{background:#c5d0bf}
-.fc .fc-last-chance{background:#efd9cc;color:#753c28}.fc .fc-last-chance:hover{background:#e5c5b2}
+.fc .fc-last-chance,.fc .fc-expiry{background:var(--expiry-bg);color:var(--expiry-ink);box-shadow:inset 3px 0 0 var(--expiry-border)}
+.fc .fc-last-chance:hover,.fc .fc-expiry:hover{background:var(--expiry-hover)}
+.fc .fc-expiry .fc-list-event-dot{border-color:var(--expiry-border)}
 .fc .fc-daygrid-more-link{font:700 11px/1.5 'Courier New',monospace;color:#645548}
 .fc .fc-list-day-cushion{background:#eee6d9}
 .fc .fc-list-day-text,.fc .fc-list-day-side-text{font:700 12px/1.6 'Courier New',monospace;text-decoration:none;color:#292622}
@@ -60,9 +62,10 @@ body{margin:0}button,input{font:inherit}button{cursor:pointer}a{color:inherit}
 .event-card .tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
 .tag{font:700 10px/1.4 'Courier New',monospace;letter-spacing:.45px;color:#5f5042;border:1px solid #bcb3a6;padding:4px 6px;border-radius:3px}
 .tag.featured{border-color:#adb6a8;background:#e7ece2}
-.tag.closing{border-color:#cfaa93;color:#8a3b25;background:#f5e9e0}
+.tag.closing{border-color:var(--expiry-border);color:var(--expiry-ink);background:var(--expiry-bg)}
 .event-card h4{font:700 18px/1.25 Arial,Helvetica,sans-serif;letter-spacing:-.35px;margin:0 0 9px}
 .event-card .when{font:700 12px/1.6 'Courier New',monospace;margin:0 0 7px}
+.event-card .when.closing-date{color:var(--expiry-ink);font-weight:800}
 .event-card .where{font:12px/1.4 'Courier New',monospace;color:var(--muted);margin:0 0 10px}
 .event-card .description{font:13px/1.55 Arial,Helvetica,sans-serif;color:#4e4942;margin:0 0 12px}
 .event-card .booking{font:12px/1.5 Arial,Helvetica,sans-serif;color:#5d5850;margin:0 0 14px}
@@ -341,14 +344,24 @@ footer{border-top:1px solid #777}
 .later-closing-link {
   display: block;
   width: 100%;
-  background: #f7f5f0;
-  color: #171614;
-  border: 1px solid #d6d1c8;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--expiry-border);
   border-radius: 5px;
   padding: 11px 14px;
   text-align: left;
   cursor: pointer;
-  font: 500 14px/1.45 Arial, Helvetica, sans-serif;
+  font: 600 14px/1.45 Arial, Helvetica, sans-serif;
 }
-.later-closing-link:hover { background: #edeae4; }
+.later-closing-link:hover { background: var(--paper); }
+.later-closing-date {
+  display: inline-block;
+  color: var(--expiry-ink);
+  background: var(--expiry-bg);
+  font-weight: 800;
+  border-radius: 3px;
+  padding: 3px 7px;
+  margin-right: 8px;
+}
 .later-closing-link:focus-visible { outline: 3px solid #c6866a; outline-offset: 2px; }
