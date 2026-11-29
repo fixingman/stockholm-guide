@@ -1160,6 +1160,42 @@
         "booking_status": "unknown",
         "notes": "Original organizer page personally read; no live inventory claim."
       }
+    },
+    {
+      "source_id": "fylkingen",
+      "title": "CNDSD, Andreas Tilliander & Stefan Maier",
+      "url": "https://www.fylkingen.se/en/events/cndnsd",
+      "dates": "4 Dec 2026 · 19:00",
+      "venue": "Fylkingen, Saltmätargatan 2, Stockholm",
+      "price": "200 SEK; members/friends 150",
+      "description": "Live coding, generative electronic music and sound art; Djade03 in the bar.",
+      "booking": "Organizer lists public access; live capacity not verified",
+      "final_review": {
+        "checked_at": "2026-11-29T20:02:40.357Z",
+        "organizer_source_url": "https://www.fylkingen.se/en/events/cndnsd",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Original organizer page personally read; no live inventory claim."
+      },
+      "event_start": "2026-12-04T19:00:00+01:00"
+    },
+    {
+      "source_id": "fylkingen",
+      "title": "Firestarter",
+      "url": "https://www.fylkingen.se/en/events/firestarter",
+      "dates": "11 Dec 2026 · 19:00",
+      "venue": "Fylkingen, Saltmätargatan 2, Stockholm",
+      "price": "150 SEK; members/friends 80",
+      "description": "Experimental music programme listing Maya Bennardo, Shervin Lainez, Molly Påhlsson, Agnes Kofoed Christianson and Mats Gustafsson.",
+      "booking": "Organizer lists public access; live capacity not verified",
+      "final_review": {
+        "checked_at": "2026-11-29T20:02:40.357Z",
+        "organizer_source_url": "https://www.fylkingen.se/en/events/firestarter",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Original organizer page personally read; no live inventory claim."
+      },
+      "event_start": "2026-12-11T19:00:00+01:00"
     }
   ],
   "unavailable": [],
@@ -1191,17 +1227,31 @@
       {
         "source_id": "fylkingen",
         "status": "reviewed_leads",
-        "checked_at": "2026-11-29T16:21:51.981Z",
+        "checked_at": "2026-11-29T20:02:40.357Z",
         "checked_urls": [
           "https://www.fylkingen.se/en/events",
-          "https://www.fylkingen.se/en/events/kindred-spirits-an-evening-with-new-music-for-instruments-and-electronics"
+          "https://www.fylkingen.se/en/events/kindred-spirits-an-evening-with-new-music-for-instruments-and-electronics",
+          "https://www.fylkingen.se/en/events/cndnsd",
+          "https://www.fylkingen.se/en/events/firestarter"
         ],
-        "finding": "Verified Kindred Spirits contemporary experimental music Dec 10 on original Fylkingen page; Firestarter Dec 11 index lead still needs direct-page confirmation.",
-        "reviewer": "ChatGPT editorial researcher",
-        "review_method": "public_original_pages",
+        "finding": "Current programme now has CNDSD + Andreas Tilliander + Stefan Maier Dec 4 19:00 (200 SEK), Kindred Spirits Dec 10 19:30 (200 SEK) and Firestarter Dec 11 19:00 (150 SEK). All original pages confirm Föreningen Fylkingen, Saltmätargatan 2. Next dated event Dec 13 is outside window. Live ticket stock not checked.",
+        "reviewer": "Codex editorial researcher",
+        "review_method": "public_browser",
         "candidate_urls": [
-          "https://www.fylkingen.se/en/events/kindred-spirits-an-evening-with-new-music-for-instruments-and-electronics"
-        ]
+          "https://www.fylkingen.se/en/events/cndnsd",
+          "https://www.fylkingen.se/en/events/kindred-spirits-an-evening-with-new-music-for-instruments-and-electronics",
+          "https://www.fylkingen.se/en/events/firestarter"
+        ],
+        "window_review": {
+          "window_start": "2026-11-29",
+          "window_end": "2026-12-12",
+          "listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Full chronological Next Events inspected through Feb 2027. Exactly three future entries intersect Nov 29–Dec 12; each original read. CNDSD and Firestarter resolve missing earlier leads. No calendar pagination or further within-window events."
+        }
       },
       {
         "source_id": "fotografiska",
@@ -1895,6 +1945,18 @@
         "title": "Färgfabriken Christmas craft and design market",
         "url": "https://fargfabriken.se/sv/pa-gang/julmarknad-3/",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "fylkingen",
+        "title": "CNDSD, Andreas Tilliander & Stefan Maier",
+        "url": "https://www.fylkingen.se/en/events/cndnsd",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "fylkingen",
+        "title": "Firestarter",
+        "url": "https://www.fylkingen.se/en/events/firestarter",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -1910,6 +1972,48 @@
         "finding": "Correction to earlier no-fit conclusion: empty rendered Calendar is not evidence of no events. Public source contains EventsCalendar embed; script replaces iframe with empty rendered container. Direct public embed also returns blank with no accessible elements. Course page confirms Nov 30–Dec 4 is enrolled course, but embedded public event calendar remains unreadable. Full-window review retracted, pending source-specific retry.",
         "unresolved_relevant_leads": [
           "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
+        ]
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "checked_at": "2026-11-29T20:02:40.357Z",
+        "checked_urls": [
+          "https://klubb-kaprifol.se/",
+          "https://www.instagram.com/klubbkaprifol/",
+          "https://billetto.se/e/klubb-kaprifol-techno-december-biljetter-2102365"
+        ],
+        "finding": "Website is stale March 15 sold-out listing without year. Public organizer Instagram bio now links a specific December Billetto event 2102365; original ticket page blocked HTTP 403. Do not incorrectly mark no-fit: December lead remains unresolved. Google alternative hit unusual-traffic challenge; Bing provided no useful results.",
+        "unresolved_relevant_leads": [
+          "https://billetto.se/e/klubb-kaprifol-techno-december-biljetter-2102365"
+        ]
+      },
+      {
+        "source_id": "selam-music",
+        "checked_at": "2026-11-29T20:02:40.357Z",
+        "checked_urls": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events",
+          "https://selam.se/news/",
+          "https://selam.se/events/selam-stockholms-oppningshelg/"
+        ],
+        "finding": "Both Swedish and English programmes show sole upcoming March 5–7 2027 opening, archive Nov 6 and Nov 19. No calendar month controls found. Current news and opening detail both return 429 on repeated browser attempts; retain partial rather than claim full announcement review.",
+        "unresolved_relevant_leads": [
+          "https://selam.se/news/"
+        ]
+      },
+      {
+        "source_id": "konstrhall-c",
+        "checked_at": "2026-11-29T20:02:40.357Z",
+        "checked_urls": [
+          "https://konsthallc.se/",
+          "https://www.konsthallc.se/program",
+          "https://www.konsthallc.se/program/kif-2026",
+          "https://www.konsthallc.se/program/centrifug-spring2027"
+        ],
+        "finding": "Rendered full programme contains Vem stal den vackra trädgården från gåsen? Nov 21–Dec 6, Scales project May 1–Jan 20 2027, and Ställ ut i Centrifug! Dec 12. Linked exhibition and Centrifug originals returned 404. Need distinguish application call from session, verify actual exhibition details and Scales before completion.",
+        "unresolved_relevant_leads": [
+          "https://www.konsthallc.se/program/kif-2026",
+          "https://www.konsthallc.se/program/centrifug-spring2027"
         ]
       }
     ]
