@@ -157,6 +157,19 @@ def verified_visit_window(entry):
         return None
 
 
+def is_ongoing_exhibition(entry):
+    """Do not retain theatre runs or festivals as 'exhibition closing' markers."""
+    category = str(entry.get("experience_type") or entry.get("category") or "").casefold()
+    if category in ("exhibition", "installation", "museum exhibition", "gallery exhibition"):
+        return True
+    if category in ("performance", "concert", "festival", "workshop", "film", "theatre"):
+        return False
+    note = str(entry.get("schedule_note") or "").casefold()
+    return any(cue in note for cue in (
+        "exhibition", "museum hours", "gallery hours", "visiting hours"
+    ))
+
+
 def verified_sessions(entry):
     """Only explicitly timestamped, independently curated session choices."""
     rows = entry.get("sessions")
@@ -247,6 +260,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
                 "time": beginning.strftime("%H:%M") if beginning else None,
                 "single_event_end": session_end.isoformat() if session_end else None,
                 "visit_window": visit_window,
+                "is_ongoing_exhibition": is_ongoing_exhibition(entry),
                 "sessions": sessions if len(sessions) > 1 else [],
                 "closing_date": closing.date().isoformat() if verified_closing else None,
                 "last_chance": verified_closing,
@@ -260,7 +274,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
     later_closings, closing_keys = [], set()
     for event in items:
         window = event.get("visit_window")
-        closing_day = window.get("end") if window else None
+        closing_day = window.get("end") if window and event.get("is_ongoing_exhibition") else None
         if closing_day and closing_day > end.isoformat() and closing_day >= publication.date().isoformat():
             key = (event["url"], closing_day)
             closing_keys.add(key)

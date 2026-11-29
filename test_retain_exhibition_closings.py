@@ -58,6 +58,32 @@ class RetainedExhibitionClosingsTests(unittest.TestCase):
         # Stable, official links are retained even when old issue is gone.
         self.assertTrue(all(x["url"].startswith("https://") for x in future["future_closings"]))
 
+    def test_theatre_run_does_not_become_exhibition_closing(self):
+        import copy
+        issue = copy.deepcopy(self.issue)
+        url = "https://example.com/organizer/romeo-and-juliet"
+        issue["new_discoveries"].append({
+            "title": "Long-running theater production",
+            "url": url,
+            "venue": "A Stockholm theater",
+            "dates": "Dec 4 onward, multiple performances",
+            "schedule_note": "Performances 4 Dec 2026–31 Jan 2027",
+            "event_start": "2026-12-04T19:00:00+01:00",
+            "experience_type": "performance",
+            "final_review": {
+                "checked_at": issue["published_at"],
+                "organizer_source_url": url,
+                "event_status": "scheduled",
+                "booking_status": "unknown"
+            }
+        })
+        data = build_data(issue)
+        self.assertNotIn(
+            url, {row["url"] for row in data["future_closings"]})
+        archive = update_archive(issue)
+        self.assertNotIn(
+            url, {row["url"] for row in archive["closings"]})
+
     def test_cancelled_and_expired_closings_are_removed(self):
         archived = update_archive(self.issue)
         closing = archived["closings"][0]
