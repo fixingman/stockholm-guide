@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Rehearse the FIRST owner-only Issue 006 release gates, without email sending.
+"""Rehearse owner-only next-issue release gates, without email sending.
 
 A complete preflight only authorizes the later production validator, *not* Gmail.
 Never treat a green GitHub smoke check as authority to send BCC recipients.
 """
 import argparse
 import json
-from datetime import datetime
+from datetime import date, timedelta
 from pathlib import Path
 
 from source_coverage import audit as coverage_audit
@@ -20,12 +20,23 @@ def assess(issue, registry, *, previously_sent=None):
     pool = pool_audit(issue)
     target = str(issue.get("issue_number", ""))
     errors = []
-    if target != "006":
-        errors.append("Expected Issue 006, not another publication or a previous issue")
+    try:
+        expected = int((previously_sent or {}).get("issue_number", "005")) + 1
+        if int(target) != expected or expected < 6:
+            errors.append(f"Expected Issue {expected:03}, not another publication or a previous issue")
+    except (ValueError, TypeError):
+        errors.append("Invalid next issue number")
     if issue.get("draft_status") not in (None, "editorially_complete"):
         errors.append("Draft is still marked incomplete: " + str(issue.get("draft_status")))
-    if issue.get("window_start") != "2026-11-29" or issue.get("window_end") != "2026-12-12":
-        errors.append("Incorrect November 29–December 12 editorial window")
+    try:
+        start = date.fromisoformat(issue["window_start"])
+        end = date.fromisoformat(issue["window_end"])
+        prior_date = date.fromisoformat((previously_sent or {}).get("window_start")
+                                        or (previously_sent or {})["published_at"][:10])
+        if start.weekday() != 6 or end != start + timedelta(days=13) or start <= prior_date:
+            errors.append("Expected a new Sunday-starting 14-day editorial window")
+    except (KeyError, TypeError, ValueError):
+        errors.append("Missing valid editorial window or prior issue date")
     featured = issue.get("top3") or []
     if len(featured) != 3:
         errors.append(f"Expected exactly three new featured events; found {len(featured)}")
@@ -71,7 +82,7 @@ def main():
     parser.add_argument("--issue", default="issues/next-draft.json")
     parser.add_argument("--registry", default="discovery_sources.json")
     parser.add_argument("--previous", default="issues/current.json")
-    parser.add_argument("--output", default="release/owner-issue006-preflight.json")
+    parser.add_argument("--output", default="release/owner-issue-preflight.json")
     args = parser.parse_args()
     load = lambda path: json.loads(Path(path).read_text(encoding="utf-8"))
     report = assess(load(args.issue), load(args.registry), previously_sent=load(args.previous))
