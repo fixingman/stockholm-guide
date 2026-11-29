@@ -18,6 +18,14 @@ def sunday_of_week(moment):
     return local - timedelta(days=(local.weekday() + 1) % 7)
 
 
+def failure_target_week(moment):
+    """Upcoming edition for Tue–Sun failures; Sunday just passed on Monday."""
+    local = moment.astimezone(STOCKHOLM).date()
+    if local.weekday() == 0:
+        return local - timedelta(days=1)
+    return local + timedelta(days=(6 - local.weekday()) % 7)
+
+
 def parse_timestamp(value):
     try:
         dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
