@@ -240,6 +240,42 @@ def run():
             finally:
                 synthetic.close()
 
+            # Far-future exhibition closures remain discoverable on the WEBSITE
+            # without being emitted as subscribed iCal VEVENTs.
+            future_closings = data.get("future_closings", [])
+            assert_that(len(future_closings) >= 2, "Long-running exhibition closings missing")
+            chosen_closing = next(
+                (c for c in future_closings if c["date"] > data["window_end"]), None)
+            assert_that(chosen_closing is not None, "All exhibition endings cut off at issue boundary")
+            assert_that(
+                chosen_closing["date"].replace("-", "").encode() not in feed_bytes,
+                "Future exhibition closure polluted subscribed calendar feed")
+            future_buttons = page.locator("#later-closing-list .later-closing-link")
+            assert_that(future_buttons.count() == len(future_closings),
+                        "Website is missing future exhibition closing links")
+            page.get_by_role(
+                "button", name="Jump to exhibition closing: " + chosen_closing["title"], exact=False
+            ).click()
+            assert_that(
+                chosen_closing["date"] in page.locator(
+                    ".fc-daygrid-day.fc-day-today").get_attribute("data-date")
+                if page.locator(".fc-daygrid-day.fc-day-today").count() and
+                   page.locator(".fc-daygrid-day.fc-day-today").get_attribute("data-date") == chosen_closing["date"]
+                else page.locator(
+                    f'.fc-daygrid-day[data-date="{chosen_closing["date"]}"]').count() == 1,
+                "Future closing day not navigable in calendar")
+            assert_that(
+                page.locator("#day-events .event-card").filter(
+                    has_text=chosen_closing["title"]).count() == 1,
+                "Closing date drilldown did not show original exhibition")
+            assert_that(
+                page.locator("#day-events").get_by_text("CLOSING DAY").count() >= 1,
+                "Closing day lacks clear website-only label")
+            checks.append("Far-future exhibition end date appears in website and jump-to-day, not subscription feed")
+            # Preserve screenshot/context in the regular issue month.
+            page.reload(wait_until="domcontentloaded", timeout=45000)
+            page.locator(".fc-daygrid").wait_for(timeout=30000)
+
             page.screenshot(path="live-calendar-desktop.png", full_page=True)
             mobile = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=1)
             mobile.on("pageerror", lambda error: errors.append(str(error)))
