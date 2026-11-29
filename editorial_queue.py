@@ -20,7 +20,9 @@ def plan(draft, registry, *, now=None, limit=5):
         raise ValueError("Invalid or duplicate source registry")
     coverage = draft.get("research_coverage") or {}
     scans = coverage.get("source_scans") or []
-    attempts = (draft.get("review_progress") or {}).get("attempts") or {}
+    progress = draft.get("review_progress") or {}
+    attempts = progress.get("attempts") or {}
+    index_checks = progress.get("index_checks") or {}
     reviewed, blocked, pending = [], [], []
     for src in sources:
         key = src["id"]
@@ -37,7 +39,9 @@ def plan(draft, registry, *, now=None, limit=5):
         pending.append({
             "source_id": key,
             "official_calendar_url": src["official_calendar_url"],
-            "reason": "unreviewed" if not rows else "invalid or stale review",
+            "reason": "unreviewed" if not rows else "incomplete, invalid or stale full-window review",
+            "prior_index_check": index_checks.get(key),
+            "source_packet": "research/source-packets/" + key + ".json",
             "attempts": int(attempt.get("count", 0)),
             "last_obstacle": attempt.get("last_obstacle"),
         })
