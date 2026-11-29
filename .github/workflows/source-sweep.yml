@@ -1,9 +1,14 @@
 name: Sweep every registered public source (no email)
 on:
   schedule:
-    # Run ahead of Saturday 15:00 and Sunday 09:00 Stockholm automations.
-    # UTC cron cannot adjust for DST; both finish before the local task.
-    - cron: '10 12 * * 6'
+    # GitHub scheduled jobs can start hours late. Run Thursday/Friday/Saturday
+    # backups so the editorial packet exists before Sunday even when delayed.
+    # UTC cron is deliberately early in both CET and CEST.
+    - cron: '20 6 * * 2'
+    - cron: '20 6 * * 3'
+    - cron: '20 6 * * 4'
+    - cron: '20 6 * * 5'
+    - cron: '20 6 * * 6'
     - cron: '10 5 * * 0'
   push:
     branches: [main]
@@ -11,6 +16,9 @@ on:
       - source_sweep.py
       - source_browser_sweep.py
       - source_review_checklist.py
+      - editorial_handoff.py
+      - test_editorial_handoff.py
+      - test_workflow_contract.py
       - source_coverage.py
       - test_source_coverage.py
       - test_discovery_sources.py
@@ -34,7 +42,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate 100% source accounting rules (offline)
-        run: python -m unittest test_source_coverage test_discovery_sources
+        run: python -m unittest test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract
       - name: Attempt every official public source and configured category page
         run: |
           python source_sweep.py --registry discovery_sources.json --output /tmp/source-probe.json --workers 7 --timeout 12 --retries 2
@@ -76,6 +84,16 @@ jobs:
           assert all(x["status"]=="NOT_REVIEWED" for x in d["rows"])
           print("COMPLETE EDITORIAL HANDOFF TEMPLATE:",len(d["rows"]),"unreviewed sources")
           PY
+      - name: Build a complete next-issue research packet (NOT editorial approval)
+        run: |
+          python editorial_handoff.py --registry discovery_sources.json --probe /tmp/source-probe.json --checklist /tmp/source-review-checklist.json --current-issue issues/current.json --output /tmp/editorial-handoff.json --summary /tmp/editorial-handoff.md --scaffold /tmp/next-issue-scaffold.json
+          python - <<'PY'
+          import json
+          p=json.load(open('/tmp/editorial-handoff.json'))
+          assert p['sources_accounted_for']==p['registry_count']
+          assert p['completed_editorial_reviews']==0
+          print('Editable handoff:',p['target_issue_number'],p['window_start'],p['candidate_links'],'unverified leads')
+          PY
       - name: Summarize all attempted sources without calling them reviewed
         run: |
           python - <<'PY'
@@ -105,6 +123,9 @@ jobs:
           path: |
             /tmp/source-probe.json
             /tmp/source-review-checklist.json
+            /tmp/editorial-handoff.json
+            /tmp/editorial-handoff.md
+            /tmp/next-issue-scaffold.json
           retention-days: 21
       - name: Update separate public source-audit branch for Saturday and Sunday editorial agents
         run: |
@@ -115,7 +136,10 @@ jobs:
           mkdir -p research
           cp /tmp/source-probe.json research/source-probe.json
           cp /tmp/source-review-checklist.json research/source-review-checklist.json
-          git add research/source-probe.json research/source-review-checklist.json
+          cp /tmp/editorial-handoff.json research/editorial-handoff.json
+          cp /tmp/editorial-handoff.md research/editorial-handoff.md
+          cp /tmp/next-issue-scaffold.json research/next-issue-scaffold.json
+          git add research/source-probe.json research/source-review-checklist.json research/editorial-handoff.json research/editorial-handoff.md research/next-issue-scaffold.json
           if ! git diff --cached --quiet; then
             git commit -m "Public sweep of all registered source calendars [skip ci]"
             git push origin HEAD:source-audit
