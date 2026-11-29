@@ -13,6 +13,7 @@ on:
     paths:
       - release_watchdog.py
       - test_release_watchdog.py
+      - test_workflow_contract.py
       - .github/workflows/newsletter-watchdog.yml
   workflow_dispatch:
     inputs:
@@ -36,7 +37,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Test watchdog and research handoff offline
-        run: python -m unittest test_release_watchdog test_editorial_handoff
+        run: python -m unittest test_release_watchdog test_editorial_handoff test_workflow_contract
       - name: Assess health without touching recipients or email
         id: decision
         env:
