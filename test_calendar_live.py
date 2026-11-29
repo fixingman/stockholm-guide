@@ -253,6 +253,27 @@ def run():
             future_buttons = page.locator("#later-closing-list .later-closing-link")
             assert_that(future_buttons.count() == len(future_closings),
                         "Website is missing future exhibition closing links")
+            assert_that(future_buttons.first.locator(".later-closing-date").count() == 1,
+                        "Future closing date is not visually distinguished from the event title")
+            # Require readable text contrast against the actual rendered label.
+            colors = page.evaluate("""() => {
+              const el = document.querySelector('.later-closing-date');
+              const css = getComputedStyle(el);
+              const root = getComputedStyle(document.documentElement);
+              return {fg: css.color, bg: css.backgroundColor,
+                      token: root.getPropertyValue('--expiry-ink').trim()};
+            }""")
+            def lightness(rgb):
+                parts = [int(x) / 255 for x in re.findall(r"\d+", rgb)[:3]]
+                linear = [x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4
+                          for x in parts]
+                return sum(x * w for x, w in zip(linear, (0.2126, 0.7152, 0.0722)))
+            a, b = lightness(colors["fg"]), lightness(colors["bg"])
+            contrast = (max(a, b) + 0.05) / (min(a, b) + 0.05)
+            assert_that(contrast >= 4.5,
+                        f"Exhibition closing date text contrast too low: {contrast:.2f}:1")
+            assert_that(colors["token"] and colors["fg"] != "rgb(100, 96, 90)",
+                        "Closing dates inherited muted text instead of semantic expiry token")
             page.get_by_role(
                 "button", name="Jump to exhibition closing: " + chosen_closing["title"], exact=False
             ).click()
@@ -271,6 +292,15 @@ def run():
             assert_that(
                 page.locator("#day-events").get_by_text("CLOSING DAY").count() >= 1,
                 "Closing day lacks clear website-only label")
+            assert_that(
+                page.locator(
+                    f'.fc-daygrid-day[data-date="{chosen_closing["date"]}"] .fc-expiry'
+                ).count() >= 1,
+                "Far-future closing pin is still using muted default calendar colors")
+            assert_that(
+                page.locator("#day-events .event-card .when.closing-date").count() >= 1,
+                "Selected closing-day card is missing high-contrast date styling")
+
             checks.append("Far-future exhibition end date appears in website and jump-to-day, not subscription feed")
             # Preserve screenshot/context in the regular issue month.
             page.reload(wait_until="domcontentloaded", timeout=45000)

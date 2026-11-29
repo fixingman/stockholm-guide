@@ -53,6 +53,19 @@ def sample():
 
 
 class CalendarTests(unittest.TestCase):
+    def test_closing_dates_use_semantic_contrast_tokens(self):
+        root = Path(__file__).resolve().parent
+        css = (root / "calendar.css").read_text(encoding="utf-8")
+        js = (root / "calendar.js").read_text(encoding="utf-8")
+        for token in ("--expiry-bg:", "--expiry-hover:", "--expiry-ink:", "--expiry-border:"):
+            self.assertIn(token, css)
+        for selector in (".fc .fc-expiry", ".tag.closing", ".later-closing-date",
+                         ".event-card .when.closing-date"):
+            self.assertIn(selector, css)
+        self.assertIn('is_closing: true', js)
+        self.assertIn('info.event.extendedProps.is_closing ? "fc-expiry"', js)
+        self.assertIn('text("span", "later-closing-date", formatDate(closing.date))', js)
+
     def test_precise_date_flexible_date_and_verified_closing(self):
         d = build_data(sample())
         self.assertEqual(d["event_count"], 3)

@@ -176,7 +176,8 @@
     if (e.kind === "flexible") tags.append(text("span", "tag", "FLEXIBLE DATE"));
     if (tags.childNodes.length) article.append(tags);
     article.append(text("h4", "", e.title));
-    article.append(text("p", "when", selectedClosing
+    article.append(text("p", selectedClosing || e.kind === "closing" || e.kind === "future_closing"
+      ? "when closing-date" : "when", selectedClosing
       ? "Closes " + formatDate(selectedDate) + " · " + (e.dates || "")
       : e.dates || e.schedule_note || "Confirm organizer's dates"));
     if (e.venue) article.append(text("p", "where", e.venue));
@@ -250,6 +251,7 @@
           originalDate: item.date,
           section: e.section,
           last_chance: e.last_chance,
+          is_closing: e.kind === "closing",
           original: e
         }
       }));
@@ -273,6 +275,7 @@
           originalDate: closing.date,
           section: "historical_closing",
           last_chance: false,
+          is_closing: true,
           original: {dates: "Closing " + closing.date, venue: closing.venue}
         }
       });
@@ -291,8 +294,9 @@
     section.hidden = closings.length === 0;
     list.replaceChildren();
     for (const closing of closings) {
-      const button = text("button", "later-closing-link",
-        formatDate(closing.date) + " · " + closing.title);
+      const button = text("button", "later-closing-link");
+      button.append(text("span", "later-closing-date", formatDate(closing.date)));
+      button.append(text("span", "later-closing-title", closing.title));
       button.type = "button";
       button.setAttribute("aria-label", "Jump to exhibition closing: " +
         closing.title + ", " + formatDate(closing.date));
@@ -338,7 +342,8 @@
       },
       eventClassNames: info => [
         info.event.extendedProps.section === "top3" ? "fc-top-pick" : "",
-        info.event.extendedProps.last_chance ? "fc-last-chance" : ""
+        info.event.extendedProps.last_chance ? "fc-last-chance" : "",
+        info.event.extendedProps.is_closing ? "fc-expiry" : ""
       ].filter(Boolean),
       eventDidMount: info => {
         info.el.title = info.event.extendedProps.original.dates + " — " +
