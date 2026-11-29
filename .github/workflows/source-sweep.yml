@@ -42,7 +42,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate 100% source accounting rules (offline)
-        run: python -m unittest test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract
+        run: python -m unittest test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract test_full_source_discovery
       - name: Attempt every official public source and configured category page
         run: |
           python source_sweep.py --registry discovery_sources.json --output /tmp/source-probe.json --workers 7 --timeout 12 --retries 2
@@ -86,7 +86,7 @@ jobs:
           PY
       - name: Build a complete next-issue research packet (NOT editorial approval)
         run: |
-          python editorial_handoff.py --registry discovery_sources.json --probe /tmp/source-probe.json --checklist /tmp/source-review-checklist.json --current-issue issues/current.json --output /tmp/editorial-handoff.json --summary /tmp/editorial-handoff.md --scaffold /tmp/next-issue-scaffold.json
+          python editorial_handoff.py --registry discovery_sources.json --probe /tmp/source-probe.json --checklist /tmp/source-review-checklist.json --current-issue issues/current.json --output /tmp/editorial-handoff.json --summary /tmp/editorial-handoff.md --scaffold /tmp/next-issue-scaffold.json --per-source-dir /tmp/source-packets
           python - <<'PY'
           import json
           p=json.load(open('/tmp/editorial-handoff.json'))
@@ -126,6 +126,7 @@ jobs:
             /tmp/editorial-handoff.json
             /tmp/editorial-handoff.md
             /tmp/next-issue-scaffold.json
+            /tmp/source-packets/
           retention-days: 21
       - name: Update separate public source-audit branch for Saturday and Sunday editorial agents
         run: |
@@ -139,7 +140,9 @@ jobs:
           cp /tmp/editorial-handoff.json research/editorial-handoff.json
           cp /tmp/editorial-handoff.md research/editorial-handoff.md
           cp /tmp/next-issue-scaffold.json research/next-issue-scaffold.json
-          git add research/source-probe.json research/source-review-checklist.json research/editorial-handoff.json research/editorial-handoff.md research/next-issue-scaffold.json
+          rm -rf research/source-packets
+          cp -r /tmp/source-packets research/source-packets
+          git add research/source-probe.json research/source-review-checklist.json research/editorial-handoff.json research/editorial-handoff.md research/next-issue-scaffold.json research/source-packets
           if ! git diff --cached --quiet; then
             git commit -m "Public sweep of all registered source calendars [skip ci]"
             git push origin HEAD:source-audit
