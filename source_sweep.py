@@ -32,9 +32,8 @@ SKIP_PATH = re.compile(
     r"login|signin|signup|register|account|privacy|cookie|"
     r"gdpr|contact|about|support|terms|mailto:", re.I
 )
-MAX_READ = 600_000
-MAX_CANDIDATES = 18
-MAX_URLS_PER_SOURCE = 5
+MAX_READ = 4_000_000
+# Network reads are bounded, but discovered links are never silently clipped.
 
 
 class LinkExtractor(HTMLParser):
@@ -90,7 +89,8 @@ def fetch(url, timeout=12):
             code = response.status
             body = response.read(MAX_READ + 1)
             typ = response.headers.get("Content-Type", "")
-            if len(body) > MAX_READ:
+            truncated = len(body) > MAX_READ
+            if truncated:
                 body = body[:MAX_READ]
             if "text/html" not in typ and "application/xhtml" not in typ:
                 return {"url": url, "final_url": final, "http_code": code, "status": "non_html", "error": typ[:120], "seconds": round(time.monotonic()-started, 2)}
@@ -103,7 +103,7 @@ def fetch(url, timeout=12):
             parser.feed(html)
             return {"url": url, "final_url": final, "http_code": code,
                     "status": "reachable", "page_title": " ".join(parser.title_parts).strip()[:160],
-                    "html_bytes_seen": len(body), "links": parser.links,
+                    "html_bytes_seen": len(body), "truncated": truncated, "links": parser.links,
                     "seconds": round(time.monotonic()-started, 2)}
     except HTTPError as exc:
         return {"url": url, "http_code": exc.code, "status": "blocked" if exc.code in (401,403,429) else "http_error",
@@ -133,12 +133,14 @@ def discover_links(base, links):
             found[cleaned] = {"url": cleaned, "label": text, "unverified": True}
     # Identified opportunities are only research leads: never assert date,
     # ticket availability or event location from an index-page link.
-    return list(found.values())[:MAX_CANDIDATES]
+    return list(found.values())
 
 
 def inspect(source, timeout=12, retries=2):
     urls = [source["official_calendar_url"]] + source.get("additional_discovery_urls", [])
-    urls = list(dict.fromkeys(x for x in urls if safe_https(x)))[:MAX_URLS_PER_SOURCE]
+    if not all(safe_https(x) for x in urls):
+        raise ValueError("Invalid configured public discovery URL")
+    urls = list(dict.fromkeys(urls))
     attempts = []
     candidates = {}
     page_titles = []
@@ -166,7 +168,8 @@ def inspect(source, timeout=12, retries=2):
         "attempts": attempts,
         "probe_status": "index_reachable" if reachable else "index_unavailable",
         "page_titles": page_titles,
-        "candidate_links": list(candidates.values())[:MAX_CANDIDATES],
+        "candidate_links": list(candidates.values()),
+        "index_followup_required": any(a.get("truncated") for a in attempts) or not reachable,
         "editorial_review_status": "NOT_REVIEWED", 
         "note": "Index reachability and links are NOT a reviewed event search; editor must inspect actual dated original event pages.",
     }
@@ -210,7 +213,8 @@ def sweep(registry, max_workers=7, timeout=12, retries=2, now=None):
         "total_discovered_links": sum(len(x.get("candidate_links", [])) for x in items),
         "sources": items,
         "limitations": [
-            "HTML fetch without accounts: JavaScript-rendered lists may need a browser.",
+            "HTML fetch without accounts: JavaScript-rendered lists may need a browser; byte-limit truncation is flagged for follow-up.",
+            "No per-source candidate count cap. All discovered qualifying links retained; pagination and date range still require editorial examination.",
             "HTTP 200 and discovered links do not count as an editorial review.",
             "No individual candidate dates, city, prices, stock or images verified.",
             "Blocked or unreachable URLs are explicitly recorded and need manual/alternate public review."
