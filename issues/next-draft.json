@@ -1464,6 +1464,41 @@
         "notes": "Original organizer page personally read; no live inventory claim."
       },
       "event_start": "2026-12-12T19:00:00+01:00"
+    },
+    {
+      "source_id": "konstrhall-c",
+      "title": "Vem stal den vackra trädgården från gåsen?",
+      "url": "https://www.konsthallc.se/program/kif-2026",
+      "dates": "5–6 Dec 2026 · 12:00–17:00 (exhibition ends Dec 6)",
+      "venue": "Konsthall C, Cigarrvägen 14, Hökarängen",
+      "price": "Admission not stated on event page",
+      "description": "A musical multimedia installation made with Farsta preschoolers, open to everyone to explore place, migration and belonging.",
+      "booking": "Organizer lists public access; live capacity not verified",
+      "final_review": {
+        "checked_at": "2026-11-30T16:32:32.556Z",
+        "organizer_source_url": "https://www.konsthallc.se/program/kif-2026",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Original organizer page personally read; no live inventory claim."
+      }
+    },
+    {
+      "source_id": "konstrhall-c",
+      "title": "Claim a spring exhibition slot at Centrifug",
+      "url": "https://www.konsthallc.se/program/centrifug-spring2027",
+      "dates": "12 Dec 2026 · allocation at 12:00; queue earlier",
+      "venue": "Konsthall C entrance stairs, Cigarrvägen 14, Hökarängen",
+      "price": "Free to exhibit",
+      "description": "Six spring 2027 gallery periods allocated to the first people physically in line at noon. This is an artist opportunity, not an exhibition opening.",
+      "booking": "Organizer lists public access; live capacity not verified",
+      "final_review": {
+        "checked_at": "2026-11-30T16:32:32.556Z",
+        "organizer_source_url": "https://www.konsthallc.se/program/centrifug-spring2027",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Original organizer page personally read; no live inventory claim."
+      },
+      "event_start": "2026-12-12T12:00:00+01:00"
     }
   ],
   "unavailable": [],
@@ -2137,6 +2172,64 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Complete unpaginated ALL programme read through June 2027; all eight unsold-out in-window original event rows read (five music plus three duplicate markets), remaining Dec 4 explicitly sold out. Ticket pages resolve Valter date and two age discrepancies. Market programme already represented by organizer canonical entry; no extra duplicate event added. Ticketmaster access limitation is explicit, not implied ticket availability."
         }
+      },
+      {
+        "source_id": "konstrhall-c",
+        "status": "reviewed_leads",
+        "checked_at": "2026-11-30T16:32:32.555Z",
+        "checked_urls": [
+          "https://konsthallc.se/",
+          "https://www.konsthallc.se/program",
+          "https://www.konsthallc.se/program/kif-2026",
+          "https://www.konsthallc.se/program/centrifug-spring2027",
+          "https://www.konsthallc.se/program/scales",
+          "https://www.konsthallc.se/info"
+        ],
+        "finding": "Resolved misleading HTTP 404s by waiting for client-rendered h1 and opening source navigation. Public musical multimedia installation Vem stal den vackra trädgården från gåsen? open Dec 5–6, 12–17, all visitors welcome. Dec 12 at noon is a first-come in-person queue to claim a free spring gallery slot, not a current exhibition. Scales overlapping dates concern Oslo, not a Stockholm public session.",
+        "reviewer": "Codex editorial researcher",
+        "review_method": "public_browser",
+        "candidate_urls": [
+          "https://www.konsthallc.se/program/kif-2026",
+          "https://www.konsthallc.se/program/centrifug-spring2027"
+        ],
+        "window_review": {
+          "window_start": "2026-11-29",
+          "window_end": "2026-12-12",
+          "listing_pages": [
+            "https://konsthallc.se/",
+            "https://www.konsthallc.se/program"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Full Current/Upcoming programme has three entries; read each original after client render despite server 404. Scales schedule resolves current location to Oslo; prior Stockholm residency May only. All past programme ends Nov 15. No pagination within current section and no unresolved relevant lead."
+        }
+      },
+      {
+        "source_id": "selam-music",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-11-30T16:32:32.556Z",
+        "checked_urls": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events",
+          "https://selam.se/news",
+          "https://selam.se/events/selam-stockholms-oppningshelg/"
+        ],
+        "finding": "Previously rate-limited originals now readable. Swedish and English event calendars list only March 5–7 2027 opening weekend in Marievik; current news begins Nov 17 artist announcement for that opening. Last archive dates Nov 19 Ana Moura and Nov 6 IBEX. No Stockholm public event announced for Nov 29–Dec 12; preserve March opening as advance lead only.",
+        "reviewer": "Codex editorial researcher",
+        "review_method": "public_browser",
+        "candidate_urls": [],
+        "window_review": {
+          "window_start": "2026-11-29",
+          "window_end": "2026-12-12",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selam.se/news"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Current event lists and date-descending news reviewed. Newest news specifically concerns March 2027; original opening page confirms start/end March 5–7. No pagination/date selector on current event list. Prior news crosses back through earlier 2026 then archive; no unresolved current-window announcement."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -2445,6 +2538,18 @@
         "title": "Jonas Lundqvist",
         "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "konstrhall-c",
+        "title": "Vem stal den vackra trädgården från gåsen?",
+        "url": "https://www.konsthallc.se/program/kif-2026",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "konstrhall-c",
+        "title": "Claim a spring exhibition slot at Centrifug",
+        "url": "https://www.konsthallc.se/program/centrifug-spring2027",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -2473,35 +2578,6 @@
         "finding": "Website is stale March 15 sold-out listing without year. Public organizer Instagram bio now links a specific December Billetto event 2102365; original ticket page blocked HTTP 403. Do not incorrectly mark no-fit: December lead remains unresolved. Google alternative hit unusual-traffic challenge; Bing provided no useful results.",
         "unresolved_relevant_leads": [
           "https://billetto.se/e/klubb-kaprifol-techno-december-biljetter-2102365"
-        ]
-      },
-      {
-        "source_id": "selam-music",
-        "checked_at": "2026-11-29T20:02:40.357Z",
-        "checked_urls": [
-          "https://selam.se/events/",
-          "https://selam.se/eng/events",
-          "https://selam.se/news/",
-          "https://selam.se/events/selam-stockholms-oppningshelg/"
-        ],
-        "finding": "Both Swedish and English programmes show sole upcoming March 5–7 2027 opening, archive Nov 6 and Nov 19. No calendar month controls found. Current news and opening detail both return 429 on repeated browser attempts; retain partial rather than claim full announcement review.",
-        "unresolved_relevant_leads": [
-          "https://selam.se/news/"
-        ]
-      },
-      {
-        "source_id": "konstrhall-c",
-        "checked_at": "2026-11-29T20:02:40.357Z",
-        "checked_urls": [
-          "https://konsthallc.se/",
-          "https://www.konsthallc.se/program",
-          "https://www.konsthallc.se/program/kif-2026",
-          "https://www.konsthallc.se/program/centrifug-spring2027"
-        ],
-        "finding": "Rendered full programme contains Vem stal den vackra trädgården från gåsen? Nov 21–Dec 6, Scales project May 1–Jan 20 2027, and Ställ ut i Centrifug! Dec 12. Linked exhibition and Centrifug originals returned 404. Need distinguish application call from session, verify actual exhibition details and Scales before completion.",
-        "unresolved_relevant_leads": [
-          "https://www.konsthallc.se/program/kif-2026",
-          "https://www.konsthallc.se/program/centrifug-spring2027"
         ]
       }
     ]
