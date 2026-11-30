@@ -50,6 +50,18 @@ class QueueTests(unittest.TestCase):
         self.draft["research_coverage"]["source_scans"] = [stale, invalid]
         self.assertEqual(plan(self.draft, self.registry, now=self.now)["reviewed_count"], 0)
 
+    def test_minimum_enables_curation_with_honest_outstanding_queue(self):
+        self.registry['sources'] = [
+            {'id': str(k), 'official_calendar_url': f'https://{k}.example/events'}
+            for k in range(49)]
+        self.draft['research_coverage']['source_scans'] = [self.row(str(k)) for k in range(18)]
+        p = plan(self.draft, self.registry, now=self.now)
+        self.assertTrue(p['publication_minimum_met'])
+        self.assertEqual(p['stage'], 'CURATE')
+        self.assertFalse(p['coverage_complete'])
+        self.assertEqual(p['pending_count'], 31)
+        self.assertEqual(p['next_sources'][0]['source_id'], '18')
+
     def test_all_rows_complete_only_enables_curation_not_release(self):
         self.draft["research_coverage"]["source_scans"] = [self.row(k) for k in ("a", "b", "c", "d")]
         p = plan(self.draft, self.registry, now=self.now)

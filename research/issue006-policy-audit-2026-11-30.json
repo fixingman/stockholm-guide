@@ -1,0 +1,1502 @@
+{
+  "audited_at": "2026-11-30T21:02:41.685160+00:00",
+  "repository_base_commit": "d52c943af7e1f93ba3cc5eb8fe69b23dc991ccb1",
+  "prior_checkpoint_commit": "74f3a24051d6915a10f22a23ae66ac9a58ba76b3",
+  "prior_checkpoint_at_current_planning_time": {
+    "publication_minimum_met": true,
+    "minimum_reviewed_count": 18,
+    "target_reviewed_count": 49,
+    "issue_number": "006",
+    "window_start": "2026-11-29",
+    "window_end": "2026-12-12",
+    "stage": "CURATE",
+    "registry_count": 49,
+    "reviewed_count": 18,
+    "blocked_count": 0,
+    "pending_count": 31,
+    "reviewed_ids": [
+      "reimersholme-hotel",
+      "fylkingen",
+      "mdt",
+      "kontrar",
+      "weld",
+      "bonniers-konsthall",
+      "fargfabriken",
+      "sound-of-stockholm",
+      "andētāg",
+      "index",
+      "mint",
+      "lumen-project",
+      "the-well-zone",
+      "eken-marknad",
+      "varmeverket",
+      "cyklopen",
+      "filmform",
+      "thirdplace-stockholm"
+    ],
+    "blocked_ids": [],
+    "next_sources": [
+      {
+        "source_id": "fotografiska",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "reason": "incomplete, invalid or stale full-window review",
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "dansens-hus",
+        "official_calendar_url": "https://dansenshus.se/",
+        "reason": "incomplete, invalid or stale full-window review",
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "finding": "Homepage lists Omfamnad, Arne Lygre Dec 8, Ge mig handen Dec 10 and other performances; full date-filtered programme and original pages needed.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "accelerator",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "reason": "incomplete, invalid or stale full-window review",
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival"
+          ],
+          "finding": "Festival page explicitly says JavaScript disabled and programme unavailable in text extraction; use rendered official programme.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "attempts": 0,
+        "last_obstacle": null
+      }
+    ],
+    "pending_sources": [
+      {
+        "source_id": "fotografiska",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "reason": "incomplete, invalid or stale full-window review",
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "dansens-hus",
+        "official_calendar_url": "https://dansenshus.se/",
+        "reason": "incomplete, invalid or stale full-window review",
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "finding": "Homepage lists Omfamnad, Arne Lygre Dec 8, Ge mig handen Dec 10 and other performances; full date-filtered programme and original pages needed.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "accelerator",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "reason": "incomplete, invalid or stale full-window review",
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival"
+          ],
+          "finding": "Festival page explicitly says JavaScript disabled and programme unavailable in text extraction; use rendered official programme.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "finding": "Large multi-category event index with date filters; full window/category traversal required; verify original organizers rather than tourism listings.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered homepage renders only Loading… in text extraction. Use public programme/browser.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "fallan",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "finding": "Date-sorted calendar lists Dec 3 Valter Nilsson, Dec 5 Mind Enterprises, Kelly and markets, Dec 11 Major League DJz, Dec 12 Jonas Lundqvist and market. Dec 4 Valter Nilsson shown sold out. Inspect each relevant original listing.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://nattljud.se/en"
+          ],
+          "finding": "Index shows December 547 listings; select date range Nov 29–Dec 12, all relevant genres and pages; verify original venue pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "resident-advisor",
+        "official_calendar_url": "https://ra.co/events/se/Stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "finding": "Public index shows 54 upcoming events but event rows absent in text extraction; render date-filtered listings.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/resident-advisor.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "finding": "Map/index exposes date navigation, December and daily calendar, plus event categories; enumerate issue days, verify original venues.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "slakthusguiden",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "finding": "Calendar has 2118 lines, venue and month sections with organizer links. Traverse the issue date range and deduplicate from Fållan and other venues.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "luma-stockholm",
+        "official_calendar_url": "https://luma.com/stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "finding": "City, Arts, Tech and Stockholm Design calendar opened; Arts cache older, date selection and full event-level checks required. No private/login-only pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/luma-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "meetup-stockholm",
+        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "finding": "Popular listing contains Dec 3 MLOps and museum visit, Dec 6 sketching, Dec 10 MLOps. Full date/category search and individual organizer listings required.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/meetup-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "finding": "Index reports 892 Stockholm listings across future dates, begins Nov 26. Traverse pages for exact issue window; filter by fit and verify official organizer.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Page returned no readable lines; try rendered public site and alternative official event pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "finding": "Upcoming list plus gallery pages, first listing Träden + Homegrown Nov 29; need entire date range and individual pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Official homepage lists Charlie Malmqvist Postliminal, Nov 12 vernissage, address and opening hours, but no exhibition closing date; confirm current run.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "finding": "Public upcoming events index opened; overlap with Kollektivet Livet must be reconciled, not silently skipped.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "bio-fagel-bla",
+        "official_calendar_url": "https://biofagelbla.se/program/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://biofagelbla.se/program/"
+          ],
+          "finding": "646-line cinema programme includes screenings, last-call and special presentations; review complete date range and individual booking links for distinctive screenings.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "opi-lab",
+        "official_calendar_url": "https://www.of-public-interest.com/calendar",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "finding": "Calendar uses embedded eventscalendar iframe, main page contains no actual event rows; inspect public iframe/rendered listing.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/opi-lab.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "nattoga",
+        "official_calendar_url": "https://ra.co/promoters/131068",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "finding": "Public promoter profile loaded but date-specific event rows absent in text extraction; use rendered promoter listings and public alternative.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/nattoga.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "sthlm-baile",
+        "official_calendar_url": "https://debaser.se/kalender",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://debaser.se/kalender"
+          ],
+          "finding": "Debaser programme has 3129 lines across months and categories; filter for specific club/promoter and date window.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Homepage advertises a March 15 sold-out club night without year; confirm current schedule through public organizer alternative.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "selam-music",
+        "official_calendar_url": "https://selam.se/events/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://selam.se/events/"
+          ],
+          "finding": "Official programme shows March 5–7 2027 opening weekend, November archive Nov 6/19; check December navigation or English listing to confirm no additional current-window event.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "finding": "Archive is 2677 lines, search snapshot 3 weeks old and begins November; verify latest dated listings via current official index.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "finding": "FRIM concert calendar lists current dates, including Nov 30 music and December Sonic Practices leads; follow organizer links, review all current-window entries.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "finding": "648-line museum calendar includes exhibition and What's On sections; review date-window programmes and individual exhibition pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "finding": "Calendar indicates free admission and Unboxing status; review dated events and exhibitions, reconcile prior gingerbread exhibition.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "finding": "Programme extraction is 3288 lines including site-wide navigation; isolate actual Cinemateket Stockholm programme and issue dates, verify individual films.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "finding": "Public discovery page returned a three-week-old snapshot and links to all events; refresh date-filtered programme and follow original organizers.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/startskott-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      }
+    ],
+    "coverage_complete": false,
+    "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
+  },
+  "strict_as_recorded": {
+    "ready_for_source_coverage": false,
+    "policy": "minimum-full-window-reviews",
+    "minimum_reviewed_count": 18,
+    "target_reviewed_count": 49,
+    "reviewed_ids": [
+      "varmeverket"
+    ],
+    "incomplete_count": 30,
+    "incomplete_ids": [
+      "accelerator",
+      "andētāg",
+      "arkdes-events",
+      "bio-fagel-bla",
+      "bonniers-konsthall",
+      "cyklopen",
+      "dansens-hus",
+      "eken-marknad",
+      "fallan",
+      "fargfabriken",
+      "filmform",
+      "fotografiska",
+      "fylkingen",
+      "index",
+      "kollektivet-livet",
+      "konstrhall-c",
+      "kontrar",
+      "lumen-project",
+      "mdt",
+      "mint",
+      "reimersholme-hotel",
+      "ronnells-antikvariat",
+      "selam-music",
+      "sound-of-stockholm",
+      "stadsgardsterminalen",
+      "sthlm-baile",
+      "stockholm-filmfestival",
+      "the-well-zone",
+      "thirdplace-stockholm",
+      "weld"
+    ],
+    "incomplete_details": {
+      "reimersholme-hotel": [
+        "reimersholme-hotel: source review is future-dated or >72h stale"
+      ],
+      "fylkingen": [
+        "fylkingen: source review is future-dated or >72h stale"
+      ],
+      "fotografiska": [
+        "fotografiska: source review is future-dated or >72h stale"
+      ],
+      "weld": [
+        "weld: source review is future-dated or >72h stale"
+      ],
+      "dansens-hus": [
+        "dansens-hus: source review is future-dated or >72h stale"
+      ],
+      "kontrar": [
+        "kontrar: source review is future-dated or >72h stale"
+      ],
+      "sound-of-stockholm": [
+        "sound-of-stockholm: source review is future-dated or >72h stale"
+      ],
+      "lumen-project": [
+        "lumen-project: source review is future-dated or >72h stale"
+      ],
+      "filmform": [
+        "filmform: source review is future-dated or >72h stale"
+      ],
+      "mint": [
+        "mint: source review is future-dated or >72h stale"
+      ],
+      "accelerator": [
+        "accelerator: source review is future-dated or >72h stale"
+      ],
+      "mdt": [
+        "mdt: source review is future-dated or >72h stale"
+      ],
+      "index": [
+        "index: source review is future-dated or >72h stale"
+      ],
+      "the-well-zone": [
+        "the-well-zone: source review is future-dated or >72h stale"
+      ],
+      "andētāg": [
+        "andētāg: source review is future-dated or >72h stale"
+      ],
+      "eken-marknad": [
+        "eken-marknad: source review is future-dated or >72h stale"
+      ],
+      "cyklopen": [
+        "cyklopen: source review is future-dated or >72h stale"
+      ],
+      "bonniers-konsthall": [
+        "bonniers-konsthall: source review is future-dated or >72h stale"
+      ],
+      "fargfabriken": [
+        "fargfabriken: source review is future-dated or >72h stale"
+      ],
+      "thirdplace-stockholm": [
+        "thirdplace-stockholm: source review is future-dated or >72h stale"
+      ],
+      "fallan": [
+        "fallan: source review is future-dated or >72h stale"
+      ],
+      "konstrhall-c": [
+        "konstrhall-c: source review is future-dated or >72h stale"
+      ],
+      "selam-music": [
+        "selam-music: source review is future-dated or >72h stale"
+      ],
+      "sthlm-baile": [
+        "sthlm-baile: source review is future-dated or >72h stale"
+      ],
+      "kollektivet-livet": [
+        "kollektivet-livet: source review is future-dated or >72h stale"
+      ],
+      "stadsgardsterminalen": [
+        "stadsgardsterminalen: source review is future-dated or >72h stale"
+      ],
+      "stockholm-filmfestival": [
+        "stockholm-filmfestival: source review is future-dated or >72h stale"
+      ],
+      "arkdes-events": [
+        "arkdes-events: source review is future-dated or >72h stale"
+      ],
+      "ronnells-antikvariat": [
+        "ronnells-antikvariat: source review is future-dated or >72h stale"
+      ],
+      "bio-fagel-bla": [
+        "bio-fagel-bla: source review is future-dated or >72h stale"
+      ]
+    },
+    "missing_ids": [
+      "cinemateket-stockholm",
+      "evenemangstockholm",
+      "frim-stockholm",
+      "klubb-kaprifol",
+      "kulturhuset",
+      "luma-stockholm",
+      "meetup-stockholm",
+      "moderna-museet-stockholm",
+      "nattljud",
+      "nattoga",
+      "opi-lab",
+      "resident-advisor",
+      "richter-holtermann",
+      "slakthusguiden",
+      "startskott-stockholm",
+      "stockholm-events-cross-index",
+      "tickster-stockholm",
+      "visit-stockholm"
+    ],
+    "remaining_review_count": 48,
+    "coverage_complete": false,
+    "registered_count": 49,
+    "accounted_for_count": 31,
+    "reviewed_count": 1,
+    "blocked_count": 0,
+    "not_checked_count": 18,
+    "max_blocked_count": 9,
+    "errors": [
+      "Full-window reviewed sources 1/49; require minimum 18"
+    ],
+    "warnings": [
+      "reimersholme-hotel: source review is future-dated or >72h stale",
+      "fylkingen: source review is future-dated or >72h stale",
+      "fotografiska: source review is future-dated or >72h stale",
+      "weld: source review is future-dated or >72h stale",
+      "dansens-hus: source review is future-dated or >72h stale",
+      "kontrar: source review is future-dated or >72h stale",
+      "sound-of-stockholm: source review is future-dated or >72h stale",
+      "lumen-project: source review is future-dated or >72h stale",
+      "filmform: source review is future-dated or >72h stale",
+      "mint: source review is future-dated or >72h stale",
+      "accelerator: source review is future-dated or >72h stale",
+      "mdt: source review is future-dated or >72h stale",
+      "index: source review is future-dated or >72h stale",
+      "the-well-zone: source review is future-dated or >72h stale",
+      "andētāg: source review is future-dated or >72h stale",
+      "eken-marknad: source review is future-dated or >72h stale",
+      "cyklopen: source review is future-dated or >72h stale",
+      "bonniers-konsthall: source review is future-dated or >72h stale",
+      "fargfabriken: source review is future-dated or >72h stale",
+      "thirdplace-stockholm: source review is future-dated or >72h stale",
+      "fallan: source review is future-dated or >72h stale",
+      "konstrhall-c: source review is future-dated or >72h stale",
+      "selam-music: source review is future-dated or >72h stale",
+      "sthlm-baile: source review is future-dated or >72h stale",
+      "kollektivet-livet: source review is future-dated or >72h stale",
+      "stadsgardsterminalen: source review is future-dated or >72h stale",
+      "stockholm-filmfestival: source review is future-dated or >72h stale",
+      "arkdes-events: source review is future-dated or >72h stale",
+      "ronnells-antikvariat: source review is future-dated or >72h stale",
+      "bio-fagel-bla: source review is future-dated or >72h stale",
+      "Sources never examined: cinemateket-stockholm, evenemangstockholm, frim-stockholm, klubb-kaprifol, kulturhuset, luma-stockholm, meetup-stockholm, moderna-museet-stockholm, nattljud, nattoga, opi-lab, resident-advisor, richter-holtermann, slakthusguiden, startskott-stockholm, stockholm-events-cross-index, tickster-stockholm, visit-stockholm",
+      "Source coverage 31/49 records; target every registered source"
+    ],
+    "note": "Machine checks full-window scope and provenance fields, not the truth of real-world events. Reachable HTML, partial calendars, and unresolved relevant leads never count as full reviews."
+  },
+  "planning_now": {
+    "publication_minimum_met": true,
+    "minimum_reviewed_count": 18,
+    "target_reviewed_count": 49,
+    "issue_number": "006",
+    "window_start": "2026-11-29",
+    "window_end": "2026-12-12",
+    "stage": "CURATE",
+    "registry_count": 49,
+    "reviewed_count": 31,
+    "blocked_count": 0,
+    "pending_count": 18,
+    "reviewed_ids": [
+      "reimersholme-hotel",
+      "fylkingen",
+      "fotografiska",
+      "mdt",
+      "kontrar",
+      "weld",
+      "dansens-hus",
+      "accelerator",
+      "bonniers-konsthall",
+      "fargfabriken",
+      "stockholm-filmfestival",
+      "sound-of-stockholm",
+      "andētāg",
+      "konstrhall-c",
+      "index",
+      "mint",
+      "lumen-project",
+      "fallan",
+      "kollektivet-livet",
+      "stadsgardsterminalen",
+      "bio-fagel-bla",
+      "the-well-zone",
+      "eken-marknad",
+      "sthlm-baile",
+      "varmeverket",
+      "selam-music",
+      "cyklopen",
+      "ronnells-antikvariat",
+      "filmform",
+      "arkdes-events",
+      "thirdplace-stockholm"
+    ],
+    "blocked_ids": [],
+    "next_sources": [
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "finding": "Homepage lists Omfamnad, Arne Lygre Dec 8, Ge mig handen Dec 10 and other performances; full date-filtered programme and original pages needed.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "finding": "Large multi-category event index with date filters; full window/category traversal required; verify original organizers rather than tourism listings.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://nattljud.se/en"
+          ],
+          "finding": "Index shows December 547 listings; select date range Nov 29–Dec 12, all relevant genres and pages; verify original venue pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "resident-advisor",
+        "official_calendar_url": "https://ra.co/events/se/Stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "finding": "Public index shows 54 upcoming events but event rows absent in text extraction; render date-filtered listings.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/resident-advisor.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "finding": "Map/index exposes date navigation, December and daily calendar, plus event categories; enumerate issue days, verify original venues.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      }
+    ],
+    "pending_sources": [
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "finding": "Homepage lists Omfamnad, Arne Lygre Dec 8, Ge mig handen Dec 10 and other performances; full date-filtered programme and original pages needed.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "finding": "Large multi-category event index with date filters; full window/category traversal required; verify original organizers rather than tourism listings.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://nattljud.se/en"
+          ],
+          "finding": "Index shows December 547 listings; select date range Nov 29–Dec 12, all relevant genres and pages; verify original venue pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "resident-advisor",
+        "official_calendar_url": "https://ra.co/events/se/Stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "finding": "Public index shows 54 upcoming events but event rows absent in text extraction; render date-filtered listings.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/resident-advisor.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "finding": "Map/index exposes date navigation, December and daily calendar, plus event categories; enumerate issue days, verify original venues.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "slakthusguiden",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "finding": "Calendar has 2118 lines, venue and month sections with organizer links. Traverse the issue date range and deduplicate from Fållan and other venues.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "luma-stockholm",
+        "official_calendar_url": "https://luma.com/stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "finding": "City, Arts, Tech and Stockholm Design calendar opened; Arts cache older, date selection and full event-level checks required. No private/login-only pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/luma-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "meetup-stockholm",
+        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "finding": "Popular listing contains Dec 3 MLOps and museum visit, Dec 6 sketching, Dec 10 MLOps. Full date/category search and individual organizer listings required.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/meetup-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "finding": "Index reports 892 Stockholm listings across future dates, begins Nov 26. Traverse pages for exact issue window; filter by fit and verify official organizer.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Page returned no readable lines; try rendered public site and alternative official event pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Official homepage lists Charlie Malmqvist Postliminal, Nov 12 vernissage, address and opening hours, but no exhibition closing date; confirm current run.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "opi-lab",
+        "official_calendar_url": "https://www.of-public-interest.com/calendar",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "finding": "Calendar uses embedded eventscalendar iframe, main page contains no actual event rows; inspect public iframe/rendered listing.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/opi-lab.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "nattoga",
+        "official_calendar_url": "https://ra.co/promoters/131068",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "unreadable",
+          "checked_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "finding": "Public promoter profile loaded but date-specific event rows absent in text extraction; use rendered promoter listings and public alternative.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/nattoga.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Homepage advertises a March 15 sold-out club night without year; confirm current schedule through public organizer alternative.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_event_review",
+          "checked_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "finding": "FRIM concert calendar lists current dates, including Nov 30 music and December Sonic Practices leads; follow organizer links, review all current-window entries.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "finding": "648-line museum calendar includes exhibition and What's On sections; review date-window programmes and individual exhibition pages.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "finding": "Programme extraction is 3288 lines including site-wide navigation; isolate actual Cinemateket Stockholm programme and issue dates, verify individual films.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "reason": "unreviewed",
+        "prior_index_check": {
+          "checked_at": "2026-11-29T18:10:50+01:00",
+          "status": "needs_pagination",
+          "checked_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "finding": "Public discovery page returned a three-week-old snapshot and links to all events; refresh date-filtered programme and follow original organizers.",
+          "editorial_complete": false
+        },
+        "source_packet": "research/source-packets/startskott-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      }
+    ],
+    "coverage_complete": false,
+    "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
+  },
+  "owner_preflight": {
+    "issue_number": "006",
+    "date_range": "29 November–12 December 2026",
+    "source_count": 49,
+    "reviewed_source_count": 1,
+    "blocked_source_count": 0,
+    "missing_source_count": 18,
+    "eligible_verified_event_count": 82,
+    "newsletter_event_count": 0,
+    "calendar_only_count": 82,
+    "coverage": {
+      "ready_for_source_coverage": false,
+      "policy": "minimum-full-window-reviews",
+      "minimum_reviewed_count": 18,
+      "target_reviewed_count": 49,
+      "reviewed_ids": [
+        "varmeverket"
+      ],
+      "incomplete_count": 30,
+      "incomplete_ids": [
+        "accelerator",
+        "andētāg",
+        "arkdes-events",
+        "bio-fagel-bla",
+        "bonniers-konsthall",
+        "cyklopen",
+        "dansens-hus",
+        "eken-marknad",
+        "fallan",
+        "fargfabriken",
+        "filmform",
+        "fotografiska",
+        "fylkingen",
+        "index",
+        "kollektivet-livet",
+        "konstrhall-c",
+        "kontrar",
+        "lumen-project",
+        "mdt",
+        "mint",
+        "reimersholme-hotel",
+        "ronnells-antikvariat",
+        "selam-music",
+        "sound-of-stockholm",
+        "stadsgardsterminalen",
+        "sthlm-baile",
+        "stockholm-filmfestival",
+        "the-well-zone",
+        "thirdplace-stockholm",
+        "weld"
+      ],
+      "incomplete_details": {
+        "reimersholme-hotel": [
+          "reimersholme-hotel: source review is future-dated or >72h stale"
+        ],
+        "fylkingen": [
+          "fylkingen: source review is future-dated or >72h stale"
+        ],
+        "fotografiska": [
+          "fotografiska: source review is future-dated or >72h stale"
+        ],
+        "weld": [
+          "weld: source review is future-dated or >72h stale"
+        ],
+        "dansens-hus": [
+          "dansens-hus: source review is future-dated or >72h stale"
+        ],
+        "kontrar": [
+          "kontrar: source review is future-dated or >72h stale"
+        ],
+        "sound-of-stockholm": [
+          "sound-of-stockholm: source review is future-dated or >72h stale"
+        ],
+        "lumen-project": [
+          "lumen-project: source review is future-dated or >72h stale"
+        ],
+        "filmform": [
+          "filmform: source review is future-dated or >72h stale"
+        ],
+        "mint": [
+          "mint: source review is future-dated or >72h stale"
+        ],
+        "accelerator": [
+          "accelerator: source review is future-dated or >72h stale"
+        ],
+        "mdt": [
+          "mdt: source review is future-dated or >72h stale"
+        ],
+        "index": [
+          "index: source review is future-dated or >72h stale"
+        ],
+        "the-well-zone": [
+          "the-well-zone: source review is future-dated or >72h stale"
+        ],
+        "andētāg": [
+          "andētāg: source review is future-dated or >72h stale"
+        ],
+        "eken-marknad": [
+          "eken-marknad: source review is future-dated or >72h stale"
+        ],
+        "cyklopen": [
+          "cyklopen: source review is future-dated or >72h stale"
+        ],
+        "bonniers-konsthall": [
+          "bonniers-konsthall: source review is future-dated or >72h stale"
+        ],
+        "fargfabriken": [
+          "fargfabriken: source review is future-dated or >72h stale"
+        ],
+        "thirdplace-stockholm": [
+          "thirdplace-stockholm: source review is future-dated or >72h stale"
+        ],
+        "fallan": [
+          "fallan: source review is future-dated or >72h stale"
+        ],
+        "konstrhall-c": [
+          "konstrhall-c: source review is future-dated or >72h stale"
+        ],
+        "selam-music": [
+          "selam-music: source review is future-dated or >72h stale"
+        ],
+        "sthlm-baile": [
+          "sthlm-baile: source review is future-dated or >72h stale"
+        ],
+        "kollektivet-livet": [
+          "kollektivet-livet: source review is future-dated or >72h stale"
+        ],
+        "stadsgardsterminalen": [
+          "stadsgardsterminalen: source review is future-dated or >72h stale"
+        ],
+        "stockholm-filmfestival": [
+          "stockholm-filmfestival: source review is future-dated or >72h stale"
+        ],
+        "arkdes-events": [
+          "arkdes-events: source review is future-dated or >72h stale"
+        ],
+        "ronnells-antikvariat": [
+          "ronnells-antikvariat: source review is future-dated or >72h stale"
+        ],
+        "bio-fagel-bla": [
+          "bio-fagel-bla: source review is future-dated or >72h stale"
+        ]
+      },
+      "missing_ids": [
+        "cinemateket-stockholm",
+        "evenemangstockholm",
+        "frim-stockholm",
+        "klubb-kaprifol",
+        "kulturhuset",
+        "luma-stockholm",
+        "meetup-stockholm",
+        "moderna-museet-stockholm",
+        "nattljud",
+        "nattoga",
+        "opi-lab",
+        "resident-advisor",
+        "richter-holtermann",
+        "slakthusguiden",
+        "startskott-stockholm",
+        "stockholm-events-cross-index",
+        "tickster-stockholm",
+        "visit-stockholm"
+      ],
+      "remaining_review_count": 48,
+      "coverage_complete": false,
+      "registered_count": 49,
+      "accounted_for_count": 31,
+      "reviewed_count": 1,
+      "blocked_count": 0,
+      "not_checked_count": 18,
+      "max_blocked_count": 9,
+      "errors": [
+        "Full-window reviewed sources 1/49; require minimum 18"
+      ],
+      "warnings": [
+        "reimersholme-hotel: source review is future-dated or >72h stale",
+        "fylkingen: source review is future-dated or >72h stale",
+        "fotografiska: source review is future-dated or >72h stale",
+        "weld: source review is future-dated or >72h stale",
+        "dansens-hus: source review is future-dated or >72h stale",
+        "kontrar: source review is future-dated or >72h stale",
+        "sound-of-stockholm: source review is future-dated or >72h stale",
+        "lumen-project: source review is future-dated or >72h stale",
+        "filmform: source review is future-dated or >72h stale",
+        "mint: source review is future-dated or >72h stale",
+        "accelerator: source review is future-dated or >72h stale",
+        "mdt: source review is future-dated or >72h stale",
+        "index: source review is future-dated or >72h stale",
+        "the-well-zone: source review is future-dated or >72h stale",
+        "andētāg: source review is future-dated or >72h stale",
+        "eken-marknad: source review is future-dated or >72h stale",
+        "cyklopen: source review is future-dated or >72h stale",
+        "bonniers-konsthall: source review is future-dated or >72h stale",
+        "fargfabriken: source review is future-dated or >72h stale",
+        "thirdplace-stockholm: source review is future-dated or >72h stale",
+        "fallan: source review is future-dated or >72h stale",
+        "konstrhall-c: source review is future-dated or >72h stale",
+        "selam-music: source review is future-dated or >72h stale",
+        "sthlm-baile: source review is future-dated or >72h stale",
+        "kollektivet-livet: source review is future-dated or >72h stale",
+        "stadsgardsterminalen: source review is future-dated or >72h stale",
+        "stockholm-filmfestival: source review is future-dated or >72h stale",
+        "arkdes-events: source review is future-dated or >72h stale",
+        "ronnells-antikvariat: source review is future-dated or >72h stale",
+        "bio-fagel-bla: source review is future-dated or >72h stale",
+        "Sources never examined: cinemateket-stockholm, evenemangstockholm, frim-stockholm, klubb-kaprifol, kulturhuset, luma-stockholm, meetup-stockholm, moderna-museet-stockholm, nattljud, nattoga, opi-lab, resident-advisor, richter-holtermann, slakthusguiden, startskott-stockholm, stockholm-events-cross-index, tickster-stockholm, visit-stockholm",
+        "Source coverage 31/49 records; target every registered source"
+      ],
+      "note": "Machine checks full-window scope and provenance fields, not the truth of real-world events. Reachable HTML, partial calendars, and unresolved relevant leads never count as full reviews."
+    },
+    "event_pool": {
+      "ok": false,
+      "errors": [
+        "https://m-i-n-t.se/en/guram-tsibakhashvili-2: no matching genuine reviewed_leads source record for original event URL",
+        "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2: no matching genuine reviewed_leads source record for original event URL"
+      ],
+      "eligible_verified": 82,
+      "selected": 82,
+      "newsletter": 0,
+      "calendar_only": 82,
+      "new_vs_reference": 0,
+      "missing_from_outputs": [],
+      "unaccounted_selections": []
+    },
+    "preflight_ready_for_strict_release_validation": false,
+    "owner_email_allowed": false,
+    "subscriber_email_allowed": false,
+    "errors": [
+      "Draft is still marked incomplete: partial_editorial_original_page_review_not_release_ready",
+      "Expected exactly three new featured events; found 0",
+      "Source coverage incomplete: 1/49 genuine full-window reviews; minimum 18",
+      "Verified eligible-event pool does not reconcile to email/calendar"
+    ],
+    "note": "Passing these offline gates is NOT enough to send any email. A later full delivery_guard, real 3-photo visual QA, source SHA/HTML digest validation and private Gmail owner-only receipt are required."
+  },
+  "draft_change": "Only obsolete draft_notes coverage prerequisite updated; all other fields preserved.",
+  "hosted_automations": {
+    "updated": false,
+    "blocker": "No local automation definitions; hosted task IDs/configuration unavailable through connected automation view; ChatGPT schedules browser returned HTTP 403; native browser tool could not start because workspace writable root contains a symlink."
+  },
+  "rehearsal_run": false,
+  "subscriber_send": false,
+  "current_json_changed": false
+}

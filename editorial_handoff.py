@@ -84,7 +84,7 @@ def build_handoff(registry, probe, checklist, current_issue, *, now=None):
                                for batch in batches for b in batch["sources"]),
         "batches": batches,
         "required_next_steps": [
-            "Review every source and each plausible original organizer event page; index HTTP 200 is not a review.",
+            "Target every registered source; publication minimum 18 genuine full-window reviews, target all 49 current sources. Report remaining IDs honestly; index HTTP 200 is not a review.",
             "Record genuine source-scans and a complete verified eligible event pool in issues/next-draft.json.",
             "Select new Top 3 with identity-verified artwork; put remaining verified eligible events in calendar_only_events.",
             "Run strict source and editorial pool audits before changing issues/current.json or sending.",

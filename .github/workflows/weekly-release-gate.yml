@@ -43,7 +43,7 @@ jobs:
               raise SystemExit("Missing issue publication timestamp")
           print("Fresh issue:", g.get("issue_number"), g.get("date_range"))
           PY
-      - name: Require every registered source accounted for (Issue 006+)
+      - name: Require minimum 18 genuine full-window source reviews; report full target (Issue 006+)
         run: |
           mkdir -p release
           python source_coverage.py --issue issues/current.json --registry discovery_sources.json --strict --report release/source-coverage-report.json

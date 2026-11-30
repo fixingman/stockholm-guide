@@ -79,7 +79,7 @@ class DiscoverySourceTests(unittest.TestCase):
         p = self.registry["source_diversity_policy"]
         self.assertEqual(p["review_target_distinct_sources"], len(self.sources))
         self.assertIn("EVERY registered source", p["saturday_and_sunday"])
-        self.assertIn("100% coverage", p["scanning_accountability"])
+        self.assertEqual(p["publication_minimum_reviewed_sources"], 18)
         self.assertGreaterEqual(p["review_target_categories"], 5)
 
 

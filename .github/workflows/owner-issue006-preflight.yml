@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - issues/next-draft.json
+      - source_coverage.py
+      - test_source_coverage.py
       - editorial_queue.py
       - owner_issue_preflight.py
       - test_editorial_queue.py
@@ -12,6 +14,8 @@ on:
       - .github/workflows/owner-issue006-preflight.yml
   pull_request:
     paths:
+      - source_coverage.py
+      - test_source_coverage.py
       - editorial_queue.py
       - owner_issue_preflight.py
       - test_editorial_queue.py
@@ -56,7 +60,7 @@ jobs:
           q=load('release/editorial-queue.json')
           p=assess(draft,load('discovery_sources.json'),previously_sent=load('issues/current.json'))
           Path('release/owner-preflight.json').write_text(json.dumps(p,indent=2))
-          ready=q['coverage_complete'] and p['preflight_ready_for_strict_release_validation']
+          ready=q['publication_minimum_met'] and p['preflight_ready_for_strict_release_validation']
           owner_only=draft.get('release_mode')=='owner_only'
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               f.write(f"ready={str(ready).lower()}\nowner_only={str(owner_only).lower()}\n")

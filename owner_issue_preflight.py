@@ -50,7 +50,7 @@ def assess(issue, registry, *, previously_sent=None):
         if not all(photos.get(field) for field in REQUIRED_IMAGE_REVIEW):
             errors.append("Missing image identity-review evidence: " + str(event.get("title")))
     if not coverage["ready_for_source_coverage"]:
-        errors.append(f"Source coverage incomplete: {coverage['accounted_for_count']}/{coverage['registered_count']} accounted for")
+        errors.append(f"Source coverage incomplete: {coverage['reviewed_count']}/{coverage['registered_count']} genuine full-window reviews; minimum {coverage['minimum_reviewed_count']}")
     if not pool["ok"]:
         errors.append("Verified eligible-event pool does not reconcile to email/calendar")
     return {

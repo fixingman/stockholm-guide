@@ -9,7 +9,7 @@ import argparse
 import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from source_coverage import audit, BLOCKED, issue_index
+from source_coverage import audit, BLOCKED, issue_index, MINIMUM_REVIEWED_SOURCES
 
 
 def plan(draft, registry, *, now=None, limit=5):
@@ -31,8 +31,8 @@ def plan(draft, registry, *, now=None, limit=5):
         # Final release still applies the full audit against actual publication.
         candidate = dict(draft, published_at=now.isoformat(),
                          research_coverage={"source_scans": rows})
-        result = audit(candidate, {"sources": [src]}, strict=True, as_of=now)
-        if len(rows) == 1 and result["ready_for_source_coverage"] and (issue_index(draft) or 0) >= 6:
+        result = audit(candidate, {"sources": [src]}, strict=True, as_of=now, minimum_reviews=0)
+        if len(rows) == 1 and result["ready_for_source_coverage"] and result["reviewed_count"] + result["blocked_count"] == 1 and (issue_index(draft) or 0) >= 6:
             (blocked if rows[0]["status"] == BLOCKED else reviewed).append(key)
             continue
         attempt = attempts.get(key) or {}
@@ -56,11 +56,15 @@ def plan(draft, registry, *, now=None, limit=5):
             "attempts": int((attempts.get(key) or {}).get("count", 0)),
         } for key in blocked)
     complete = not pending and len(reviewed) + len(blocked) == len(ids)
+    publication_coverage = audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
     return {
+        "publication_minimum_met": publication_coverage["ready_for_source_coverage"],
+        "minimum_reviewed_count": MINIMUM_REVIEWED_SOURCES,
+        "target_reviewed_count": len(ids),
         "issue_number": draft.get("issue_number"),
         "window_start": draft.get("window_start"),
         "window_end": draft.get("window_end"),
-        "stage": "CURATE" if complete else "REVIEW",
+        "stage": "CURATE" if publication_coverage["ready_for_source_coverage"] or complete else "REVIEW",
         "registry_count": len(ids),
         "reviewed_count": len(reviewed),
         "blocked_count": len(blocked),

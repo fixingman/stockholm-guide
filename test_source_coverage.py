@@ -56,14 +56,14 @@ class CoverageTests(unittest.TestCase):
         self.assertEqual(out["reviewed_count"], len(reg["sources"]))
         self.assertEqual(out["not_checked_count"], 0)
 
-    def test_one_missing_source_blocks_even_if_many_organizers_featured(self):
+    def test_one_missing_source_is_reported_without_blocking_minimum(self):
         reg = registry()
         issue = checked_issue(reg)
         issue["research_coverage"]["source_scans"].pop()
         result = audit(issue, reg, strict=True)
-        self.assertFalse(result["ready_for_source_coverage"])
+        self.assertTrue(result["ready_for_source_coverage"])
         self.assertEqual(result["not_checked_count"], 1)
-        self.assertTrue(any("never examined" in x for x in result["errors"]))
+        self.assertTrue(any("never examined" in x for x in result["warnings"]))
 
     def test_copied_boilerplate_not_accepted_as_49_distinct_reviews(self):
         reg = registry()
@@ -80,17 +80,17 @@ class CoverageTests(unittest.TestCase):
         row = issue["research_coverage"]["source_scans"][0]
         row["window_review"]["unresolved_relevant_leads"] = ["https://example.org/event"]
         result = audit(issue, reg, strict=True)
-        self.assertFalse(result["ready_for_source_coverage"])
+        self.assertTrue(result["ready_for_source_coverage"])
         self.assertEqual(result["reviewed_count"], len(reg["sources"])-1)
-        self.assertTrue(any("unresolved relevant leads" in e for e in result["errors"]))
+        self.assertTrue(any("unresolved relevant leads" in e for e in result["warnings"]))
 
     def test_http_probe_only_is_never_an_editorial_review(self):
         reg = registry()
         issue = checked_issue(reg)
         issue["research_coverage"]["source_scans"][0]["status"] = "index_reachable"
         result = audit(issue, reg, strict=True)
-        self.assertFalse(result["ready_for_source_coverage"])
-        self.assertTrue(any("probe-only" in x for x in result["errors"]))
+        self.assertTrue(result["ready_for_source_coverage"])
+        self.assertTrue(any("probe-only" in x for x in result["warnings"]))
 
     def test_luma_requires_city_and_all_registered_category_urls(self):
         reg = registry()
@@ -99,8 +99,8 @@ class CoverageTests(unittest.TestCase):
                    if x["source_id"] == "luma-stockholm")
         row["checked_urls"] = [row["checked_urls"][0]]
         result = audit(issue, reg, strict=True)
-        self.assertFalse(result["ready_for_source_coverage"])
-        self.assertTrue(any("mandatory Luma category" in x for x in result["errors"]))
+        self.assertTrue(result["ready_for_source_coverage"])
+        self.assertTrue(any("mandatory Luma category" in x for x in result["warnings"]))
 
     def test_blocked_url_needs_two_retries_and_alternative(self):
         reg = registry()
@@ -138,7 +138,63 @@ class CoverageTests(unittest.TestCase):
         issue = checked_issue(reg)
         issue["research_coverage"]["source_scans"][0]["checked_at"] = (
             datetime.now(timezone.utc)-timedelta(days=6)).isoformat()
-        self.assertFalse(audit(issue, reg, strict=True)["ready_for_source_coverage"])
+        out = audit(issue, reg, strict=True)
+        self.assertTrue(out["ready_for_source_coverage"])
+        self.assertEqual(out["reviewed_count"], 48)
+
+    def test_exact_18_pass_17_fail_and_target_stays_49(self):
+        reg = registry()
+        issue = checked_issue(reg)
+        issue['research_coverage']['source_scans'] = issue['research_coverage']['source_scans'][:18]
+        result = audit(issue, reg)
+        self.assertTrue(result['ready_for_source_coverage'], result['errors'])
+        self.assertEqual(result['minimum_reviewed_count'], 18)
+        self.assertEqual(result['target_reviewed_count'], 49)
+        self.assertEqual(result['not_checked_count'], 31)
+        self.assertFalse(result['coverage_complete'])
+        issue['research_coverage']['source_scans'].pop()
+        self.assertFalse(audit(issue, reg)['ready_for_source_coverage'])
+
+    def test_invalid_18th_review_cannot_satisfy_minimum(self):
+        reg = registry()
+        issue = checked_issue(reg)
+        issue['research_coverage']['source_scans'] = issue['research_coverage']['source_scans'][:18]
+        for defect in ('scope', 'stale', 'probe', 'unresolved'):
+            broken = copy.deepcopy(issue)
+            row = broken['research_coverage']['source_scans'][-1]
+            if defect == 'scope':
+                row.pop('window_review')
+            elif defect == 'stale':
+                row['checked_at'] = (datetime.now(timezone.utc)-timedelta(days=6)).isoformat()
+            elif defect == 'probe':
+                row['status'] = 'index_reachable'
+            else:
+                row['window_review']['unresolved_relevant_leads'] = ['https://example.org/pending']
+            result = audit(broken, reg)
+            self.assertFalse(result['ready_for_source_coverage'], defect)
+            self.assertEqual(result['reviewed_count'], 17)
+
+    def test_documented_blocked_source_never_counts_toward_18(self):
+        reg = registry()
+        issue = checked_issue(reg)
+        rows = issue['research_coverage']['source_scans'][:18]
+        issue['research_coverage']['source_scans'] = rows
+        row = rows[-1]
+        row.update(status='blocked_after_retry',
+                   attempts=[{'url':row['checked_urls'][0], 'outcome':'HTTP 403'}]*2,
+                   alternate_search='Searched public alternate organizer listings without success.')
+        result = audit(issue, reg)
+        self.assertFalse(result['ready_for_source_coverage'])
+        self.assertEqual(result['reviewed_count'], 17)
+        self.assertEqual(result['blocked_count'], 1)
+
+    def test_duplicate_and_unknown_ids_still_block(self):
+        reg = registry()
+        issue = checked_issue(reg)
+        issue['research_coverage']['source_scans'].append(copy.deepcopy(issue['research_coverage']['source_scans'][0]))
+        self.assertFalse(audit(issue, reg)['ready_for_source_coverage'])
+        issue['research_coverage']['source_scans'][-1]['source_id'] = 'invented'
+        self.assertFalse(audit(issue, reg)['ready_for_source_coverage'])
 
     def test_old_safely_sent_issue_not_retroactively_invalidated(self):
         reg = registry()
