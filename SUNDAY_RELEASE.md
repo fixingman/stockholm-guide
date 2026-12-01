@@ -251,3 +251,37 @@ transferable connector file before Gmail body_file; a bare local path is invalid
 Any uncertain send requires inspecting Sent, never an automatic retry.
 
 This is a one-time late release, not a schedule or recipient-policy change.
+
+
+## Late edition completed — 1 December 2026
+
+The existing scheduled Sunday Release task was manually triggered and completed
+the one-time late Issue 006 release. Strict production run 46731485900 passed for
+source `c1cac8674351916cfe6062a032c302d7415508d0`; published artifact commit
+`7c67c98fe72cc99521fc4fb9f700f65f1a03a691` contains the fully bound production
+manifest. Validated HTML SHA-256:
+`e53589be70a08d9b406e5aa243656620194d2f332ec2ba789c6d60bb5816032a`.
+
+Actual private recipient/freshness checks passed. One new production-artifact
+owner staging email was confirmed in Inbox and its decoded raw MIME matched.
+The task actually executed release_authorization.py, exit 0 / authorized=true,
+then sent exactly one production message to the unchanged approved group.
+Gmail Sent headers and raw MIME were verified; independent payload_integrity.py
+verification matched both staging and production to the validated digest. A
+post-send duplicate replay returned authorized=false, Already sent. Private
+recipient lists, immutable mail IDs, raw MIME and receipts remain private.
+Individual subscribers' Inbox placement has not been independently verified.
+
+This one-time late authorization is consumed permanently. Never resend this
+edition, original Issue 006 smoke, or scheduled-owner-20261201-01. The original
+owner-only next-draft.json and its entire research pool remain unchanged.
+Today proves the subscriber path in a manually triggered scheduled task with
+supervised recovery. A regular Sunday without manual intervention remains
+unproven. Schedules and enabled/paused states were not changed.
+
+Operational lessons: fetch public code with the connected GitHub file tool or
+a verified portable package instead of relying on raw.githubusercontent.com DNS
+in a private container. The release ZIP is uploaded before publish script adds
+release_channel/source_commit_sha; prefer all five files from the exact published
+validated-sunday commit. Never invent those fields. Register the exact validated
+HTML as a transferable connector file for Gmail body_file.
