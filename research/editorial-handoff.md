@@ -1,12 +1,12 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 006: 2026-12-06–2026-12-19**
-Public source probe: 2026-12-01T14:14:15.104359+00:00
-**49/49 sources in 7 batches; 1433 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-01T19:05:25.472458+00:00
+**49/49 sources in 7 batches; 1431 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
 ## Batch 1
-- reimersholme-hotel — 13 links (13 not in last issue); index_reachable
+- reimersholme-hotel — 12 links (12 not in last issue); index_reachable
 - fylkingen — 12 links (11 not in last issue); index_reachable
 - fotografiska — 22 links (22 not in last issue); index_reachable
 - mdt — 4 links (4 not in last issue); index_reachable
@@ -42,7 +42,7 @@ Do not release or describe these links as verified. Work from original organizer
 - stockholm-events-cross-index — 4 links (4 not in last issue); index_reachable
 
 ## Batch 5
-- kollektivet-livet — 26 links (26 not in last issue); index_reachable
+- kollektivet-livet — 25 links (25 not in last issue); index_reachable
 - richter-holtermann — 1 links (1 not in last issue); index_reachable
 - stadsgardsterminalen — 27 links (27 not in last issue); index_reachable
 - bio-fagel-bla — 70 links (70 not in last issue); index_reachable
