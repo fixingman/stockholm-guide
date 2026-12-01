@@ -1,14 +1,16 @@
-name: Smoke test validated Sunday handoff (NO EMAIL)
+name: Historical transport handoff checks (NO EMAIL)
 on:
   push:
     branches: [main]
     paths:
       - publish_verified_release.sh
       - release_authorization.py
+      - owner_delivery_handoff.py
+      - test_owner_delivery_handoff.py
       - .github/workflows/release-handoff-smoke.yml
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   handoff:
     runs-on: ubuntu-latest
@@ -25,24 +27,24 @@ jobs:
           python render_minimal.py --data e2e_test_issue_2026-11-09.json --output smoke-release/outgoing.html
           python delivery_guard.py --data e2e_test_issue_2026-11-09.json --html smoke-release/outgoing.html --manifest smoke-release/delivery-manifest.json --network
           cp e2e_test_issue_2026-11-09.json smoke-release/issue.json
-      - name: Publish isolated test fixture on smoke-only branch
-        run: bash publish_verified_release.sh smoke-release smoke
-      - name: Confirm published branch has exactly tested HTML and manifest
+      - name: Test owner authorization and duplicate-safe continuation
+        run: python -m unittest test_owner_delivery_handoff test_release_authorization
+      - name: Confirm historical fixture output without overwriting live owner artifacts
         run: |
-          git fetch origin validated-sunday-smoke
-          git show FETCH_HEAD:verified/outgoing.html > /tmp/published.html
-          git show FETCH_HEAD:verified/delivery-manifest.json > /tmp/published-manifest.json
-          python - <<'PY'
+          python - <<'PYTHON'
           import json,hashlib
           from pathlib import Path
-          html=Path('/tmp/published.html').read_text()
-          m=json.loads(Path('/tmp/published-manifest.json').read_text())
-          assert m['smoke_test_only'] is True and m['release_channel']=='smoke'
+          html=Path('smoke-release/outgoing.html').read_text()
+          m=json.loads(Path('smoke-release/delivery-manifest.json').read_text())
           assert len(m['image_checks']) == len(m['featured_images']) == 2
-          assert m['inline_fallbacks'] == 1  # archival resilience fixture, not visual release
+          assert m['inline_fallbacks'] == 1
           assert all(c['ok'] for c in m['image_checks'])
-          assert hashlib.sha256(html.replace('\\r\\n','\\n').rstrip('\\n').encode()).hexdigest()==m['html_sha256']
-          assert m['source_commit_sha'] == '${{ github.sha }}'
+          assert hashlib.sha256(html.replace('\r\n','\n').rstrip('\n').encode()).hexdigest()==m['html_sha256']
           assert m['issue_number'].startswith('TEST-')
-          print('PASS: GitHub artifact branch contains the exact validated issue HTML, no email involved')
-          PY
+          print('PASS: historical fixture checks only; no live owner branch changed, no email sent')
+          PYTHON
+      - uses: actions/upload-artifact@v6
+        with:
+          name: historical-transport-fixture-only
+          path: smoke-release/
+          retention-days: 14

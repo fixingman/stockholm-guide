@@ -39,6 +39,28 @@ class ReleaseWatchdogTests(unittest.TestCase):
         monday = datetime(2026, 11, 30, 8, tzinfo=timezone.utc)
         self.assertEqual(failure_target_week(monday).isoformat(), "2026-11-29")
 
+    def test_explicit_matching_owner_only_hold_does_not_claim_missing_subscriber_send(self):
+        draft={'issue_number':'006','window_start':'2026-11-29','window_end':'2026-12-12','release_mode':'owner_only'}
+        r=assess(self.old_issue,None,now=self.now,draft=draft)
+        self.assertEqual(r['status'],'owner_only_hold')
+        self.assertFalse(r['subscriber_delivery_expected'])
+        self.assertEqual(r['email_delivery'],'NOT_VERIFIABLE_FROM_GITHUB')
+        self.assertNotEqual(r['status'],'technically_ready')
+
+    def test_old_owner_hold_cannot_hide_a_later_missing_week(self):
+        draft={'issue_number':'006','window_start':'2026-11-29','window_end':'2026-12-12','release_mode':'owner_only'}
+        later=datetime(2026,12,6,17,tzinfo=timezone.utc)
+        self.assertEqual(assess(self.old_issue,None,now=later,draft=draft)['status'],'alert')
+        draft['release_mode']='scheduled'
+        self.assertEqual(assess(self.old_issue,None,now=self.now,draft=draft)['status'],'alert')
+
+    def test_old_owner_draft_cannot_hide_actual_current_production_failure(self):
+        draft={'issue_number':'006','window_start':'2026-11-29','window_end':'2026-12-12','release_mode':'owner_only'}
+        current=dict(self.new_issue,issue_number='007')
+        self.assertEqual(assess(current,None,now=self.now,draft=draft)['status'],'alert')
+        draft.pop('window_end')
+        self.assertEqual(assess(self.old_issue,None,now=self.now,draft=draft)['status'],'alert')
+
     def test_test_release_never_qualifies(self):
         issue = dict(self.new_issue, rehearsal=True)
         self.assertEqual(assess(issue, self.manifest, now=self.now)["status"], "alert")

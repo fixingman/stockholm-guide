@@ -189,3 +189,24 @@ The earlier checkpoint `74f3a24051d6915a10f22a23ae66ac9a58ba76b3` independently 
 The exact saved draft still fails release preflight: its `published_at` precedes 30 review timestamps by more than ten minutes (only one source qualifies against that recorded release time), draft status remains incomplete, Top 3 has zero events, and the 82-event pool has two MINT original URLs absent from matching reviewed candidate evidence. Do not repair this by inventing review times or changing evidence. Set an actual release time only when preparing the real validated issue, then recheck freshness and all other safeguards. Owner-only rehearsal was not run. All draft fields except the obsolete coverage-policy note were preserved; `release_mode=owner_only` and `issues/current.json` are unchanged.
 
 Hosted ChatGPT editorial/recovery/release task prompts could not be inspected or updated: no local automation definitions were present, the automation tool did not expose task IDs/configuration, and the schedules page returned HTTP 403. Existing task schedules/status were not changed. Once access is available, update those existing prompts in place, preserving schedules, enabled state and other safeguards: minimum 18 genuine full-window reviewed sources, target all live sources (currently 49), honest exact coverage and remaining IDs, resume the saved draft, and no Issue 006 subscriber send or current.json change. See `research/issue006-policy-audit-2026-11-30.json` for machine audit details.
+
+## Scheduled handoff migration — 1 December 2026
+
+See `AUTOMATION_RUNBOOK.md` for the current scheduled execution contract. Minimum
+18 genuine full-window source reviews and the full-registry target remain.
+The three active hosted tasks (editorial review, combined Sunday release/recovery,
+and failure email) were updated in place; the older prep and recovery tasks were
+aligned while remaining paused. Their schedules and states were preserved.
+Issue 006's owner-only test was successfully delivered and verified on 1 December;
+recover its existing private receipt instead of repeating it. No subscriber send
+or current.json promotion is authorized for this protected edition.
+
+Code-only commits now run regressions without replaying strict production checks
+against the old public issue. Actual current.json changes and explicit dispatches
+with validate_current_issue=true retain every strict check. A matching owner-only
+draft suppresses only the false missing-subscriber alert for that exact fortnight;
+real failures and missed later editions still alert. Historical transport fixtures
+cannot overwrite the live owner artifact branch. The private owner-delivery
+checkpoint returns ALREADY_VERIFIED for a matching completed receipt and does not
+send mail. Unattended future subscriber delivery remains unproven until an actual
+scheduled run completes with its execution and private-evidence requirements met.

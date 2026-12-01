@@ -4,6 +4,12 @@ on:
     branches: [main]
     paths:
       - issues/current.json
+      - owner_delivery_handoff.py
+      - test_owner_delivery_handoff.py
+      - release_authorization.py
+      - test_release_authorization.py
+      - release_intent.py
+      - test_release_intent.py
       - final_freshness.py
       - editorial_scanning.py
       - delivery_guard.py
@@ -16,10 +22,60 @@ on:
       - .github/workflows/weekly-release-gate.yml
       - discovery_sources.json
   workflow_dispatch:
+    inputs:
+      validate_current_issue:
+        description: Run strict production validation of an intentionally prepared current issue
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
+  release-intent:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      validate: ${{ steps.intent.outputs.validate }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Distinguish an actual release request from code regression checks
+        id: intent
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          VALIDATE_CURRENT: ${{ inputs.validate_current_issue || false }}
+        run: |
+          python release_intent.py --event "$EVENT_NAME" --before "$BEFORE_SHA" --after "$AFTER_SHA" --validate-current "$VALIDATE_CURRENT" --output /tmp/release-intent.json
+          python - <<'PYTHON'
+          import json, os
+          r=json.load(open('/tmp/release-intent.json'))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('validate='+str(r['validate_current_issue']).lower()+'\n')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write('## Release intent\n'+r['reason']+'\nNo email is sent by this workflow.\n')
+          PYTHON
+  regression-checks:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install offline regression dependencies
+        run: python -m pip install 'Jinja2>=3.1.6,<4' 'Pillow>=11,<14'
+      - name: Check release intent and all existing offline release guards
+        run: python -m unittest test_owner_delivery_handoff test_release_intent test_minimal test_image_pipeline test_optimize_issue_images test_delivery_guard test_editorial_operations test_freshness_scanning test_release_authorization test_source_coverage test_editorial_pool_audit
   fresh-issue-release:
+    needs: [release-intent, regression-checks]
+    if: needs.release-intent.outputs.validate == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5

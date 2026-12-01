@@ -1,0 +1,103 @@
+# Stockholm Guide scheduled execution
+
+The live repository is the source of truth. Scheduled task prompts must fetch the
+current files instead of treating an older conversation summary as current state.
+The publication minimum is **18 genuinely full-window reviewed sources**; target
+all live registered sources (currently **49**). Missing, partial, stale, blocked
+and probe-only records never count. Report exact coverage and remaining IDs.
+Every event, image, freshness, privacy and duplicate-delivery gate still applies.
+
+## Existing task responsibilities
+
+- **Stockholm Guide Editorial Review** is the active resumable researcher. Save
+  real source progress incrementally; preserve the canonical draft and all
+  verified eligible events. Once the minimum is met, curation can proceed while
+  outstanding coverage is reported honestly. Do not send subscribers.
+- **Stockholm Guide Sunday Release** includes afternoon recovery. Resume saved
+  work, validate the exact current edition, and use only its checked artifacts.
+  A successful progress check alone is not delivery authorization.
+- **Stockholm Guide Failure Email** monitors actual expected delivery. A matching
+  explicitly owner-only draft is an intentional subscriber hold, not a failed
+  promised subscriber send. Actual unexpected production failures remain alerts.
+- The older **Stockholm Guide Editorial Prep** and **Stockholm Guide Recovery**
+  tasks remain paused. Their instructions are aligned for consistency; do not
+  re-enable them or create competing replacement tasks automatically.
+
+Schedules and enabled/paused states are not changed by this migration.
+
+## Protected Issue 006 checkpoint
+
+Issue 006 for **29 November–12 December 2026** remains `owner_only`.
+Do not promote it to `issues/current.json`, send it to subscribers, or repeat its
+completed owner email. Preserve its research and all 82 eligible event URLs.
+The 31/49 review count is a saved checkpoint, not a claim of a fresh audit.
+
+The owner-only end-to-end test passed on 1 December 2026:
+
+- Source commit: `907e3f75529f82db5a46400c8a43c698dde66687`.
+- [Successful owner validation](https://github.com/fixingman/stockholm-guide/actions/runs/46626151051).
+- Validated/received HTML digest:
+  `e107657cf9ac0af01f74391f96750b727bf6e966be1f372290fbfce806b344b4`.
+- One owner-only email was received in Inbox and its decoded MIME HTML matched.
+  Recipient details, Gmail identifiers and raw MIME remain private.
+
+A later inability to read Gmail means **unable to verify now**, not **not sent**.
+Check the existing message before any retry. Never resend automatically after
+uncertain delivery or merely because a later code commit has a new SHA.
+
+## Owner-delivery checkpoint
+
+Fetch and pin the successful GitHub artifact version before sending; do not
+assume a mutable branch still contains the same issue. Require source SHA, issue,
+HTML digest, 3/3 real images, zero fallbacks, strict organizer/freshness checks,
+six responsive scenarios and three images-enabled scenarios to match.
+
+Keep all artifacts and the following private input outside the public repository.
+The private input contains the verified owner mailbox and either a genuine Inbox
+receipt or a fresh real Gmail duplicate-search result for that exact issue/owner.
+It must never be invented from an empty local cache.
+
+```sh
+python owner_delivery_handoff.py \
+  --manifest /private/release/delivery-manifest.json \
+  --issue /private/release/issue.json \
+  --html /private/release/outgoing.html \
+  --client-qa /private/release/client-qa.json \
+  --visual-qa /private/release/visual-qa.json \
+  --expected-source-sha EXACT_VALIDATED_SOURCE_SHA < /private/owner-input.json
+```
+
+This command sends nothing. Read its JSON action, not just its exit code:
+
+- `ALREADY_VERIFIED`: the actual matching Inbox receipt is valid. **Do not send.**
+- `SEND_OWNER_ONCE` and `authorized: true`: an isolated owner-only test may proceed
+  only under existing user authorization. Send the exact validated HTML once,
+  with one owner To and no CC/BCC; then verify Inbox and decoded MIME.
+- `BLOCKED`: stop. Inspect existing Gmail evidence or repair the named gate.
+  Missing, stale, wrong-issue duplicate evidence never authorizes a send.
+
+An existing Sent match without Inbox proof means verify the existing message,
+not send again. Preserve the private receipt with source SHA and HTML digest.
+Production still requires the separate `release_authorization.py` executable,
+real owner receipt, consent/suppression checks and production duplicate search.
+An owner-only smoke pass never authorizes subscribers.
+
+If a scheduled environment cannot execute the private checkpoint or access the
+private receipt, explicitly report that capability blocker. Do not claim it ran,
+put private evidence into GitHub CI, or replace it with a guessed pass. A live
+scheduled production run is required before claiming unattended subscriber delivery.
+
+## Release requests versus code checks
+
+`weekly-release-gate.yml` always runs its offline regression checks. Full
+production validation runs only when `issues/current.json` actually changes or
+an operator explicitly dispatches it with `validate_current_issue=true`.
+A code/policy-only run intentionally skipping the production job is not a failed
+new edition and does not revalidate the old public issue. Actual release requests
+still run all original strict editorial, pool, image, freshness and visual gates.
+
+The watchdog recognizes only an explicitly owner-only draft matching the exact
+monitored Sunday window as a subscriber hold. An older owner's draft cannot hide
+a missing later week. GitHub never infers Gmail delivery from a green build.
+Historical transport fixtures are checked as artifacts only; they cannot overwrite
+the live `validated-sunday-smoke` owner artifacts.

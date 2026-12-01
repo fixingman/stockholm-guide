@@ -109,3 +109,5 @@ The scheduled ChatGPT automation may not have the same runtime/files as GitHub C
 ## Coverage policy update — 30 November 2026
 
 The publication minimum is 18 genuinely full-window reviewed sources, with a target of all 49 current registry sources (derive the target from the live registry). Missing, partial, stale, blocked and probe-only sources never count. Report exact reviewed/target, blocked, incomplete and missing IDs without claiming full coverage. Preserve valid evidence and continue outstanding research; do not restart the draft. This policy supersedes older full-registry publication prerequisites. All event-pool reconciliation, fresh organizer verification, image identity, duplicate prevention, recipient authorization and delivery gates remain mandatory. Issue 006 stays owner-only; no subscriber send and no change to issues/current.json. Rehearse only after every other safeguard passes.
+
+Scheduled researchers and senders must also follow `AUTOMATION_RUNBOOK.md`. The completed owner-only Issue 006 test must not be sent again or promoted to subscribers.

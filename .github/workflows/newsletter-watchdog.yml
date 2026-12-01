@@ -83,6 +83,7 @@ jobs:
             git show FETCH_HEAD:verified/delivery-manifest.json \
               > /tmp/stockholm-watchdog/validated.json || true
             python release_watchdog.py --issue issues/current.json \
+              --draft issues/next-draft.json \
               --manifest /tmp/stockholm-watchdog/validated.json \
               --output /tmp/stockholm-watchdog/report.json || true
           fi

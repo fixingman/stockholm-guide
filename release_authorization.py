@@ -74,9 +74,15 @@ def production_authorization(manifest, issue, test_receipt, *, owner, duplicate_
 def authorize_artifacts(manifest, issue, receipt, *, owner, html, client_qa,
                         visual_qa, duplicate_sent=False):
     """Check the exact artifacts at the private delivery boundary, without sending."""
-    from delivery_guard import html_digest
     errors = production_authorization(manifest, issue, receipt, owner=owner,
                                       duplicate_sent=duplicate_sent)
+    return errors + artifact_errors(manifest, html=html, client_qa=client_qa, visual_qa=visual_qa)
+
+
+def artifact_errors(manifest, *, html, client_qa, visual_qa):
+    """Shared exact-HTML and full visual-evidence checks for both channels."""
+    from delivery_guard import html_digest
+    errors = []
     if html_digest(html) != manifest.get('html_sha256'):
         errors.append('Actual outgoing HTML differs from approved digest')
     for name, report, key, expected in (

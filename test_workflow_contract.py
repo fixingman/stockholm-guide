@@ -28,7 +28,7 @@ def bash_blocks(path):
 
 class ReleaseWorkflowTests(unittest.TestCase):
     def test_every_multiline_bash_step_parses(self):
-        for name in ("source-sweep.yml", "newsletter-watchdog.yml"):
+        for name in ("source-sweep.yml", "newsletter-watchdog.yml", "weekly-release-gate.yml", "release-handoff-smoke.yml"):
             path = ROOT / ".github/workflows" / name
             scripts = bash_blocks(path)
             self.assertGreaterEqual(len(scripts), 2, name)
@@ -46,6 +46,21 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertNotIn("BCC", text)
         self.assertNotIn("gmail.send", text.lower())
         self.assertNotIn("smtp", text.lower())
+
+    def test_production_validation_requires_an_intentional_current_issue(self):
+        text = (ROOT / '.github/workflows/weekly-release-gate.yml').read_text()
+        self.assertIn("needs.release-intent.outputs.validate == 'true'", text)
+        self.assertIn('regression-checks:', text)
+        self.assertIn('release_intent.py', text)
+        self.assertIn('--freshness-strict', text)
+        self.assertIn('--editorial-strict', text)
+        self.assertIn('--network', text)
+
+    def test_archival_transport_fixture_cannot_replace_live_owner_artifacts(self):
+        text = (ROOT / '.github/workflows/release-handoff-smoke.yml').read_text()
+        self.assertIn('contents: read', text)
+        self.assertNotIn('publish_verified_release.sh smoke-release', text)
+        self.assertIn('historical-transport-fixture-only', text)
 
     def test_source_sweep_publishes_dated_packet_and_scaffold(self):
         text = (ROOT / ".github/workflows/source-sweep.yml").read_text()
