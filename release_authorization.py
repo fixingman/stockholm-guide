@@ -32,8 +32,8 @@ def verify_release(manifest, issue, *, channel):
     checks=manifest.get("image_checks",[])
     if len(checks) != 3 or not all(c.get("ok") is True for c in checks):
         errors.append("Three successful live image checks required")
-    if channel == "production" and issue.get("rehearsal") is True:
-        errors.append("Rehearsal cannot be production")
+    if channel == "production" and (issue.get("rehearsal") is True or issue.get("release_mode") == "owner_only"):
+        errors.append("Rehearsal or explicit owner_only issue cannot be production")
     if channel == "smoke" and not (issue.get("rehearsal") is True and issue.get("visual_test") is True):
         errors.append("Only explicitly marked owner-only visual rehearsals qualify")
     return errors

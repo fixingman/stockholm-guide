@@ -72,6 +72,11 @@ class ReleaseAuthorizationTests(unittest.TestCase):
         issue["rehearsal"]=True
         self.assertTrue(production_authorization(manifest,issue,receipt,owner="owner@example.org"))
 
+    def test_explicit_owner_only_flag_blocks_production_even_without_rehearsal_flag(self):
+        issue,manifest,receipt=fixture()
+        issue['release_mode']='owner_only'
+        self.assertTrue(production_authorization(manifest,issue,receipt,owner='owner@example.org'))
+
     def test_missing_editorial_freshness_or_channel_blocks(self):
         issue,manifest,receipt=fixture()
         manifest["editorial_quality"]["ready_for_editorial_release"]=False
