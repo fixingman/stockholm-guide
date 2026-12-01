@@ -210,3 +210,5 @@ cannot overwrite the live owner artifact branch. The private owner-delivery
 checkpoint returns ALREADY_VERIFIED for a matching completed receipt and does not
 send mail. Unattended future subscriber delivery remains unproven until an actual
 scheduled run completes with its execution and private-evidence requirements met.
+
+The private handoff runtime is now packaged independently as `owner-handoff-runtime-stdlib`; it uses Python standard library only. Keep the helper-code revision separate from the original release source SHA and never place private evidence in that public runtime artifact.

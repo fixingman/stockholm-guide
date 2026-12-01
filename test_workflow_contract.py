@@ -28,10 +28,10 @@ def bash_blocks(path):
 
 class ReleaseWorkflowTests(unittest.TestCase):
     def test_every_multiline_bash_step_parses(self):
-        for name in ("source-sweep.yml", "newsletter-watchdog.yml", "weekly-release-gate.yml", "release-handoff-smoke.yml"):
+        for name in ("source-sweep.yml", "newsletter-watchdog.yml", "weekly-release-gate.yml", "release-handoff-smoke.yml", "owner-handoff-runtime.yml"):
             path = ROOT / ".github/workflows" / name
             scripts = bash_blocks(path)
-            self.assertGreaterEqual(len(scripts), 2, name)
+            self.assertGreaterEqual(len(scripts), 1 if name == "owner-handoff-runtime.yml" else 2, name)
             for i, script in enumerate(scripts):
                 run = subprocess.run(["bash", "-n"], input=script, text=True,
                                      capture_output=True, check=False)
@@ -61,6 +61,15 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertIn('contents: read', text)
         self.assertNotIn('publish_verified_release.sh smoke-release', text)
         self.assertIn('historical-transport-fixture-only', text)
+
+    def test_private_runtime_bundle_is_dependency_free_and_contains_no_private_payload(self):
+        text=(ROOT / '.github/workflows/owner-handoff-runtime.yml').read_text()
+        self.assertIn('python -S -m unittest',text)
+        self.assertIn('contents: read',text)
+        self.assertIn('runtime_commit_sha',text)
+        self.assertNotIn('recipient-config',text)
+        self.assertNotIn('received.eml',text)
+        self.assertNotIn('owner-test-receipt.json',text)
 
     def test_source_sweep_publishes_dated_packet_and_scaffold(self):
         text = (ROOT / ".github/workflows/source-sweep.yml").read_text()

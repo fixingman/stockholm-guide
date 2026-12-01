@@ -45,6 +45,25 @@ A later inability to read Gmail means **unable to verify now**, not **not sent**
 Check the existing message before any retry. Never resend automatically after
 uncertain delivery or merely because a later code commit has a new SHA.
 
+## Portable private runtime
+
+The `Package private owner handoff runtime (NO EMAIL)` workflow publishes the
+`owner-handoff-runtime-stdlib` artifact. It contains only the reviewed Python
+checkpoint modules and a per-file SHA256 manifest; it has no third-party package
+requirements, private receipt, email, recipient list, or sending capability.
+Download this runtime from the successful run for the current helper-code commit,
+and download release artifacts separately from their original validated run.
+The runtime-code SHA and validated issue-source SHA can differ: the private
+checkpoint must still receive the original release's exact source SHA. Do not
+look for new checkpoint code inside an older release artifact.
+
+Extract the runtime artifact (and its inner ZIP) beside the original five checked
+release files, verify the runtime file hashes against runtime-manifest.json, and
+run with Python 3 standard library (`python -S`). Supply actual private evidence
+on stdin. A recorded, already verified receipt may be reused only after matching
+its immutable Gmail message, owner To, empty CC/BCC and Inbox presence. Never
+create receipt truth flags from the release manifest alone.
+
 ## Owner-delivery checkpoint
 
 Fetch and pin the successful GitHub artifact version before sending; do not

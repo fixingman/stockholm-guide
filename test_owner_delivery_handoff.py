@@ -2,7 +2,7 @@
 import copy
 import unittest
 from datetime import datetime, timedelta, timezone
-from delivery_guard import html_digest
+from payload_integrity import html_digest
 from owner_delivery_handoff import assess
 from test_release_authorization import fixture
 

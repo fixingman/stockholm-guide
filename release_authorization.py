@@ -81,7 +81,7 @@ def authorize_artifacts(manifest, issue, receipt, *, owner, html, client_qa,
 
 def artifact_errors(manifest, *, html, client_qa, visual_qa):
     """Shared exact-HTML and full visual-evidence checks for both channels."""
-    from delivery_guard import html_digest
+    from payload_integrity import html_digest
     errors = []
     if html_digest(html) != manifest.get('html_sha256'):
         errors.append('Actual outgoing HTML differs from approved digest')

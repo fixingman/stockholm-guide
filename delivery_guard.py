@@ -8,13 +8,12 @@ import argparse
 import hashlib
 import json
 from datetime import datetime, timezone
-from email import policy
-from email.parser import BytesParser
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 
+from payload_integrity import html_digest, extract_html_from_mime, verify_sent_html
 from image_pipeline import validate_photo
 from editorial_quality import audit as editorial_audit
 from final_freshness import audit_freshness
@@ -36,12 +35,6 @@ def requires_featured_photos(issue):
 
 def sha(raw):
     return hashlib.sha256(raw).hexdigest()
-
-def html_digest(html):
-    # MIME libraries commonly append one terminal newline and normalize CRLF.
-    # Ignore only that transport-level variation; preserve all interior content.
-    return sha(html.replace("\r\n", "\n").rstrip("\n").encode("utf-8"))
-
 
 class EmailStructure(HTMLParser):
     def __init__(self):
@@ -193,21 +186,6 @@ def create_manifest(data_file, html_file, *, network=False, checker=image_delive
     report["rendered_html_file"] = Path(html_file).name
     report["preflight_timestamp_utc"] = datetime.now(timezone.utc).isoformat()
     return report
-
-
-def extract_html_from_mime(mime_bytes):
-    message = BytesParser(policy=policy.default).parsebytes(mime_bytes)
-    parts = [p for p in message.walk() if p.get_content_type() == "text/html"]
-    if len(parts) != 1:
-        raise ValueError(f"Expected exactly one text/html part, got {len(parts)}")
-    return parts[0].get_content()
-
-
-def verify_sent_html(sent_html, manifest):
-    digest = html_digest(sent_html)
-    valid = digest == manifest.get("html_sha256")
-    return {"matched": valid, "expected_sha256": manifest.get("html_sha256"),
-            "sent_html_sha256": digest, "reason": None if valid else "Sent HTML differs from preflight"}
 
 
 def main():

@@ -1,0 +1,47 @@
+name: Package private owner handoff runtime (NO EMAIL)
+on:
+  push:
+    branches: [main]
+    paths:
+      - owner_delivery_handoff.py
+      - release_authorization.py
+      - payload_integrity.py
+      - final_freshness.py
+      - editorial_quality.py
+      - test_owner_delivery_handoff.py
+      - test_payload_integrity.py
+      - .github/workflows/owner-handoff-runtime.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package-runtime:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Prove the private checkpoint needs only the Python standard library
+        run: python -S -m unittest test_owner_delivery_handoff test_payload_integrity
+      - name: Package reviewed code only, never private evidence or recipients
+        env:
+          RUNTIME_SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          files=['owner_delivery_handoff.py','release_authorization.py','payload_integrity.py','final_freshness.py','editorial_quality.py']
+          out=Path('handoff-runtime');out.mkdir()
+          manifest={'runtime_commit_sha':os.environ['RUNTIME_SHA'],'sends_email':False,'requires_private_stdin':True,
+                    'file_sha256':{f:hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in files}}
+          with zipfile.ZipFile(out/'owner-handoff-runtime.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for f in files:z.write(f,f)
+              z.writestr('runtime-manifest.json',json.dumps(manifest,indent=2)+'\n')
+          print('Portable no-send checkpoint packaged; zero third-party dependencies and no private data.')
+          PY
+      - uses: actions/upload-artifact@v6
+        with:
+          name: owner-handoff-runtime-stdlib
+          path: handoff-runtime/owner-handoff-runtime.zip
+          retention-days: 30
