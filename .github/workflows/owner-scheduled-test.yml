@@ -1,0 +1,76 @@
+name: Scheduled owner-only test 20261201 (NO EMAIL)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - issues/owner-scheduled-2026-12-01.json
+      - .github/workflows/owner-scheduled-test.yml
+permissions:
+  contents: read
+concurrency:
+  group: scheduled-owner-20261201-01
+  cancel-in-progress: false
+jobs:
+  validate-owner-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate the exact draft in isolation without changing the public issue
+        run: |
+          python -m pip install 'Jinja2>=3.1.6,<4' 'Pillow>=11,<14' 'playwright>=1.55,<2'
+          python -m playwright install --with-deps chromium
+          mkdir -p release
+          python source_coverage.py --issue issues/owner-scheduled-2026-12-01.json --registry discovery_sources.json --strict --report release/source-coverage.json
+          python editorial_pool_audit.py --issue issues/owner-scheduled-2026-12-01.json --comparison issues/current.json --report release/editorial-pool.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          issue=json.loads(Path('issues/owner-scheduled-2026-12-01.json').read_text())
+          assert issue['release_mode']=='owner_only'
+          issue['rehearsal']=True
+          issue['visual_test']=True
+          Path('release/owner-input.json').write_text(json.dumps(issue))
+          PY
+          python optimize_issue_images.py --data release/owner-input.json --output release/issue.json --report release/image-optimization.json
+          python render_minimal.py --data release/issue.json --output release/outgoing.html
+          python delivery_guard.py --data release/issue.json --html release/outgoing.html --manifest release/delivery-manifest.json --network --editorial-strict --freshness-strict --history issues/featured-history.json --require-featured-photos
+          python email_client_qa.py --html release/outgoing.html --browser --report release/client-qa.json --screenshots release/screenshots
+          python email_client_qa.py --html release/outgoing.html --visual --report release/visual-qa.json --screenshots release/screenshots
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          m=json.loads(Path('release/delivery-manifest.json').read_text())
+          assert m['ready_for_delivery'] and len(m['featured_images'])==3 and m['inline_fallbacks']==0
+          assert m['editorial_quality']['ready_for_editorial_release'] and m['freshness']['ready_for_send']
+          for file,key,n in [('client-qa.json','browser_scenarios',6),('visual-qa.json','visual_scenarios',3)]:
+              q=json.loads(Path('release',file).read_text())
+              assert q['ok'] and len(q[key])==n and all(r['ok'] for r in q[key])
+          PY
+      - name: Bind isolated artifacts to this exact test and source commit
+        env:
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY2'
+          import json,os
+          from pathlib import Path
+          from release_authorization import verify_release,artifact_errors
+          p=Path('release');m=json.loads((p/'delivery-manifest.json').read_text())
+          issue=json.loads((p/'issue.json').read_text())
+          assert issue['owner_test_run_id']=='scheduled-owner-20261201-01'
+          assert issue['issue_number']=='006-OWNER-SCHEDULED-20261201'
+          m.update(release_channel='smoke',smoke_test_only=True,source_commit_sha=os.environ['SOURCE_SHA'])
+          errors=verify_release(m,issue,channel='smoke')+artifact_errors(m,html=(p/'outgoing.html').read_text(),client_qa=json.loads((p/'client-qa.json').read_text()),visual_qa=json.loads((p/'visual-qa.json').read_text()))
+          assert not errors,errors
+          (p/'delivery-manifest.json').write_text(json.dumps(m,indent=2)+'\n')
+          print('Separate owner test validated; no email and no public issue changes.')
+          PY2
+      - uses: actions/upload-artifact@v6
+        with:
+          name: scheduled-owner-20261201-01
+          path: release/
+          retention-days: 14
