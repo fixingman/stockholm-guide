@@ -120,3 +120,42 @@ monitored Sunday window as a subscriber hold. An older owner's draft cannot hide
 a missing later week. GitHub never infers Gmail delivery from a green build.
 Historical transport fixtures are checked as artifacts only; they cannot overwrite
 the live `validated-sunday-smoke` owner artifacts.
+
+
+## Explicit late subscriber edition authorization — 1 December 2026
+
+The owner explicitly authorized preparing and sending the missed Sunday mailing
+once to the unchanged existing approved subscriber group on 1 December. This
+narrow authorization supersedes earlier blanket no-subscriber/no-current.json
+restrictions only for the separately prepared production late edition, Issue 006,
+delivery_id `late-20261201-issue006`, visible dates 2–12 December. The original
+`issues/next-draft.json` owner-only rehearsal, historical validation and completed
+owner test remain untouched and must never be resent or silently relabelled.
+
+The late production edition removes seven elapsed event recommendations and the
+elapsed ORE session, promotes the free Váimmus Guovlu programme to Top Picks,
+retains Sigur Rós as calendar-only with no seat-availability claim, and corrects
+current published prices. Its 75 eligible events reconcile into 13 newsletter and
+62 calendar-only entries; source coverage remains 31/49, with 18 outstanding.
+This is a continuation of the original Sunday research window, not a claim that
+new full-window reviews were performed. Public calendar evidence retains actual
+checks within its existing 72-hour limit; newsletter organizer checks meet the
+24-hour gate. No timestamp may be invented or refreshed without actual review.
+
+Require successful strict production validation of this exact current.json commit,
+matching production-channel artifacts and all photo/QA/freshness checks. Stage
+that exact new production HTML once to the owner with a distinct [TEST] subject;
+previous smoke receipts do not authorize a new production artifact. For production
+staging, execute verify_release(channel='production') and artifact_errors, and
+check actual Gmail staging duplicates. The owner_delivery_handoff smoke helper
+requires owner_only and must not be used to relabel production data. After actual
+Inbox and MIME verification, execute release_authorization.py with the matching
+private receipt, and recipient_guard.py with real consent/suppression evidence.
+Only actual authorized=true plus a fresh zero-production-duplicate search permit
+one subscriber send. Resolve the existing group privately from the prior mailing,
+apply the owner's existing consent attestation and later opt-outs; add nobody.
+Do not put recipients or mail evidence in GitHub. Register exact HTML as a
+transferable connector file before Gmail body_file; a bare local path is invalid.
+Any uncertain send requires inspecting Sent, never an automatic retry.
+
+This is a one-time late release, not a schedule or recipient-policy change.
