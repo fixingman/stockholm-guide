@@ -175,10 +175,10 @@ class CalendarICSTests(unittest.TestCase):
         self.assertEqual(item["visit_window"]["end"], "2027-01-10")
         self.assertIsNone(item["single_event_end"])
 
-    def test_current_real_exhibitions_have_selection_windows(self):
+    def test_historical_real_exhibitions_have_selection_windows(self):
         import json
         repo = Path(__file__).resolve().parent
-        issue = json.loads((repo / "issues" / "current.json").read_text())
+        issue = json.loads((repo / "tests" / "fixtures" / "calendar-issue005.json").read_text())
         data = build_data(issue)
         windows = {e["title"]: e["visit_window"]
                    for e in data["events"] if e.get("visit_window")}

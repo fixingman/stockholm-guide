@@ -317,7 +317,7 @@
   if (window.FullCalendar && window.FullCalendar.Calendar) {
     calendar = new window.FullCalendar.Calendar($("fullcalendar"), {
       initialView: new URLSearchParams(location.search).get("view") === "agenda" ? "listMonth" : "dayGridMonth",
-      initialDate: guide.window_start,
+      initialDate: guide.display_start || guide.window_start,
       firstDay: 1,
       timeZone: "Europe/Stockholm",
       height: "auto",

@@ -13,6 +13,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
+from calendar_release_check import validate_calendar
 
 URL = "https://fixingman.github.io/stockholm-guide/calendar.html"
 EXPECTED = json.loads(Path("issues/current.json").read_text(encoding="utf-8"))
@@ -41,7 +42,8 @@ def run():
                         data = json.loads(page.locator("#calendar-data").text_content(timeout=15000))
                     except Exception:
                         data = None
-                    if data and data.get("issue_number") == EXPECTED["issue_number"]:
+                    if data and all(data.get(k) == EXPECTED.get(k)
+                                    for k in ("issue_number", "published_at", "date_range")):
                         break
                 time.sleep(6)
             assert_that(response is not None and response.status == 200, "Public calendar URL did not return HTTP 200")
@@ -73,9 +75,12 @@ def run():
             subscribe = page.get_by_role("link", name="Subscribe to calendar")
             assert_that(subscribe.get_attribute("href").startswith("webcal://"), "No calendar subscription handler")
             feed_url = "https://fixingman.github.io/stockholm-guide/calendar.ics"
-            feed_response = page.request.get(feed_url, timeout=20000)
+            feed_response = page.request.get(feed_url, timeout=20000, headers={"Cache-Control": "no-cache"})
             assert_that(feed_response.status == 200, "Subscription feed URL unavailable")
             feed_bytes = feed_response.body()
+            release_errors = validate_calendar(EXPECTED, data, feed_bytes)
+            assert_that(not release_errors, "Published page/feed mismatch: " + "; ".join(release_errors))
+            checks.append("Published page and subscription feed exactly match the canonical edition")
             assert_that(feed_bytes.startswith(b"BEGIN:VCALENDAR\r\n"), "Not a valid iCalendar feed")
             assert_that(feed_bytes.count(b"BEGIN:VEVENT") >= 1, "Subscription feed has no dated entries")
             assert_that(page.get_by_role("button", name="Copy feed URL").count() == 1,
@@ -89,7 +94,7 @@ def run():
 
             page.get_by_role("button", name="Top picks", exact=True).click()
             page.wait_for_timeout(150)
-            initial_month = guide_month = data["window_start"][:7]
+            initial_month = guide_month = data.get("display_start", data["window_start"])[:7]
             picks_visible = [e for e in data["events"] if e["section"] == "top3"
                              and e["date"] and e["date"].startswith(initial_month)]
             if not picks_visible:
@@ -115,8 +120,10 @@ def run():
 
             date_buckets = {}
             for event in data["events"]:
-                if event["date"] and event["date"][:7] == initial_month:
-                    date_buckets.setdefault(event["date"], []).append(event)
+                dates = {s["date"] for s in event.get("sessions", [])} or {event["date"]}
+                for day in dates:
+                    if day and day[:7] == initial_month:
+                        date_buckets.setdefault(day, []).append(event)
             assert_that(bool(date_buckets), "No source events found in issue's first month")
             target_date, corresponding = max(date_buckets.items(), key=lambda x: len(x[1]))
             page.locator(f'.fc-daygrid-day[data-date="{target_date}"]').click()
@@ -127,7 +134,7 @@ def run():
             assert_that(page.locator("#day-events .event-card a[href^='https://']").count() == len(corresponding),
                         "Date drill-down missing official event links")
             checks.append("Clicking day opens event cards with official organizer links")
-            expected_ics = [e for e in corresponding if e.get("ical_url")]
+            expected_ics = [e for e in corresponding if e.get("ical_url") and len(e.get("sessions", [])) <= 1]
             buttons = page.locator("#day-events .event-ical-link")
             assert_that(buttons.count() == len(expected_ics),
                         "Dated event cards missing individual calendar download links")

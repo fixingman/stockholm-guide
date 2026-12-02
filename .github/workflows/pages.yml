@@ -50,7 +50,7 @@ jobs:
           python email_client_qa.py --html minimal-experiment/index.html --report email-client-qa.json
       - name: Build the live issue calendar (public dates, no subscribers)
         run: |
-          python -m unittest test_calendar test_calendar_ical test_retain_exhibition_closings
+          python -m unittest test_calendar test_calendar_ical test_retain_exhibition_closings test_calendar_release_check
           node --check calendar.js
           python retain_exhibition_closings.py --issue issues/current.json --archive issues/retained-exhibition-closings.json
           python build_calendar.py --data issues/current.json --output calendar.html --feed-file calendar.ics --events-dir calendar-events --archive-file issues/retained-exhibition-closings.json
@@ -88,9 +88,9 @@ jobs:
           from pathlib import Path
           html=Path("calendar.html").read_text()
           assert "calendar-data" in html and "calendar.js" in html
-          assert "CHIMERA" in html or "application/json" in html
           print("Current issue calendar built without private records")
           PY
+          python calendar_release_check.py --issue issues/current.json --html calendar.html --feed calendar.ics
       - name: Commit rendered minimal email for delivery
         run: |
           cp minimal-experiment/index.html latest-minimal-email.html

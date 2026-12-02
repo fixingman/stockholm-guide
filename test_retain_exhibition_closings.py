@@ -12,7 +12,7 @@ from retain_exhibition_closings import update_archive
 class RetainedExhibitionClosingsTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.issue = json.loads((Path(__file__).parent / "issues/current.json").read_text())
+        cls.issue = json.loads((Path(__file__).parent / "tests/fixtures/calendar-issue005.json").read_text())
 
     def test_retains_verified_far_future_exhibition_closings(self):
         archive = update_archive(self.issue)

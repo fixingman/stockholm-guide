@@ -204,6 +204,9 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
     issue = enhance(issue)
     start = calendar_date.fromisoformat(issue['window_start']) if issue.get('window_start') else publication.date()
     end = start + timedelta(days=13)
+    display_start = calendar_date.fromisoformat(issue.get("late_scope_starts") or start.isoformat())
+    if not start <= display_start <= end:
+        raise ValueError("Calendar display start must remain within the reviewed issue window")
     items, seen = [], set()
     for section in SECTIONS:
         for index, entry in enumerate(issue.get(section, [])):
@@ -318,6 +321,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
         "date_range": issue.get("date_range", ""),
         "published_at": issue["published_at"],
         "window_start": start.isoformat(),
+        "display_start": display_start.isoformat(),
         "window_end": end.isoformat(),
         "timezone": "Europe/Stockholm",
         "subscribe_url": PUBLIC_BASE + feed_file,

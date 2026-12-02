@@ -28,7 +28,7 @@ def bash_blocks(path):
 
 class ReleaseWorkflowTests(unittest.TestCase):
     def test_every_multiline_bash_step_parses(self):
-        for name in ("source-sweep.yml", "newsletter-watchdog.yml", "weekly-release-gate.yml", "release-handoff-smoke.yml", "owner-handoff-runtime.yml"):
+        for name in ("source-sweep.yml", "newsletter-watchdog.yml", "weekly-release-gate.yml", "release-handoff-smoke.yml", "owner-handoff-runtime.yml", "pages.yml", "e2e-test-email.yml"):
             path = ROOT / ".github/workflows" / name
             scripts = bash_blocks(path)
             self.assertGreaterEqual(len(scripts), 1 if name == "owner-handoff-runtime.yml" else 2, name)

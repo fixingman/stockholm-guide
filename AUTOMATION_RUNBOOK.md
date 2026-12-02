@@ -193,3 +193,25 @@ in a private container. The release ZIP is uploaded before publish script adds
 release_channel/source_commit_sha; prefer all five files from the exact published
 validated-sunday commit. Never invent those fields. Register the exact validated
 HTML as a transferable connector file for Gmail body_file.
+
+
+## Calendar page and subscriptions
+
+Every push to main automatically runs Publish Stockholm Guide preview. It builds
+calendar.html, the stable calendar.ics subscription URL, and individual calendar
+imports from the same issues/current.json; the generated HTML and feed must match
+the canonical edition before deployment. Live calendar acceptance automatically
+follows successful deployment and checks the actual public page and exact feed
+bytes, including dated-event identities and contents. Historical unit tests use
+a frozen Issue005 fixture, never mutable current-issue titles/counts.
+
+A failed deployment leaves both public calendar and feed on their previous
+version; successful email delivery alone does not establish a calendar update.
+After a release, require the matching successful Pages deployment and live
+calendar acceptance before reporting calendar/subscription completion.
+Calendar subscribers pull the stable feed on their application's refresh
+schedule; the feed advertises a 12-hour refresh preference, which clients may
+handle differently. One-off downloaded/imported events are copies and do not
+subscribe to future updates. Only verified dated sessions and closing reminders
+enter the feed; flexible/ongoing entries remain on the webpage with optional
+chosen-day imports rather than invented event times.
