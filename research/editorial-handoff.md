@@ -1,7 +1,7 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 007: 2026-12-06–2026-12-19**
-Public source probe: 2026-12-02T01:41:10.678860+00:00
-**49/49 sources in 7 batches; 1442 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-02T02:59:07.896200+00:00
+**49/49 sources in 7 batches; 1431 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
@@ -19,13 +19,13 @@ Do not release or describe these links as verified. Work from original organizer
 - accelerator — 9 links (4 not in last issue); index_reachable
 - bonniers-konsthall — 18 links (14 not in last issue); index_reachable
 - fargfabriken — 2 links (2 not in last issue); index_reachable
-- stockholm-filmfestival — 14 links (14 not in last issue); index_reachable
+- stockholm-filmfestival — 6 links (6 not in last issue); index_reachable
 - sound-of-stockholm — 6 links (6 not in last issue); index_reachable
 - andētāg — 20 links (20 not in last issue); index_reachable
 
 ## Batch 3
 - visit-stockholm — 33 links (33 not in last issue); index_reachable
-- konstrhall-c — 3 links (3 not in last issue); index_reachable
+- konstrhall-c — 0 links (0 not in last issue); index_reachable
 - index — 7 links (6 not in last issue); index_reachable
 - mint — 60 links (58 not in last issue); index_reachable
 - lumen-project — 34 links (34 not in last issue); index_reachable
