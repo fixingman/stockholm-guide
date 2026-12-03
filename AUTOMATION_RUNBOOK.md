@@ -215,3 +215,46 @@ handle differently. One-off downloaded/imported events are copies and do not
 subscribe to future updates. Only verified dated sessions and closing reminders
 enter the feed; flexible/ongoing entries remain on the webpage with optional
 chosen-day imports rather than invented event times.
+
+
+## Deterministic editorial edition lifecycle (from Issue 007)
+
+The separate no-email GitHub workflow `editorial-lifecycle.yml` runs the tested
+`edition_lifecycle.py` against the latest main checkout every hour Thursday–Sunday
+(UTC schedule; Python uses Europe/Stockholm). The existing Sunday Release task's
+09:00 Stockholm occurrence is the preparation anchor, not a claimed publication
+timestamp. The exact preparation window opens 72 elapsed hours before that
+occurrence, including DST adjustments; Sunday afternoon remains recovery time.
+No work or draft mutation occurs outside that window. The completed original
+Issue 006 rehearsal is a narrowly recorded historical rollover exception.
+Other owner-only drafts remain protected until their next Sunday.
+
+The lifecycle archives old canonical draft bytes under
+`issues/archive/issue-NNN-START-to-END.json` before initializing a new draft.
+A conflicting archive stops execution. It does not carry any prior source
+reviews, eligible events, publication timestamps, or editorial-complete status
+into the new window. Same-window repeats preserve all research. The workflow
+commits draft, archive, and public planning state together; a concurrent push
+is rejected rather than overwritten. It never writes current.json, touches
+private data, or sends mail. No existing ChatGPT automation schedule changes.
+
+**Editorial worker entry point:** Fetch main `research/editorial-work-queue.json`
+and `issues/next-draft.json`. Check the draft's edition/window and queue match;
+read the live registry and actual canonical review_progress/coverage to skip
+already finished work even if a queue snapshot is slightly older. Select the
+first genuinely unfinished entry from pending_sources (all sources listed).
+Read each exact source packet from source-audit and resume its saved partial
+findings; inspect all configured URLs and original event pages. The queue is
+planning only, not a verification claim. Commit evidence after each source/page
+set using current blob SHA, reload on conflicts. Use the existing source audit,
+pool audit, and strict release gates. If the queue is absent or mismatched,
+report the exact GitHub lifecycle run/commit or error rather than repeatedly
+guessing preparation timing or initializing an edition independently.
+
+A daytime draft that remains byte-identical for three hours while below the
+publication minimum causes a failing lifecycle job after saving the current
+queue and stall state; overnight inactivity alone is not a failure. This is
+a GitHub Actions operational signal, not an email-delivery receipt, and does
+not certify that a changed draft contains real editorial progress. The Sunday
+delivery watchdog and all subscriber authorization safeguards remain unchanged.
+

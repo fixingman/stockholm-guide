@@ -1,0 +1,133 @@
+"""Prepare the weekly edition without editorial or delivery side effects."""
+import argparse
+import hashlib
+import json
+from datetime import datetime, date, time, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from editorial_queue import plan
+
+ZONE = ZoneInfo("Europe/Stockholm")
+# Existing Sunday Release task starts at 09:00 Stockholm; 15:00 is recovery.
+RELEASE_HOUR = 9
+# Exact protected rehearsal, independently recorded as completed in runbook.
+COMPLETED_OWNER_WINDOWS = {("006", "2026-11-29", "2026-12-12")}
+MONTHS = "January February March April May June July August September October November December".split()
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def write(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+
+def window(now):
+    if now.utcoffset() is None:
+        raise ValueError("Timezone-aware clock required")
+    local = now.astimezone(ZONE)
+    start = local.date() + timedelta(days=(6-local.weekday()) % 7)
+    release = datetime.combine(start, time(RELEASE_HOUR), ZONE)
+    opens = release.astimezone(timezone.utc)-timedelta(hours=72)
+    # All Sunday is available for recovery, including after the morning release.
+    return start, start+timedelta(days=13), release, now >= opens
+
+def edition_number(d):
+    return int(d["issue_number"])
+
+def archive(root, draft_path, draft):
+    start, end = (date.fromisoformat(draft[k]).isoformat() for k in ("window_start","window_end"))
+    number = f"{edition_number(draft):03d}"
+    dest = root/"issues"/"archive"/f"issue-{number}-{start}-to-{end}.json"
+    original = draft_path.read_bytes()
+    if dest.exists():
+        if dest.read_bytes() != original:
+            raise RuntimeError(f"Archive collision: {dest}; preserve both, investigate")
+    else:
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        with dest.open("xb") as f:
+            f.write(original)
+    return dest
+
+def prepare(root, now):
+    root = Path(root)
+    draft_path = root/"issues"/"next-draft.json"
+    current = read(root/"issues"/"current.json")
+    draft = read(draft_path)
+    registry = read(root/"discovery_sources.json")
+    start,end,release,active = window(now)
+    target = (start.isoformat(),end.isoformat())
+    def scope(d):
+        return d.get("window_start"),d.get("window_end")
+    result = {"window_start":target[0],"window_end":target[1],
+              "planned_publication":release.isoformat()}
+    if not active:
+        return dict(result, action="OUTSIDE_WINDOW")
+    if scope(current)==target:
+        return dict(result, action="ALREADY_PUBLISHED")
+    if scope(draft)==target:
+        result["action"]="RESUME"
+    else:
+        if date.fromisoformat(draft["window_start"]) >= start:
+            raise RuntimeError("Unexpected future or mismatched draft window")
+        owner_key=(str(draft.get("issue_number")), *scope(draft))
+        if (draft.get("release_mode")=="owner_only"
+            and owner_key not in COMPLETED_OWNER_WINDOWS
+            and now.astimezone(ZONE).date() < start):
+            return dict(result, action="PROTECTED_OWNER_DRAFT")
+        saved=archive(root,draft_path,draft)
+        number=f"{max(edition_number(draft),edition_number(current))+1:03d}"
+        draft={"schema_version":1,"draft_status":"research_in_progress",
+               "issue_number":number,
+               "date_range":f"{start.day} {MONTHS[start.month-1]}–{end.day} {MONTHS[end.month-1]} {end.year}",
+               "window_start":target[0],"window_end":target[1],
+               "draft_created_at":now.isoformat(),
+               "release_mode":"production","rehearsal":False,"visual_test":False,
+               "intro":"","disclaimer":"","top3":[],"new_discoveries":[],
+               "worth_reconsidering":[],"calendar_only_events":[],"unavailable":[],
+               "research_coverage":{"source_scans":[],"eligible_verified_events":[],
+                                    "registry_count":len(registry["sources"]),"partial_reviews":[]},
+               "review_progress":{"attempts":{},"index_checks":{}},
+               "draft_notes":["Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks."]}
+        write(draft_path,draft)
+        result.update(action="INITIALIZED",archive=str(saved.relative_to(root)))
+    queue=plan(draft,registry,now=now,limit=len(registry["sources"]))
+    # The full source audit in editorial_queue remains authoritative.
+    result["queue"]=queue
+    return result
+
+def observe(root, result, now):
+    """Report a stall after 3 hours with no canonical draft changes; no fake reviews."""
+    if result["action"] not in ("RESUME","INITIALIZED"):
+        return False
+    root=Path(root)
+    state_path=root/"research"/"editorial-worker-state.json"
+    digest=hashlib.sha256((root/"issues"/"next-draft.json").read_bytes()).hexdigest()
+    prior=read(state_path) if state_path.exists() else {}
+    local=now.astimezone(ZONE)
+    same=(prior.get("draft_sha256")==digest and prior.get("observation_date")==local.date().isoformat())
+    since=prior["unchanged_since"] if same else now.isoformat()
+    # The existing editorial task runs at 09, 11, ..., 21 local time.
+    # Overnight inactivity is not a failed research run.
+    morning=datetime.combine(local.date(),time(9),ZONE)
+    effective_since=max(datetime.fromisoformat(since),morning)
+    stalled=(9 <= local.hour <= 22
+             and not result["queue"]["publication_minimum_met"]
+             and now-effective_since>=timedelta(hours=3))
+    write(state_path,{"draft_sha256":digest,"unchanged_since":since,
+                      "window_start":result["window_start"],"observation_date":local.date().isoformat(),"stalled":stalled})
+    return stalled
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root",default=".")
+    parser.add_argument("--now",help="Explicit ISO timestamp for tests")
+    args=parser.parse_args()
+    now=datetime.fromisoformat(args.now) if args.now else datetime.now(timezone.utc)
+    result=prepare(args.root,now)
+    result["stalled"]=observe(args.root,result,now)
+    write(Path(args.root)/"research"/"editorial-work-queue.json",result)
+    print(json.dumps(result,ensure_ascii=False,indent=2))
+    return 2 if result["stalled"] else 0
+
+if __name__=="__main__":
+    raise SystemExit(main())

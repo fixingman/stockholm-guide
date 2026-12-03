@@ -1,0 +1,88 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timedelta
+from pathlib import Path
+from edition_lifecycle import prepare, observe, window
+
+class LifecycleTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root=Path(self.tmp.name)
+        (self.root/"issues").mkdir()
+        self.draft=self.root/"issues/next-draft.json"
+        self.current=self.root/"issues/current.json"
+        old={"issue_number":"006","window_start":"2026-11-29","window_end":"2026-12-12","release_mode":"owner_only","research_coverage":{"source_scans":[{"historical":"evidence"}]},"review_progress":{"index_checks":{"old":"keep in archive"}}}
+        self.draft.write_text(json.dumps(old))
+        self.current.write_text(json.dumps(dict(old,release_mode="production")))
+        self.current_bytes=self.current.read_bytes()
+        self.old_bytes=self.draft.read_bytes()
+        self.registry=self.root/"discovery_sources.json"
+        self.registry.write_text(json.dumps({"sources":[{"id":"test","official_calendar_url":"https://example.com/events"}]}))
+        self.now=datetime.fromisoformat("2026-12-03T09:00:00+01:00")
+
+    def test_outside_window(self):
+        self.assertEqual(prepare(self.root,self.now-timedelta(seconds=1))["action"],"OUTSIDE_WINDOW")
+        self.assertEqual(self.draft.read_bytes(),self.old_bytes)
+        self.assertFalse((self.root/"issues/archive").exists())
+
+    def test_rollover_preservation_and_idempotence(self):
+        result=prepare(self.root,self.now)
+        self.assertEqual(result["action"],"INITIALIZED")
+        self.assertEqual(result["queue"]["issue_number"],"007")
+        self.assertEqual(result["queue"]["reviewed_count"],0)
+        self.assertEqual(result["queue"]["pending_count"],1)
+        self.assertEqual((self.root/result["archive"]).read_bytes(),self.old_bytes)
+        self.assertEqual(self.current.read_bytes(),self.current_bytes)
+        new=json.loads(self.draft.read_text())
+        self.assertEqual(new["research_coverage"]["source_scans"],[])
+        self.assertEqual(new["review_progress"]["index_checks"],{})
+        self.assertNotIn("published_at",new)
+        new["review_progress"]["index_checks"]["test"]={"partial":"real evidence"}
+        self.draft.write_text(json.dumps(new))
+        saved=self.draft.read_bytes()
+        self.assertEqual(prepare(self.root,self.now+timedelta(hours=1))["action"],"RESUME")
+        self.assertEqual(self.draft.read_bytes(),saved)
+
+    def test_archive_collision(self):
+        path=self.root/"issues/archive/issue-006-2026-11-29-to-2026-12-12.json"
+        path.parent.mkdir()
+        path.write_text("different")
+        with self.assertRaises(RuntimeError):
+            prepare(self.root,self.now)
+        self.assertEqual(self.draft.read_bytes(),self.old_bytes)
+
+    def test_protected_other_owner(self):
+        d=json.loads(self.draft.read_text())
+        d["issue_number"]="005"
+        self.draft.write_text(json.dumps(d))
+        before=self.draft.read_bytes()
+        self.assertEqual(prepare(self.root,self.now)["action"],"PROTECTED_OWNER_DRAFT")
+        self.assertEqual(self.draft.read_bytes(),before)
+        self.assertEqual(prepare(self.root,self.now+timedelta(days=3))["action"],"INITIALIZED")
+
+    def test_already_published(self):
+        c=json.loads(self.current.read_text())
+        c.update(window_start="2026-12-06",window_end="2026-12-19",issue_number="007")
+        self.current.write_text(json.dumps(c))
+        self.assertEqual(prepare(self.root,self.now)["action"],"ALREADY_PUBLISHED")
+        self.assertEqual(self.draft.read_bytes(),self.old_bytes)
+
+    def test_stall_and_reset(self):
+        r=prepare(self.root,self.now)
+        self.assertFalse(observe(self.root,r,self.now))
+        self.assertFalse(observe(self.root,r,self.now+timedelta(hours=2)))
+        self.assertTrue(observe(self.root,r,self.now+timedelta(hours=3)))
+        d=json.loads(self.draft.read_text())
+        d["review_progress"]["index_checks"]["test"]="partial page reviewed"
+        self.draft.write_text(json.dumps(d))
+        self.assertFalse(observe(self.root,r,self.now+timedelta(hours=4)))
+
+    def test_dst(self):
+        # Spring forward: 09 Sunday CEST is exactly 72h after 08 Thursday CET.
+        self.assertFalse(window(datetime.fromisoformat("2027-03-25T07:59:59+01:00"))[3])
+        self.assertTrue(window(datetime.fromisoformat("2027-03-25T08:00:00+01:00"))[3])
+
+if __name__=="__main__":
+    unittest.main()
