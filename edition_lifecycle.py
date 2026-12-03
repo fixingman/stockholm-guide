@@ -103,13 +103,18 @@ def observe(root, result, now):
     state_path=root/"research"/"editorial-worker-state.json"
     digest=hashlib.sha256((root/"issues"/"next-draft.json").read_bytes()).hexdigest()
     prior=read(state_path) if state_path.exists() else {}
-    same=prior.get("draft_sha256")==digest
+    local=now.astimezone(ZONE)
+    same=(prior.get("draft_sha256")==digest and prior.get("observation_date")==local.date().isoformat())
     since=prior["unchanged_since"] if same else now.isoformat()
-    stalled=(result["queue"]["pending_count"]>0
+    # The existing editorial task runs at 09, 11, ..., 21 local time.
+    # Overnight inactivity is not a failed research run.
+    morning=datetime.combine(local.date(),time(9),ZONE)
+    effective_since=max(datetime.fromisoformat(since),morning)
+    stalled=(9 <= local.hour <= 22
              and not result["queue"]["publication_minimum_met"]
-             and now-datetime.fromisoformat(since)>=timedelta(hours=3))
+             and now-effective_since>=timedelta(hours=3))
     write(state_path,{"draft_sha256":digest,"unchanged_since":since,
-                      "window_start":result["window_start"],"stalled":stalled})
+                      "window_start":result["window_start"],"observation_date":local.date().isoformat(),"stalled":stalled})
     return stalled
 
 def main():
