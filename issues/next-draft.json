@@ -1391,6 +1391,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1515,6 +1521,10 @@
       "stockholm-events-cross-index": {
         "count": 1,
         "last_obstacle": "Retry primary and alternate public search; inspect configured indexes."
+      },
+      "kollektivet-livet": {
+        "count": 1,
+        "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings."
       }
     },
     "index_checks": {
@@ -2472,6 +2482,23 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://stockholm-events.com/"
+        ]
+      },
+      "kollektivet-livet": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://kollektivetlivet.se/evenemang-biljetter/"
+        ],
+        "attempted_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/"
+        ],
+        "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://kollektivetlivet.se/evenemang-biljetter/"
         ]
       }
     }
