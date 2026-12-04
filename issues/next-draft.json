@@ -645,6 +645,63 @@
         "booking_status": "required_unverified",
         "notes": "Original detail confirms dates, venue and ticket link. General admission price from saved ticket-index evidence; no live inventory claim. Recheck before delivery."
       }
+    },
+    {
+      "url": "https://acceleratorsu.art/en/evenemang/christina-wurm/",
+      "title": "Christina Wurm",
+      "dates": "10 Dec · 18:00–19:00",
+      "venue": "Manne Siegbahn Library, Frescativägen 24E, Stockholm",
+      "description": "Sophie Germanier's dance performance explores witchcraft, feminine desire and forms of undocumented knowledge.",
+      "event_start": "2026-12-10T18:00:00+01:00",
+      "event_end": "2026-12-10T19:00:00+01:00",
+      "source_id": "accelerator",
+      "price": "Free",
+      "booking": "Organizer states no registration required; capacity not independently verified",
+      "final_review": {
+        "checked_at": "2026-12-04T22:19:32+01:00",
+        "organizer_source_url": "https://acceleratorsu.art/en/evenemang/christina-wurm/",
+        "event_status": "scheduled",
+        "booking_status": "not_required",
+        "notes": "Official detail confirms date/time and free entry without registration. No claim about remaining capacity; refresh before delivery."
+      }
+    },
+    {
+      "url": "https://acceleratorsu.art/en/evenemang/the-ground-between-us/",
+      "title": "The ground between us",
+      "dates": "11 Dec · 14:00–15:30",
+      "venue": "Accelerator café, Stockholm University, Stockholm",
+      "description": "A participatory dusk walk with Maria Feenstra and Sam Lochs explores friendship and different ways of knowing.",
+      "event_start": "2026-12-11T14:00:00+01:00",
+      "event_end": "2026-12-11T15:30:00+01:00",
+      "source_id": "accelerator",
+      "price": "Free",
+      "booking": "Organizer states no registration required; capacity not independently verified",
+      "final_review": {
+        "checked_at": "2026-12-04T22:19:32+01:00",
+        "organizer_source_url": "https://acceleratorsu.art/en/evenemang/the-ground-between-us/",
+        "event_status": "scheduled",
+        "booking_status": "not_required",
+        "notes": "Official detail confirms date/time and free entry without registration. No claim about remaining capacity; refresh before delivery."
+      }
+    },
+    {
+      "url": "https://acceleratorsu.art/en/evenemang/doni-dabla/",
+      "title": "DONI D’ALBA",
+      "dates": "11 Dec · 15:30–16:35; screening 16:00",
+      "venue": "Accelerator, Stockholm University, Stockholm",
+      "description": "Documentary screening following a 79-day skateboard journey from Lisbon to Finale Ligure.",
+      "event_start": "2026-12-11T15:30:00+01:00",
+      "event_end": "2026-12-11T16:35:00+01:00",
+      "source_id": "accelerator",
+      "price": "Free",
+      "booking": "Organizer states no registration required; capacity not independently verified",
+      "final_review": {
+        "checked_at": "2026-12-04T22:19:32+01:00",
+        "organizer_source_url": "https://acceleratorsu.art/en/evenemang/doni-dabla/",
+        "event_status": "scheduled",
+        "booking_status": "not_required",
+        "notes": "Official detail confirms date/time and free entry without registration. No claim about remaining capacity; refresh before delivery."
+      }
     }
   ],
   "unavailable": [],
@@ -1217,6 +1274,24 @@
         "title": "Women Behind the Camera, 1848–1968",
         "url": "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "accelerator",
+        "title": "Christina Wurm",
+        "url": "https://acceleratorsu.art/en/evenemang/christina-wurm/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "accelerator",
+        "title": "The ground between us",
+        "url": "https://acceleratorsu.art/en/evenemang/the-ground-between-us/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "accelerator",
+        "title": "DONI D’ALBA",
+        "url": "https://acceleratorsu.art/en/evenemang/doni-dabla/",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -1477,8 +1552,30 @@
           "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
           "https://stockholm.fotografiska.com/en/exhibition/upcoming"
         ]
+      },
+      {
+        "source_id": "accelerator",
+        "checked_at": "2026-12-04T22:19:32+01:00",
+        "finding": "OtherWise overview explicitly lists five activities during 9–13 Dec. Three previously unresolved programme detail pages individually checked and free/no registration confirmed. Drowsy Swedish and English pages both conflict internally (sign up by Dec 8, then no registration required); retain unresolved booking. Other saved Accelerator candidates and category coverage remain outstanding.",
+        "candidate_urls": [
+          "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
+          "https://acceleratorsu.art/en/evenemang/christina-wurm/",
+          "https://acceleratorsu.art/en/evenemang/the-ground-between-us/",
+          "https://acceleratorsu.art/en/evenemang/doni-dabla/",
+          "https://acceleratorsu.art/evenemang/drowsy-2/",
+          "https://acceleratorsu.art/en/evenemang/drowsy/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/accelerator/20261204T221932-01.json"
       }
-    ]
+    ],
+    "checkpoint_receipts": {
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/accelerator/20261204T221932-01.json": {
+        "sha256": "a870b2a6ce5cee4c7b97b9abd583db8f17c99fe6d1934af10e77b8c360149221",
+        "source_id": "accelerator",
+        "checked_at": "2026-12-04T22:19:32+01:00",
+        "full_review_submitted": false
+      }
+    }
   },
   "review_progress": {
     "attempts": {
@@ -1515,8 +1612,8 @@
         "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
       },
       "accelerator": {
-        "count": 1,
-        "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
+        "count": 2,
+        "last_obstacle": "Remaining earlier listing/detail and category reconciliation; Drowsy booking wording conflicts."
       },
       "bonniers-konsthall": {
         "count": 2,
@@ -2077,9 +2174,10 @@
           "https://acceleratorsu.art/",
           "https://acceleratorsu.art/evenemang/",
           "https://acceleratorsu.art/evenemang/page/2/",
-          "https://acceleratorsu.art/utstallning/"
+          "https://acceleratorsu.art/utstallning/",
+          "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
         ],
-        "finding": "Calendar page 1 shows Dec 6 intro, Dec 9 and 12 Öberg/Arvefjord, Dec 12/13 intros and January dates; page 2 starts January. Today homepage newly lists Curating Art programme Dec 9–13, Desire Paths and Drowsy absent from older calendar snapshot. Both exhibitions run through Feb 14. Original detail pages for two performances (13–15 free drop-in), two intros, Desire Paths (Dec 9–13 18:30–20 free), Drowsy (Dec 10 15:30–16:30 free, conflicting advance-registration wording between overview and detail), and programme overview opened. Overview also lists Christina Wurm dance and The ground between us walk; resolve these additional leads and current category pages before full review.",
+        "finding": "Calendar page 1 shows Dec 6 intro, Dec 9 and 12 Öberg/Arvefjord, Dec 12/13 intros and January dates; page 2 starts January. Today homepage newly lists Curating Art programme Dec 9–13, Desire Paths and Drowsy absent from older calendar snapshot. Both exhibitions run through Feb 14. Original detail pages for two performances (13–15 free drop-in), two intros, Desire Paths (Dec 9–13 18:30–20 free), Drowsy (Dec 10 15:30–16:30 free, conflicting advance-registration wording between overview and detail), and programme overview opened. Overview also lists Christina Wurm dance and The ground between us walk; resolve these additional leads and current category pages before full review.\nOtherWise overview explicitly lists five activities during 9–13 Dec. Three previously unresolved programme detail pages individually checked and free/no registration confirmed. Drowsy Swedish and English pages both conflict internally (sign up by Dec 8, then no registration required); retain unresolved booking. Other saved Accelerator candidates and category coverage remain outstanding.",
         "leads": [
           {
             "url": "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
@@ -2125,6 +2223,36 @@
             "url": "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
             "finding": "OtherWise: further Christina Wurm and ground between us details",
             "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
+            "finding": "Five free programme events: Desire Paths, Drowsy, Christina Wurm, The ground between us and DONI D’ALBA; overview says preregistration required for Drowsy.",
+            "checked_at": "2026-12-04T22:19:32+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/en/evenemang/christina-wurm/",
+            "finding": "10 Dec 18–19, Manne Siegbahn Library, Frescativägen 24E; dance performance, free, no registration.",
+            "checked_at": "2026-12-04T22:19:32+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/en/evenemang/the-ground-between-us/",
+            "finding": "11 Dec 14–15:30, starts and finishes Accelerator café; free, no registration.",
+            "checked_at": "2026-12-04T22:19:32+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/en/evenemang/doni-dabla/",
+            "finding": "11 Dec 15:30–16:00 arrival, 16:00–16:35 documentary; free, no registration.",
+            "checked_at": "2026-12-04T22:19:32+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/drowsy-2/",
+            "finding": "10 Dec 15:30–16:30; page says sign up by 8 Dec but footer says no registration required; unresolved.",
+            "checked_at": "2026-12-04T22:19:32+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/en/evenemang/drowsy/",
+            "finding": "English version repeats same registration contradiction; retain both URLs and unknown booking.",
+            "checked_at": "2026-12-04T22:19:32+01:00"
           }
         ],
         "unresolved_relevant_leads": [
@@ -2136,9 +2264,10 @@
           "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
           "https://acceleratorsu.art/evenemang/desire-paths-2/",
           "https://acceleratorsu.art/evenemang/drowsy-2/",
-          "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+          "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
+          "https://acceleratorsu.art/en/evenemang/drowsy/"
         ],
-        "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        "latest_followup_at": "2026-12-04T22:19:32+01:00"
       },
       "bonniers-konsthall": {
         "checked_at": "2026-12-04T13:42:58+01:00",
