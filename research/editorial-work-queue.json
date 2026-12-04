@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "REVIEW",
     "registry_count": 49,
-    "reviewed_count": 10,
+    "reviewed_count": 12,
     "blocked_count": 0,
-    "pending_count": 39,
+    "pending_count": 37,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -25,7 +25,9 @@
       "sound-of-stockholm",
       "index",
       "mint",
-      "lumen-project"
+      "lumen-project",
+      "varmeverket",
+      "selam-music"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -305,19 +307,6 @@
         "last_obstacle": null
       },
       {
-        "source_id": "varmeverket",
-        "official_calendar_url": "https://www.varmeverket.com/",
-        "discovery_urls": [
-          "https://www.varmeverket.com/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/varmeverket.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "klubb-kaprifol",
         "official_calendar_url": "https://klubb-kaprifol.se/",
         "discovery_urls": [
@@ -327,19 +316,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "selam-music",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/selam-music.json",
         "attempts": 0,
         "last_obstacle": null
       },
@@ -1427,19 +1403,6 @@
       ],
       [
         {
-          "source_id": "varmeverket",
-          "official_calendar_url": "https://www.varmeverket.com/",
-          "discovery_urls": [
-            "https://www.varmeverket.com/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/varmeverket.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
           "source_id": "klubb-kaprifol",
           "official_calendar_url": "https://klubb-kaprifol.se/",
           "discovery_urls": [
@@ -1449,19 +1412,6 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/klubb-kaprifol.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "selam-music",
-          "official_calendar_url": "https://selam.se/events/",
-          "discovery_urls": [
-            "https://selam.se/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/selam-music.json",
           "attempts": 0,
           "last_obstacle": null
         },
@@ -1503,9 +1453,7 @@
           "source_packet": "research/source-packets/filmform.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "frim-stockholm",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -1531,7 +1479,9 @@
           "source_packet": "research/source-packets/moderna-museet-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "arkdes-events",
           "official_calendar_url": "https://arkdes.se/en/calendar/",
@@ -1583,9 +1533,7 @@
           "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "mdt",
           "official_calendar_url": "https://mdtsthlm.se/kalender",
@@ -1666,7 +1614,9 @@
           "source_packet": "research/source-packets/kulturhuset.json",
           "attempts": 1,
           "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
-        },
+        }
+      ],
+      [
         {
           "source_id": "accelerator",
           "official_calendar_url": "https://acceleratorsu.art/",
@@ -1913,9 +1863,7 @@
           "source_packet": "research/source-packets/visit-stockholm.json",
           "attempts": 1,
           "last_obstacle": "Full date/category filter results and original organizer checks outstanding."
-        }
-      ],
-      [
+        },
         {
           "source_id": "konstrhall-c",
           "official_calendar_url": "https://konsthallc.se/",
@@ -2011,7 +1959,9 @@
           "source_packet": "research/source-packets/fallan.json",
           "attempts": 1,
           "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
-        },
+        }
+      ],
+      [
         {
           "source_id": "fotografiska",
           "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -2152,7 +2102,7 @@
         }
       ]
     ],
-    "actionable_count": 39,
+    "actionable_count": 37,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "fotografiska",
@@ -2182,9 +2132,7 @@
       "the-well-zone",
       "eken-marknad",
       "sthlm-baile",
-      "varmeverket",
       "klubb-kaprifol",
-      "selam-music",
       "cyklopen",
       "ronnells-antikvariat",
       "filmform",
@@ -2473,19 +2421,6 @@
         "last_obstacle": null
       },
       {
-        "source_id": "varmeverket",
-        "official_calendar_url": "https://www.varmeverket.com/",
-        "discovery_urls": [
-          "https://www.varmeverket.com/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/varmeverket.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "klubb-kaprifol",
         "official_calendar_url": "https://klubb-kaprifol.se/",
         "discovery_urls": [
@@ -2495,19 +2430,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "selam-music",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/selam-music.json",
         "attempts": 0,
         "last_obstacle": null
       },
@@ -3194,8 +3116,8 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "61f350873b6e5c00ba980139da1dddcb444671194065caef45fb12f4275e5e89",
+  "draft_sha256": "05eb68cc9a776416b8f24cd2883ff473b2c1408d20921368057c0bea4abcbd79",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-04T12:47:23.086266+00:00",
+  "generated_at": "2026-12-04T12:50:33.764919+00:00",
   "stalled": false
 }
