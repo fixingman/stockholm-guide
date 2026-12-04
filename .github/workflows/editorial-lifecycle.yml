@@ -62,7 +62,14 @@ jobs:
             echo "No editorial mutation: $action"
             exit 0
           fi
-          # Read one bulk handoff from the existing discovery branch. Missing or\n          # stale packets become explicit live-review requirements, never approvals.\n          rm -f /tmp/editorial-handoff.json\n          if git fetch origin source-audit; then\n            git show FETCH_HEAD:research/editorial-handoff.json > /tmp/editorial-handoff.json || rm -f /tmp/editorial-handoff.json\n          fi\n          python3 research_workpack.py --handoff /tmp/editorial-handoff.json\n          git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json research/workpacks
+          # Read one bulk handoff from the existing discovery branch. Missing or
+          # stale packets become explicit live-review requirements, never approvals.
+          rm -f /tmp/editorial-handoff.json
+          if git fetch origin source-audit; then
+            git show FETCH_HEAD:research/editorial-handoff.json > /tmp/editorial-handoff.json || rm -f /tmp/editorial-handoff.json
+          fi
+          python3 research_workpack.py --handoff /tmp/editorial-handoff.json
+          git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json research/workpacks
           if [ -d issues/archive ]; then git add -- issues/archive; fi
           if ! git diff --cached --quiet; then
             git config user.name "stockholm-guide lifecycle"
