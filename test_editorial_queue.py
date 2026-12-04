@@ -101,5 +101,46 @@ class QueueTests(unittest.TestCase):
         self.assertEqual(p["next_sources"][0]["source_id"],"c")
 
 
+    def test_all_waves_cover_registry_and_continue_after_first_wave(self):
+        self.registry["sources"] = [
+            {"id": str(k), "official_calendar_url": f"https://{k}.example/events"}
+            for k in range(49)]
+        p = plan(self.draft, self.registry, now=self.now)
+        flat = [x["source_id"] for wave in p["research_waves"] for x in wave]
+        self.assertEqual(flat, [str(k) for k in range(49)])
+        self.assertEqual(len(p["research_waves"]), 9)
+        self.draft["research_coverage"]["source_scans"] = [self.row(str(k)) for k in range(4)]
+        self.draft["review_progress"] = {"attempts": {"4":{"count":1},"5":{"count":1}}}
+        p = plan(self.draft, self.registry, now=self.now,
+                 attempted_this_run=[str(k) for k in range(6)])
+        self.assertEqual(p["reviewed_count"], 4)
+        self.assertEqual(p["pending_count"], 45)
+        self.assertEqual(p["actionable_count"], 43)
+        self.assertEqual([x["source_id"] for x in p["research_batch"]],
+                         ["6","7","8","9","10","11"])
+        self.assertIn("4", p["remaining_review_ids"])
+        self.assertIn("5", p["remaining_review_ids"])
+        self.assertEqual(len(p["remaining_review_ids"]), 45)
+        # New run retries unresolved sources; no durable completion is fabricated.
+        p = plan(self.draft, self.registry, now=self.now)
+        self.assertEqual(p["actionable_count"],45)
+        self.assertEqual(set(x["source_id"] for wave in p["research_waves"] for x in wave),
+                         {str(k) for k in range(4,49)})
+
+    def test_documented_blocked_source_remains_in_retry_waves(self):
+        row = self.row("a")
+        row.update(status="blocked_after_retry",
+                   attempts=[{"url":"https://a.example/events","outcome":"Access denied"},
+                             {"url":"https://a.example/events","outcome":"Access denied again"}],
+                   alternate_search="Searched official organizer alternatives")
+        self.draft["research_coverage"]["source_scans"] = [row]
+        p = plan(self.draft, self.registry, now=self.now)
+        self.assertEqual(p["blocked_ids"], ["a"])
+        self.assertEqual(p["reviewed_count"], 0)
+        self.assertFalse(p["coverage_complete"])
+        self.assertEqual([x["source_id"] for wave in p["research_waves"] for x in wave],["b","c","d","a"])
+        self.assertIn("a", p["remaining_review_ids"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -38,8 +38,9 @@ def resume_hint(check, draft, now):
             "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."}
 
 
-def plan(draft, registry, *, now=None, limit=5):
+def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
     now = now or datetime.now(timezone.utc)
+    attempted_this_run = set(attempted_this_run)
     sources = registry["sources"]
     ids = [s["id"] for s in sources]
     if not ids or len(set(ids)) != len(ids):
@@ -85,13 +86,25 @@ def plan(draft, registry, *, now=None, limit=5):
         pending.remove(first)
         pending.insert(0, first)
     allowed_blocked = max(2, len(ids)//5)
-    if len(blocked) > allowed_blocked:
-        pending.extend({
-            "source_id": key, "reason": "blocked-source budget exceeded",
-            "official_calendar_url": sources[ids.index(key)]["official_calendar_url"],
-            "attempts": int((attempts.get(key) or {}).get("count", 0)),
-        } for key in blocked)
-    complete = not pending and len(reviewed) + len(blocked) == len(ids)
+    # Blocked sources are never reviewed. Retry them after ordinary pending
+    # work, or earlier on a later pass if the worker has attempted the rest.
+    pending.extend({
+        "source_id": key,
+        "reason": "blocked-source budget exceeded" if len(blocked) > allowed_blocked else "retry documented blocked source via official alternatives",
+        "official_calendar_url": sources[ids.index(key)]["official_calendar_url"],
+        "discovery_urls": discovery_urls(sources[ids.index(key)]),
+        "source_packet": "research/source-packets/" + key + ".json",
+        "prior_index_check": index_checks.get(key),
+        "resume_hint": resume_hint(index_checks.get(key), draft, now),
+        "attempts": int((attempts.get(key) or {}).get("count", 0)),
+        "last_obstacle": (attempts.get(key) or {}).get("last_obstacle"),
+    } for key in blocked)
+    complete = not pending and len(reviewed) == len(ids)
+    # The first wave is a convenience, never a run boundary. A worker can
+    # supply its run-local attempted IDs to get the next distinct work without
+    # dropping pending sources or re-reviewing the same obstacle immediately.
+    actionable = [p for p in pending if p["source_id"] not in attempted_this_run]
+    waves = [actionable[i:i+6] for i in range(0, len(actionable), 6)]
     publication_coverage = audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
     return {
         "publication_minimum_met": publication_coverage["ready_for_source_coverage"],
@@ -108,8 +121,12 @@ def plan(draft, registry, *, now=None, limit=5):
         "reviewed_ids": reviewed,
         "blocked_ids": blocked,
         "next_sources": pending[:limit],
-        "research_batch": pending[:max(5, min(limit, 6))],
-        "batch_note": "Start with one actionable continuation and several other sources; commit each real checkpoint and continue while time permits. No source or candidate completion quota.",
+        "research_batch": actionable[:6],
+        "research_waves": waves,
+        "actionable_count": len(actionable),
+        "attempted_this_run_ids": [key for key in ids if key in attempted_this_run],
+        "remaining_review_ids": [key for key in ids if key not in reviewed],
+        "batch_note": "Execute all remaining waves, not just wave one. After each source commit, reload the canonical draft, exclude run-local attempted IDs, and continue. Partial/blocked sources remain outstanding; no source or candidate completion quota.",
         "pending_sources": pending,
         "coverage_complete": complete,
         "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation.",
@@ -122,9 +139,12 @@ def main():
     p.add_argument("--registry", default="discovery_sources.json")
     p.add_argument("--limit", type=int, default=5)
     p.add_argument("--output")
+    p.add_argument("--attempted-this-run", action="append", default=[], metavar="SOURCE_ID",
+                   help="Exclude a source only from this run\u0027s actionable waves; it stays pending.")
     args = p.parse_args()
     data = plan(json.loads(Path(args.draft).read_text()),
-                json.loads(Path(args.registry).read_text()), limit=args.limit)
+                json.loads(Path(args.registry).read_text()), limit=args.limit,
+                attempted_this_run=args.attempted_this_run)
     text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     if args.output:
         dest = Path(args.output)

@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import unittest
@@ -44,6 +45,11 @@ class LifecycleTests(unittest.TestCase):
         saved=self.draft.read_bytes()
         self.assertEqual(prepare(self.root,self.now+timedelta(hours=1))["action"],"RESUME")
         self.assertEqual(self.draft.read_bytes(),saved)
+        fresh=prepare(self.root,self.now+timedelta(hours=1))
+        self.assertEqual(fresh["draft_sha256"],hashlib.sha256(saved).hexdigest())
+        self.assertNotEqual(fresh["draft_sha256"],result["draft_sha256"])
+        self.assertEqual(fresh["registry_sha256"],hashlib.sha256(self.registry.read_bytes()).hexdigest())
+        self.assertEqual(fresh["queue"]["actionable_count"],1)
 
     def test_archive_collision(self):
         path=self.root/"issues/archive/issue-006-2026-11-29-to-2026-12-12.json"

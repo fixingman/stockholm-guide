@@ -2,8 +2,11 @@ name: Prepare Stockholm Guide edition (NO EMAIL)
 on:
   push:
     paths:
+      - issues/next-draft.json
+      - discovery_sources.json
       - edition_lifecycle.py
       - test_edition_lifecycle.py
+      - test_editorial_queue.py
       - editorial_queue.py
       - source_coverage.py
       - .github/workflows/editorial-lifecycle.yml
@@ -24,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -m unittest -v test_edition_lifecycle
+      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue
   prepare:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: regression
@@ -42,6 +45,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          # Rebuild from the latest main, not the triggering commit. Retry
+          # if another editorial checkpoint wins the race to push.
+          for attempt in 1 2 3 4 5; do
+          git fetch origin main
+          git reset --hard origin/main
           rc=0
           python3 edition_lifecycle.py || rc=$?
           if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then exit "$rc"; fi
@@ -57,9 +65,16 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Prepare or resume editorial edition"
             # Never force-push or overwrite a concurrent editorial worker.
-            git push origin HEAD:main
+            if ! git push origin HEAD:main; then
+              echo "Concurrent checkpoint or push failure; rebuild from latest main ($attempt/5)"
+              continue
+            fi
           fi
           if [ "$rc" -eq 2 ]; then
             echo "::error::Editorial draft unchanged for three hours; publication minimum not met. Inspect canonical queue and worker."
             exit 1
           fi
+          exit 0
+          done
+          echo "::error::Queue refresh could not publish after five non-forced attempts"
+          exit 1
