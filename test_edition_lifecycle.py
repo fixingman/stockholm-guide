@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
-from edition_lifecycle import prepare, observe, window
+from edition_lifecycle import prepare, observe, window, evidence_fingerprint
 
 class LifecycleTests(unittest.TestCase):
     def setUp(self):
@@ -81,8 +81,61 @@ class LifecycleTests(unittest.TestCase):
         self.assertFalse(observe(self.root,r,self.now+timedelta(hours=2)))
         self.assertTrue(observe(self.root,r,self.now+timedelta(hours=3)))
         d=json.loads(self.draft.read_text())
-        d["review_progress"]["index_checks"]["test"]="partial page reviewed"
+        d["review_progress"]["index_checks"]["test"]={
+            "listing_pages":["https://example.com/events"],
+            "leads":[{"url":"https://example.com/events/one","finding":"Dated event 9 Dec"}]}
         self.draft.write_text(json.dumps(d))
+        t=self.now+timedelta(hours=4)
+        self.assertTrue(observe(self.root,prepare(self.root,t),t))
+        state=json.loads((self.root/"research/editorial-worker-state.json").read_text())
+        self.assertEqual(state["stall_reasons"],["NO_ADDITIONAL_VALID_SOURCE_REVIEW_FOR_3H_BELOW_MINIMUM"])
+        # A real reviewed source, not a status note, resets the closure clock.
+        d["research_coverage"]["source_scans"]=[{
+            "source_id":"test","status":"reviewed_no_fit","checked_at":t.isoformat(),
+            "checked_urls":["https://example.com/events"],"reviewer":"fixture",
+            "review_method":"public_original_pages","finding":"Fixture shows only outside-window dates.",
+            "window_review":{"window_start":"2026-12-06","window_end":"2026-12-19",
+              "listing_pages":["https://example.com/events"],"pagination_status":"not_applicable",
+              "unresolved_relevant_leads":[],"completion_evidence":"Fixture: entire dated programme inspected."}}]
+        self.draft.write_text(json.dumps(d))
+        self.assertFalse(observe(self.root,prepare(self.root,t),t))
+
+    def test_metadata_only_does_not_reset_evidence_clock(self):
+        r=prepare(self.root,self.now)
+        d=json.loads(self.draft.read_text())
+        d["review_progress"]["index_checks"]["test"]={
+            "checked_at":self.now.isoformat(),"listing_pages":["https://example.com/events"],
+            "leads":[{"url":"https://example.com/events/one","finding":"Dated event 9 Dec"}]}
+        self.draft.write_text(json.dumps(d))
+        self.assertFalse(observe(self.root,r,self.now))
+        d["review_progress"]["index_checks"]["test"]["checked_at"]=(self.now+timedelta(hours=3)).isoformat()
+        d["review_progress"]["attempts"]["test"]={"count":99,"last_obstacle":"No progress"}
+        d["draft_notes"].append("Infrastructure inspection completed")
+        self.draft.write_text(json.dumps(d))
+        t=self.now+timedelta(hours=3)
+        self.assertTrue(observe(self.root,prepare(self.root,t),t))
+        state=json.loads((self.root/"research/editorial-worker-state.json").read_text())
+        self.assertIn("NO_NEW_SAVED_RESEARCH_EVIDENCE_FOR_3H",state["stall_reasons"])
+
+    def test_legacy_state_migration_preserves_stall_clock(self):
+        r=prepare(self.root,self.now)
+        p=self.root/"research/editorial-worker-state.json"
+        p.parent.mkdir()
+        p.write_text(json.dumps({"draft_sha256":r["draft_sha256"],
+            "unchanged_since":self.now.isoformat(),"window_start":r["window_start"],
+            "observation_date":"2026-12-03","stalled":False}))
+        t=self.now+timedelta(hours=3)
+        self.assertTrue(observe(self.root,prepare(self.root,t),t))
+        self.assertEqual(json.loads(p.read_text())["unchanged_since"],self.now.isoformat())
+
+    def test_stall_above_publication_minimum_if_sources_remain(self):
+        r=prepare(self.root,self.now)
+        r["queue"]["publication_minimum_met"]=True
+        self.assertFalse(observe(self.root,r,self.now))
+        self.assertTrue(observe(self.root,r,self.now+timedelta(hours=3)))
+        state=json.loads((self.root/"research/editorial-worker-state.json").read_text())
+        self.assertEqual(state["stall_reasons"],["NO_NEW_SAVED_RESEARCH_EVIDENCE_FOR_3H"])
+        r["queue"]["pending_count"]=0
         self.assertFalse(observe(self.root,r,self.now+timedelta(hours=4)))
 
     def test_dst(self):
