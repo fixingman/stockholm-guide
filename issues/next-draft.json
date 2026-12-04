@@ -1427,6 +1427,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "the-well-zone",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Official winter 2026 events listing has month sections and event-booking links via GetMana. Initial November workshops are outside the issue; December section and workshop schedule still need full inspection.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1575,6 +1581,10 @@
       "nattoga": {
         "count": 1,
         "last_obstacle": "Find dated official events via alternate search and organizer channels."
+      },
+      "the-well-zone": {
+        "count": 1,
+        "last_obstacle": "Read December listings and booking details."
       }
     },
     "index_checks": {
@@ -2632,6 +2642,23 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://ra.co/promoters/131068"
+        ]
+      },
+      "the-well-zone": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.thewellzone.se/events"
+        ],
+        "attempted_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "finding": "Official winter 2026 events listing has month sections and event-booking links via GetMana. Initial November workshops are outside the issue; December section and workshop schedule still need full inspection.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://www.thewellzone.se/events"
         ]
       }
     }
