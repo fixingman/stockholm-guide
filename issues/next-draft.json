@@ -1373,6 +1373,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "meetup-stockholm",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1485,6 +1491,10 @@
       "luma-stockholm": {
         "count": 1,
         "last_obstacle": "Check individual original event URLs and dates across all four indexes."
+      },
+      "meetup-stockholm": {
+        "count": 1,
+        "last_obstacle": "Retry alternate public search and verify actual event details and date-window coverage."
       }
     },
     "index_checks": {
@@ -2393,6 +2403,23 @@
           "https://luma.com/discover/stockholm/arts",
           "https://luma.com/discover/stockholm/tech",
           "https://luma.com/stockholmdesign"
+        ]
+      },
+      "meetup-stockholm": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.meetup.com/find/se--stockholm/"
+        ],
+        "attempted_urls": [
+          "https://www.meetup.com/find/se--stockholm/"
+        ],
+        "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://www.meetup.com/find/se--stockholm/"
         ]
       }
     }
