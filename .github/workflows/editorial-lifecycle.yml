@@ -82,7 +82,7 @@ jobs:
             fi
           fi
           if [ "$rc" -eq 2 ]; then
-            echo "::error::Editorial draft unchanged for three hours; publication minimum not met. Inspect canonical queue and worker."
+            python3 -c 'import json; s=json.load(open("research/editorial-worker-state.json")); print("::error::Editorial operational stall: "+", ".join(s["stall_reasons"])+"; reviewed="+str(s["reviewed_count"])+" pending="+str(s["pending_count"]))'
             exit 1
           fi
           exit 0
