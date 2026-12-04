@@ -80,71 +80,6 @@
         "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
-        "source_id": "stockholm-filmfestival",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-        "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "andētāg",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "visit-stockholm",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "fallan",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -710,6 +645,246 @@
         "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
       },
       {
+        "source_id": "stockholm-filmfestival",
+        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "discovery_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+          ],
+          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+          "leads": [
+            {
+              "url": "https://www.stockholmfilmfestival.se/faq",
+              "finding": "Festival Nov 11–22; year-round member screenings."
+            },
+            {
+              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+              "finding": "Indexed archive; direct read JS-only."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.stockholmfilmfestival.se/faq",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "attempts": 1,
+        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
+      },
+      {
+        "source_id": "andētāg",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.andetag.museum/en/stockholm/",
+            "https://www.andetag.museum/en/stockholm/listening-evenings/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "https://www.andetag.museum/en/stockholm/christmas/",
+            "https://www.andetag.museum/en/stockholm/tickets/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.andetag.museum/en/stockholm/",
+            "https://www.andetag.museum/en/stockholm/listening-evenings/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "https://www.andetag.museum/en/stockholm/christmas/",
+            "https://www.andetag.museum/en/stockholm/tickets/"
+          ],
+          "attempted_urls": [],
+          "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+          "leads": [
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+              "finding": "Dec 11 original detail opened; confirm actual terms and booking status."
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
+          ]
+        },
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 1,
+        "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences."
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "attempted_urls": [],
+          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Index lead"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+          ]
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Full date/category filter results and original organizer checks outstanding."
+      },
+      {
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
+        "discovery_urls": [
+          "https://konsthallc.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review."
+      },
+      {
+        "source_id": "fallan",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "https://www.fallan.nu/whats-on/jonas-lundqvist",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "https://www.fallan.nu/whats-on/cory-wong",
+            "https://www.fallan.nu/whats-on/slakta-comedy"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "attempted_urls": [],
+          "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.",
+          "leads": [
+            {
+              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+              "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+              "finding": "Dec 12 doors 19"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+              "finding": "Dec 12 11–17"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+              "finding": "Dec 13 header 11–17 vs body 12–16"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/cory-wong",
+              "finding": "Dec 17 doors 19"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+              "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "https://www.fallan.nu/whats-on/jonas-lundqvist",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "https://www.fallan.nu/whats-on/cory-wong",
+            "https://www.fallan.nu/whats-on/slakta-comedy"
+          ]
+        },
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 1,
+        "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
+      },
+      {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
@@ -900,67 +1075,70 @@
         "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
-        "source_id": "stockholm-filmfestival",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
+          "https://nattljud.se/en"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "source_packet": "research/source-packets/nattljud.json",
         "attempts": 0,
         "last_obstacle": null
       },
       {
-        "source_id": "andētāg",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "source_id": "resident-advisor",
+        "official_calendar_url": "https://ra.co/events/se/Stockholm",
         "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
+          "https://ra.co/events/se/Stockholm"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
+        "source_packet": "research/source-packets/resident-advisor.json",
         "attempts": 0,
         "last_obstacle": null
       },
       {
-        "source_id": "visit-stockholm",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
         "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
+          "https://www.evenemangstockholm.se/karta"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
+        "source_packet": "research/source-packets/evenemangstockholm.json",
         "attempts": 0,
         "last_obstacle": null
       },
       {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
+        "source_id": "slakthusguiden",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
         "discovery_urls": [
-          "https://konsthallc.se/"
+          "https://slakthusguiden.se/en/evenemang"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/konstrhall-c.json",
+        "source_packet": "research/source-packets/slakthusguiden.json",
         "attempts": 0,
         "last_obstacle": null
       },
       {
-        "source_id": "fallan",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "source_id": "luma-stockholm",
+        "official_calendar_url": "https://luma.com/stockholm",
         "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
+        "source_packet": "research/source-packets/luma-stockholm.json",
         "attempts": 0,
         "last_obstacle": null
       }
@@ -1017,73 +1195,6 @@
           "attempts": 1,
           "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
         },
-        {
-          "source_id": "stockholm-filmfestival",
-          "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-          "discovery_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/stockholm-filmfestival.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "andētāg",
-          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-          "discovery_urls": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/andētāg.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "visit-stockholm",
-          "official_calendar_url": "https://www.visitstockholm.com/events/",
-          "discovery_urls": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/visit-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "konstrhall-c",
-          "official_calendar_url": "https://konsthallc.se/",
-          "discovery_urls": [
-            "https://konsthallc.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/konstrhall-c.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "fallan",
-          "official_calendar_url": "https://www.fallan.nu/whats-on",
-          "discovery_urls": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fallan.json",
-          "attempts": 0,
-          "last_obstacle": null
-        }
-      ],
-      [
         {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
@@ -1151,7 +1262,9 @@
           "source_packet": "research/source-packets/luma-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "meetup-stockholm",
           "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
@@ -1164,9 +1277,7 @@
           "source_packet": "research/source-packets/meetup-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "tickster-stockholm",
           "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -1232,7 +1343,9 @@
           "source_packet": "research/source-packets/stadsgardsterminalen.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "bio-fagel-bla",
           "official_calendar_url": "https://biofagelbla.se/program/",
@@ -1245,9 +1358,7 @@
           "source_packet": "research/source-packets/bio-fagel-bla.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "opi-lab",
           "official_calendar_url": "https://www.of-public-interest.com/calendar",
@@ -1312,7 +1423,9 @@
           "source_packet": "research/source-packets/sthlm-baile.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "varmeverket",
           "official_calendar_url": "https://www.varmeverket.com/",
@@ -1325,9 +1438,7 @@
           "source_packet": "research/source-packets/varmeverket.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "klubb-kaprifol",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1392,7 +1503,9 @@
           "source_packet": "research/source-packets/filmform.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "frim-stockholm",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -1405,9 +1518,7 @@
           "source_packet": "research/source-packets/frim-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "moderna-museet-stockholm",
           "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
@@ -1472,7 +1583,9 @@
           "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "mdt",
           "official_calendar_url": "https://mdtsthlm.se/kalender",
@@ -1510,9 +1623,7 @@
           "source_packet": "research/source-packets/mdt.json",
           "attempts": 1,
           "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
-        }
-      ],
-      [
+        },
         {
           "source_id": "kulturhuset",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -1658,6 +1769,248 @@
           "source_packet": "research/source-packets/accelerator.json",
           "attempts": 1,
           "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
+        },
+        {
+          "source_id": "stockholm-filmfestival",
+          "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+          "discovery_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://www.stockholmfilmfestival.se/en/festival",
+              "https://www.stockholmfilmfestival.se/festival",
+              "https://www.stockholmfilmfestival.se/en/",
+              "https://www.stockholmfilmfestival.se/",
+              "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+            ],
+            "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+            "leads": [
+              {
+                "url": "https://www.stockholmfilmfestival.se/faq",
+                "finding": "Festival Nov 11–22; year-round member screenings."
+              },
+              {
+                "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+                "finding": "Indexed archive; direct read JS-only."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.stockholmfilmfestival.se/faq",
+              "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+              "https://www.stockholmfilmfestival.se/en/festival",
+              "https://www.stockholmfilmfestival.se/festival",
+              "https://www.stockholmfilmfestival.se/en/",
+              "https://www.stockholmfilmfestival.se/"
+            ]
+          },
+          "source_packet": "research/source-packets/stockholm-filmfestival.json",
+          "attempts": 1,
+          "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
+        },
+        {
+          "source_id": "andētāg",
+          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+          "discovery_urls": [
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "examined_listing_pages": [
+              "https://www.andetag.museum/en/stockholm/",
+              "https://www.andetag.museum/en/stockholm/listening-evenings/",
+              "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "https://www.andetag.museum/en/stockholm/christmas/",
+              "https://www.andetag.museum/en/stockholm/tickets/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.andetag.museum/en/stockholm/",
+              "https://www.andetag.museum/en/stockholm/listening-evenings/",
+              "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "https://www.andetag.museum/en/stockholm/christmas/",
+              "https://www.andetag.museum/en/stockholm/tickets/"
+            ],
+            "attempted_urls": [],
+            "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+            "leads": [
+              {
+                "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+                "finding": "Dec 11 original detail opened; confirm actual terms and booking status."
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+                "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
+            ]
+          },
+          "source_packet": "research/source-packets/andētāg.json",
+          "attempts": 1,
+          "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences."
+        },
+        {
+          "source_id": "visit-stockholm",
+          "official_calendar_url": "https://www.visitstockholm.com/events/",
+          "discovery_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "examined_listing_pages": [
+              "https://www.visitstockholm.com/events/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.visitstockholm.com/events/"
+            ],
+            "attempted_urls": [],
+            "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
+            "leads": [
+              {
+                "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+                "finding": "Index lead"
+              },
+              {
+                "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+                "finding": "Index lead"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+            ]
+          },
+          "source_packet": "research/source-packets/visit-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Full date/category filter results and original organizer checks outstanding."
+        }
+      ],
+      [
+        {
+          "source_id": "konstrhall-c",
+          "official_calendar_url": "https://konsthallc.se/",
+          "discovery_urls": [
+            "https://konsthallc.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://konsthallc.se/"
+            ],
+            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://konsthallc.se/"
+            ]
+          },
+          "source_packet": "research/source-packets/konstrhall-c.json",
+          "attempts": 1,
+          "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review."
+        },
+        {
+          "source_id": "fallan",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
+          "discovery_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "examined_listing_pages": [
+              "https://www.fallan.nu/whats-on"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+              "https://www.fallan.nu/whats-on/jonas-lundqvist",
+              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+              "https://www.fallan.nu/whats-on/cory-wong",
+              "https://www.fallan.nu/whats-on/slakta-comedy"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.fallan.nu/whats-on"
+            ],
+            "attempted_urls": [],
+            "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.",
+            "leads": [
+              {
+                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+                "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
+              },
+              {
+                "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+                "finding": "Dec 12 doors 19"
+              },
+              {
+                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+                "finding": "Dec 12 11–17"
+              },
+              {
+                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+                "finding": "Dec 13 header 11–17 vs body 12–16"
+              },
+              {
+                "url": "https://www.fallan.nu/whats-on/cory-wong",
+                "finding": "Dec 17 doors 19"
+              },
+              {
+                "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+                "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+              "https://www.fallan.nu/whats-on/jonas-lundqvist",
+              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+              "https://www.fallan.nu/whats-on/cory-wong",
+              "https://www.fallan.nu/whats-on/slakta-comedy"
+            ]
+          },
+          "source_packet": "research/source-packets/fallan.json",
+          "attempts": 1,
+          "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
         },
         {
           "source_id": "fotografiska",
@@ -1895,71 +2248,6 @@
         "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
-        "source_id": "stockholm-filmfestival",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-        "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "andētāg",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "visit-stockholm",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "fallan",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -2525,6 +2813,246 @@
         "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
       },
       {
+        "source_id": "stockholm-filmfestival",
+        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "discovery_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+          ],
+          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+          "leads": [
+            {
+              "url": "https://www.stockholmfilmfestival.se/faq",
+              "finding": "Festival Nov 11–22; year-round member screenings."
+            },
+            {
+              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+              "finding": "Indexed archive; direct read JS-only."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.stockholmfilmfestival.se/faq",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "attempts": 1,
+        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
+      },
+      {
+        "source_id": "andētāg",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.andetag.museum/en/stockholm/",
+            "https://www.andetag.museum/en/stockholm/listening-evenings/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "https://www.andetag.museum/en/stockholm/christmas/",
+            "https://www.andetag.museum/en/stockholm/tickets/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.andetag.museum/en/stockholm/",
+            "https://www.andetag.museum/en/stockholm/listening-evenings/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "https://www.andetag.museum/en/stockholm/christmas/",
+            "https://www.andetag.museum/en/stockholm/tickets/"
+          ],
+          "attempted_urls": [],
+          "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+          "leads": [
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+              "finding": "Dec 11 original detail opened; confirm actual terms and booking status."
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
+          ]
+        },
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 1,
+        "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences."
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "attempted_urls": [],
+          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Index lead"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+          ]
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Full date/category filter results and original organizer checks outstanding."
+      },
+      {
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
+        "discovery_urls": [
+          "https://konsthallc.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review."
+      },
+      {
+        "source_id": "fallan",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "https://www.fallan.nu/whats-on/jonas-lundqvist",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "https://www.fallan.nu/whats-on/cory-wong",
+            "https://www.fallan.nu/whats-on/slakta-comedy"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "attempted_urls": [],
+          "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.",
+          "leads": [
+            {
+              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+              "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+              "finding": "Dec 12 doors 19"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+              "finding": "Dec 12 11–17"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+              "finding": "Dec 13 header 11–17 vs body 12–16"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/cory-wong",
+              "finding": "Dec 17 doors 19"
+            },
+            {
+              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+              "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "https://www.fallan.nu/whats-on/jonas-lundqvist",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "https://www.fallan.nu/whats-on/cory-wong",
+            "https://www.fallan.nu/whats-on/slakta-comedy"
+          ]
+        },
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 1,
+        "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
+      },
+      {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
@@ -2666,8 +3194,8 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "00b5ead026d43d79b9be2ff5092b3558a6f8d2c8f27858569990a92ee82742f1",
+  "draft_sha256": "61f350873b6e5c00ba980139da1dddcb444671194065caef45fb12f4275e5e89",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-04T12:46:37.438196+00:00",
+  "generated_at": "2026-12-04T12:47:03.335460+00:00",
   "stalled": false
 }
