@@ -3,8 +3,11 @@ on:
   push:
     paths:
       - issues/next-draft.json
+      - 'research/checkpoints/**'
       - discovery_sources.json
       - edition_lifecycle.py
+      - editorial_checkpoint.py
+      - test_editorial_checkpoint.py
       - test_edition_lifecycle.py
       - test_editorial_queue.py
       - editorial_queue.py
@@ -15,6 +18,8 @@ on:
   pull_request:
     paths:
       - edition_lifecycle.py
+      - editorial_checkpoint.py
+      - test_editorial_checkpoint.py
       - test_edition_lifecycle.py
       - editorial_queue.py
       - research_workpack.py
@@ -31,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue test_research_workpack
+      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue test_research_workpack test_editorial_checkpoint
   prepare:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: regression
@@ -82,7 +87,7 @@ jobs:
             fi
           fi
           if [ "$rc" -eq 2 ]; then
-            echo "::error::Editorial draft unchanged for three hours; publication minimum not met. Inspect canonical queue and worker."
+            echo "::error::Editorial worker stalled (no draft progress or no new full reviews), or checkpoint inbox rejected evidence. Inspect queue fields stalled, closure_stalled, and checkpoint_inbox."
             exit 1
           fi
           exit 0

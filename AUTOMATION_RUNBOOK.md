@@ -360,3 +360,41 @@ Pages deployment. Actual public issue changes and website code still do.
 Draft-progress validation and checkpoint-triggered queue refresh remain active.
 No change to the publication minimum, full-registry target, release schedule,
 subscriber privacy or delivery guards.
+
+
+## Durable editorial checkpoint inbox and closure watchdog
+
+The worker can now save a small immutable per-source JSON packet directly with
+the GitHub create_file action, rather than rewriting the entire canonical draft.
+Write `research/checkpoints/ISSUE-START-to-END/SOURCE/UNIQUE.json` on main (e.g.
+`research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/20261204T221500-01.json`).
+Use exact issue_number, window_start, window_end, source_id, checked_at
+(timezone-aware actual page read), finding, listing_pages, leads (objects with
+url, finding, and original checked_at where different), unresolved_relevant_leads,
+and resolved_urls (only URLs with specific supporting detail in leads). Optional
+events are complete calendar-only event objects with source_id, exact canonical
+URL, title, dates, venue, price, description, booking and final_review. Optional
+source_scan is a complete existing strict source record; only submit it after
+all actual window/eligibility checks and event-pool reconciliation. Never use
+the packet as a claim of inventory or a substitute for editorial evidence.
+
+The existing lifecycle consumes current-window packets on checkpoint push or
+scheduled recovery, validates scope, preserves old evidence, merges exact-URL
+events into both the pool and calendar, and applies a source scan only if
+the strict source audit and all configured discovery URLs pass. Accepted packet
+hashes are recorded in the canonical draft, preventing double application.
+Invalid/conflicting packets stay durable and are reported in checkpoint_inbox;
+they do not prevent other valid packets being applied. Submit corrections as
+new packets; do not edit an accepted packet. A source scan already present is
+not overwritten by inbox ingestion. Direct canonical writes remain available
+for explicit corrections and curation. No real-world verification is performed
+by the merge code; the assistant still must actually read and verify pages.
+A receipt is not a completed review or publication authorization.
+
+The existing scheduled lifecycle now independently tracks completed source-ID
+gains during daytime, even if partial changes keep resetting the byte-level
+stall timer. Three hours without any new strict planning review while sources
+remain outstanding flags closure_stalled, including after the 18-review minimum.
+This makes stuck research visible without trusting the AI task's completion
+label. The watchdog does not restart the AI worker or prove unattended throughput.
+No existing schedules, subscribers, current.json, or publication gates change.

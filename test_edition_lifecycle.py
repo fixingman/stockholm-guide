@@ -85,6 +85,17 @@ class LifecycleTests(unittest.TestCase):
         self.draft.write_text(json.dumps(d))
         self.assertFalse(observe(self.root,r,self.now+timedelta(hours=4)))
 
+    def test_partial_changes_do_not_reset_closure_watchdog(self):
+        r=prepare(self.root,self.now)
+        observe(self.root,r,self.now)
+        d=json.loads(self.draft.read_text())
+        d["review_progress"]["index_checks"]["test"]={"finding":"New partial only"}
+        self.draft.write_text(json.dumps(d))
+        later=prepare(self.root,self.now+timedelta(hours=3))
+        self.assertFalse(observe(self.root,later,self.now+timedelta(hours=3)))
+        self.assertTrue(later["closure_stalled"])
+        self.assertEqual(later["queue"]["reviewed_count"],0)
+
     def test_dst(self):
         # Spring forward: 09 Sunday CEST is exactly 72h after 08 Thursday CET.
         self.assertFalse(window(datetime.fromisoformat("2027-03-25T07:59:59+01:00"))[3])

@@ -6,6 +6,7 @@ from datetime import datetime, date, time, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from editorial_queue import plan
+from editorial_checkpoint import apply_inbox
 
 ZONE = ZoneInfo("Europe/Stockholm")
 # Existing Sunday Release task starts at 09:00 Stockholm; 15:00 is recovery.
@@ -116,8 +117,24 @@ def observe(root, result, now):
     stalled=(9 <= local.hour <= 22
              and not result["queue"]["publication_minimum_met"]
              and now-effective_since>=timedelta(hours=3))
+    # Byte changes alone (partial updates, timestamp churn) must not hide a
+    # stalled completion lane. Independently track genuine review-ID gains.
+    queue = result["queue"]
+    reviewed = set(queue["reviewed_ids"])
+    same_window_day = (prior.get("window_start") == result["window_start"] and
+                       prior.get("observation_date") == local.date().isoformat())
+    baseline = set(prior.get("closure_baseline_ids", [])) if same_window_day else set()
+    gained = reviewed - baseline
+    closure_since = (prior.get("closure_since", now.isoformat()) if same_window_day
+                     and "closure_baseline_ids" in prior and not gained else now.isoformat())
+    closure_stalled = (9 <= local.hour <= 22 and queue["pending_count"] > 0
+                       and now-max(datetime.fromisoformat(closure_since), morning)>=timedelta(hours=3))
+    result["closure_stalled"] = closure_stalled
+    result["closure_since"] = closure_since
     write(state_path,{"draft_sha256":digest,"unchanged_since":since,
-                      "window_start":result["window_start"],"observation_date":local.date().isoformat(),"stalled":stalled})
+                      "window_start":result["window_start"],"observation_date":local.date().isoformat(),
+                      "closure_baseline_ids":sorted(baseline | reviewed), "closure_since":closure_since,
+                      "closure_stalled":closure_stalled, "stalled":stalled})
     return stalled
 
 def main():
@@ -127,10 +144,17 @@ def main():
     args=parser.parse_args()
     now=datetime.fromisoformat(args.now) if args.now else datetime.now(timezone.utc)
     result=prepare(args.root,now)
+    if result["action"] in ("RESUME", "INITIALIZED"):
+        inbox = apply_inbox(args.root, now)
+        if inbox["accepted"]:
+            initial_action = result["action"]
+            result = prepare(args.root, now)
+            result["action"] = initial_action
+        result["checkpoint_inbox"] = inbox
     result["stalled"]=observe(args.root,result,now)
     write(Path(args.root)/"research"/"editorial-work-queue.json",result)
     print(json.dumps(result,ensure_ascii=False,indent=2))
-    return 2 if result["stalled"] else 0
+    return 2 if (result["stalled"] or result.get("closure_stalled") or result.get("checkpoint_inbox", {}).get("rejected")) else 0
 
 if __name__=="__main__":
     raise SystemExit(main())
