@@ -80,7 +80,8 @@ jobs:
             git show FETCH_HEAD:research/editorial-handoff.json > /tmp/editorial-handoff.json || rm -f /tmp/editorial-handoff.json
           fi
           python3 research_workpack.py --handoff /tmp/editorial-handoff.json
-          git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json research/editorial-dispatch.json research/workpacks
+          git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json research/workpacks
+          git add -- research/editorial-dispatch.json
           if [ -d issues/archive ]; then git add -- issues/archive; fi
           if ! git diff --cached --quiet; then
             git config user.name "stockholm-guide lifecycle"
