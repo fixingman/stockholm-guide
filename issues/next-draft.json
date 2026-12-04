@@ -40,8 +40,8 @@
   "review_progress": {
     "attempts": {
       "reimersholme-hotel": {
-        "count": 1,
-        "last_obstacle": "Two organizer event detail pages inaccessible; remaining ticket detail checks and pool reconciliation pending."
+        "count": 2,
+        "last_obstacle": "Organizer page access errors bypassed via organizer-published ticket details; final booking/eligibility reconciliation pending."
       }
     },
     "index_checks": {
@@ -54,13 +54,22 @@
           "https://reimersholmehotel.se/en/upcoming-events/",
           "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
         ],
-        "finding": "All three listings agree on seven in-window cultural events; listings extend from Dec 4 to Jan 22 with no visible pagination. Tickster additionally lists Julbord starting Nov 25, dinner offering not cultural event candidate. Five organizer detail pages read; two returned inaccessible. Ticket detail, price and editorial eligibility reconciliation remain outstanding; no completed source claim.",
+        "finding": "All three listings agree on seven in-window cultural events; listings extend from Dec 4 to Jan 22 with no visible pagination. Tickster additionally lists Julbord starting Nov 25, dinner offering not cultural event candidate. Five organizer detail pages read; two returned inaccessible. Ticket detail, price and editorial eligibility reconciliation remain outstanding; no completed source claim. Direct retries of two inaccessible detail URLs failed; organizer-published Tickster alternatives supplied the programme details and Sleepwalker price. Final eligibility and booking reconciliation remain unresolved.",
         "leads": [
           {
             "url": "https://reimersholmehotel.se/event/beat-poet-society-2/",
             "date": "2026-12-10",
             "time": "18:30",
-            "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail."
+            "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
+            "alternative_checks": [
+              {
+                "checked_at": "2026-12-04T13:10:00+01:00",
+                "url": "https://www.tickster.com/se/en/events/2zbwk075ubm2vj8/2026-12-10/beat-poet-society",
+                "finding": "Organizer Reimersholme Hotel; Dec 10, doors 18:30, programme starts 19:30, Beat Poet Society 20:00. Buy link displayed; price and remaining inventory unconfirmed.",
+                "method": "organizer_published_ticket_page",
+                "original_retry": "Direct web open returned URL not accessible"
+              }
+            ]
           },
           {
             "url": "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
@@ -84,7 +93,16 @@
             "url": "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
             "date": "2026-12-16",
             "time": "20:00",
-            "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail."
+            "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
+            "alternative_checks": [
+              {
+                "checked_at": "2026-12-04T13:10:00+01:00",
+                "url": "https://www.tickster.com/se/sv/events/y8cgr8eaclk76t0/2026-12-16/sleepwalker-releasefest-med-decibel-blonde",
+                "finding": "Organizer Reimersholme Hotel; Dec 16, doors 18:30, stage 20:00; 150 SEK including service fee. Buy link displayed; remaining inventory unconfirmed.",
+                "method": "organizer_published_ticket_page",
+                "original_retry": "Direct web open returned URL not accessible"
+              }
+            ]
           },
           {
             "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
