@@ -1269,6 +1269,15 @@
           "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
           "https://www.andetag.museum/en/stockholm/art-yoga/"
         ]
+      },
+      {
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
+        "candidate_urls": [
+          "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+          "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+        ]
       }
     ]
   },
@@ -1341,6 +1350,10 @@
       "andētāg": {
         "count": 1,
         "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences."
+      },
+      "visit-stockholm": {
+        "count": 1,
+        "last_obstacle": "Full date/category filter results and original organizer checks outstanding."
       }
     },
     "index_checks": {
@@ -2063,6 +2076,30 @@
         "unresolved_relevant_leads": [
           "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
           "https://www.andetag.museum/en/stockholm/art-yoga/"
+        ]
+      },
+      "visit-stockholm": {
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "attempted_urls": [],
+        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
+        "leads": [
+          {
+            "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "finding": "Index lead"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "finding": "Index lead"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+          "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
         ]
       }
     }
