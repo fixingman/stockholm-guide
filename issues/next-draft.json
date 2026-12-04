@@ -1278,6 +1278,12 @@
           "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
           "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
         ]
+      },
+      {
+        "source_id": "konstrhall-c",
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1354,6 +1360,10 @@
       "visit-stockholm": {
         "count": 1,
         "last_obstacle": "Full date/category filter results and original organizer checks outstanding."
+      },
+      "konstrhall-c": {
+        "count": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review."
       }
     },
     "index_checks": {
@@ -2100,6 +2110,20 @@
         "unresolved_relevant_leads": [
           "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
           "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+        ]
+      },
+      "konstrhall-c": {
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [],
+        "attempted_urls": [
+          "https://konsthallc.se/"
+        ],
+        "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://konsthallc.se/"
         ]
       }
     }
