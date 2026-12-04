@@ -1,12 +1,12 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 007: 2026-12-06–2026-12-19**
-Public source probe: 2026-12-04T13:23:21.849253+00:00
-**49/49 sources in 7 batches; 1956 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-04T14:53:16.196081+00:00
+**49/49 sources in 7 batches; 1865 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
 ## Batch 1
-- reimersholme-hotel — 35 links (31 not in last issue); index_reachable
+- reimersholme-hotel — 19 links (15 not in last issue); index_reachable
 - fylkingen — 12 links (9 not in last issue); index_reachable
 - fotografiska — 22 links (19 not in last issue); index_reachable
 - mdt — 3 links (3 not in last issue); index_reachable
@@ -37,12 +37,12 @@ Do not release or describe these links as verified. Work from original organizer
 - evenemangstockholm — 133 links (133 not in last issue); index_reachable
 - slakthusguiden — 20 links (20 not in last issue); index_reachable
 - luma-stockholm — 6 links (6 not in last issue); index_reachable
-- meetup-stockholm — 46 links (46 not in last issue); index_reachable
-- tickster-stockholm — 68 links (68 not in last issue); index_reachable
+- meetup-stockholm — 47 links (47 not in last issue); index_reachable
+- tickster-stockholm — 0 links (0 not in last issue); index_unavailable
 - stockholm-events-cross-index — 345 links (345 not in last issue); index_reachable
 
 ## Batch 5
-- kollektivet-livet — 33 links (26 not in last issue); index_reachable
+- kollektivet-livet — 25 links (18 not in last issue); index_reachable
 - richter-holtermann — 0 links (0 not in last issue); index_unavailable
 - stadsgardsterminalen — 26 links (26 not in last issue); index_reachable
 - bio-fagel-bla — 99 links (95 not in last issue); index_reachable
