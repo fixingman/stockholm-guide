@@ -8,6 +8,8 @@ on:
       - test_edition_lifecycle.py
       - test_editorial_queue.py
       - editorial_queue.py
+      - research_workpack.py
+      - test_research_workpack.py
       - source_coverage.py
       - .github/workflows/editorial-lifecycle.yml
   pull_request:
@@ -15,6 +17,8 @@ on:
       - edition_lifecycle.py
       - test_edition_lifecycle.py
       - editorial_queue.py
+      - research_workpack.py
+      - test_research_workpack.py
       - source_coverage.py
       - .github/workflows/editorial-lifecycle.yml
   schedule:
@@ -27,7 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue
+      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue test_research_workpack
   prepare:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: regression
@@ -58,7 +62,7 @@ jobs:
             echo "No editorial mutation: $action"
             exit 0
           fi
-          git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json
+          # Read one bulk handoff from the existing discovery branch. Missing or\n          # stale packets become explicit live-review requirements, never approvals.\n          rm -f /tmp/editorial-handoff.json\n          if git fetch origin source-audit; then\n            git show FETCH_HEAD:research/editorial-handoff.json > /tmp/editorial-handoff.json || rm -f /tmp/editorial-handoff.json\n          fi\n          python3 research_workpack.py --handoff /tmp/editorial-handoff.json\n          git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json research/workpacks
           if [ -d issues/archive ]; then git add -- issues/archive; fi
           if ! git diff --cached --quiet; then
             git config user.name "stockholm-guide lifecycle"
