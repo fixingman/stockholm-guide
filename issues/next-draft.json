@@ -769,6 +769,14 @@
           "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
           "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
         ]
+      },
+      {
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+        "candidate_urls": [
+          "https://kulturhusetstadsteatern.se/kalender"
+        ]
       }
     ]
   },
@@ -801,6 +809,10 @@
       "dansens-hus": {
         "count": 1,
         "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
+      },
+      "kulturhuset": {
+        "count": 1,
+        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
       }
     },
     "index_checks": {
@@ -1203,6 +1215,27 @@
         "unresolved_relevant_leads": [
           "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
           "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+        ],
+        "latest_followup_at": "2026-12-04T13:42:58+01:00"
+      },
+      "kulturhuset": {
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender"
+        ],
+        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+        "leads": [
+          {
+            "url": "https://kulturhusetstadsteatern.se/kalender",
+            "finding": "Calendar text has no event records; alternate category pages required",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://kulturhusetstadsteatern.se/kalender"
         ],
         "latest_followup_at": "2026-12-04T13:42:58+01:00"
       }
