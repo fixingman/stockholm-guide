@@ -20,11 +20,96 @@
     "source_scans": [],
     "eligible_verified_events": [],
     "registry_count": 49,
-    "partial_reviews": []
+    "partial_reviews": [
+      {
+        "source_id": "reimersholme-hotel",
+        "checked_at": "2026-12-04T13:03:46+01:00",
+        "finding": "All three listings agree on seven in-window cultural events; listings extend from Dec 4 to Jan 22 with no visible pagination. Tickster additionally lists Julbord starting Nov 25, dinner offering not cultural event candidate. Five organizer detail pages read; two returned inaccessible. Ticket detail, price and editorial eligibility reconciliation remain outstanding; no completed source claim.",
+        "candidate_urls": [
+          "https://reimersholmehotel.se/event/beat-poet-society-2/",
+          "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
+          "https://reimersholmehotel.se/event/julmarknad-4/",
+          "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
+          "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
+          "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
+          "https://reimersholmehotel.se/event/stand-up-yours-8/"
+        ]
+      }
+    ]
   },
   "review_progress": {
-    "attempts": {},
-    "index_checks": {}
+    "attempts": {
+      "reimersholme-hotel": {
+        "count": 1,
+        "last_obstacle": "Two organizer event detail pages inaccessible; remaining ticket detail checks and pool reconciliation pending."
+      }
+    },
+    "index_checks": {
+      "reimersholme-hotel": {
+        "checked_at": "2026-12-04T13:03:46+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "finding": "All three listings agree on seven in-window cultural events; listings extend from Dec 4 to Jan 22 with no visible pagination. Tickster additionally lists Julbord starting Nov 25, dinner offering not cultural event candidate. Five organizer detail pages read; two returned inaccessible. Ticket detail, price and editorial eligibility reconciliation remain outstanding; no completed source claim.",
+        "leads": [
+          {
+            "url": "https://reimersholmehotel.se/event/beat-poet-society-2/",
+            "date": "2026-12-10",
+            "time": "18:30",
+            "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail."
+          },
+          {
+            "url": "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
+            "date": "2026-12-11",
+            "time": "20:00",
+            "finding": "Swedish roots reggae; doors 18:30; booking linked; price/stock unresolved."
+          },
+          {
+            "url": "https://reimersholmehotel.se/event/julmarknad-4/",
+            "date": "2026-12-12",
+            "time": "12:00",
+            "finding": "Market runs Dec 12–13, 12–16 both days; price not stated; dinner separate."
+          },
+          {
+            "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
+            "date": "2026-12-13",
+            "time": "20:00",
+            "finding": "Album release brass band; doors 18:30; 230 SEK includes CD; stock unresolved."
+          },
+          {
+            "url": "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
+            "date": "2026-12-16",
+            "time": "20:00",
+            "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail."
+          },
+          {
+            "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
+            "date": "2026-12-17",
+            "time": "20:00",
+            "finding": "Reggae and hip-hop live programme; doors 18:30; 120 SEK plus fee; stock unresolved."
+          },
+          {
+            "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
+            "date": "2026-12-19",
+            "time": "19:30",
+            "finding": "Comedy, drag kings and DJ; price/stock unresolved."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://reimersholmehotel.se/event/beat-poet-society-2/",
+          "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
+          "https://reimersholmehotel.se/event/julmarknad-4/",
+          "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
+          "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
+          "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
+          "https://reimersholmehotel.se/event/stand-up-yours-8/"
+        ]
+      }
+    }
   },
   "draft_notes": [
     "Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks."
