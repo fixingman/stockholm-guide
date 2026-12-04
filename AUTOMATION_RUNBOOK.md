@@ -286,3 +286,35 @@ the unchanged strict audit. Preserve all prior evidence and verified event-pool
 entries. The worker should attempt several distinct sources per run, continuing
 until time/capability limits genuinely prevent further work. Never count an
 attempt, a batch or a successful CI result as editorial coverage.
+
+
+## Continuous editorial waves and checkpoint-driven queue refresh
+
+The lifecycle workflow now runs after external changes to the canonical draft
+or registry as well as on its existing schedule. It rebuilds from latest main,
+records the SHA-256 of exact draft and registry bytes, and retries rejected
+non-forced pushes up to five times from fresh main. It never writes current.json.
+GitHub Actions' own token-authored queue commits do not recursively trigger
+another run. Concurrent external checkpoints may supersede a queued job; each
+job uses latest main, and the worker must still consult live draft evidence.
+
+`research_waves` contains every pending source, in ordered groups of at most six.
+`research_batch` is the first wave only, not a run boundary. Documented blocked
+sources remain in later retry waves; they do not count as reviewed.
+Keep a run-local set of attempted source IDs. After each source or partial
+page-set checkpoint, reload canonical draft, advance to the next distinct
+source, and continue through all remaining waves until real capability/time
+limits intervene. When Python is available, pass repeated
+`--attempted-this-run SOURCE_ID` to editorial_queue.py to obtain updated waves;
+otherwise apply the same filter to the latest queue and actual draft. This
+filter only controls the current run's work; it never removes incomplete
+sources from pending_sources or remaining_review_ids. On the next run, retries
+are eligible again. Do not wait for a queue refresh after each commit.
+
+Do not stop after six sources or after the publication minimum; 18 is the
+publication gate, not the research target. Before returning, report the actual
+attempted IDs, genuinely completed IDs, remaining IDs, latest SHA, and concrete
+reason for stopping if actionable work remains. A successful planning test
+does not demonstrate that an AI worker executed every wave. Verify actual
+canonical source evidence and the strict audit before claiming editorial
+completion. No schedules, email authorization, or release gates change.
