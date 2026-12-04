@@ -760,6 +760,15 @@
           "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
           "https://tickets-stockholm.fotografiska.com/events/?lang=en"
         ]
+      },
+      {
+        "source_id": "dansens-hus",
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.",
+        "candidate_urls": [
+          "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+          "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+        ]
       }
     ]
   },
@@ -788,6 +797,10 @@
       "mdt": {
         "count": 1,
         "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
+      },
+      "dansens-hus": {
+        "count": 1,
+        "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       }
     },
     "index_checks": {
@@ -1165,6 +1178,33 @@
           "https://mdtsthlm.se/en/calendar",
           "https://hojden.house/en/events/cultural-policy-gathering-iii"
         ]
+      },
+      "dansens-hus": {
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://dansenshus.se/",
+          "https://dansenshus.se/program/"
+        ],
+        "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.",
+        "leads": [
+          {
+            "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "finding": "Eight in-window sessions; booking link Ticketmaster",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+            "finding": "Dec 19 13:00; 50 SEK; workshop age/level review pending",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+          "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+        ],
+        "latest_followup_at": "2026-12-04T13:42:58+01:00"
       }
     }
   },
