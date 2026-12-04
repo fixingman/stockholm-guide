@@ -1367,6 +1367,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1475,6 +1481,10 @@
       "slakthusguiden": {
         "count": 1,
         "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate."
+      },
+      "luma-stockholm": {
+        "count": 1,
+        "last_obstacle": "Check individual original event URLs and dates across all four indexes."
       }
     },
     "index_checks": {
@@ -2362,6 +2372,27 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://slakthusguiden.se/en/evenemang"
+        ]
+      },
+      "luma-stockholm": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "attempted_urls": [],
+        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
         ]
       }
     }
