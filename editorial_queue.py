@@ -9,7 +9,33 @@ import argparse
 import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from source_coverage import audit, BLOCKED, issue_index, MINIMUM_REVIEWED_SOURCES
+from source_coverage import audit, BLOCKED, issue_index, MINIMUM_REVIEWED_SOURCES, timestamp
+
+
+def discovery_urls(src):
+    """Expose every explicitly configured public discovery index, not just primary."""
+    urls = [src["official_calendar_url"]]
+    for key in ("official_calendar_en_url", "organizer_ticket_calendar_url"):
+        if src.get(key):
+            urls.append(src[key])
+    urls.extend(src.get("additional_discovery_urls") or [])
+    return list(dict.fromkeys(urls))
+
+
+def resume_hint(check, draft, now):
+    """Planning hints only; never convert partial evidence into a valid source scan."""
+    if not isinstance(check, dict):
+        return None
+    checked = timestamp(check.get("checked_at"))
+    if (not checked or not timedelta(0) <= now-checked <= timedelta(hours=72)
+        or any(check.get(k) != draft.get(k) for k in ("window_start", "window_end"))
+        or not check.get("listing_pages")):
+        return None
+    unresolved = check.get("unresolved_relevant_leads")
+    return {"checked_at": check["checked_at"],
+            "examined_listing_pages": check["listing_pages"],
+            "unresolved_relevant_leads": unresolved if isinstance(unresolved, list) else None,
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."}
 
 
 def plan(draft, registry, *, now=None, limit=5):
@@ -39,7 +65,9 @@ def plan(draft, registry, *, now=None, limit=5):
         pending.append({
             "source_id": key,
             "official_calendar_url": src["official_calendar_url"],
-            "reason": "unreviewed" if not rows else "incomplete, invalid or stale full-window review",
+            "discovery_urls": discovery_urls(src),
+            "reason": "partial review" if key in index_checks else ("unreviewed" if not rows else "incomplete, invalid or stale full-window review"),
+            "resume_hint": resume_hint(index_checks.get(key), draft, now),
             "prior_index_check": index_checks.get(key),
             "source_packet": "research/source-packets/" + key + ".json",
             "attempts": int(attempt.get("count", 0)),
@@ -48,6 +76,14 @@ def plan(draft, registry, *, now=None, limit=5):
     # An inaccessible source must not prevent every other source being reached.
     # Work on least-attempted sources first; tie-break by registry order.
     pending.sort(key=lambda p: (p["attempts"], ids.index(p["source_id"])))
+    # Reserve one slot for actionable saved work; the rest still advance
+    # untouched/least-attempted sources. A single difficult site cannot consume
+    # an entire run. The list is advisory, never a completion quota.
+    resumable = [p for p in pending if p.get("resume_hint")]
+    if resumable:
+        first = resumable[0]
+        pending.remove(first)
+        pending.insert(0, first)
     allowed_blocked = max(2, len(ids)//5)
     if len(blocked) > allowed_blocked:
         pending.extend({
@@ -72,6 +108,8 @@ def plan(draft, registry, *, now=None, limit=5):
         "reviewed_ids": reviewed,
         "blocked_ids": blocked,
         "next_sources": pending[:limit],
+        "research_batch": pending[:max(5, min(limit, 6))],
+        "batch_note": "Start with one actionable continuation and several other sources; commit each real checkpoint and continue while time permits. No source or candidate completion quota.",
         "pending_sources": pending,
         "coverage_complete": complete,
         "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation.",
