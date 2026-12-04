@@ -1415,6 +1415,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Public programme includes Dec 7 Paper Tiger 17:30 and You Can See Everything 19:50, Dec 8 Jävla karlar 15:00 and Wild Horse Nine 17:30. Extensive schedule requires full-window and editorial fit review.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "opi-lab",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1555,6 +1561,10 @@
       "bio-fagel-bla": {
         "count": 1,
         "last_obstacle": "Inspect complete dates and distinguish special programming from routine screenings; verify ticket links."
+      },
+      "opi-lab": {
+        "count": 1,
+        "last_obstacle": "Find readable official listing or alternate public organizer pages."
       }
     },
     "index_checks": {
@@ -2578,6 +2588,23 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://biofagelbla.se/program/"
+        ]
+      },
+      "opi-lab": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.of-public-interest.com/calendar"
+        ],
+        "attempted_urls": [
+          "https://www.of-public-interest.com/calendar"
+        ],
+        "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://www.of-public-interest.com/calendar"
         ]
       }
     }
