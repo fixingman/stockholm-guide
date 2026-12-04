@@ -1349,6 +1349,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "resident-advisor",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1445,6 +1451,10 @@
       "nattljud": {
         "count": 1,
         "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers."
+      },
+      "resident-advisor": {
+        "count": 1,
+        "last_obstacle": "Apply date window and inspect all relevant organizer detail pages."
       }
     },
     "index_checks": {
@@ -2287,6 +2297,21 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://nattljud.se/en"
+        ]
+      },
+      "resident-advisor": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://ra.co/events/se/Stockholm"
+        ],
+        "attempted_urls": [],
+        "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://ra.co/events/se/Stockholm"
         ]
       }
     }
