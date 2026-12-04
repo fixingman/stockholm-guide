@@ -723,6 +723,23 @@
         ],
         "resolved_at": "2026-12-04T13:32:32+01:00",
         "resolution": "Full-window source review completed; earlier evidence retained."
+      },
+      {
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-04T13:35:05+01:00",
+        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+        "candidate_urls": [
+          "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+          "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+          "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+          "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+          "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+          "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+          "https://stockholm.fotografiska.com/en/events/guided-tours",
+          "https://stockholm.fotografiska.com/en/events/stroller-tour",
+          "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+          "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+        ]
       }
     ]
   },
@@ -743,6 +760,10 @@
       "weld": {
         "count": 1,
         "last_obstacle": "Homepage challenge resolved with direct retry; ticket inventory not verified."
+      },
+      "fotografiska": {
+        "count": 1,
+        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
       }
     },
     "index_checks": {
@@ -995,6 +1016,73 @@
           }
         ],
         "unresolved_relevant_leads": []
+      },
+      "fotografiska": {
+        "checked_at": "2026-12-04T13:35:05+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://stockholm.fotografiska.com/en/events",
+          "https://stockholm.fotografiska.com/en/live",
+          "https://stockholm.fotografiska.com/en/in-focus",
+          "https://stockholm.fotografiska.com/en/academy",
+          "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+        ],
+        "attempted_urls": [],
+        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+        "leads": [
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "finding": "Dec 6 14–15; regular 250 SEK; booking link"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+            "finding": "Dec 11 19–22:30; sold out, exclude"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "finding": "Dec 13 15–17:30; admission included; advance booking advised"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
+            "finding": "Dec 10 11:00, 40 min; parent/infant audience"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+            "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://stockholm.fotografiska.com/en/exhibition",
+          "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+          "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+          "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+          "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+          "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+          "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+          "https://stockholm.fotografiska.com/en/events/guided-tours",
+          "https://stockholm.fotografiska.com/en/events/stroller-tour"
+        ]
       }
     }
   },
