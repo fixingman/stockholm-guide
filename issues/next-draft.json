@@ -1361,6 +1361,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "slakthusguiden",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1465,6 +1471,10 @@
       "evenemangstockholm": {
         "count": 1,
         "last_obstacle": "Inspect December date-filtered calendar and categories."
+      },
+      "slakthusguiden": {
+        "count": 1,
+        "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate."
       }
     },
     "index_checks": {
@@ -2337,6 +2347,21 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://www.evenemangstockholm.se/karta"
+        ]
+      },
+      "slakthusguiden": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "attempted_urls": [],
+        "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://slakthusguiden.se/en/evenemang"
         ]
       }
     }
