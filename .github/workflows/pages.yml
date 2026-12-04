@@ -2,6 +2,22 @@ name: Publish Stockholm Guide preview
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - issues/next-draft.json
+      - issues/archive/**
+      - research/**
+      - editorial_queue.py
+      - edition_lifecycle.py
+      - research_workpack.py
+      - editorial_handoff.py
+      - source_browser_sweep.py
+      - source_sweep.py
+      - test_editorial_queue.py
+      - test_edition_lifecycle.py
+      - test_research_workpack.py
+      - AUTOMATION_RUNBOOK.md
+      - .github/workflows/editorial-lifecycle.yml
+      - .github/workflows/source-sweep.yml
   workflow_dispatch:
 permissions:
   contents: write

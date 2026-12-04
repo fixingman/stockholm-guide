@@ -318,3 +318,45 @@ reason for stopping if actionable work remains. A successful planning test
 does not demonstrate that an AI worker executed every wave. Verify actual
 canonical source evidence and the strict audit before claiming editorial
 completion. No schedules, email authorization, or release gates change.
+
+
+## Completion-first research and compact workpacks
+
+The Python queue allocates up to three priority slots per six-source wave to
+fresh partial reviews with specific saved leads, then three to other pending
+sources. This ranking is a heuristic, not a completion claim. All remaining
+sources still appear in waves; do not stop at six, at 18, or when one site fails.
+Finish actionable listing/detail checks and reconcile the complete eligible pool
+before promoting a source. Record concrete outstanding URLs, not merely a
+homepage or an intention to investigate.
+
+After each canonical draft push, lifecycle builds `research/workpacks/manifest.json`
+and compact numbered wave files from one bulk `source-audit` handoff plus the
+live queue and draft. Use the manifest and relevant wave files instead of 49
+individual packet reads. If packet data is stale (>6h), wrong-window, or missing,
+inspect official live calendars. ISO date hints prioritize candidates but never
+exclude them: recurring or multi-day events can overlap the window. All exact
+candidate URL variants are preserved; normalized URL keys are lookup hints only.
+
+The workpack contains same-issue saved event matches with exact original URL,
+source, title, dates, venue, price, booking status and original review timestamp.
+Reuse established facts when identity is independently confirmed; never add a
+second copy of an already represented event or automatically count the second
+source as reviewed. Conflicting facts and alias URLs require resolution. Recheck
+mutable details and final 24h event / 72h source freshness. Missing or unknown
+booking status is never converted to an availability claim.
+
+The existing anonymous Chromium public source sweep now captures readable DOM
+text and follows up to three pages via same-origin next-page links or exact
+read-only listing expansion buttons. Snapshots carry capture time, truncation,
+pagination controls and errors; browser evidence still requires actual editorial
+inspection. No authentication, CAPTCHA bypass, ticket purchase or RSVP.
+The sweep includes the difficult source IDs observed in Issue 007 and all
+configured official language/ticket/category indexes. A browser snapshot may
+be incomplete, stale, or blocked; never use a probe as a source review.
+
+Research-only changes to next-draft, archive and research data no longer trigger
+Pages deployment. Actual public issue changes and website code still do.
+Draft-progress validation and checkpoint-triggered queue refresh remain active.
+No change to the publication minimum, full-registry target, release schedule,
+subscriber privacy or delivery guards.

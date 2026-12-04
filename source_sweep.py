@@ -137,7 +137,7 @@ def discover_links(base, links):
 
 
 def inspect(source, timeout=12, retries=2):
-    urls = [source["official_calendar_url"]] + source.get("additional_discovery_urls", [])
+    urls = [source["official_calendar_url"]] + [source[k] for k in ("official_calendar_en_url", "organizer_ticket_calendar_url") if source.get(k)] + source.get("additional_discovery_urls", [])
     if not all(safe_https(x) for x in urls):
         raise ValueError("Invalid configured public discovery URL")
     urls = list(dict.fromkeys(urls))

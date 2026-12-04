@@ -15,6 +15,8 @@ on:
     paths:
       - source_sweep.py
       - source_browser_sweep.py
+      - research_workpack.py
+      - test_research_workpack.py
       - source_review_checklist.py
       - editorial_handoff.py
       - test_editorial_handoff.py
@@ -51,7 +53,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Test complete source discovery and packet handoff
-        run: python -m unittest test_full_source_discovery test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract test_editorial_queue
+        run: python -m unittest test_full_source_discovery test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract test_editorial_queue test_research_workpack
   public-index-probe:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
@@ -64,7 +66,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate 100% source accounting rules (offline)
-        run: python -m unittest test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract test_full_source_discovery test_editorial_queue
+        run: python -m unittest test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract test_full_source_discovery test_editorial_queue test_research_workpack
       - name: Attempt every official public source and configured category page
         run: |
           python source_sweep.py --registry discovery_sources.json --output /tmp/source-probe.json --workers 7 --timeout 12 --retries 2

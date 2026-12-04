@@ -63,6 +63,7 @@ def build_handoff(registry, probe, checklist, current_issue, *, now=None):
                 "official_calendar_url": src["official_calendar_url"],
                 "additional_discovery_urls": src.get("additional_discovery_urls", []),
                 "probe_status": observed.get("probe_status"),
+                "browser_attempts": observed.get("browser_attempts", []),
                 "index_followup_required": bool(observed.get("index_followup_required")),
                 "checked_urls_required": reviewed[src["id"]].get("required_urls", []),
                 "unverified_candidates": choices,
