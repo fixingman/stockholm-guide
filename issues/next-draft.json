@@ -1260,6 +1260,15 @@
           "https://www.stockholmfilmfestival.se/faq",
           "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
         ]
+      },
+      {
+        "source_id": "andētāg",
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+        "candidate_urls": [
+          "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+          "https://www.andetag.museum/en/stockholm/art-yoga/"
+        ]
       }
     ]
   },
@@ -1328,6 +1337,10 @@
       "stockholm-filmfestival": {
         "count": 1,
         "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
+      },
+      "andētāg": {
+        "count": 1,
+        "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences."
       }
     },
     "index_checks": {
@@ -2022,6 +2035,34 @@
           "https://www.stockholmfilmfestival.se/festival",
           "https://www.stockholmfilmfestival.se/en/",
           "https://www.stockholmfilmfestival.se/"
+        ]
+      },
+      "andētāg": {
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.andetag.museum/en/stockholm/",
+          "https://www.andetag.museum/en/stockholm/listening-evenings/",
+          "https://www.andetag.museum/en/stockholm/art-yoga/",
+          "https://www.andetag.museum/en/stockholm/christmas/",
+          "https://www.andetag.museum/en/stockholm/tickets/"
+        ],
+        "attempted_urls": [],
+        "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+        "leads": [
+          {
+            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+            "finding": "Dec 11 original detail opened; confirm actual terms and booking status."
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+          "https://www.andetag.museum/en/stockholm/art-yoga/"
         ]
       }
     }
