@@ -24,156 +24,54 @@
     "blocked_ids": [],
     "next_sources": [
       {
-        "source_id": "fotografiska",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-        "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "examined_listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
-            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/stroller-tour"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
-          ],
-          "attempted_urls": [],
-          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
-          "leads": [
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-              "finding": "Dec 6 14–15; regular 250 SEK; booking link"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
-              "finding": "Dec 11 19–22:30; sold out, exclude"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-              "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-              "finding": "Dec 13 15–17:30; admission included; advance booking advised"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-              "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-              "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
-              "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
-              "finding": "Dec 10 11:00, 40 min; parent/infant audience"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-              "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-              "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
-            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/stroller-tour"
-          ]
-        },
-        "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 1,
-        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
-      },
-      {
         "source_id": "dansens-hus",
         "official_calendar_url": "https://dansenshus.se/",
         "discovery_urls": [
           "https://dansenshus.se/"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://dansenshus.se/",
+            "https://dansenshus.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://dansenshus.se/",
+            "https://dansenshus.se/program/"
+          ],
+          "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.",
+          "leads": [
+            {
+              "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+              "finding": "Eight in-window sessions; booking link Ticketmaster",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+              "finding": "Dec 19 13:00; 50 SEK; workshop age/level review pending",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
         "source_packet": "research/source-packets/dansens-hus.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "kulturhuset",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "accelerator",
-        "official_calendar_url": "https://acceleratorsu.art/",
-        "discovery_urls": [
-          "https://acceleratorsu.art/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/accelerator.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null
+        "attempts": 1,
+        "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
         "source_id": "fargfabriken",
@@ -723,9 +621,233 @@
         "source_packet": "research/source-packets/mdt.json",
         "attempts": 1,
         "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
-      }
-    ],
-    "research_batch": [
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
+      },
+      {
+        "source_id": "accelerator",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://acceleratorsu.art/",
+            "https://acceleratorsu.art/evenemang/",
+            "https://acceleratorsu.art/evenemang/page/2/",
+            "https://acceleratorsu.art/utstallning/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+            "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+            "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+            "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+            "https://acceleratorsu.art/evenemang/desire-paths-2/",
+            "https://acceleratorsu.art/evenemang/drowsy-2/",
+            "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://acceleratorsu.art/",
+            "https://acceleratorsu.art/evenemang/",
+            "https://acceleratorsu.art/evenemang/page/2/",
+            "https://acceleratorsu.art/utstallning/"
+          ],
+          "finding": "Calendar page 1 shows Dec 6 intro, Dec 9 and 12 Öberg/Arvefjord, Dec 12/13 intros and January dates; page 2 starts January. Today homepage newly lists Curating Art programme Dec 9–13, Desire Paths and Drowsy absent from older calendar snapshot. Both exhibitions run through Feb 14. Original detail pages for two performances (13–15 free drop-in), two intros, Desire Paths (Dec 9–13 18:30–20 free), Drowsy (Dec 10 15:30–16:30 free, conflicting advance-registration wording between overview and detail), and programme overview opened. Overview also lists Christina Wurm dance and The ground between us walk; resolve these additional leads and current category pages before full review.",
+          "leads": [
+            {
+              "url": "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+              "finding": "Exhibition 12 Sep–14 Feb 2027",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+              "finding": "Exhibition 12 Sep–14 Feb 2027",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+              "finding": "Dec 9 13–15 free",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+              "finding": "Dec 12 13–15 free",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+              "finding": "Dec 6 14:00",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+              "finding": "Dec 12–13 14:00",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/desire-paths-2/",
+              "finding": "Dec 9–13 18:30–20 free",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/drowsy-2/",
+              "finding": "Dec 10 15:30–16:30 free, registration conflict",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
+              "finding": "OtherWise: further Christina Wurm and ground between us details",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+            "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+            "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+            "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+            "https://acceleratorsu.art/evenemang/desire-paths-2/",
+            "https://acceleratorsu.art/evenemang/drowsy-2/",
+            "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 1,
+        "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/kalender/",
+            "https://bonnierskonsthall.se/utstallningar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/event/babytorsdag-64/",
+            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/kalender/",
+            "https://bonnierskonsthall.se/utstallningar/"
+          ],
+          "finding": "Current chronological calendar lists Dec 10 baby tour, Dec 11 jury talk, Dec 12 family tour, Dec 13 art tour, then Jan 7 onwards; calendar has more button after January. Two exhibitions begin Dec 9 through Feb 14. All six detail pages opened but detail text for event terms needs reading; calendar categories and any opening event remain to check.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+              "finding": "Dec 9–Feb 14",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+              "finding": "Dec 9–Feb 14",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/babytorsdag-64/",
+              "finding": "Dec 10",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+              "finding": "Dec 11",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+              "finding": "Dec 12",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/en-timme-konst-122/",
+              "finding": "Dec 13",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/event/babytorsdag-64/",
+            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 1,
+        "last_obstacle": "Read actual event detail terms and category lists; confirm opening event, fit, booking and pool."
+      },
       {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -740,7 +862,9 @@
             "https://stockholm.fotografiska.com/en/live",
             "https://stockholm.fotografiska.com/en/in-focus",
             "https://stockholm.fotografiska.com/en/academy",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en"
           ],
           "unresolved_relevant_leads": [
             "https://stockholm.fotografiska.com/en/exhibition",
@@ -751,7 +875,11 @@
             "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
             "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
             "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/stroller-tour"
+            "https://stockholm.fotografiska.com/en/events/stroller-tour",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
@@ -764,10 +892,12 @@
             "https://stockholm.fotografiska.com/en/live",
             "https://stockholm.fotografiska.com/en/in-focus",
             "https://stockholm.fotografiska.com/en/academy",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en"
           ],
           "attempted_urls": [],
-          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.",
           "leads": [
             {
               "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
@@ -808,6 +938,31 @@
             {
               "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
               "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+              "finding": "13 Nov–31 Dec 2026; Life is But a Day",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+              "finding": "23 Oct 2026–9 May 2027; Father",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+              "finding": "3 Oct 2026–7 Feb 2027; Are Men OK?",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+              "finding": "28 Aug 2026–7 Feb 2027; The Unmeasurable",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+              "finding": "Current ticket index; prices and sold-out label verified",
+              "checked_at": "2026-12-04T13:42:58+01:00"
             }
           ],
           "unresolved_relevant_leads": [
@@ -819,64 +974,69 @@
             "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
             "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
             "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/stroller-tour"
-          ]
+            "https://stockholm.fotografiska.com/en/events/stroller-tour",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
         },
         "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 1,
-        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
-      },
+        "attempts": 2,
+        "last_obstacle": "Finish eligible event pool reconciliation and check actual upcoming exhibition tab for starts in window."
+      }
+    ],
+    "research_batch": [
       {
         "source_id": "dansens-hus",
         "official_calendar_url": "https://dansenshus.se/",
         "discovery_urls": [
           "https://dansenshus.se/"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://dansenshus.se/",
+            "https://dansenshus.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://dansenshus.se/",
+            "https://dansenshus.se/program/"
+          ],
+          "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.",
+          "leads": [
+            {
+              "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+              "finding": "Eight in-window sessions; booking link Ticketmaster",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+              "finding": "Dec 19 13:00; 50 SEK; workshop age/level review pending",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
         "source_packet": "research/source-packets/dansens-hus.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "kulturhuset",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "accelerator",
-        "official_calendar_url": "https://acceleratorsu.art/",
-        "discovery_urls": [
-          "https://acceleratorsu.art/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/accelerator.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null
+        "attempts": 1,
+        "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
         "source_id": "fargfabriken",
@@ -890,161 +1050,111 @@
         "source_packet": "research/source-packets/fargfabriken.json",
         "attempts": 0,
         "last_obstacle": null
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "discovery_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "andētāg",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null
       }
     ],
     "research_waves": [
       [
-        {
-          "source_id": "fotografiska",
-          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-          "discovery_urls": [
-            "https://stockholm.fotografiska.com/en/events"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "examined_listing_pages": [
-              "https://stockholm.fotografiska.com/en/events",
-              "https://stockholm.fotografiska.com/en/live",
-              "https://stockholm.fotografiska.com/en/in-focus",
-              "https://stockholm.fotografiska.com/en/academy",
-              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
-            ],
-            "unresolved_relevant_leads": [
-              "https://stockholm.fotografiska.com/en/exhibition",
-              "https://tickets-stockholm.fotografiska.com/events/?lang=en",
-              "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-              "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-              "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-              "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-              "https://stockholm.fotografiska.com/en/events/guided-tours",
-              "https://stockholm.fotografiska.com/en/events/stroller-tour"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://stockholm.fotografiska.com/en/events",
-              "https://stockholm.fotografiska.com/en/live",
-              "https://stockholm.fotografiska.com/en/in-focus",
-              "https://stockholm.fotografiska.com/en/academy",
-              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
-            ],
-            "attempted_urls": [],
-            "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
-            "leads": [
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-                "finding": "Dec 6 14–15; regular 250 SEK; booking link"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
-                "finding": "Dec 11 19–22:30; sold out, exclude"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-                "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-                "finding": "Dec 13 15–17:30; admission included; advance booking advised"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-                "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-                "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
-                "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
-                "finding": "Dec 10 11:00, 40 min; parent/infant audience"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-                "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
-              },
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-                "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://stockholm.fotografiska.com/en/exhibition",
-              "https://tickets-stockholm.fotografiska.com/events/?lang=en",
-              "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-              "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-              "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-              "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-              "https://stockholm.fotografiska.com/en/events/guided-tours",
-              "https://stockholm.fotografiska.com/en/events/stroller-tour"
-            ]
-          },
-          "source_packet": "research/source-packets/fotografiska.json",
-          "attempts": 1,
-          "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
-        },
         {
           "source_id": "dansens-hus",
           "official_calendar_url": "https://dansenshus.se/",
           "discovery_urls": [
             "https://dansenshus.se/"
           ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "examined_listing_pages": [
+              "https://dansenshus.se/",
+              "https://dansenshus.se/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+              "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://dansenshus.se/",
+              "https://dansenshus.se/program/"
+            ],
+            "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.",
+            "leads": [
+              {
+                "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+                "finding": "Eight in-window sessions; booking link Ticketmaster",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+                "finding": "Dec 19 13:00; 50 SEK; workshop age/level review pending",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+              "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+            ],
+            "latest_followup_at": "2026-12-04T13:42:58+01:00"
+          },
           "source_packet": "research/source-packets/dansens-hus.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "kulturhuset",
-          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-          "discovery_urls": [
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/kulturhuset.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "accelerator",
-          "official_calendar_url": "https://acceleratorsu.art/",
-          "discovery_urls": [
-            "https://acceleratorsu.art/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/accelerator.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "bonniers-konsthall",
-          "official_calendar_url": "https://bonnierskonsthall.se/",
-          "discovery_urls": [
-            "https://bonnierskonsthall.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 0,
-          "last_obstacle": null
+          "attempts": 1,
+          "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
         },
         {
           "source_id": "fargfabriken",
@@ -1058,9 +1168,7 @@
           "source_packet": "research/source-packets/fargfabriken.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "stockholm-filmfestival",
           "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
@@ -1112,7 +1220,9 @@
           "source_packet": "research/source-packets/visit-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "konstrhall-c",
           "official_calendar_url": "https://konsthallc.se/",
@@ -1138,9 +1248,7 @@
           "source_packet": "research/source-packets/index.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "mint",
           "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -1192,7 +1300,9 @@
           "source_packet": "research/source-packets/nattljud.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "resident-advisor",
           "official_calendar_url": "https://ra.co/events/se/Stockholm",
@@ -1218,9 +1328,7 @@
           "source_packet": "research/source-packets/evenemangstockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "slakthusguiden",
           "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
@@ -1275,7 +1383,9 @@
           "source_packet": "research/source-packets/tickster-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "stockholm-events-cross-index",
           "official_calendar_url": "https://stockholm-events.com/",
@@ -1302,9 +1412,7 @@
           "source_packet": "research/source-packets/kollektivet-livet.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "richter-holtermann",
           "official_calendar_url": "https://www.richterholtermann.com/",
@@ -1356,7 +1464,9 @@
           "source_packet": "research/source-packets/opi-lab.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "nattoga",
           "official_calendar_url": "https://ra.co/promoters/131068",
@@ -1382,9 +1492,7 @@
           "source_packet": "research/source-packets/the-well-zone.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "eken-marknad",
           "official_calendar_url": "https://www.ekenmarknad.se/",
@@ -1436,7 +1544,9 @@
           "source_packet": "research/source-packets/klubb-kaprifol.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "selam-music",
           "official_calendar_url": "https://selam.se/events/",
@@ -1462,9 +1572,7 @@
           "source_packet": "research/source-packets/cyklopen.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "ronnells-antikvariat",
           "official_calendar_url": "https://ronnells.se/?post_type=events",
@@ -1516,7 +1624,9 @@
           "source_packet": "research/source-packets/moderna-museet-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "arkdes-events",
           "official_calendar_url": "https://arkdes.se/en/calendar/",
@@ -1542,9 +1652,7 @@
           "source_packet": "research/source-packets/cinemateket-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "thirdplace-stockholm",
           "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
@@ -1608,6 +1716,372 @@
           "source_packet": "research/source-packets/mdt.json",
           "attempts": 1,
           "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
+        },
+        {
+          "source_id": "kulturhuset",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "examined_listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+            "leads": [
+              {
+                "url": "https://kulturhusetstadsteatern.se/kalender",
+                "finding": "Calendar text has no event records; alternate category pages required",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "latest_followup_at": "2026-12-04T13:42:58+01:00"
+          },
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 1,
+          "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
+        }
+      ],
+      [
+        {
+          "source_id": "accelerator",
+          "official_calendar_url": "https://acceleratorsu.art/",
+          "discovery_urls": [
+            "https://acceleratorsu.art/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "examined_listing_pages": [
+              "https://acceleratorsu.art/",
+              "https://acceleratorsu.art/evenemang/",
+              "https://acceleratorsu.art/evenemang/page/2/",
+              "https://acceleratorsu.art/utstallning/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+              "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+              "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+              "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+              "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+              "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+              "https://acceleratorsu.art/evenemang/desire-paths-2/",
+              "https://acceleratorsu.art/evenemang/drowsy-2/",
+              "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://acceleratorsu.art/",
+              "https://acceleratorsu.art/evenemang/",
+              "https://acceleratorsu.art/evenemang/page/2/",
+              "https://acceleratorsu.art/utstallning/"
+            ],
+            "finding": "Calendar page 1 shows Dec 6 intro, Dec 9 and 12 Öberg/Arvefjord, Dec 12/13 intros and January dates; page 2 starts January. Today homepage newly lists Curating Art programme Dec 9–13, Desire Paths and Drowsy absent from older calendar snapshot. Both exhibitions run through Feb 14. Original detail pages for two performances (13–15 free drop-in), two intros, Desire Paths (Dec 9–13 18:30–20 free), Drowsy (Dec 10 15:30–16:30 free, conflicting advance-registration wording between overview and detail), and programme overview opened. Overview also lists Christina Wurm dance and The ground between us walk; resolve these additional leads and current category pages before full review.",
+            "leads": [
+              {
+                "url": "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+                "finding": "Exhibition 12 Sep–14 Feb 2027",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+                "finding": "Exhibition 12 Sep–14 Feb 2027",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+                "finding": "Dec 9 13–15 free",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+                "finding": "Dec 12 13–15 free",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+                "finding": "Dec 6 14:00",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+                "finding": "Dec 12–13 14:00",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/desire-paths-2/",
+                "finding": "Dec 9–13 18:30–20 free",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/drowsy-2/",
+                "finding": "Dec 10 15:30–16:30 free, registration conflict",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
+                "finding": "OtherWise: further Christina Wurm and ground between us details",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+              "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+              "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+              "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+              "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+              "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+              "https://acceleratorsu.art/evenemang/desire-paths-2/",
+              "https://acceleratorsu.art/evenemang/drowsy-2/",
+              "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+            ],
+            "latest_followup_at": "2026-12-04T13:42:58+01:00"
+          },
+          "source_packet": "research/source-packets/accelerator.json",
+          "attempts": 1,
+          "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
+        },
+        {
+          "source_id": "bonniers-konsthall",
+          "official_calendar_url": "https://bonnierskonsthall.se/",
+          "discovery_urls": [
+            "https://bonnierskonsthall.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "examined_listing_pages": [
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/kalender/",
+              "https://bonnierskonsthall.se/utstallningar/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+              "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+              "https://bonnierskonsthall.se/event/babytorsdag-64/",
+              "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+              "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+              "https://bonnierskonsthall.se/event/en-timme-konst-122/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/kalender/",
+              "https://bonnierskonsthall.se/utstallningar/"
+            ],
+            "finding": "Current chronological calendar lists Dec 10 baby tour, Dec 11 jury talk, Dec 12 family tour, Dec 13 art tour, then Jan 7 onwards; calendar has more button after January. Two exhibitions begin Dec 9 through Feb 14. All six detail pages opened but detail text for event terms needs reading; calendar categories and any opening event remain to check.",
+            "leads": [
+              {
+                "url": "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+                "finding": "Dec 9–Feb 14",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+                "finding": "Dec 9–Feb 14",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/event/babytorsdag-64/",
+                "finding": "Dec 10",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+                "finding": "Dec 11",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+                "finding": "Dec 12",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/event/en-timme-konst-122/",
+                "finding": "Dec 13",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+              "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+              "https://bonnierskonsthall.se/event/babytorsdag-64/",
+              "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+              "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+              "https://bonnierskonsthall.se/event/en-timme-konst-122/"
+            ],
+            "latest_followup_at": "2026-12-04T13:42:58+01:00"
+          },
+          "source_packet": "research/source-packets/bonniers-konsthall.json",
+          "attempts": 1,
+          "last_obstacle": "Read actual event detail terms and category lists; confirm opening event, fit, booking and pool."
+        },
+        {
+          "source_id": "fotografiska",
+          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+          "discovery_urls": [
+            "https://stockholm.fotografiska.com/en/events"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "examined_listing_pages": [
+              "https://stockholm.fotografiska.com/en/events",
+              "https://stockholm.fotografiska.com/en/live",
+              "https://stockholm.fotografiska.com/en/in-focus",
+              "https://stockholm.fotografiska.com/en/academy",
+              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://tickets-stockholm.fotografiska.com/events/?lang=en"
+            ],
+            "unresolved_relevant_leads": [
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+              "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "https://stockholm.fotografiska.com/en/events/stroller-tour",
+              "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+              "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+              "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+              "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://stockholm.fotografiska.com/en/events",
+              "https://stockholm.fotografiska.com/en/live",
+              "https://stockholm.fotografiska.com/en/in-focus",
+              "https://stockholm.fotografiska.com/en/academy",
+              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://tickets-stockholm.fotografiska.com/events/?lang=en"
+            ],
+            "attempted_urls": [],
+            "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.",
+            "leads": [
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+                "finding": "Dec 6 14–15; regular 250 SEK; booking link"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+                "finding": "Dec 11 19–22:30; sold out, exclude"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+                "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+                "finding": "Dec 13 15–17:30; admission included; advance booking advised"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+                "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+                "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
+                "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
+                "finding": "Dec 10 11:00, 40 min; parent/infant audience"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+                "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+                "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+                "finding": "13 Nov–31 Dec 2026; Life is But a Day",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+                "finding": "23 Oct 2026–9 May 2027; Father",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+                "finding": "3 Oct 2026–7 Feb 2027; Are Men OK?",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+                "finding": "28 Aug 2026–7 Feb 2027; The Unmeasurable",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+                "finding": "Current ticket index; prices and sold-out label verified",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+              "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "https://stockholm.fotografiska.com/en/events/stroller-tour",
+              "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+              "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+              "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+              "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
+            ],
+            "latest_followup_at": "2026-12-04T13:42:58+01:00"
+          },
+          "source_packet": "research/source-packets/fotografiska.json",
+          "attempts": 2,
+          "last_obstacle": "Finish eligible event pool reconciliation and check actual upcoming exhibition tab for starts in window."
         }
       ]
     ],
@@ -1663,156 +2137,54 @@
     "batch_note": "Execute all remaining waves, not just wave one. After each source commit, reload the canonical draft, exclude run-local attempted IDs, and continue. Partial/blocked sources remain outstanding; no source or candidate completion quota.",
     "pending_sources": [
       {
-        "source_id": "fotografiska",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-        "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "examined_listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
-            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/stroller-tour"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
-          ],
-          "attempted_urls": [],
-          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
-          "leads": [
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-              "finding": "Dec 6 14–15; regular 250 SEK; booking link"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
-              "finding": "Dec 11 19–22:30; sold out, exclude"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-              "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-              "finding": "Dec 13 15–17:30; admission included; advance booking advised"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-              "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-              "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
-              "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
-              "finding": "Dec 10 11:00, 40 min; parent/infant audience"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-              "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
-            },
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-              "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
-            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
-            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
-            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
-            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
-            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/stroller-tour"
-          ]
-        },
-        "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 1,
-        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
-      },
-      {
         "source_id": "dansens-hus",
         "official_calendar_url": "https://dansenshus.se/",
         "discovery_urls": [
           "https://dansenshus.se/"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://dansenshus.se/",
+            "https://dansenshus.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://dansenshus.se/",
+            "https://dansenshus.se/program/"
+          ],
+          "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.",
+          "leads": [
+            {
+              "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+              "finding": "Eight in-window sessions; booking link Ticketmaster",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+              "finding": "Dec 19 13:00; 50 SEK; workshop age/level review pending",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
         "source_packet": "research/source-packets/dansens-hus.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "kulturhuset",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "accelerator",
-        "official_calendar_url": "https://acceleratorsu.art/",
-        "discovery_urls": [
-          "https://acceleratorsu.art/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/accelerator.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null
+        "attempts": 1,
+        "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
         "source_id": "fargfabriken",
@@ -2362,13 +2734,377 @@
         "source_packet": "research/source-packets/mdt.json",
         "attempts": 1,
         "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
+      },
+      {
+        "source_id": "accelerator",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://acceleratorsu.art/",
+            "https://acceleratorsu.art/evenemang/",
+            "https://acceleratorsu.art/evenemang/page/2/",
+            "https://acceleratorsu.art/utstallning/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+            "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+            "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+            "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+            "https://acceleratorsu.art/evenemang/desire-paths-2/",
+            "https://acceleratorsu.art/evenemang/drowsy-2/",
+            "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://acceleratorsu.art/",
+            "https://acceleratorsu.art/evenemang/",
+            "https://acceleratorsu.art/evenemang/page/2/",
+            "https://acceleratorsu.art/utstallning/"
+          ],
+          "finding": "Calendar page 1 shows Dec 6 intro, Dec 9 and 12 Öberg/Arvefjord, Dec 12/13 intros and January dates; page 2 starts January. Today homepage newly lists Curating Art programme Dec 9–13, Desire Paths and Drowsy absent from older calendar snapshot. Both exhibitions run through Feb 14. Original detail pages for two performances (13–15 free drop-in), two intros, Desire Paths (Dec 9–13 18:30–20 free), Drowsy (Dec 10 15:30–16:30 free, conflicting advance-registration wording between overview and detail), and programme overview opened. Overview also lists Christina Wurm dance and The ground between us walk; resolve these additional leads and current category pages before full review.",
+          "leads": [
+            {
+              "url": "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+              "finding": "Exhibition 12 Sep–14 Feb 2027",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+              "finding": "Exhibition 12 Sep–14 Feb 2027",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+              "finding": "Dec 9 13–15 free",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+              "finding": "Dec 12 13–15 free",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+              "finding": "Dec 6 14:00",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+              "finding": "Dec 12–13 14:00",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/desire-paths-2/",
+              "finding": "Dec 9–13 18:30–20 free",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/drowsy-2/",
+              "finding": "Dec 10 15:30–16:30 free, registration conflict",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
+              "finding": "OtherWise: further Christina Wurm and ground between us details",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+            "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+            "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+            "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+            "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+            "https://acceleratorsu.art/evenemang/desire-paths-2/",
+            "https://acceleratorsu.art/evenemang/drowsy-2/",
+            "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 1,
+        "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/kalender/",
+            "https://bonnierskonsthall.se/utstallningar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/event/babytorsdag-64/",
+            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/kalender/",
+            "https://bonnierskonsthall.se/utstallningar/"
+          ],
+          "finding": "Current chronological calendar lists Dec 10 baby tour, Dec 11 jury talk, Dec 12 family tour, Dec 13 art tour, then Jan 7 onwards; calendar has more button after January. Two exhibitions begin Dec 9 through Feb 14. All six detail pages opened but detail text for event terms needs reading; calendar categories and any opening event remain to check.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+              "finding": "Dec 9–Feb 14",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+              "finding": "Dec 9–Feb 14",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/babytorsdag-64/",
+              "finding": "Dec 10",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+              "finding": "Dec 11",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+              "finding": "Dec 12",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/event/en-timme-konst-122/",
+              "finding": "Dec 13",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
+            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/event/babytorsdag-64/",
+            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
+            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
+            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 1,
+        "last_obstacle": "Read actual event detail terms and category lists; confirm opening event, fit, booking and pool."
+      },
+      {
+        "source_id": "fotografiska",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "discovery_urls": [
+          "https://stockholm.fotografiska.com/en/events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "examined_listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en"
+          ],
+          "attempted_urls": [],
+          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.",
+          "leads": [
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "finding": "Dec 6 14–15; regular 250 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+              "finding": "Dec 11 19–22:30; sold out, exclude"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "finding": "Dec 13 15–17:30; admission included; advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
+              "finding": "Dec 10 11:00, 40 min; parent/infant audience"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+              "finding": "13 Nov–31 Dec 2026; Life is But a Day",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+              "finding": "23 Oct 2026–9 May 2027; Father",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+              "finding": "3 Oct 2026–7 Feb 2027; Are Men OK?",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+              "finding": "28 Aug 2026–7 Feb 2027; The Unmeasurable",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+              "finding": "Current ticket index; prices and sold-out label verified",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 2,
+        "last_obstacle": "Finish eligible event pool reconciliation and check actual upcoming exhibition tab for starts in window."
       }
     ],
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "ed3286a2c854e49073ec390f8ba24671d77499c97afa9c5cc56bc054823501ea",
+  "draft_sha256": "6f495aa96884fc66c20879abea670baab219bf52d40b4df73d4711f1a1f36443",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-04T12:40:49.811067+00:00",
+  "generated_at": "2026-12-04T12:44:14.401529+00:00",
   "stalled": false
 }
