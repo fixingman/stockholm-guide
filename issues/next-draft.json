@@ -748,6 +748,18 @@
         "candidate_urls": [
           "https://mdtsthlm.se/cultural-policy-gathering-iii"
         ]
+      },
+      {
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "finding": "Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.",
+        "candidate_urls": [
+          "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+          "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+          "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+          "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+          "https://tickets-stockholm.fotografiska.com/events/?lang=en"
+        ]
       }
     ]
   },
@@ -770,8 +782,8 @@
         "last_obstacle": "Homepage challenge resolved with direct retry; ticket inventory not verified."
       },
       "fotografiska": {
-        "count": 1,
-        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
+        "count": 2,
+        "last_obstacle": "Finish eligible event pool reconciliation and check actual upcoming exhibition tab for starts in window."
       },
       "mdt": {
         "count": 1,
@@ -1038,10 +1050,12 @@
           "https://stockholm.fotografiska.com/en/live",
           "https://stockholm.fotografiska.com/en/in-focus",
           "https://stockholm.fotografiska.com/en/academy",
-          "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+          "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+          "https://stockholm.fotografiska.com/en/exhibition",
+          "https://tickets-stockholm.fotografiska.com/events/?lang=en"
         ],
         "attempted_urls": [],
-        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.",
         "leads": [
           {
             "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
@@ -1082,6 +1096,31 @@
           {
             "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
             "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "finding": "13 Nov–31 Dec 2026; Life is But a Day",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "finding": "23 Oct 2026–9 May 2027; Father",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "finding": "3 Oct 2026–7 Feb 2027; Are Men OK?",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+            "finding": "28 Aug 2026–7 Feb 2027; The Unmeasurable",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "finding": "Current ticket index; prices and sold-out label verified",
+            "checked_at": "2026-12-04T13:42:58+01:00"
           }
         ],
         "unresolved_relevant_leads": [
@@ -1093,8 +1132,13 @@
           "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
           "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
           "https://stockholm.fotografiska.com/en/events/guided-tours",
-          "https://stockholm.fotografiska.com/en/events/stroller-tour"
-        ]
+          "https://stockholm.fotografiska.com/en/events/stroller-tour",
+          "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+          "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+          "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+          "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
+        ],
+        "latest_followup_at": "2026-12-04T13:42:58+01:00"
       },
       "mdt": {
         "checked_at": "2026-12-04T13:35:05+01:00",
