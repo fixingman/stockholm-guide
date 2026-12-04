@@ -398,3 +398,33 @@ remain outstanding flags closure_stalled, including after the 18-review minimum.
 This makes stuck research visible without trusting the AI task's completion
 label. The watchdog does not restart the AI worker or prove unattended throughput.
 No existing schedules, subscribers, current.json, or publication gates change.
+
+
+## Scheduled-runtime mitigation: compact dispatch
+
+The recorded 4 December scheduled research run lasted approximately 16 seconds
+and returned a completed task status without attempting a checkpoint write.
+This establishes early termination, not a documented hard timeout. The
+scheduled task connector does not expose a run-duration or reasoning-budget
+control. Manual-run success is not a substitute for scheduled-run success.
+
+The lifecycle now emits research/editorial-dispatch.json from the exact active
+draft and registry, with at most three bounded first-page jobs, source URLs,
+saved evidence timestamps, unresolved leads, the Git blob SHA, expiration,
+planning coverage and independent event-pool audit. It rotates sources after
+durable receipts while retaining every unfinished source in the full queue.
+The scheduled AI worker should fetch dispatch and check actual draft/current
+scope in a single grouped read, open the first official page, and immediately
+save a small immutable evidence packet before any further exploration. This is
+a first milestone, not a limit on research; continue distinct jobs if feasible.
+If dispatch is stale, mismatched or expired, use the live queue/draft and
+existing active-window rules; never treat an old dispatch as authorization.
+The automated lifecycle now audits the actual merged draft, including bot
+authored merges that do not trigger separate GitHub push workflows. Full
+publication gates, timestamps and subscriber restrictions remain unchanged.
+
+This is mitigation of short worker invocations, not a change to the scheduler's
+runtime budget. Verify the next unattended run by its packet commit and
+canonical receipt. A fully controlled long-running AI job runner would require
+an independently authorized model execution service/credentials; none are
+assumed or provisioned here.

@@ -7,6 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from editorial_queue import plan
 from editorial_checkpoint import apply_inbox
+from editorial_dispatch import write_dispatch
 
 ZONE = ZoneInfo("Europe/Stockholm")
 # Existing Sunday Release task starts at 09:00 Stockholm; 15:00 is recovery.
@@ -152,6 +153,8 @@ def main():
             result["action"] = initial_action
         result["checkpoint_inbox"] = inbox
     result["stalled"]=observe(args.root,result,now)
+    if result["action"] in ("RESUME", "INITIALIZED"):
+        write_dispatch(args.root, result, now)
     write(Path(args.root)/"research"/"editorial-work-queue.json",result)
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 2 if (result["stalled"] or result.get("closure_stalled") or result.get("checkpoint_inbox", {}).get("rejected")) else 0
