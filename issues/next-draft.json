@@ -777,6 +777,22 @@
         "candidate_urls": [
           "https://kulturhusetstadsteatern.se/kalender"
         ]
+      },
+      {
+        "source_id": "accelerator",
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "finding": "Calendar page 1 shows Dec 6 intro, Dec 9 and 12 Öberg/Arvefjord, Dec 12/13 intros and January dates; page 2 starts January. Today homepage newly lists Curating Art programme Dec 9–13, Desire Paths and Drowsy absent from older calendar snapshot. Both exhibitions run through Feb 14. Original detail pages for two performances (13–15 free drop-in), two intros, Desire Paths (Dec 9–13 18:30–20 free), Drowsy (Dec 10 15:30–16:30 free, conflicting advance-registration wording between overview and detail), and programme overview opened. Overview also lists Christina Wurm dance and The ground between us walk; resolve these additional leads and current category pages before full review.",
+        "candidate_urls": [
+          "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+          "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+          "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+          "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+          "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+          "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+          "https://acceleratorsu.art/evenemang/desire-paths-2/",
+          "https://acceleratorsu.art/evenemang/drowsy-2/",
+          "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
+        ]
       }
     ]
   },
@@ -813,6 +829,10 @@
       "kulturhuset": {
         "count": 1,
         "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
+      },
+      "accelerator": {
+        "count": 1,
+        "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
       }
     },
     "index_checks": {
@@ -1236,6 +1256,77 @@
         ],
         "unresolved_relevant_leads": [
           "https://kulturhusetstadsteatern.se/kalender"
+        ],
+        "latest_followup_at": "2026-12-04T13:42:58+01:00"
+      },
+      "accelerator": {
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://acceleratorsu.art/",
+          "https://acceleratorsu.art/evenemang/",
+          "https://acceleratorsu.art/evenemang/page/2/",
+          "https://acceleratorsu.art/utstallning/"
+        ],
+        "finding": "Calendar page 1 shows Dec 6 intro, Dec 9 and 12 Öberg/Arvefjord, Dec 12/13 intros and January dates; page 2 starts January. Today homepage newly lists Curating Art programme Dec 9–13, Desire Paths and Drowsy absent from older calendar snapshot. Both exhibitions run through Feb 14. Original detail pages for two performances (13–15 free drop-in), two intros, Desire Paths (Dec 9–13 18:30–20 free), Drowsy (Dec 10 15:30–16:30 free, conflicting advance-registration wording between overview and detail), and programme overview opened. Overview also lists Christina Wurm dance and The ground between us walk; resolve these additional leads and current category pages before full review.",
+        "leads": [
+          {
+            "url": "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+            "finding": "Exhibition 12 Sep–14 Feb 2027",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+            "finding": "Exhibition 12 Sep–14 Feb 2027",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+            "finding": "Dec 9 13–15 free",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+            "finding": "Dec 12 13–15 free",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+            "finding": "Dec 6 14:00",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+            "finding": "Dec 12–13 14:00",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/desire-paths-2/",
+            "finding": "Dec 9–13 18:30–20 free",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/drowsy-2/",
+            "finding": "Dec 10 15:30–16:30 free, registration conflict",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/curating-art-otherwise/",
+            "finding": "OtherWise: further Christina Wurm and ground between us details",
+            "checked_at": "2026-12-04T13:42:58+01:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://acceleratorsu.art/utstallning/aerpiemaahtoe/",
+          "https://acceleratorsu.art/utstallning/the-owl-of-minerva/",
+          "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-12/",
+          "https://acceleratorsu.art/evenemang/performance-oberg-arvefjord-15/",
+          "https://acceleratorsu.art/evenemang/intro-varje-lor-och-son/",
+          "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/",
+          "https://acceleratorsu.art/evenemang/desire-paths-2/",
+          "https://acceleratorsu.art/evenemang/drowsy-2/",
+          "https://acceleratorsu.art/evenemang/curating-art-otherwise/"
         ],
         "latest_followup_at": "2026-12-04T13:42:58+01:00"
       }
