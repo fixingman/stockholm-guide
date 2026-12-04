@@ -48,19 +48,25 @@ async def capture_page(page, max_pages=3):
         if not controls or len(snapshots) == max_pages:
             break
         target = next((x["href"] for x in controls if public_next_url(page.url, x.get("href"))), None)
-        if target:
-            response = await page.goto(target, wait_until="domcontentloaded", timeout=11000)
-            if not response or response.status >= 400:
-                break
-        else:
-            import re
-            button = page.get_by_role("button", name=re.compile(PAGINATION_LABELS, re.I))
-            if await button.count() != 1 or not await button.is_visible():
-                break
-            # Only exact read-only listing expansion controls; never ticket,
-            # RSVP, login, payment, form submission or arbitrary link clicks.
-            await button.click(timeout=3000)
-        await page.wait_for_timeout(900)
+        try:
+            if target:
+                response = await page.goto(target, wait_until="domcontentloaded", timeout=11000)
+                if not response or response.status >= 400:
+                    snapshots[-1]["pagination_error"] = f"HTTP {response.status if response else 'unknown'}"
+                    break
+            else:
+                import re
+                button = page.get_by_role("button", name=re.compile(PAGINATION_LABELS, re.I))
+                if await button.count() != 1 or not await button.is_visible():
+                    snapshots[-1]["pagination_error"] = "No unique visible listing-expansion button"
+                    break
+                # Only exact read-only listing expansion controls; never ticket,
+                # RSVP, login, payment, form submission or arbitrary link clicks.
+                await button.click(timeout=3000)
+            await page.wait_for_timeout(900)
+        except Exception as exc:
+            snapshots[-1]["pagination_error"] = str(exc)[:180]
+            break
     return snapshots, anchors
 
 
