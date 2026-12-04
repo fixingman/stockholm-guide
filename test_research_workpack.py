@@ -1,4 +1,5 @@
 import unittest
+from pathlib import Path
 from datetime import datetime, timezone
 from research_workpack import build, lookup_key, verified_cache
 from editorial_queue import plan
@@ -68,6 +69,13 @@ class WorkpackTests(unittest.TestCase):
         self.assertFalse(public_next_url("https://a.example/events","https://b.example/events"))
         self.assertFalse(public_next_url("https://a.example/events","http://a.example/events"))
         self.assertFalse(public_next_url("https://a.example/events","https://a.example/events"))
+
+    def test_workpack_generation_is_executable_not_a_comment(self):
+        workflow = (Path(__file__).parent / ".github/workflows/editorial-lifecycle.yml").read_text()
+        lines = [line.strip() for line in workflow.splitlines()]
+        self.assertIn("python3 research_workpack.py --handoff /tmp/editorial-handoff.json", lines)
+        self.assertIn("git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json research/workpacks", lines)
+        self.assertIn("if git fetch origin source-audit; then", lines)
 
 if __name__=="__main__":
     unittest.main()
