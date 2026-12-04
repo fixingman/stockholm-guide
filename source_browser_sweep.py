@@ -10,9 +10,58 @@ import argparse
 import asyncio
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
+from datetime import datetime, timezone
 
 from source_sweep import discover_links, safe_https
 
+
+
+PAGINATION_LABELS = r"^(load more|show more|visa fler|ladda fler|nästa sida|next page)$"
+MAX_DOM_CHARS = 24000
+
+
+def public_next_url(current, candidate):
+    return bool(candidate and safe_https(candidate) and
+                urlsplit(current).netloc.lower() == urlsplit(candidate).netloc.lower() and
+                candidate != current)
+
+
+async def capture_page(page, max_pages=3):
+    """Bounded public listing snapshots; not proof of exhaustive window coverage."""
+    snapshots, anchors, seen = [], [], set()
+    for _ in range(max_pages):
+        text = await page.locator("body").inner_text(timeout=5000)
+        links = await page.locator("a[href]").evaluate_all(
+            "(nodes) => nodes.map(n => [n.href, (n.innerText||n.getAttribute('aria-label')||'').trim().slice(0,140)])")
+        controls = await page.locator("a, button").evaluate_all(
+            """nodes => nodes.filter(n => /^(load more|show more|visa fler|ladda fler|nästa sida|next page)$/i.test((n.innerText || n.getAttribute('aria-label') || '').trim())).map(n => ({text:(n.innerText||n.getAttribute('aria-label')||'').trim(),href:n.href||null}))""")
+        snapshots.append({"url": page.url, "visible_text": text[:MAX_DOM_CHARS],
+                          "text_truncated": len(text)>MAX_DOM_CHARS,
+                          "pagination_controls": controls,
+                          "captured_at": datetime.now(timezone.utc).isoformat()})
+        anchors.extend(links)
+        marker = (page.url, text)
+        if marker in seen:
+            break
+        seen.add(marker)
+        if not controls or len(snapshots) == max_pages:
+            break
+        target = next((x["href"] for x in controls if public_next_url(page.url, x.get("href"))), None)
+        if target:
+            response = await page.goto(target, wait_until="domcontentloaded", timeout=11000)
+            if not response or response.status >= 400:
+                break
+        else:
+            import re
+            button = page.get_by_role("button", name=re.compile(PAGINATION_LABELS, re.I))
+            if await button.count() != 1 or not await button.is_visible():
+                break
+            # Only exact read-only listing expansion controls; never ticket,
+            # RSVP, login, payment, form submission or arbitrary link clicks.
+            await button.click(timeout=3000)
+        await page.wait_for_timeout(900)
+    return snapshots, anchors
 
 
 async def enrich(report, concurrency=4, timeout=11000):
@@ -26,8 +75,9 @@ async def enrich(report, concurrency=4, timeout=11000):
         try:
             async def check(item):
                 is_aggregator = item.get("source_type") == "aggregator"
+                js_fallback_ids = {"mdt", "konstrhall-c", "kulturhuset", "stockholm-filmfestival", "richter-holtermann", "opi-lab", "eken-marknad", "resident-advisor", "meetup-stockholm", "nattoga", "visit-stockholm", "nattljud"}
                 needs_browser = (
-                    is_aggregator
+                    is_aggregator or item.get("source_id") in js_fallback_ids
                     or item.get("source_id") == "luma-stockholm"
                     or item.get("probe_status") != "index_reachable"
                     or item.get("index_followup_required")
@@ -48,7 +98,7 @@ async def enrich(report, concurrency=4, timeout=11000):
                         try:
                             page = await browser.new_page(viewport={"width":1200,"height":850})
                             response = await page.goto(url,wait_until="domcontentloaded",timeout=timeout)
-                            await page.wait_for_timeout(650)
+                            await page.wait_for_timeout(1500)
                             fetched = await page.locator("a[href]").evaluate_all(
                                 "(nodes) => nodes.map(n => [n.href, (n.innerText||n.getAttribute('aria-label')||'').trim().slice(0,140)])"
                             )
@@ -63,6 +113,7 @@ async def enrich(report, concurrency=4, timeout=11000):
                                                  "all_visible_anchor_count":len(fetched),
                                                  "event_candidate_count":0})
                             else:
+                                snapshots, fetched = await capture_page(page)
                                 links = discover_links(page.url, fetched)
                                 for lead in links:
                                     leads.setdefault(lead["url"],lead)
@@ -70,7 +121,9 @@ async def enrich(report, concurrency=4, timeout=11000):
                                                  "http_code":status, "status":"dom_read",
                                                  "all_visible_anchor_count":len(fetched),
                                                  "event_candidate_count":len(links),
-                                                 "pagination_controls":more})
+                                                 "pagination_controls":more,
+                                                 "snapshots":snapshots,
+                                                 "snapshot_followup_required": True})
                         except Exception as exc:
                             attempts.append({"url":url,"status":"browser_error","error":str(exc)[:180]})
                         finally:
