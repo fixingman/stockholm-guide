@@ -1421,6 +1421,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "nattoga",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1565,6 +1571,10 @@
       "opi-lab": {
         "count": 1,
         "last_obstacle": "Find readable official listing or alternate public organizer pages."
+      },
+      "nattoga": {
+        "count": 1,
+        "last_obstacle": "Find dated official events via alternate search and organizer channels."
       }
     },
     "index_checks": {
@@ -2605,6 +2615,23 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://www.of-public-interest.com/calendar"
+        ]
+      },
+      "nattoga": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://ra.co/promoters/131068"
+        ],
+        "attempted_urls": [
+          "https://ra.co/promoters/131068"
+        ],
+        "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://ra.co/promoters/131068"
         ]
       }
     }
