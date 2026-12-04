@@ -12,189 +12,116 @@
     "window_end": "2026-12-19",
     "stage": "REVIEW",
     "registry_count": 49,
-    "reviewed_count": 0,
+    "reviewed_count": 4,
     "blocked_count": 0,
-    "pending_count": 49,
-    "reviewed_ids": [],
+    "pending_count": 45,
+    "reviewed_ids": [
+      "reimersholme-hotel",
+      "fylkingen",
+      "kontrar",
+      "weld"
+    ],
     "blocked_ids": [],
     "next_sources": [
-      {
-        "source_id": "reimersholme-hotel",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:03:46+01:00",
-          "examined_listing_pages": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "unresolved_relevant_leads": [
-            "https://reimersholmehotel.se/event/beat-poet-society-2/",
-            "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-            "https://reimersholmehotel.se/event/julmarknad-4/",
-            "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-            "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-            "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-            "https://reimersholmehotel.se/event/stand-up-yours-8/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:03:46+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "finding": "All three listings agree on seven in-window cultural events; listings extend from Dec 4 to Jan 22 with no visible pagination. Tickster additionally lists Julbord starting Nov 25, dinner offering not cultural event candidate. Five organizer detail pages read; two returned inaccessible. Ticket detail, price and editorial eligibility reconciliation remain outstanding; no completed source claim. Direct retries of two inaccessible detail URLs failed; organizer-published Tickster alternatives supplied the programme details and Sleepwalker price. Final eligibility and booking reconciliation remain unresolved.",
-          "leads": [
-            {
-              "url": "https://reimersholmehotel.se/event/beat-poet-society-2/",
-              "date": "2026-12-10",
-              "time": "18:30",
-              "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
-              "alternative_checks": [
-                {
-                  "checked_at": "2026-12-04T13:10:00+01:00",
-                  "url": "https://www.tickster.com/se/en/events/2zbwk075ubm2vj8/2026-12-10/beat-poet-society",
-                  "finding": "Organizer Reimersholme Hotel; Dec 10, doors 18:30, programme starts 19:30, Beat Poet Society 20:00. Buy link displayed; price and remaining inventory unconfirmed.",
-                  "method": "organizer_published_ticket_page",
-                  "original_retry": "Direct web open returned URL not accessible"
-                }
-              ]
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-              "date": "2026-12-11",
-              "time": "20:00",
-              "finding": "Swedish roots reggae; doors 18:30; booking linked; price/stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julmarknad-4/",
-              "date": "2026-12-12",
-              "time": "12:00",
-              "finding": "Market runs Dec 12–13, 12–16 both days; price not stated; dinner separate."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-              "date": "2026-12-13",
-              "time": "20:00",
-              "finding": "Album release brass band; doors 18:30; 230 SEK includes CD; stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-              "date": "2026-12-16",
-              "time": "20:00",
-              "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
-              "alternative_checks": [
-                {
-                  "checked_at": "2026-12-04T13:10:00+01:00",
-                  "url": "https://www.tickster.com/se/sv/events/y8cgr8eaclk76t0/2026-12-16/sleepwalker-releasefest-med-decibel-blonde",
-                  "finding": "Organizer Reimersholme Hotel; Dec 16, doors 18:30, stage 20:00; 150 SEK including service fee. Buy link displayed; remaining inventory unconfirmed.",
-                  "method": "organizer_published_ticket_page",
-                  "original_retry": "Direct web open returned URL not accessible"
-                }
-              ]
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-              "date": "2026-12-17",
-              "time": "20:00",
-              "finding": "Reggae and hip-hop live programme; doors 18:30; 120 SEK plus fee; stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
-              "date": "2026-12-19",
-              "time": "19:30",
-              "finding": "Comedy, drag kings and DJ; price/stock unresolved."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://reimersholmehotel.se/event/beat-poet-society-2/",
-            "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-            "https://reimersholmehotel.se/event/julmarknad-4/",
-            "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-            "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-            "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-            "https://reimersholmehotel.se/event/stand-up-yours-8/"
-          ]
-        },
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 2,
-        "last_obstacle": "Organizer page access errors bypassed via organizer-published ticket details; final booking/eligibility reconciliation pending."
-      },
-      {
-        "source_id": "fylkingen",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
-        "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
       {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
           "https://stockholm.fotografiska.com/en/events"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "examined_listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+          ],
+          "attempted_urls": [],
+          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+          "leads": [
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "finding": "Dec 6 14–15; regular 250 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+              "finding": "Dec 11 19–22:30; sold out, exclude"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "finding": "Dec 13 15–17:30; admission included; advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
+              "finding": "Dec 10 11:00, 40 min; parent/infant audience"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour"
+          ]
+        },
         "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "kontrar",
-        "official_calendar_url": "https://kontrar.se/",
-        "discovery_urls": [
-          "https://kontrar.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kontrar.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "weld",
-        "official_calendar_url": "https://www.weld.se/",
-        "discovery_urls": [
-          "https://www.weld.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/weld.json",
-        "attempts": 0,
-        "last_obstacle": null
+        "attempts": 1,
+        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
       },
       {
         "source_id": "dansens-hus",
@@ -758,367 +685,1082 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ]
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 1,
+        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
       }
     ],
     "research_batch": [
       {
-        "source_id": "reimersholme-hotel",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:03:46+01:00",
-          "examined_listing_pages": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "unresolved_relevant_leads": [
-            "https://reimersholmehotel.se/event/beat-poet-society-2/",
-            "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-            "https://reimersholmehotel.se/event/julmarknad-4/",
-            "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-            "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-            "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-            "https://reimersholmehotel.se/event/stand-up-yours-8/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:03:46+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "finding": "All three listings agree on seven in-window cultural events; listings extend from Dec 4 to Jan 22 with no visible pagination. Tickster additionally lists Julbord starting Nov 25, dinner offering not cultural event candidate. Five organizer detail pages read; two returned inaccessible. Ticket detail, price and editorial eligibility reconciliation remain outstanding; no completed source claim. Direct retries of two inaccessible detail URLs failed; organizer-published Tickster alternatives supplied the programme details and Sleepwalker price. Final eligibility and booking reconciliation remain unresolved.",
-          "leads": [
-            {
-              "url": "https://reimersholmehotel.se/event/beat-poet-society-2/",
-              "date": "2026-12-10",
-              "time": "18:30",
-              "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
-              "alternative_checks": [
-                {
-                  "checked_at": "2026-12-04T13:10:00+01:00",
-                  "url": "https://www.tickster.com/se/en/events/2zbwk075ubm2vj8/2026-12-10/beat-poet-society",
-                  "finding": "Organizer Reimersholme Hotel; Dec 10, doors 18:30, programme starts 19:30, Beat Poet Society 20:00. Buy link displayed; price and remaining inventory unconfirmed.",
-                  "method": "organizer_published_ticket_page",
-                  "original_retry": "Direct web open returned URL not accessible"
-                }
-              ]
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-              "date": "2026-12-11",
-              "time": "20:00",
-              "finding": "Swedish roots reggae; doors 18:30; booking linked; price/stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julmarknad-4/",
-              "date": "2026-12-12",
-              "time": "12:00",
-              "finding": "Market runs Dec 12–13, 12–16 both days; price not stated; dinner separate."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-              "date": "2026-12-13",
-              "time": "20:00",
-              "finding": "Album release brass band; doors 18:30; 230 SEK includes CD; stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-              "date": "2026-12-16",
-              "time": "20:00",
-              "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
-              "alternative_checks": [
-                {
-                  "checked_at": "2026-12-04T13:10:00+01:00",
-                  "url": "https://www.tickster.com/se/sv/events/y8cgr8eaclk76t0/2026-12-16/sleepwalker-releasefest-med-decibel-blonde",
-                  "finding": "Organizer Reimersholme Hotel; Dec 16, doors 18:30, stage 20:00; 150 SEK including service fee. Buy link displayed; remaining inventory unconfirmed.",
-                  "method": "organizer_published_ticket_page",
-                  "original_retry": "Direct web open returned URL not accessible"
-                }
-              ]
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-              "date": "2026-12-17",
-              "time": "20:00",
-              "finding": "Reggae and hip-hop live programme; doors 18:30; 120 SEK plus fee; stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
-              "date": "2026-12-19",
-              "time": "19:30",
-              "finding": "Comedy, drag kings and DJ; price/stock unresolved."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://reimersholmehotel.se/event/beat-poet-society-2/",
-            "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-            "https://reimersholmehotel.se/event/julmarknad-4/",
-            "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-            "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-            "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-            "https://reimersholmehotel.se/event/stand-up-yours-8/"
-          ]
-        },
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 2,
-        "last_obstacle": "Organizer page access errors bypassed via organizer-published ticket details; final booking/eligibility reconciliation pending."
-      },
-      {
-        "source_id": "fylkingen",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
-        "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
           "https://stockholm.fotografiska.com/en/events"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "examined_listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+          ],
+          "attempted_urls": [],
+          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+          "leads": [
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "finding": "Dec 6 14–15; regular 250 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+              "finding": "Dec 11 19–22:30; sold out, exclude"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "finding": "Dec 13 15–17:30; admission included; advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
+              "finding": "Dec 10 11:00, 40 min; parent/infant audience"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour"
+          ]
+        },
         "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 0,
-        "last_obstacle": null
+        "attempts": 1,
+        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
       },
       {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "source_id": "dansens-hus",
+        "official_calendar_url": "https://dansenshus.se/",
         "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
+          "https://dansenshus.se/"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/mdt.json",
+        "source_packet": "research/source-packets/dansens-hus.json",
         "attempts": 0,
         "last_obstacle": null
       },
       {
-        "source_id": "kontrar",
-        "official_calendar_url": "https://kontrar.se/",
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
         "discovery_urls": [
-          "https://kontrar.se/"
+          "https://kulturhusetstadsteatern.se/"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/kontrar.json",
+        "source_packet": "research/source-packets/kulturhuset.json",
         "attempts": 0,
         "last_obstacle": null
       },
       {
-        "source_id": "weld",
-        "official_calendar_url": "https://www.weld.se/",
+        "source_id": "accelerator",
+        "official_calendar_url": "https://acceleratorsu.art/",
         "discovery_urls": [
-          "https://www.weld.se/"
+          "https://acceleratorsu.art/"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/weld.json",
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "fargfabriken",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
         "attempts": 0,
         "last_obstacle": null
       }
     ],
-    "batch_note": "Start with one actionable continuation and several other sources; commit each real checkpoint and continue while time permits. No source or candidate completion quota.",
+    "research_waves": [
+      [
+        {
+          "source_id": "fotografiska",
+          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+          "discovery_urls": [
+            "https://stockholm.fotografiska.com/en/events"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "examined_listing_pages": [
+              "https://stockholm.fotografiska.com/en/events",
+              "https://stockholm.fotografiska.com/en/live",
+              "https://stockholm.fotografiska.com/en/in-focus",
+              "https://stockholm.fotografiska.com/en/academy",
+              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+            ],
+            "unresolved_relevant_leads": [
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+              "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "https://stockholm.fotografiska.com/en/events/stroller-tour"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://stockholm.fotografiska.com/en/events",
+              "https://stockholm.fotografiska.com/en/live",
+              "https://stockholm.fotografiska.com/en/in-focus",
+              "https://stockholm.fotografiska.com/en/academy",
+              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+            ],
+            "attempted_urls": [],
+            "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+            "leads": [
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+                "finding": "Dec 6 14–15; regular 250 SEK; booking link"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+                "finding": "Dec 11 19–22:30; sold out, exclude"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+                "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+                "finding": "Dec 13 15–17:30; admission included; advance booking advised"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+                "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+                "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
+                "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
+                "finding": "Dec 10 11:00, 40 min; parent/infant audience"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+                "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
+              },
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+                "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+              "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "https://stockholm.fotografiska.com/en/events/stroller-tour"
+            ]
+          },
+          "source_packet": "research/source-packets/fotografiska.json",
+          "attempts": 1,
+          "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
+        },
+        {
+          "source_id": "dansens-hus",
+          "official_calendar_url": "https://dansenshus.se/",
+          "discovery_urls": [
+            "https://dansenshus.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/dansens-hus.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "kulturhuset",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "accelerator",
+          "official_calendar_url": "https://acceleratorsu.art/",
+          "discovery_urls": [
+            "https://acceleratorsu.art/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/accelerator.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "bonniers-konsthall",
+          "official_calendar_url": "https://bonnierskonsthall.se/",
+          "discovery_urls": [
+            "https://bonnierskonsthall.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/bonniers-konsthall.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "fargfabriken",
+          "official_calendar_url": "https://fargfabriken.se/",
+          "discovery_urls": [
+            "https://fargfabriken.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fargfabriken.json",
+          "attempts": 0,
+          "last_obstacle": null
+        }
+      ],
+      [
+        {
+          "source_id": "stockholm-filmfestival",
+          "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+          "discovery_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/stockholm-filmfestival.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "sound-of-stockholm",
+          "official_calendar_url": "https://soundofstockholm.se/",
+          "discovery_urls": [
+            "https://soundofstockholm.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/sound-of-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "andētāg",
+          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+          "discovery_urls": [
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/andētāg.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "visit-stockholm",
+          "official_calendar_url": "https://www.visitstockholm.com/events/",
+          "discovery_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/visit-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "konstrhall-c",
+          "official_calendar_url": "https://konsthallc.se/",
+          "discovery_urls": [
+            "https://konsthallc.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/konstrhall-c.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "index",
+          "official_calendar_url": "https://indexfoundation.se/",
+          "discovery_urls": [
+            "https://indexfoundation.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/index.json",
+          "attempts": 0,
+          "last_obstacle": null
+        }
+      ],
+      [
+        {
+          "source_id": "mint",
+          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+          "discovery_urls": [
+            "https://m-i-n-t.se/en/programme/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/mint.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "lumen-project",
+          "official_calendar_url": "https://lumenproject.se/events/",
+          "discovery_urls": [
+            "https://lumenproject.se/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/lumen-project.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "fallan",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
+          "discovery_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fallan.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "nattljud",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "resident-advisor",
+          "official_calendar_url": "https://ra.co/events/se/Stockholm",
+          "discovery_urls": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/resident-advisor.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "evenemangstockholm",
+          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+          "discovery_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/evenemangstockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        }
+      ],
+      [
+        {
+          "source_id": "slakthusguiden",
+          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+          "discovery_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/slakthusguiden.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "luma-stockholm",
+          "official_calendar_url": "https://luma.com/stockholm",
+          "discovery_urls": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/luma-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "meetup-stockholm",
+          "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
+          "discovery_urls": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/meetup-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "tickster-stockholm",
+          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+          "discovery_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/tickster-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "stockholm-events-cross-index",
+          "official_calendar_url": "https://stockholm-events.com/",
+          "discovery_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "kollektivet-livet",
+          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+          "discovery_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/kollektivet-livet.json",
+          "attempts": 0,
+          "last_obstacle": null
+        }
+      ],
+      [
+        {
+          "source_id": "richter-holtermann",
+          "official_calendar_url": "https://www.richterholtermann.com/",
+          "discovery_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/richter-holtermann.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "stadsgardsterminalen",
+          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+          "discovery_urls": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/stadsgardsterminalen.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "bio-fagel-bla",
+          "official_calendar_url": "https://biofagelbla.se/program/",
+          "discovery_urls": [
+            "https://biofagelbla.se/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/bio-fagel-bla.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "opi-lab",
+          "official_calendar_url": "https://www.of-public-interest.com/calendar",
+          "discovery_urls": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/opi-lab.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "nattoga",
+          "official_calendar_url": "https://ra.co/promoters/131068",
+          "discovery_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/nattoga.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "the-well-zone",
+          "official_calendar_url": "https://www.thewellzone.se/events",
+          "discovery_urls": [
+            "https://www.thewellzone.se/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/the-well-zone.json",
+          "attempts": 0,
+          "last_obstacle": null
+        }
+      ],
+      [
+        {
+          "source_id": "eken-marknad",
+          "official_calendar_url": "https://www.ekenmarknad.se/",
+          "discovery_urls": [
+            "https://www.ekenmarknad.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/eken-marknad.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "sthlm-baile",
+          "official_calendar_url": "https://debaser.se/kalender",
+          "discovery_urls": [
+            "https://debaser.se/kalender"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/sthlm-baile.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "varmeverket",
+          "official_calendar_url": "https://www.varmeverket.com/",
+          "discovery_urls": [
+            "https://www.varmeverket.com/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/varmeverket.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "klubb-kaprifol",
+          "official_calendar_url": "https://klubb-kaprifol.se/",
+          "discovery_urls": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/klubb-kaprifol.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "selam-music",
+          "official_calendar_url": "https://selam.se/events/",
+          "discovery_urls": [
+            "https://selam.se/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/selam-music.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "cyklopen",
+          "official_calendar_url": "https://cyklopen.se/kalender/",
+          "discovery_urls": [
+            "https://cyklopen.se/kalender/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/cyklopen.json",
+          "attempts": 0,
+          "last_obstacle": null
+        }
+      ],
+      [
+        {
+          "source_id": "ronnells-antikvariat",
+          "official_calendar_url": "https://ronnells.se/?post_type=events",
+          "discovery_urls": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/ronnells-antikvariat.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "filmform",
+          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+          "discovery_urls": [
+            "https://www.filmform.com/calendar-upcoming/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/filmform.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "frim-stockholm",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "discovery_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/frim-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "moderna-museet-stockholm",
+          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "discovery_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "arkdes-events",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/arkdes-events.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "cinemateket-stockholm",
+          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "discovery_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        }
+      ],
+      [
+        {
+          "source_id": "thirdplace-stockholm",
+          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+          "discovery_urls": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/thirdplace-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "startskott-stockholm",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+          "discovery_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/startskott-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null
+        },
+        {
+          "source_id": "mdt",
+          "official_calendar_url": "https://mdtsthlm.se/kalender",
+          "discovery_urls": [
+            "https://mdtsthlm.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://mdtsthlm.se/cultural-policy-gathering-iii"
+            ],
+            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+            "leads": [
+              {
+                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://hojden.house/en/events/cultural-policy-gathering-iii"
+            ]
+          },
+          "source_packet": "research/source-packets/mdt.json",
+          "attempts": 1,
+          "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
+        }
+      ]
+    ],
+    "actionable_count": 45,
+    "attempted_this_run_ids": [],
+    "remaining_review_ids": [
+      "fotografiska",
+      "mdt",
+      "dansens-hus",
+      "kulturhuset",
+      "accelerator",
+      "bonniers-konsthall",
+      "fargfabriken",
+      "stockholm-filmfestival",
+      "sound-of-stockholm",
+      "andētāg",
+      "visit-stockholm",
+      "konstrhall-c",
+      "index",
+      "mint",
+      "lumen-project",
+      "fallan",
+      "nattljud",
+      "resident-advisor",
+      "evenemangstockholm",
+      "slakthusguiden",
+      "luma-stockholm",
+      "meetup-stockholm",
+      "tickster-stockholm",
+      "stockholm-events-cross-index",
+      "kollektivet-livet",
+      "richter-holtermann",
+      "stadsgardsterminalen",
+      "bio-fagel-bla",
+      "opi-lab",
+      "nattoga",
+      "the-well-zone",
+      "eken-marknad",
+      "sthlm-baile",
+      "varmeverket",
+      "klubb-kaprifol",
+      "selam-music",
+      "cyklopen",
+      "ronnells-antikvariat",
+      "filmform",
+      "frim-stockholm",
+      "moderna-museet-stockholm",
+      "arkdes-events",
+      "cinemateket-stockholm",
+      "thirdplace-stockholm",
+      "startskott-stockholm"
+    ],
+    "batch_note": "Execute all remaining waves, not just wave one. After each source commit, reload the canonical draft, exclude run-local attempted IDs, and continue. Partial/blocked sources remain outstanding; no source or candidate completion quota.",
     "pending_sources": [
-      {
-        "source_id": "reimersholme-hotel",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:03:46+01:00",
-          "examined_listing_pages": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "unresolved_relevant_leads": [
-            "https://reimersholmehotel.se/event/beat-poet-society-2/",
-            "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-            "https://reimersholmehotel.se/event/julmarknad-4/",
-            "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-            "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-            "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-            "https://reimersholmehotel.se/event/stand-up-yours-8/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:03:46+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "finding": "All three listings agree on seven in-window cultural events; listings extend from Dec 4 to Jan 22 with no visible pagination. Tickster additionally lists Julbord starting Nov 25, dinner offering not cultural event candidate. Five organizer detail pages read; two returned inaccessible. Ticket detail, price and editorial eligibility reconciliation remain outstanding; no completed source claim. Direct retries of two inaccessible detail URLs failed; organizer-published Tickster alternatives supplied the programme details and Sleepwalker price. Final eligibility and booking reconciliation remain unresolved.",
-          "leads": [
-            {
-              "url": "https://reimersholmehotel.se/event/beat-poet-society-2/",
-              "date": "2026-12-10",
-              "time": "18:30",
-              "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
-              "alternative_checks": [
-                {
-                  "checked_at": "2026-12-04T13:10:00+01:00",
-                  "url": "https://www.tickster.com/se/en/events/2zbwk075ubm2vj8/2026-12-10/beat-poet-society",
-                  "finding": "Organizer Reimersholme Hotel; Dec 10, doors 18:30, programme starts 19:30, Beat Poet Society 20:00. Buy link displayed; price and remaining inventory unconfirmed.",
-                  "method": "organizer_published_ticket_page",
-                  "original_retry": "Direct web open returned URL not accessible"
-                }
-              ]
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-              "date": "2026-12-11",
-              "time": "20:00",
-              "finding": "Swedish roots reggae; doors 18:30; booking linked; price/stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julmarknad-4/",
-              "date": "2026-12-12",
-              "time": "12:00",
-              "finding": "Market runs Dec 12–13, 12–16 both days; price not stated; dinner separate."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-              "date": "2026-12-13",
-              "time": "20:00",
-              "finding": "Album release brass band; doors 18:30; 230 SEK includes CD; stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-              "date": "2026-12-16",
-              "time": "20:00",
-              "finding": "Detail page inaccessible via web click; retry direct and organizer ticket detail.",
-              "alternative_checks": [
-                {
-                  "checked_at": "2026-12-04T13:10:00+01:00",
-                  "url": "https://www.tickster.com/se/sv/events/y8cgr8eaclk76t0/2026-12-16/sleepwalker-releasefest-med-decibel-blonde",
-                  "finding": "Organizer Reimersholme Hotel; Dec 16, doors 18:30, stage 20:00; 150 SEK including service fee. Buy link displayed; remaining inventory unconfirmed.",
-                  "method": "organizer_published_ticket_page",
-                  "original_retry": "Direct web open returned URL not accessible"
-                }
-              ]
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-              "date": "2026-12-17",
-              "time": "20:00",
-              "finding": "Reggae and hip-hop live programme; doors 18:30; 120 SEK plus fee; stock unresolved."
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
-              "date": "2026-12-19",
-              "time": "19:30",
-              "finding": "Comedy, drag kings and DJ; price/stock unresolved."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://reimersholmehotel.se/event/beat-poet-society-2/",
-            "https://reimersholmehotel.se/event/ital-jul-pa-reimersholme-hotel-2/",
-            "https://reimersholmehotel.se/event/julmarknad-4/",
-            "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-            "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
-            "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-            "https://reimersholmehotel.se/event/stand-up-yours-8/"
-          ]
-        },
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 2,
-        "last_obstacle": "Organizer page access errors bypassed via organizer-published ticket details; final booking/eligibility reconciliation pending."
-      },
-      {
-        "source_id": "fylkingen",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
-        "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
       {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
           "https://stockholm.fotografiska.com/en/events"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "examined_listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026"
+          ],
+          "attempted_urls": [],
+          "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet.",
+          "leads": [
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+              "finding": "Dec 6 14–15; regular 250 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition",
+              "finding": "Dec 11 19–22:30; sold out, exclude"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+              "finding": "Dec 12 14–15:30; admission included, limited seats, advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+              "finding": "Dec 13 15–17:30; admission included; advance booking advised"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+              "finding": "Dec 13 14:00, 135 SEK; Swedish, teens and young adults"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+              "finding": "Dec 19 19–22:30; regular 295 SEK; booking link"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "finding": "Tue 11/13 Swedish, Thu 18 Swedish, Sat/Sun 13 Swedish and 15 English; 30–40 min, up to 25; drop-in or pre-book"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/stroller-tour",
+              "finding": "Dec 10 11:00, 40 min; parent/infant audience"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "finding": "Year-long 12-session course, 28,000 SEK, not standalone"
+            },
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "finding": "Overview repeats four events; brunch and restaurant promotions not standalone culture leads"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+            "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
+            "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+            "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+            "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/stroller-tour"
+          ]
+        },
         "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "kontrar",
-        "official_calendar_url": "https://kontrar.se/",
-        "discovery_urls": [
-          "https://kontrar.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kontrar.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "weld",
-        "official_calendar_url": "https://www.weld.se/",
-        "discovery_urls": [
-          "https://www.weld.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/weld.json",
-        "attempts": 0,
-        "last_obstacle": null
+        "attempts": 1,
+        "last_obstacle": "Exhibition scope, remaining category leads and ticket reconciliation pending."
       },
       {
         "source_id": "dansens-hus",
@@ -1682,10 +2324,51 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ]
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 1,
+        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
       }
     ],
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
+  "draft_sha256": "ed3286a2c854e49073ec390f8ba24671d77499c97afa9c5cc56bc054823501ea",
+  "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
+  "generated_at": "2026-12-04T12:40:49.811067+00:00",
   "stalled": false
 }
