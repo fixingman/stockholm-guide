@@ -12,16 +12,18 @@
     "window_end": "2026-12-19",
     "stage": "REVIEW",
     "registry_count": 49,
-    "reviewed_count": 8,
+    "reviewed_count": 10,
     "blocked_count": 0,
-    "pending_count": 41,
+    "pending_count": 39,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
       "kontrar",
       "weld",
+      "bonniers-konsthall",
       "fargfabriken",
       "sound-of-stockholm",
+      "index",
       "mint",
       "lumen-project"
     ],
@@ -126,19 +128,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "index",
-        "official_calendar_url": "https://indexfoundation.se/",
-        "discovery_urls": [
-          "https://indexfoundation.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
         "attempts": 0,
         "last_obstacle": null
       },
@@ -719,86 +708,6 @@
         "source_packet": "research/source-packets/accelerator.json",
         "attempts": 1,
         "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/utstallningar/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/event/babytorsdag-64/",
-            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/utstallningar/"
-          ],
-          "finding": "Current chronological calendar lists Dec 10 baby tour, Dec 11 jury talk, Dec 12 family tour, Dec 13 art tour, then Jan 7 onwards; calendar has more button after January. Two exhibitions begin Dec 9 through Feb 14. All six detail pages opened but detail text for event terms needs reading; calendar categories and any opening event remain to check.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-              "finding": "Dec 9–Feb 14",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-              "finding": "Dec 9–Feb 14",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/babytorsdag-64/",
-              "finding": "Dec 10",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-              "finding": "Dec 11",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-              "finding": "Dec 12",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/en-timme-konst-122/",
-              "finding": "Dec 13",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/event/babytorsdag-64/",
-            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
-          ],
-          "latest_followup_at": "2026-12-04T13:42:58+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 1,
-        "last_obstacle": "Read actual event detail terms and category lists; confirm opening event, fit, booking and pool."
       },
       {
         "source_id": "fotografiska",
@@ -1043,15 +952,15 @@
         "last_obstacle": null
       },
       {
-        "source_id": "index",
-        "official_calendar_url": "https://indexfoundation.se/",
+        "source_id": "fallan",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
-          "https://indexfoundation.se/"
+          "https://www.fallan.nu/whats-on"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
+        "source_packet": "research/source-packets/fallan.json",
         "attempts": 0,
         "last_obstacle": null
       }
@@ -1161,21 +1070,6 @@
           "last_obstacle": null
         },
         {
-          "source_id": "index",
-          "official_calendar_url": "https://indexfoundation.se/",
-          "discovery_urls": [
-            "https://indexfoundation.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/index.json",
-          "attempts": 0,
-          "last_obstacle": null
-        }
-      ],
-      [
-        {
           "source_id": "fallan",
           "official_calendar_url": "https://www.fallan.nu/whats-on",
           "discovery_urls": [
@@ -1187,7 +1081,9 @@
           "source_packet": "research/source-packets/fallan.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
@@ -1255,9 +1151,7 @@
           "source_packet": "research/source-packets/luma-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "meetup-stockholm",
           "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
@@ -1270,7 +1164,9 @@
           "source_packet": "research/source-packets/meetup-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "tickster-stockholm",
           "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -1336,9 +1232,7 @@
           "source_packet": "research/source-packets/stadsgardsterminalen.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "bio-fagel-bla",
           "official_calendar_url": "https://biofagelbla.se/program/",
@@ -1351,7 +1245,9 @@
           "source_packet": "research/source-packets/bio-fagel-bla.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "opi-lab",
           "official_calendar_url": "https://www.of-public-interest.com/calendar",
@@ -1416,9 +1312,7 @@
           "source_packet": "research/source-packets/sthlm-baile.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "varmeverket",
           "official_calendar_url": "https://www.varmeverket.com/",
@@ -1431,7 +1325,9 @@
           "source_packet": "research/source-packets/varmeverket.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "klubb-kaprifol",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1496,9 +1392,7 @@
           "source_packet": "research/source-packets/filmform.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "frim-stockholm",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -1511,7 +1405,9 @@
           "source_packet": "research/source-packets/frim-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "moderna-museet-stockholm",
           "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
@@ -1576,9 +1472,7 @@
           "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "mdt",
           "official_calendar_url": "https://mdtsthlm.se/kalender",
@@ -1616,7 +1510,9 @@
           "source_packet": "research/source-packets/mdt.json",
           "attempts": 1,
           "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
-        },
+        }
+      ],
+      [
         {
           "source_id": "kulturhuset",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -1764,86 +1660,6 @@
           "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
         },
         {
-          "source_id": "bonniers-konsthall",
-          "official_calendar_url": "https://bonnierskonsthall.se/",
-          "discovery_urls": [
-            "https://bonnierskonsthall.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "examined_listing_pages": [
-              "https://bonnierskonsthall.se/",
-              "https://bonnierskonsthall.se/kalender/",
-              "https://bonnierskonsthall.se/utstallningar/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-              "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-              "https://bonnierskonsthall.se/event/babytorsdag-64/",
-              "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-              "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-              "https://bonnierskonsthall.se/event/en-timme-konst-122/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://bonnierskonsthall.se/",
-              "https://bonnierskonsthall.se/kalender/",
-              "https://bonnierskonsthall.se/utstallningar/"
-            ],
-            "finding": "Current chronological calendar lists Dec 10 baby tour, Dec 11 jury talk, Dec 12 family tour, Dec 13 art tour, then Jan 7 onwards; calendar has more button after January. Two exhibitions begin Dec 9 through Feb 14. All six detail pages opened but detail text for event terms needs reading; calendar categories and any opening event remain to check.",
-            "leads": [
-              {
-                "url": "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-                "finding": "Dec 9–Feb 14",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-                "finding": "Dec 9–Feb 14",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/event/babytorsdag-64/",
-                "finding": "Dec 10",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-                "finding": "Dec 11",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-                "finding": "Dec 12",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/event/en-timme-konst-122/",
-                "finding": "Dec 13",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-              "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-              "https://bonnierskonsthall.se/event/babytorsdag-64/",
-              "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-              "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-              "https://bonnierskonsthall.se/event/en-timme-konst-122/"
-            ],
-            "latest_followup_at": "2026-12-04T13:42:58+01:00"
-          },
-          "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 1,
-          "last_obstacle": "Read actual event detail terms and category lists; confirm opening event, fit, booking and pool."
-        },
-        {
           "source_id": "fotografiska",
           "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
           "discovery_urls": [
@@ -1983,7 +1799,7 @@
         }
       ]
     ],
-    "actionable_count": 41,
+    "actionable_count": 39,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "fotografiska",
@@ -1991,12 +1807,10 @@
       "dansens-hus",
       "kulturhuset",
       "accelerator",
-      "bonniers-konsthall",
       "stockholm-filmfestival",
       "andētāg",
       "visit-stockholm",
       "konstrhall-c",
-      "index",
       "fallan",
       "nattljud",
       "resident-advisor",
@@ -2129,19 +1943,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "index",
-        "official_calendar_url": "https://indexfoundation.se/",
-        "discovery_urls": [
-          "https://indexfoundation.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
         "attempts": 0,
         "last_obstacle": null
       },
@@ -2724,86 +2525,6 @@
         "last_obstacle": "Resolve additional Curating Art event pages, registration conflict and current category calendar."
       },
       {
-        "source_id": "bonniers-konsthall",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/utstallningar/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/event/babytorsdag-64/",
-            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/utstallningar/"
-          ],
-          "finding": "Current chronological calendar lists Dec 10 baby tour, Dec 11 jury talk, Dec 12 family tour, Dec 13 art tour, then Jan 7 onwards; calendar has more button after January. Two exhibitions begin Dec 9 through Feb 14. All six detail pages opened but detail text for event terms needs reading; calendar categories and any opening event remain to check.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-              "finding": "Dec 9–Feb 14",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-              "finding": "Dec 9–Feb 14",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/babytorsdag-64/",
-              "finding": "Dec 10",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-              "finding": "Dec 11",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-              "finding": "Dec 12",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/en-timme-konst-122/",
-              "finding": "Dec 13",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/",
-            "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/event/babytorsdag-64/",
-            "https://bonnierskonsthall.se/event/juryn-har-ordet-olof-inger-joanna-sandell-wright/",
-            "https://bonnierskonsthall.se/event/familjevisning-med-figuren-3/",
-            "https://bonnierskonsthall.se/event/en-timme-konst-122/"
-          ],
-          "latest_followup_at": "2026-12-04T13:42:58+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 1,
-        "last_obstacle": "Read actual event detail terms and category lists; confirm opening event, fit, booking and pool."
-      },
-      {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
@@ -2945,8 +2666,8 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "c0d6561bc0d817c4809e1d7ef8857f03b4d5d6bd1d75be4b5a410957f7fab4e7",
+  "draft_sha256": "00b5ead026d43d79b9be2ff5092b3558a6f8d2c8f27858569990a92ee82742f1",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-04T12:45:17.481072+00:00",
+  "generated_at": "2026-12-04T12:46:29.069826+00:00",
   "stalled": false
 }
