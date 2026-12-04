@@ -1251,6 +1251,15 @@
           "https://bonnierskonsthall.se/event/en-timme-konst-122/"
         ],
         "resolved_at": "2026-12-04T13:45:23+01:00"
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+        "candidate_urls": [
+          "https://www.stockholmfilmfestival.se/faq",
+          "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+        ]
       }
     ]
   },
@@ -1315,6 +1324,10 @@
       "index": {
         "count": 1,
         "last_obstacle": "Final freshness/availability remains to recheck."
+      },
+      "stockholm-filmfestival": {
+        "count": 1,
+        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
       }
     },
     "index_checks": {
@@ -1978,6 +1991,38 @@
           }
         ],
         "unresolved_relevant_leads": []
+      },
+      "stockholm-filmfestival": {
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [],
+        "attempted_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival",
+          "https://www.stockholmfilmfestival.se/festival",
+          "https://www.stockholmfilmfestival.se/en/",
+          "https://www.stockholmfilmfestival.se/",
+          "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+        ],
+        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+        "leads": [
+          {
+            "url": "https://www.stockholmfilmfestival.se/faq",
+            "finding": "Festival Nov 11–22; year-round member screenings."
+          },
+          {
+            "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+            "finding": "Indexed archive; direct read JS-only."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.stockholmfilmfestival.se/faq",
+          "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+          "https://www.stockholmfilmfestival.se/en/festival",
+          "https://www.stockholmfilmfestival.se/festival",
+          "https://www.stockholmfilmfestival.se/en/",
+          "https://www.stockholmfilmfestival.se/"
+        ]
       }
     }
   },
