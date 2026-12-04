@@ -1,7 +1,7 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 007: 2026-12-06–2026-12-19**
-Public source probe: 2026-12-04T13:22:04.724204+00:00
-**49/49 sources in 7 batches; 1953 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-04T13:23:21.849253+00:00
+**49/49 sources in 7 batches; 1956 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
@@ -25,7 +25,7 @@ Do not release or describe these links as verified. Work from original organizer
 
 ## Batch 3
 - visit-stockholm — 32 links (32 not in last issue); index_reachable
-- konstrhall-c — 0 links (0 not in last issue); index_reachable
+- konstrhall-c — 3 links (3 not in last issue); index_reachable
 - index — 9 links (8 not in last issue); index_reachable
 - mint — 60 links (58 not in last issue); index_reachable
 - lumen-project — 34 links (34 not in last issue); index_reachable
