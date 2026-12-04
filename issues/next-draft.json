@@ -1379,6 +1379,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1495,6 +1501,10 @@
       "meetup-stockholm": {
         "count": 1,
         "last_obstacle": "Retry alternate public search and verify actual event details and date-window coverage."
+      },
+      "tickster-stockholm": {
+        "count": 1,
+        "last_obstacle": "Inspect complete December 6–19 listing, including pagination and original organizer status."
       }
     },
     "index_checks": {
@@ -2420,6 +2430,23 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://www.meetup.com/find/se--stockholm/"
+        ]
+      },
+      "tickster-stockholm": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "attempted_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
         ]
       }
     }
