@@ -1355,6 +1355,12 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
+        "candidate_urls": []
       }
     ]
   },
@@ -1455,6 +1461,10 @@
       "resident-advisor": {
         "count": 1,
         "last_obstacle": "Apply date window and inspect all relevant organizer detail pages."
+      },
+      "evenemangstockholm": {
+        "count": 1,
+        "last_obstacle": "Inspect December date-filtered calendar and categories."
       }
     },
     "index_checks": {
@@ -2312,6 +2322,21 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://ra.co/events/se/Stockholm"
+        ]
+      },
+      "evenemangstockholm": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "attempted_urls": [],
+        "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
+        "leads": [],
+        "unresolved_relevant_leads": [
+          "https://www.evenemangstockholm.se/karta"
         ]
       }
     }
