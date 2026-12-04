@@ -399,6 +399,42 @@
         "booking_status": "required_unverified",
         "notes": "Original performance calendar lists four in-window sessions; member booking required. Refresh before delivery."
       }
+    },
+    {
+      "source_id": "weld",
+      "title": "Nemeton — Anna Heymowska installation",
+      "url": "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/",
+      "dates": "6 Dec · 11:00–16:00 (final day)",
+      "venue": "Weld, Norrtullsgatan 7, Stockholm",
+      "price": "Free admission",
+      "description": "Spatial installation exploring human and more-than-human relationships through sculptural photography.",
+      "booking": "Free entry",
+      "event_start": "2026-12-06T11:00:00+01:00",
+      "session_end": "2026-12-06T16:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-04T13:35:05+01:00",
+        "organizer_source_url": "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/",
+        "event_status": "scheduled",
+        "booking_status": "not_required",
+        "notes": "Current original detail and dated 2026 programme checked. Refresh before delivery."
+      }
+    },
+    {
+      "source_id": "weld",
+      "title": "Långtifrån var det en Ö — Anna Pehrsson",
+      "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+      "dates": "18 & 19 Dec · 19:00–20:00",
+      "venue": "Weld, Norrtullsgatan 7, Stockholm",
+      "price": "Price not published on detail page",
+      "description": "Premiere of a dance work by Anna Pehrsson with Hana Erdman and Jade Stenhuijs.",
+      "booking": "Organizer December booking calendar lists both sessions; live availability unverified",
+      "final_review": {
+        "checked_at": "2026-12-04T13:35:05+01:00",
+        "organizer_source_url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Current original detail and dated 2026 programme checked. Refresh before delivery."
+      }
     }
   ],
   "unavailable": [],
@@ -532,6 +568,44 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Complete official programme contains two current productions; both detail schedules checked. One overlaps window with four sessions, one is in January; historical performances are under past headings, no current pagination."
         }
+      },
+      {
+        "source_id": "weld",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-04T13:35:05+01:00",
+        "checked_urls": [
+          "https://www.weld.se/",
+          "https://www.weld.se/weld-autumn-2026/sv/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://www.weld.se/program/weld-autumn-2026/eng/",
+          "https://book.weld.se/",
+          "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/",
+          "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+          "https://www.weld.se/program/",
+          "https://www.weld.se/program/dec-19-21-frictional-realities-noah-hellwig-se/sv/",
+          "https://www.weld.se/program/tredje-fasen-and-exchange-me-16-17-18-dec/sv/"
+        ],
+        "finding": "Initial homepage verification challenge resolved on retry: current homepage page 1 of 1 lists Nemeton Dec 4–6 and Långtifrån Dec 18–19 only. Swedish and English dated autumn 2026 programmes agree; current December 2026 booking calendar lists only Dec 18 and 19 performances, each 19–20. Both detail pages read. Nemeton final day Dec 6 11–16 free; dance 18/19 19:00, booking listed, live stock not confirmed. Older undated search hits Frictional Realities and tredje fasen/Exchange Me not in current 2026 official programme or booking calendar; excluded as unsubstantiated current-year listings, latter has 2010 biographical references. No additional dated 2026 lead in full current programme.",
+        "reviewer": "ChatGPT editorial researcher",
+        "review_method": "public_original_pages",
+        "candidate_urls": [
+          "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/",
+          "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/"
+        ],
+        "window_review": {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.weld.se/",
+            "https://www.weld.se/weld-autumn-2026/sv/",
+            "https://www.weld.se/program/weld-autumn-2026/sv/",
+            "https://www.weld.se/program/weld-autumn-2026/eng/",
+            "https://book.weld.se/"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Live homepage explicitly page 1 of 1, two upcoming entries. Complete autumn 2026 Swedish and English programme ends with Dec 18/19; December booking index corroborates both ticketed sessions. Both current detail pages inspected; no other current-year in-window event on these listings."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -618,6 +692,18 @@
         "title": "Konträr Julshow",
         "url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "weld",
+        "title": "Nemeton — Anna Heymowska installation",
+        "url": "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "weld",
+        "title": "Långtifrån var det en Ö — Anna Pehrsson",
+        "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -653,6 +739,10 @@
       "kontrar": {
         "count": 1,
         "last_obstacle": "No unresolved in-window details; subscriber-only booking disclosed."
+      },
+      "weld": {
+        "count": 1,
+        "last_obstacle": "Homepage challenge resolved with direct retry; ticket inventory not verified."
       }
     },
     "index_checks": {
@@ -876,6 +966,32 @@
           {
             "url": "https://kontrar.se/forestallning/programslapp-27/",
             "disposition": "outside window January 18"
+          }
+        ],
+        "unresolved_relevant_leads": []
+      },
+      "weld": {
+        "checked_at": "2026-12-04T13:35:05+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.weld.se/",
+          "https://www.weld.se/weld-autumn-2026/sv/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://www.weld.se/program/weld-autumn-2026/eng/",
+          "https://book.weld.se/"
+        ],
+        "finding": "Initial homepage verification challenge resolved on retry: current homepage page 1 of 1 lists Nemeton Dec 4–6 and Långtifrån Dec 18–19 only. Swedish and English dated autumn 2026 programmes agree; current December 2026 booking calendar lists only Dec 18 and 19 performances, each 19–20. Both detail pages read. Nemeton final day Dec 6 11–16 free; dance 18/19 19:00, booking listed, live stock not confirmed. Older undated search hits Frictional Realities and tredje fasen/Exchange Me not in current 2026 official programme or booking calendar; excluded as unsubstantiated current-year listings, latter has 2010 biographical references. No additional dated 2026 lead in full current programme.",
+        "leads": [
+          {
+            "url": "https://www.weld.se/program/dec-4-6-installation-nemeton-anna-heymowska/sv/",
+            "title": "Nemeton — Anna Heymowska installation",
+            "dates": "6 Dec · 11:00–16:00 (final day)"
+          },
+          {
+            "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+            "title": "Långtifrån var det en Ö — Anna Pehrsson",
+            "dates": "18 & 19 Dec · 19:00–20:00"
           }
         ],
         "unresolved_relevant_leads": []
