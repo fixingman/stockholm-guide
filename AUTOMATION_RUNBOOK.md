@@ -258,3 +258,31 @@ a GitHub Actions operational signal, not an email-delivery receipt, and does
 not certify that a changed draft contains real editorial progress. The Sunday
 delivery watchdog and all subscriber authorization safeguards remain unchanged.
 
+
+
+## Editorial throughput: bounded continuation and official alternatives
+
+The queue exposes `discovery_urls`, a same-window `resume_hint` and an advisory
+`research_batch` of up to six pending sources. It prioritizes one actionable
+partial review, then least-attempted sources; this is a starting batch, not a
+quota or limit. The worker must commit real evidence for each source/page set
+and advance through other sources rather than repeatedly retrying one obstacle.
+Use parallel independent public reads for listing pages and detail pages when
+available, but serialize canonical draft writes with the latest blob SHA.
+If a primary event detail fails, retry directly and consult the organizer's
+other official language/calendar or organizer-published ticket detail. Match
+organizer, date, location and identity, retain both URLs and exact outcomes,
+and record any conflict/unconfirmed price or inventory. A ticket button does
+not prove available inventory. An alternative may establish facts but never
+automatically qualifies a source as complete. If unresolved, save the precise
+obstacle and advance to another source; retain that lead for a later retry.
+
+Use saved current-window listing and event facts with their original timestamps
+rather than restarting completed page sets. Reuse only specific actual findings
+that remain relevant and fresh; do not extend timestamps or transfer evidence
+across editions. Recheck mutable details and mandatory final organizer freshness
+within the existing release windows. Only actual complete source reviews pass
+the unchanged strict audit. Preserve all prior evidence and verified event-pool
+entries. The worker should attempt several distinct sources per run, continuing
+until time/capability limits genuinely prevent further work. Never count an
+attempt, a batch or a successful CI result as editorial coverage.

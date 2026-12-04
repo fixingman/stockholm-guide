@@ -70,5 +70,36 @@ class QueueTests(unittest.TestCase):
         self.assertEqual(p["pending_count"], 0)
 
 
+    def test_partial_resume_has_bounded_priority_and_all_discovery_urls(self):
+        self.registry["sources"][0].update(
+            official_calendar_en_url="https://a.example/en",
+            organizer_ticket_calendar_url="https://tickets.example/a",
+            additional_discovery_urls=["https://a.example/en", "https://a.example/extra"])
+        self.draft["review_progress"] = {"attempts": {"a": {"count": 2}},
+            "index_checks": {"a": {"checked_at": self.now.isoformat(),
+                "window_start": self.draft["window_start"],
+                "window_end": self.draft["window_end"],
+                "listing_pages": ["https://a.example/events"],
+                "unresolved_relevant_leads": ["https://a.example/detail"]}}}
+        p = plan(self.draft, self.registry, now=self.now)
+        self.assertEqual(p["reviewed_count"], 0)
+        self.assertEqual([x["source_id"] for x in p["research_batch"]], ["a","b","c","d"])
+        self.assertEqual(p["research_batch"][0]["discovery_urls"],
+            ["https://a.example/events","https://a.example/en","https://tickets.example/a","https://a.example/extra"])
+        self.assertEqual(p["research_batch"][0]["resume_hint"]["unresolved_relevant_leads"],
+            ["https://a.example/detail"])
+
+    def test_stale_and_wrong_window_partial_cannot_be_reused(self):
+        base = {"checked_at": self.now.isoformat(), "window_start": self.draft["window_start"],
+                "window_end": self.draft["window_end"], "listing_pages":["https://a.example/events"]}
+        self.draft["review_progress"] = {"attempts":{"a":{"count":1},"b":{"count":1}},
+            "index_checks":{"a":dict(base, checked_at=(self.now-timedelta(days=4)).isoformat()),
+                            "b":dict(base, window_start="2026-11-22")}}
+        p = plan(self.draft, self.registry, now=self.now)
+        self.assertEqual(p["reviewed_count"],0)
+        self.assertTrue(all(x["resume_hint"] is None for x in p["pending_sources"]))
+        self.assertEqual(p["next_sources"][0]["source_id"],"c")
+
+
 if __name__ == "__main__":
     unittest.main()
