@@ -1006,6 +1006,30 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Official site lists all 14 events for 2026, explicitly 14/14, and available months February, March, April, May, August, October and November. Latest date 20 November; none in 6–19 December. No further pages or December filter offered."
         }
+      },
+      {
+        "source_id": "selam-music",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "checked_urls": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events"
+        ],
+        "finding": "Current Swedish official events calendar explicitly shows no entries for December 2026; next announced event is March 5–7 2027. English index corroborates next festival, with November archive entries. December window contains no listed event.",
+        "reviewer": "ChatGPT editorial researcher",
+        "review_method": "public_original_pages",
+        "candidate_urls": [],
+        "window_review": {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Current Swedish official events calendar explicitly shows no entries for December 2026; next announced event is March 5–7 2027. English index corroborates next festival, with November archive entries. December window contains no listed event."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1405,6 +1429,10 @@
         "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
       },
       "varmeverket": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "selam-music": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -2221,6 +2249,18 @@
           "https://www.varmeverket.com/"
         ],
         "finding": "Official site lists all 14 events for 2026, explicitly 14/14, and available months February, March, April, May, August, October and November. Latest date 20 November; none in 6–19 December. No further pages or December filter offered.",
+        "leads": [],
+        "unresolved_relevant_leads": []
+      },
+      "selam-music": {
+        "checked_at": "2026-12-04T13:50:07+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events"
+        ],
+        "finding": "Current Swedish official events calendar explicitly shows no entries for December 2026; next announced event is March 5–7 2027. English index corroborates next festival, with November archive entries. December window contains no listed event.",
         "leads": [],
         "unresolved_relevant_leads": []
       }
