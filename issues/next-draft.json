@@ -471,6 +471,40 @@
         "booking_status": "unknown",
         "notes": "Original organizer page read; no live inventory claim. Refresh before delivery."
       }
+    },
+    {
+      "source_id": "mint",
+      "title": "Indoors, Outdoors – Tbilisi",
+      "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+      "dates": "Until 18 Dec 2026 · by appointment",
+      "venue": "Mint office, Sveavägen 43, 6th floor",
+      "price": "Not stated",
+      "description": "Documentary photography of Tbilisi by Guram Tsibakhishvili, 1987–2000.",
+      "booking": "Appointment required: info@m-i-n-t.se",
+      "final_review": {
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "organizer_source_url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original organizer page read; no live inventory claim. Refresh before delivery."
+      }
+    },
+    {
+      "source_id": "mint",
+      "title": "Benefit Sale for Mint 2026",
+      "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
+      "dates": "11 Dec–23 Jan 2027 · opening 11 Dec 16:00–19:00",
+      "venue": "Mint, ABF Stockholm, Sveavägen 41",
+      "price": "Not stated",
+      "description": "Group art exhibition and benefit sale supporting independent contemporary art and participating artists.",
+      "booking": "Admission terms/remaining capacity not independently verified; check organizer",
+      "final_review": {
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "organizer_source_url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Original organizer page read; no live inventory claim. Refresh before delivery."
+      }
     }
   ],
   "unavailable": [],
@@ -694,6 +728,35 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Organizer's single-page 2026 festival site explicitly dates its complete programme to Nov 19–22 at Fylkingen and Rönnells. All schedule rows including festival pass and Baby Rave are November 19–22. No December programme or further current-calendar pagination on this festival site. No in-window event."
         }
+      },
+      {
+        "source_id": "mint",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "checked_urls": [
+          "https://m-i-n-t.se/en/programme/",
+          "https://m-i-n-t.se/program/",
+          "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+          "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
+        ],
+        "finding": "Current English programme has two overlapping exhibitions, Indoors Outdoors Tbilisi ending Dec 18 and Benefit Sale beginning Dec 11; next listed entries are historical (Sep–Nov exhibition and Oct/March events). Older Swedish cached programme predates addition of Benefit Sale; original English detail confirms opening Dec 11 16–19. No other current dated entry, archive separate, no visible programme pagination. Both eligible detail pages read; Tbilisi by appointment only.",
+        "reviewer": "ChatGPT editorial researcher",
+        "review_method": "public_original_pages",
+        "candidate_urls": [
+          "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+          "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
+        ],
+        "window_review": {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://m-i-n-t.se/en/programme/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Current English programme has two overlapping exhibitions, Indoors Outdoors Tbilisi ending Dec 18 and Benefit Sale beginning Dec 11; next listed entries are historical (Sep–Nov exhibition and Oct/March events). Older Swedish cached programme predates addition of Benefit Sale; original English detail confirms opening Dec 11 16–19. No other current dated entry, archive separate, no visible programme pagination. Both eligible detail pages read; Tbilisi by appointment only."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -803,6 +866,18 @@
         "source_id": "fargfabriken",
         "title": "Architectures of Governance — Architecture as Witness",
         "url": "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "mint",
+        "title": "Indoors, Outdoors – Tbilisi",
+        "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "mint",
+        "title": "Benefit Sale for Mint 2026",
+        "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
         "verification_status": "verified_eligible"
       }
     ],
@@ -958,6 +1033,10 @@
       "sound-of-stockholm": {
         "count": 1,
         "last_obstacle": "No in-window event."
+      },
+      "mint": {
+        "count": 1,
+        "last_obstacle": "Live inventory not established; final status refresh needed."
       }
     },
     "index_checks": {
@@ -1539,6 +1618,29 @@
         ],
         "finding": "Organizer's single-page 2026 festival site explicitly dates its complete programme to Nov 19–22 at Fylkingen and Rönnells. All schedule rows including festival pass and Baby Rave are November 19–22. No December programme or further current-calendar pagination on this festival site. No in-window event.",
         "leads": [],
+        "unresolved_relevant_leads": []
+      },
+      "mint": {
+        "checked_at": "2026-12-04T13:42:58+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://m-i-n-t.se/en/programme/",
+          "https://m-i-n-t.se/program/"
+        ],
+        "finding": "Current English programme has two overlapping exhibitions, Indoors Outdoors Tbilisi ending Dec 18 and Benefit Sale beginning Dec 11; next listed entries are historical (Sep–Nov exhibition and Oct/March events). Older Swedish cached programme predates addition of Benefit Sale; original English detail confirms opening Dec 11 16–19. No other current dated entry, archive separate, no visible programme pagination. Both eligible detail pages read; Tbilisi by appointment only.",
+        "leads": [
+          {
+            "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+            "title": "Indoors, Outdoors – Tbilisi",
+            "dates": "Until 18 Dec 2026 · by appointment"
+          },
+          {
+            "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
+            "title": "Benefit Sale for Mint 2026",
+            "dates": "11 Dec–23 Jan 2027 · opening 11 Dec 16:00–19:00"
+          }
+        ],
         "unresolved_relevant_leads": []
       }
     }
