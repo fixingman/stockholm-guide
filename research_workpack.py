@@ -90,13 +90,18 @@ def build(draft, registry, queue, handoff, now=None):
                 url = c.get("url")
                 if not isinstance(url, str) or not url.startswith("https://"):
                     continue
-                label = c.get("index_label", "")
+                label = str(c.get("index_label") or "")
                 k = lookup_key(url)
-                row = candidates.setdefault(k, {"urls": [], "label": label,
+                row = candidates.setdefault(k, {"urls": [], "labels": [],
                             "date_hint": date_hint(url, label, start, end),
                             "saved_event_matches": cache.get(k, []), "verification": "NOT_REVIEWED"})
                 if url not in row["urls"]:
                     row["urls"].append(url)
+                if label and label not in row["labels"]:
+                    row["labels"].append(label)
+                hint = date_hint(url, label, start, end)
+                if hint == "in_window_token" or (hint == "unknown" and row["date_hint"] == "outside_window_token"):
+                    row["date_hint"] = hint
             rows.append({"source_id": key, "priority_lane": item.get("priority_lane"),
                          "discovery_urls": item.get("discovery_urls", []),
                          "packet_status": "fresh_unverified" if packet else "missing_or_stale_live_review_required",
