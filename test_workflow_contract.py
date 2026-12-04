@@ -79,5 +79,19 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertIn("editorially_reviewed_count", text)
 
 
+    def test_research_checkpoints_refresh_queue_but_do_not_deploy_pages(self):
+        pages = (ROOT / ".github/workflows/pages.yml").read_text()
+        lifecycle = (ROOT / ".github/workflows/editorial-lifecycle.yml").read_text()
+        self.assertIn("paths-ignore:", pages)
+        self.assertIn("- issues/next-draft.json", pages)
+        self.assertIn("- research/**", pages)
+        self.assertNotIn("- issues/current.json", pages)
+        self.assertNotIn("- issues/**", pages)
+        self.assertIn("- issues/next-draft.json", lifecycle)
+        self.assertIn("research_workpack.py --handoff", lifecycle)
+        self.assertIn("research/workpacks", lifecycle)
+        self.assertIn("workflow_dispatch:", pages)
+
+
 if __name__ == "__main__":
     unittest.main()
