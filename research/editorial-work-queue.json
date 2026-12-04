@@ -82,32 +82,6 @@
         "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
-        "source_id": "opi-lab",
-        "official_calendar_url": "https://www.of-public-interest.com/calendar",
-        "discovery_urls": [
-          "https://www.of-public-interest.com/calendar"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/opi-lab.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "nattoga",
-        "official_calendar_url": "https://ra.co/promoters/131068",
-        "discovery_urls": [
-          "https://ra.co/promoters/131068"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattoga.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "the-well-zone",
         "official_calendar_url": "https://www.thewellzone.se/events",
         "discovery_urls": [
@@ -1141,6 +1115,82 @@
         "last_obstacle": "Inspect complete dates and distinguish special programming from routine screenings; verify ticket links."
       },
       {
+        "source_id": "opi-lab",
+        "official_calendar_url": "https://www.of-public-interest.com/calendar",
+        "discovery_urls": [
+          "https://www.of-public-interest.com/calendar"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "attempted_urls": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.of-public-interest.com/calendar"
+          ]
+        },
+        "source_packet": "research/source-packets/opi-lab.json",
+        "attempts": 1,
+        "last_obstacle": "Find readable official listing or alternate public organizer pages."
+      },
+      {
+        "source_id": "nattoga",
+        "official_calendar_url": "https://ra.co/promoters/131068",
+        "discovery_urls": [
+          "https://ra.co/promoters/131068"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "attempted_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ]
+        },
+        "source_packet": "research/source-packets/nattoga.json",
+        "attempts": 1,
+        "last_obstacle": "Find dated official events via alternate search and organizer channels."
+      },
+      {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
@@ -1331,32 +1381,6 @@
         "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
-        "source_id": "opi-lab",
-        "official_calendar_url": "https://www.of-public-interest.com/calendar",
-        "discovery_urls": [
-          "https://www.of-public-interest.com/calendar"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/opi-lab.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "nattoga",
-        "official_calendar_url": "https://ra.co/promoters/131068",
-        "discovery_urls": [
-          "https://ra.co/promoters/131068"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattoga.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "the-well-zone",
         "official_calendar_url": "https://www.thewellzone.se/events",
         "discovery_urls": [
@@ -1392,6 +1416,32 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 0,
+        "last_obstacle": null
+      },
+      {
+        "source_id": "cyklopen",
+        "official_calendar_url": "https://cyklopen.se/kalender/",
+        "discovery_urls": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cyklopen.json",
         "attempts": 0,
         "last_obstacle": null
       }
@@ -1449,32 +1499,6 @@
           "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
         },
         {
-          "source_id": "opi-lab",
-          "official_calendar_url": "https://www.of-public-interest.com/calendar",
-          "discovery_urls": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/opi-lab.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
-          "source_id": "nattoga",
-          "official_calendar_url": "https://ra.co/promoters/131068",
-          "discovery_urls": [
-            "https://ra.co/promoters/131068"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/nattoga.json",
-          "attempts": 0,
-          "last_obstacle": null
-        },
-        {
           "source_id": "the-well-zone",
           "official_calendar_url": "https://www.thewellzone.se/events",
           "discovery_urls": [
@@ -1512,9 +1536,7 @@
           "source_packet": "research/source-packets/sthlm-baile.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "klubb-kaprifol",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1540,7 +1562,9 @@
           "source_packet": "research/source-packets/cyklopen.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "ronnells-antikvariat",
           "official_calendar_url": "https://ronnells.se/?post_type=events",
@@ -1592,9 +1616,7 @@
           "source_packet": "research/source-packets/moderna-museet-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        }
-      ],
-      [
+        },
         {
           "source_id": "arkdes-events",
           "official_calendar_url": "https://arkdes.se/en/calendar/",
@@ -1620,7 +1642,9 @@
           "source_packet": "research/source-packets/cinemateket-stockholm.json",
           "attempts": 0,
           "last_obstacle": null
-        },
+        }
+      ],
+      [
         {
           "source_id": "thirdplace-stockholm",
           "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
@@ -1727,9 +1751,7 @@
           "source_packet": "research/source-packets/kulturhuset.json",
           "attempts": 1,
           "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
-        }
-      ],
-      [
+        },
         {
           "source_id": "accelerator",
           "official_calendar_url": "https://acceleratorsu.art/",
@@ -1876,7 +1898,9 @@
           "source_packet": "research/source-packets/stockholm-filmfestival.json",
           "attempts": 1,
           "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
-        },
+        }
+      ],
+      [
         {
           "source_id": "andētāg",
           "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -2072,9 +2096,7 @@
           "source_packet": "research/source-packets/fallan.json",
           "attempts": 1,
           "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
-        }
-      ],
-      [
+        },
         {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
@@ -2146,7 +2168,9 @@
           "source_packet": "research/source-packets/resident-advisor.json",
           "attempts": 1,
           "last_obstacle": "Apply date window and inspect all relevant organizer detail pages."
-        },
+        }
+      ],
+      [
         {
           "source_id": "evenemangstockholm",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
@@ -2307,9 +2331,7 @@
           "source_packet": "research/source-packets/meetup-stockholm.json",
           "attempts": 1,
           "last_obstacle": "Retry alternate public search and verify actual event details and date-window coverage."
-        }
-      ],
-      [
+        },
         {
           "source_id": "tickster-stockholm",
           "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -2374,7 +2396,9 @@
           "source_packet": "research/source-packets/stockholm-events-cross-index.json",
           "attempts": 1,
           "last_obstacle": "Retry primary and alternate public search; inspect configured indexes."
-        },
+        }
+      ],
+      [
         {
           "source_id": "kollektivet-livet",
           "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -2516,6 +2540,82 @@
           "source_packet": "research/source-packets/bio-fagel-bla.json",
           "attempts": 1,
           "last_obstacle": "Inspect complete dates and distinguish special programming from routine screenings; verify ticket links."
+        },
+        {
+          "source_id": "opi-lab",
+          "official_calendar_url": "https://www.of-public-interest.com/calendar",
+          "discovery_urls": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://www.of-public-interest.com/calendar"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.of-public-interest.com/calendar"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.of-public-interest.com/calendar"
+            ],
+            "attempted_urls": [
+              "https://www.of-public-interest.com/calendar"
+            ],
+            "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://www.of-public-interest.com/calendar"
+            ]
+          },
+          "source_packet": "research/source-packets/opi-lab.json",
+          "attempts": 1,
+          "last_obstacle": "Find readable official listing or alternate public organizer pages."
+        },
+        {
+          "source_id": "nattoga",
+          "official_calendar_url": "https://ra.co/promoters/131068",
+          "discovery_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://ra.co/promoters/131068"
+            ],
+            "unresolved_relevant_leads": [
+              "https://ra.co/promoters/131068"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://ra.co/promoters/131068"
+            ],
+            "attempted_urls": [
+              "https://ra.co/promoters/131068"
+            ],
+            "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://ra.co/promoters/131068"
+            ]
+          },
+          "source_packet": "research/source-packets/nattoga.json",
+          "attempts": 1,
+          "last_obstacle": "Find dated official events via alternate search and organizer channels."
         }
       ],
       [
@@ -2753,32 +2853,6 @@
         "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
       },
       {
-        "source_id": "opi-lab",
-        "official_calendar_url": "https://www.of-public-interest.com/calendar",
-        "discovery_urls": [
-          "https://www.of-public-interest.com/calendar"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/opi-lab.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
-        "source_id": "nattoga",
-        "official_calendar_url": "https://ra.co/promoters/131068",
-        "discovery_urls": [
-          "https://ra.co/promoters/131068"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattoga.json",
-        "attempts": 0,
-        "last_obstacle": null
-      },
-      {
         "source_id": "the-well-zone",
         "official_calendar_url": "https://www.thewellzone.se/events",
         "discovery_urls": [
@@ -3812,6 +3886,82 @@
         "last_obstacle": "Inspect complete dates and distinguish special programming from routine screenings; verify ticket links."
       },
       {
+        "source_id": "opi-lab",
+        "official_calendar_url": "https://www.of-public-interest.com/calendar",
+        "discovery_urls": [
+          "https://www.of-public-interest.com/calendar"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "attempted_urls": [
+            "https://www.of-public-interest.com/calendar"
+          ],
+          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.of-public-interest.com/calendar"
+          ]
+        },
+        "source_packet": "research/source-packets/opi-lab.json",
+        "attempts": 1,
+        "last_obstacle": "Find readable official listing or alternate public organizer pages."
+      },
+      {
+        "source_id": "nattoga",
+        "official_calendar_url": "https://ra.co/promoters/131068",
+        "discovery_urls": [
+          "https://ra.co/promoters/131068"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "attempted_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ]
+        },
+        "source_packet": "research/source-packets/nattoga.json",
+        "attempts": 1,
+        "last_obstacle": "Find dated official events via alternate search and organizer channels."
+      },
+      {
         "source_id": "fotografiska",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
@@ -3953,8 +4103,8 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "7ab0baedd3d8c1ff51ff0e17167145489fe4af3327115b21b1e9dc34dce250e6",
+  "draft_sha256": "47bcd0aa8d5ade36827d5979a37c4df9f69e21e8e74cb7c041b6d2372e3641e7",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-04T12:51:53.226303+00:00",
+  "generated_at": "2026-12-04T12:52:02.845981+00:00",
   "stalled": false
 }
