@@ -98,27 +98,92 @@ def prepare(root, now):
     result["generated_at"]=now.isoformat()
     return result
 
+def evidence_fingerprint(draft, reviewed_ids):
+    """Fingerprint saved evidence, not run counters, timestamps or status notes.
+
+    This detects recorded progress; it cannot certify that a researcher's
+    factual claims are true. The strict release audits remain authoritative.
+    """
+    def stable(value):
+        if isinstance(value, dict):
+            return {k: stable(v) for k, v in value.items()
+                    if k not in {"checked_at", "latest_followup_at", "resolution_checked_at",
+                                 "resolved_at", "generated_at", "captured_at", "reviewer"}}
+        if isinstance(value, list):
+            rows = {json.dumps(stable(x), ensure_ascii=False, sort_keys=True) for x in value}
+            return sorted(rows)
+        return value
+
+    coverage = draft.get("research_coverage") or {}
+    checks = (draft.get("review_progress") or {}).get("index_checks") or {}
+    partials = {}
+    for key, check in checks.items():
+        if not isinstance(check, dict):
+            continue
+        leads = [x for x in check.get("leads", []) if isinstance(x, dict) and x.get("url")]
+        pages = check.get("listing_pages") or []
+        if leads or pages:
+            partials[key] = {"leads": leads, "listing_pages": pages,
+                             "unresolved": check.get("unresolved_relevant_leads")}
+    scans = [s for s in coverage.get("source_scans", []) if isinstance(s, dict)
+             and s.get("source_id") in reviewed_ids]
+    material = {"reviewed_ids": sorted(reviewed_ids), "scans": scans,
+                "eligible_events": coverage.get("eligible_verified_events", []),
+                "partials": partials}
+    payload = json.dumps(stable(material), ensure_ascii=False, sort_keys=True)
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
 def observe(root, result, now):
-    """Report a stall after 3 hours with no canonical draft changes; no fake reviews."""
-    if result["action"] not in ("RESUME","INITIALIZED"):
+    """Independent liveness gate; a model saying 'completed' is not evidence."""
+    if result["action"] not in ("RESUME", "INITIALIZED"):
         return False
-    root=Path(root)
-    state_path=root/"research"/"editorial-worker-state.json"
-    digest=hashlib.sha256((root/"issues"/"next-draft.json").read_bytes()).hexdigest()
-    prior=read(state_path) if state_path.exists() else {}
-    local=now.astimezone(ZONE)
-    same=(prior.get("draft_sha256")==digest and prior.get("observation_date")==local.date().isoformat())
-    since=prior["unchanged_since"] if same else now.isoformat()
-    # The existing editorial task runs at 09, 11, ..., 21 local time.
-    # Overnight inactivity is not a failed research run.
-    morning=datetime.combine(local.date(),time(9),ZONE)
-    effective_since=max(datetime.fromisoformat(since),morning)
-    stalled=(9 <= local.hour <= 22
-             and not result["queue"]["publication_minimum_met"]
-             and now-effective_since>=timedelta(hours=3))
-    write(state_path,{"draft_sha256":digest,"unchanged_since":since,
-                      "window_start":result["window_start"],"observation_date":local.date().isoformat(),"stalled":stalled})
+    root = Path(root)
+    state_path = root/"research"/"editorial-worker-state.json"
+    draft_path = root/"issues"/"next-draft.json"
+    digest = hashlib.sha256(draft_path.read_bytes()).hexdigest()
+    prior = read(state_path) if state_path.exists() else {}
+    local = now.astimezone(ZONE)
+    queue = result["queue"]
+    reviewed = queue["reviewed_ids"]
+    evidence = evidence_fingerprint(read(draft_path), reviewed)
+    same_day_window = (prior.get("window_start")==result["window_start"]
+                       and prior.get("observation_date")==local.date().isoformat())
+    # Migrate an unchanged old draft without erasing its recorded stall clock.
+    same_evidence = same_day_window and (
+        prior.get("evidence_sha256")==evidence or
+        ("evidence_sha256" not in prior and prior.get("draft_sha256")==digest))
+    unchanged_since = prior.get("unchanged_since", now.isoformat()) if same_evidence else now.isoformat()
+    previously_reviewed = set(prior.get("reviewed_ids", []))
+    new_reviews = set(reviewed)-previously_reviewed
+    if same_day_window and "reviewed_ids" in prior and not new_reviews:
+        closure_since = prior.get("closure_unchanged_since", unchanged_since)
+    elif same_day_window and "reviewed_ids" not in prior and same_evidence:
+        closure_since = unchanged_since
+    else:
+        closure_since = now.isoformat()
+    morning = datetime.combine(local.date(), time(9), ZONE)
+    elapsed = now-max(datetime.fromisoformat(unchanged_since), morning)
+    closure_elapsed = now-max(datetime.fromisoformat(closure_since), morning)
+    reasons = []
+    if 9 <= local.hour <= 22 and queue["pending_count"] > 0:
+        if elapsed >= timedelta(hours=3):
+            reasons.append("NO_NEW_SAVED_RESEARCH_EVIDENCE_FOR_3H")
+        if not queue["publication_minimum_met"] and closure_elapsed >= timedelta(hours=3):
+            reasons.append("NO_ADDITIONAL_VALID_SOURCE_REVIEW_FOR_3H_BELOW_MINIMUM")
+    stalled = bool(reasons)
+    write(state_path, {"draft_sha256": digest, "evidence_sha256": evidence,
+                       "unchanged_since": unchanged_since,
+                       "closure_unchanged_since": closure_since,
+                       "window_start": result["window_start"],
+                       "observation_date": local.date().isoformat(),
+                       "observed_at": now.isoformat(),
+                       "reviewed_ids": reviewed, "reviewed_count": len(reviewed),
+                       "pending_count": queue["pending_count"],
+                       "publication_minimum_met": queue["publication_minimum_met"],
+                       "stalled": stalled, "stall_reasons": reasons})
     return stalled
+
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
