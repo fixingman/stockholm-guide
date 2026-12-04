@@ -628,6 +628,23 @@
         "booking_status": "unknown",
         "notes": "Original organizer page checked; refresh before delivery."
       }
+    },
+    {
+      "source_id": "fotografiska",
+      "title": "Women Behind the Camera, 1848–1968",
+      "url": "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+      "dates": "5 Dec 2026–11 Apr 2027 · daily 10:00–23:00",
+      "venue": "Fotografiska, Stadsgårdshamnen 22, Stockholm",
+      "price": "General admission; 195 SEK listed in ticket index checked 4 Dec 13:42",
+      "description": "Group exhibition tracing Swedish women photographers from early studios to 1960s fashion and documentary work.",
+      "booking": "Museum admission ticket link; live inventory unverified",
+      "final_review": {
+        "checked_at": "2026-12-04T22:14:30+01:00",
+        "organizer_source_url": "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original detail confirms dates, venue and ticket link. General admission price from saved ticket-index evidence; no live inventory claim. Recheck before delivery."
+      }
     }
   ],
   "unavailable": [],
@@ -1194,6 +1211,12 @@
         "title": "En timme konst",
         "url": "https://bonnierskonsthall.se/event/en-timme-konst-122/",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "fotografiska",
+        "title": "Women Behind the Camera, 1848–1968",
+        "url": "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -1445,6 +1468,15 @@
         "checked_at": "2026-12-04T13:50:07+01:00",
         "finding": "Single public page advertises March 15 club night sold out, without clear year. No current December calendar established; stale page not sufficient for no-fit.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-04T22:14:30+01:00",
+        "finding": "Current and upcoming exhibition tabs and main event calendar reopened. Upcoming tab lists Women Behind the Camera, 1848–1968, and original detail confirms 5 December 2026–11 April 2027, Fotografiska Stockholm, Stadsgårdshamnen 22, museum open 10:00–23:00 daily; exhibition ticket link shown, live inventory not checked. Main event calendar still lists six dated entries and recurring activities; 11 December drag explicitly sold out. Remaining event pool reconciliation and eligibility checks are not complete.",
+        "candidate_urls": [
+          "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+          "https://stockholm.fotografiska.com/en/exhibition/upcoming"
+        ]
       }
     ]
   },
@@ -1467,8 +1499,8 @@
         "last_obstacle": "Homepage challenge resolved with direct retry; ticket inventory not verified."
       },
       "fotografiska": {
-        "count": 2,
-        "last_obstacle": "Finish eligible event pool reconciliation and check actual upcoming exhibition tab for starts in window."
+        "count": 3,
+        "last_obstacle": "Upcoming exhibition tab and new exhibition detail verified and reconciled; remaining saved event and recurring activity pool reconciliation outstanding."
       },
       "mdt": {
         "count": 1,
@@ -1869,10 +1901,11 @@
           "https://stockholm.fotografiska.com/en/academy",
           "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
           "https://stockholm.fotografiska.com/en/exhibition",
-          "https://tickets-stockholm.fotografiska.com/events/?lang=en"
+          "https://tickets-stockholm.fotografiska.com/events/?lang=en",
+          "https://stockholm.fotografiska.com/en/exhibition/upcoming"
         ],
         "attempted_urls": [],
-        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.",
+        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.\nCurrent and upcoming exhibition tabs and main event calendar reopened. Upcoming tab lists Women Behind the Camera, 1848–1968, and original detail confirms 5 December 2026–11 April 2027, Fotografiska Stockholm, Stadsgårdshamnen 22, museum open 10:00–23:00 daily; exhibition ticket link shown, live inventory not checked. Main event calendar still lists six dated entries and recurring activities; 11 December drag explicitly sold out. Remaining event pool reconciliation and eligibility checks are not complete.",
         "leads": [
           {
             "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
@@ -1938,6 +1971,11 @@
             "url": "https://tickets-stockholm.fotografiska.com/events/?lang=en",
             "finding": "Current ticket index; prices and sold-out label verified",
             "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+            "finding": "5 Dec 2026–11 Apr 2027; Swedish women photographers, group exhibition; original organizer detail confirms dates and venue; ticket link shown; live inventory unknown.",
+            "checked_at": "2026-12-04T22:14:30+01:00"
           }
         ],
         "unresolved_relevant_leads": [
@@ -1955,7 +1993,7 @@
           "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
           "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
         ],
-        "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        "latest_followup_at": "2026-12-04T22:14:30+01:00"
       },
       "mdt": {
         "checked_at": "2026-12-04T13:35:05+01:00",
