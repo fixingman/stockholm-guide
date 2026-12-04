@@ -93,6 +93,9 @@ def prepare(root, now):
     queue=plan(draft,registry,now=now,limit=len(registry["sources"]))
     # The full source audit in editorial_queue remains authoritative.
     result["queue"]=queue
+    result["draft_sha256"]=hashlib.sha256(draft_path.read_bytes()).hexdigest()
+    result["registry_sha256"]=hashlib.sha256((root/"discovery_sources.json").read_bytes()).hexdigest()
+    result["generated_at"]=now.isoformat()
     return result
 
 def observe(root, result, now):
