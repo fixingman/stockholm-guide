@@ -86,12 +86,19 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
         pending.remove(first)
         pending.insert(0, first)
     allowed_blocked = max(2, len(ids)//5)
-    if len(blocked) > allowed_blocked:
-        pending.extend({
-            "source_id": key, "reason": "blocked-source budget exceeded",
-            "official_calendar_url": sources[ids.index(key)]["official_calendar_url"],
-            "attempts": int((attempts.get(key) or {}).get("count", 0)),
-        } for key in blocked)
+    # Blocked sources are never reviewed. Retry them after ordinary pending
+    # work, or earlier on a later pass if the worker has attempted the rest.
+    pending.extend({
+        "source_id": key,
+        "reason": "blocked-source budget exceeded" if len(blocked) > allowed_blocked else "retry documented blocked source via official alternatives",
+        "official_calendar_url": sources[ids.index(key)]["official_calendar_url"],
+        "discovery_urls": discovery_urls(sources[ids.index(key)]),
+        "source_packet": "research/source-packets/" + key + ".json",
+        "prior_index_check": index_checks.get(key),
+        "resume_hint": resume_hint(index_checks.get(key), draft, now),
+        "attempts": int((attempts.get(key) or {}).get("count", 0)),
+        "last_obstacle": (attempts.get(key) or {}).get("last_obstacle"),
+    } for key in blocked)
     complete = not pending and len(reviewed) == len(ids)
     # The first wave is a convenience, never a run boundary. A worker can
     # supply its run-local attempted IDs to get the next distinct work without
