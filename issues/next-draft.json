@@ -1284,6 +1284,19 @@
         "checked_at": "2026-12-04T13:45:23+01:00",
         "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
         "candidate_urls": []
+      },
+      {
+        "source_id": "fallan",
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.",
+        "candidate_urls": [
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+          "https://www.fallan.nu/whats-on/jonas-lundqvist",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+          "https://www.fallan.nu/whats-on/cory-wong",
+          "https://www.fallan.nu/whats-on/slakta-comedy"
+        ]
       }
     ]
   },
@@ -1364,6 +1377,10 @@
       "konstrhall-c": {
         "count": 1,
         "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review."
+      },
+      "fallan": {
+        "count": 1,
+        "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
       }
     },
     "index_checks": {
@@ -2124,6 +2141,50 @@
         "leads": [],
         "unresolved_relevant_leads": [
           "https://konsthallc.se/"
+        ]
+      },
+      "fallan": {
+        "checked_at": "2026-12-04T13:45:23+01:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "attempted_urls": [],
+        "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.",
+        "leads": [
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+            "finding": "Dec 12 doors 19"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "finding": "Dec 12 11–17"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "finding": "Dec 13 header 11–17 vs body 12–16"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/cory-wong",
+            "finding": "Dec 17 doors 19"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+            "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+          "https://www.fallan.nu/whats-on/jonas-lundqvist",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+          "https://www.fallan.nu/whats-on/cory-wong",
+          "https://www.fallan.nu/whats-on/slakta-comedy"
         ]
       }
     }
