@@ -77,14 +77,27 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
     # An inaccessible source must not prevent every other source being reached.
     # Work on least-attempted sources first; tie-break by registry order.
     pending.sort(key=lambda p: (p["attempts"], ids.index(p["source_id"])))
-    # Reserve one slot for actionable saved work; the rest still advance
-    # untouched/least-attempted sources. A single difficult site cannot consume
-    # an entire run. The list is advisory, never a completion quota.
-    resumable = [p for p in pending if p.get("resume_hint")]
-    if resumable:
-        first = resumable[0]
-        pending.remove(first)
-        pending.insert(0, first)
+    # Close actionable partials while retaining discovery capacity. This is
+    # a priority heuristic, not evidence that a source is almost complete.
+    def completion_rank(item):
+        check = item.get("prior_index_check") or {}
+        leads = {x.get("url") for x in check.get("leads", [])
+                 if isinstance(x, dict) and x.get("url")}
+        return (-min(len(leads), 20), -len(item["resume_hint"]["examined_listing_pages"]),
+                item["attempts"], ids.index(item["source_id"]))
+    resumable = sorted((p for p in pending if p.get("resume_hint")),
+                       key=completion_rank)
+    completion_ids = {p["source_id"] for p in resumable}
+    discovery = [p for p in pending if p["source_id"] not in completion_ids]
+    pending = []
+    while resumable or discovery:
+        # Up to three continuation slots per six-source wave, with untouched
+        # and hard-to-reach sources advancing alongside them.
+        for lane in (resumable, discovery):
+            for _ in range(min(3, len(lane))):
+                item = lane.pop(0)
+                item["priority_lane"] = "completion" if item["source_id"] in completion_ids else "discovery"
+                pending.append(item)
     allowed_blocked = max(2, len(ids)//5)
     # Blocked sources are never reviewed. Retry them after ordinary pending
     # work, or earlier on a later pass if the worker has attempted the rest.
