@@ -93,5 +93,22 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertIn("workflow_dispatch:", pages)
 
 
+    def test_editorial_stall_routes_to_separate_owner_alert(self):
+        watchdog = (ROOT / ".github/workflows/newsletter-watchdog.yml").read_text()
+        lifecycle = (ROOT / ".github/workflows/editorial-lifecycle.yml").read_text()
+        self.assertIn("- 'Prepare Stockholm Guide edition (NO EMAIL)'", watchdog)
+        self.assertIn("Editorial worker alert — week of", watchdog)
+        self.assertIn("Newsletter release alert — week of", watchdog)
+        self.assertIn("stall_reasons", lifecycle)
+        self.assertIn("stall_reasons", watchdog)
+        self.assertIn("Editorial lifecycle did not fail; no alert.", watchdog)
+        self.assertIn("gh issue create", watchdog)
+        self.assertIn("avoid duplicate notifications", watchdog)
+        for script in bash_blocks(ROOT / ".github/workflows/editorial-lifecycle.yml"):
+            run = subprocess.run(["bash", "-n"], input=script, text=True,
+                                 capture_output=True, check=False)
+            self.assertEqual(run.returncode, 0, run.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
