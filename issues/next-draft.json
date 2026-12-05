@@ -1736,6 +1736,28 @@
           "https://www.fallan.nu/whats-on/eken-marknad---christmas-market"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/fallan/20261205-market-conflict.json"
+      },
+      {
+        "source_id": "dansens-hus",
+        "checked_at": "2026-12-05T17:43:31.895Z",
+        "finding": "Two official detail pages read. Romeo & Julia lists eight in-window performances, 75 minutes, main stage Barnhusgatan 12–14, Ticketmaster link; price and inventory not established. Only in-window Christmas workshop is Dec 19 13:00 for ages 9–11, 50 SEK; exclude as child-only programming. Remaining full calendar/category and booking reconciliation needed.",
+        "candidate_urls": [
+          "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+          "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-20261205174331895.json"
+      },
+      {
+        "source_id": "dansens-hus",
+        "checked_at": "2026-12-05T17:43:49.338Z",
+        "finding": "Official home/calendar and organizer-linked Ticketmaster index read. Ticketmaster independently confirms eight sessions and year; Dec 6 15:00 and Dec 12 15:00 flagged few or no seats, six other sessions have ticket links without explicit inventory guarantees. Calendar shows only Romeo and children's workshop before February among four initial results, but load-more and type/stage filters remain. Price not established.",
+        "candidate_urls": [
+          "https://dansenshus.se/",
+          "https://dansenshus.se/program/",
+          "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+          "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-20261205174349338.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1780,6 +1802,18 @@
         "source_id": "fallan",
         "checked_at": "2026-12-05T09:03:28+01:00",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-20261205174331895.json": {
+        "sha256": "fceb57914c4d05eafb7db84b5fea8c19bb7d3fc9cc1ed1b5c9196e9be1a09a90",
+        "source_id": "dansens-hus",
+        "checked_at": "2026-12-05T17:43:31.895Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-20261205174349338.json": {
+        "sha256": "3a3d2d8eeb759062f8aa218d50f8e6625d256a3005d415d94a7554b9a29cc00b",
+        "source_id": "dansens-hus",
+        "checked_at": "2026-12-05T17:43:49.338Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -1810,8 +1844,8 @@
         "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved."
       },
       "dansens-hus": {
-        "count": 1,
-        "last_obstacle": "Inspect further pagination/type-stage filters and workshop age requirements; reconcile eligible events."
+        "count": 3,
+        "last_obstacle": "Full calendar pagination/filter reconciliation and ticket price remain."
       },
       "kulturhuset": {
         "count": 1,
@@ -2351,9 +2385,10 @@
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://dansenshus.se/",
-          "https://dansenshus.se/program/"
+          "https://dansenshus.se/program/",
+          "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus"
         ],
-        "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.",
+        "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.\nTwo official detail pages read. Romeo & Julia lists eight in-window performances, 75 minutes, main stage Barnhusgatan 12–14, Ticketmaster link; price and inventory not established. Only in-window Christmas workshop is Dec 19 13:00 for ages 9–11, 50 SEK; exclude as child-only programming. Remaining full calendar/category and booking reconciliation needed.\nOfficial home/calendar and organizer-linked Ticketmaster index read. Ticketmaster independently confirms eight sessions and year; Dec 6 15:00 and Dec 12 15:00 flagged few or no seats, six other sessions have ticket links without explicit inventory guarantees. Calendar shows only Romeo and children's workshop before February among four initial results, but load-more and type/stage filters remain. Price not established.",
         "leads": [
           {
             "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
@@ -2364,13 +2399,40 @@
             "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
             "finding": "Dec 19 13:00; 50 SEK; workshop age/level review pending",
             "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "finding": "Dec 6 15:00; Dec 10 and 11 19:00; Dec 12 15:00 and 19:00; Dec 13 15:00; Dec 19 15:00 and 19:00. Main stage, 75 min, age 7+, flashing lights/loud sounds. Ticketmaster booking link shown, no price or inventory confirmed.",
+            "checked_at": "2026-12-05T17:43:31.895Z"
+          },
+          {
+            "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+            "finding": "Dec 19 13:00, 60 min, beginner ages 9–11 only, Studioscen, 50 SEK; exclude for editorial audience. All other dates Dec 20–30 outside window.",
+            "checked_at": "2026-12-05T17:43:31.895Z"
+          },
+          {
+            "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "finding": "Eight scheduled sessions corroborated by Ticketmaster; no price established.",
+            "checked_at": "2026-12-05T17:43:49.338Z"
+          },
+          {
+            "url": "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+            "finding": "35 results; eight in-window sessions, two flagged few or no seats, remaining six show ticket links. No seat counts or prices established.",
+            "checked_at": "2026-12-05T17:43:49.338Z"
+          },
+          {
+            "url": "https://dansenshus.se/program/",
+            "finding": "Initial four productions include Romeo, child workshop, and two February 2027 productions; load more and filters visible.",
+            "checked_at": "2026-12-05T17:43:49.338Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
-          "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
+          "https://dansenshus.se/",
+          "https://dansenshus.se/program/",
+          "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus"
         ],
-        "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        "latest_followup_at": "2026-12-05T17:43:49.338Z"
       },
       "kulturhuset": {
         "checked_at": "2026-12-04T13:42:58+01:00",
