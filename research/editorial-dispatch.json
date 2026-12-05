@@ -5,35 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-05T18:04:29.663461+00:00",
-  "draft_blob_sha": "d7d3d6f41d1784ffe94f318ca6059bd41350b450",
+  "generated_at": "2026-12-05T19:56:01.319291+00:00",
+  "draft_blob_sha": "16efa681af2ccb4a30fa22e8b78d07c327c9cf6f",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 20,
   "registered_count": 49,
   "pending_count": 29,
   "jobs": [
-    {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
-      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
-      "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "saved_lead": {
-        "url": "https://kulturhusetstadsteatern.se/kalender",
-        "finding": "Calendar text has no event records; alternate category pages required",
-        "checked_at": "2026-12-04T13:42:58+01:00"
-      },
-      "saved_checked_at": "2026-12-04T13:42:58+01:00",
-      "unresolved_count": 2,
-      "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
-    },
     {
       "source_id": "kollektivet-livet",
       "official_url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -75,6 +54,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/konstrhall-c/"
+    },
+    {
+      "source_id": "richter-holtermann",
+      "official_url": "https://www.richterholtermann.com/",
+      "first_page_url": "https://www.richterholtermann.com/",
+      "discovery_urls": [
+        "https://www.richterholtermann.com/"
+      ],
+      "saved_lead": {
+        "url": "https://www.richterholtermann.com/",
+        "finding": "Official homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date.",
+        "checked_at": "2026-12-05T17:54:38.799Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.richterholtermann.com/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/richter-holtermann/"
     }
   ],
   "publication_minimum_met": true,

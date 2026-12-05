@@ -704,57 +704,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kulturhuset",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar text has no event records; alternate category pages required",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/",
-              "finding": "Homepage retry returned verification challenge, no full program.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "latest_followup_at": "2026-12-05T17:56:23.676Z"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 2,
-        "last_obstacle": "Remaining scope or original event reconciliation needed.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "kollektivet-livet",
         "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
         "discovery_urls": [
@@ -807,6 +756,62 @@
         "source_packet": "research/source-packets/kollektivet-livet.json",
         "attempts": 2,
         "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Homepage retry returned verification challenge, no full program.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+              "checked_at": "2026-12-05T19:55:46.841Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "latest_followup_at": "2026-12-05T19:55:46.841Z"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 3,
+        "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
         "priority_lane": "completion"
       },
       {
@@ -2998,57 +3003,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "kulturhuset",
-          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-          "discovery_urls": [
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "examined_listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.",
-            "leads": [
-              {
-                "url": "https://kulturhusetstadsteatern.se/kalender",
-                "finding": "Calendar text has no event records; alternate category pages required",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/",
-                "finding": "Homepage retry returned verification challenge, no full program.",
-                "checked_at": "2026-12-05T17:56:23.676Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/"
-            ],
-            "latest_followup_at": "2026-12-05T17:56:23.676Z"
-          },
-          "source_packet": "research/source-packets/kulturhuset.json",
-          "attempts": 2,
-          "last_obstacle": "Remaining scope or original event reconciliation needed.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "kollektivet-livet",
           "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
           "discovery_urls": [
@@ -3101,6 +3055,62 @@
           "source_packet": "research/source-packets/kollektivet-livet.json",
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "kulturhuset",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "examined_listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.",
+            "leads": [
+              {
+                "url": "https://kulturhusetstadsteatern.se/kalender",
+                "finding": "Calendar text has no event records; alternate category pages required",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/",
+                "finding": "Homepage retry returned verification challenge, no full program.",
+                "checked_at": "2026-12-05T17:56:23.676Z"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/",
+                "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+                "checked_at": "2026-12-05T19:55:46.841Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/"
+            ],
+            "latest_followup_at": "2026-12-05T19:55:46.841Z"
+          },
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 3,
+          "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
           "priority_lane": "completion"
         },
         {
@@ -4736,57 +4746,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kulturhuset",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar text has no event records; alternate category pages required",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/",
-              "finding": "Homepage retry returned verification challenge, no full program.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "latest_followup_at": "2026-12-05T17:56:23.676Z"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 2,
-        "last_obstacle": "Remaining scope or original event reconciliation needed.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "kollektivet-livet",
         "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
         "discovery_urls": [
@@ -4839,6 +4798,62 @@
         "source_packet": "research/source-packets/kollektivet-livet.json",
         "attempts": 2,
         "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Homepage retry returned verification challenge, no full program.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+              "checked_at": "2026-12-05T19:55:46.841Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "latest_followup_at": "2026-12-05T19:55:46.841Z"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 3,
+        "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
         "priority_lane": "completion"
       },
       {
@@ -5770,12 +5785,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "f11190035dca26e5a2af76e04675e2653c9123fc872ef43ba4e21ee632922c44",
+  "draft_sha256": "d48a15218445c1a1a6ff3254e159cecce5d6822a1df84120785cc2bb25c17d41",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T18:04:29.663461+00:00",
+  "generated_at": "2026-12-05T19:56:01.319291+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/city-20261205T180414998Z.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/homepage-2026-12-05T19-55-46-841Z.json"
     ],
     "rejected": [
       {

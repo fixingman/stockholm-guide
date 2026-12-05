@@ -2934,6 +2934,16 @@
           "https://luma.com/stockholm"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/city-20261205T180414998Z.json"
+      },
+      {
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-05T19:55:46.841Z",
+        "finding": "Calendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.",
+        "candidate_urls": [
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/homepage-2026-12-05T19-55-46-841Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -3242,6 +3252,12 @@
         "source_id": "luma-stockholm",
         "checked_at": "2026-12-05T18:04:14.998Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/homepage-2026-12-05T19-55-46-841Z.json": {
+        "sha256": "84a03e93a5fed518d31da9a54de1dd79bc1bf781df3348cc4c4558d0d2e438f8",
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-05T19:55:46.841Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -3276,8 +3292,8 @@
         "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "kulturhuset": {
-        "count": 2,
-        "last_obstacle": "Remaining scope or original event reconciliation needed."
+        "count": 3,
+        "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive."
       },
       "accelerator": {
         "count": 3,
@@ -4037,7 +4053,7 @@
           "https://kulturhusetstadsteatern.se/",
           "https://kulturhusetstadsteatern.se/kalender"
         ],
-        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.",
+        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.",
         "leads": [
           {
             "url": "https://kulturhusetstadsteatern.se/kalender",
@@ -4048,13 +4064,18 @@
             "url": "https://kulturhusetstadsteatern.se/",
             "finding": "Homepage retry returned verification challenge, no full program.",
             "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/",
+            "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+            "checked_at": "2026-12-05T19:55:46.841Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://kulturhusetstadsteatern.se/kalender",
           "https://kulturhusetstadsteatern.se/"
         ],
-        "latest_followup_at": "2026-12-05T17:56:23.676Z"
+        "latest_followup_at": "2026-12-05T19:55:46.841Z"
       },
       "accelerator": {
         "checked_at": "2026-12-04T13:42:58+01:00",
