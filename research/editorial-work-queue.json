@@ -424,15 +424,15 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "filmform",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
+          "https://frim-stockholm.se/en/events"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -563,6 +563,99 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "filmform",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T01:15:47+00:00",
+          "examined_listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+            "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T01:15:47+00:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "finding": "Read Upcoming and Current calendars. Upcoming has Dec 7 Doggerland at Klarabiografen 19:00, 140kr, and Dec 17 Exploratorium San Francisco (exclude location). Organizer Doggerland page confirms film/runtime/subtitles but ticket block exposed no session/date/status. Current overlaps include Stockholm Spårvägsmuseet exhibition with structured end Jan 24 2027 versus prose 'one year' from Oct 2025, requiring organizer resolution; other current physical shows Berlin, Davis, Malmö, London excluded location, streaming excluded physical-event fit. Not complete.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+              "finding": "Actual organizer detail read: Swedish dialogue/English subtitles, Kim Ekberg, 76 minutes; no readable date or bookable session in ticket block. Filmform listing says Dec 7 19:00 140kr; date/status unresolved.",
+              "checked_at": "2026-12-05T01:15:47+00:00"
+            },
+            {
+              "url": "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/",
+              "finding": "Unopened organizer lead from current Filmform calendar; structured Jan 24 2027 end conflicts with prose one year from Oct 4 2025. Verify original museum before eligibility.",
+              "checked_at": "2026-12-05T01:15:47+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+            "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+          ],
+          "latest_followup_at": "2026-12-05T01:15:47+00:00"
+        },
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 1,
+        "last_obstacle": "Doggerland original ticket date/status missing; Spårvägsmuseet current exhibition dates conflict and original detail not yet read.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
@@ -608,48 +701,6 @@
         "attempts": 1,
         "last_obstacle": "Full date/category filter results and original organizer checks outstanding.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "moderna-museet-stockholm",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "kulturhuset",
@@ -748,6 +799,73 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ]
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 1,
+        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -783,48 +901,6 @@
         "attempts": 1,
         "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "startskott-stockholm",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "resident-advisor",
@@ -901,82 +977,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "slakthusguiden",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "attempted_urls": [],
-          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ]
-        },
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 1,
-        "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ]
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 1,
-        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "stockholm-filmfestival",
         "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
         "discovery_urls": [
@@ -1047,6 +1047,71 @@
         "attempts": 1,
         "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
+        "discovery_urls": [
+          "https://stockholm-events.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 1,
+        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "attempted_urls": [],
+          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ]
+        },
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 1,
+        "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "meetup-stockholm",
@@ -1127,74 +1192,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kollektivet-livet",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "attempted_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ]
-        },
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 1,
-        "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "stockholm-events-cross-index",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 1,
-        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "richter-holtermann",
         "official_calendar_url": "https://www.richterholtermann.com/",
         "discovery_urls": [
@@ -1249,6 +1246,46 @@
         "attempts": 1,
         "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "attempted_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ]
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 1,
+        "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "stadsgardsterminalen",
@@ -1878,15 +1915,15 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "filmform",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
+          "https://frim-stockholm.se/en/events"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2286,15 +2323,15 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "filmform",
-          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+          "source_id": "frim-stockholm",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
           "discovery_urls": [
-            "https://www.filmform.com/calendar-upcoming/"
+            "https://frim-stockholm.se/en/events"
           ],
           "reason": "unreviewed",
           "resume_hint": null,
           "prior_index_check": null,
-          "source_packet": "research/source-packets/filmform.json",
+          "source_packet": "research/source-packets/frim-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2427,6 +2464,101 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "filmform",
+          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+          "discovery_urls": [
+            "https://www.filmform.com/calendar-upcoming/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T01:15:47+00:00",
+            "examined_listing_pages": [
+              "https://www.filmform.com/calendar-upcoming/",
+              "https://www.filmform.com/calendar-current/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+              "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T01:15:47+00:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.filmform.com/calendar-upcoming/",
+              "https://www.filmform.com/calendar-current/"
+            ],
+            "finding": "Read Upcoming and Current calendars. Upcoming has Dec 7 Doggerland at Klarabiografen 19:00, 140kr, and Dec 17 Exploratorium San Francisco (exclude location). Organizer Doggerland page confirms film/runtime/subtitles but ticket block exposed no session/date/status. Current overlaps include Stockholm Spårvägsmuseet exhibition with structured end Jan 24 2027 versus prose 'one year' from Oct 2025, requiring organizer resolution; other current physical shows Berlin, Davis, Malmö, London excluded location, streaming excluded physical-event fit. Not complete.",
+            "leads": [
+              {
+                "url": "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+                "finding": "Actual organizer detail read: Swedish dialogue/English subtitles, Kim Ekberg, 76 minutes; no readable date or bookable session in ticket block. Filmform listing says Dec 7 19:00 140kr; date/status unresolved.",
+                "checked_at": "2026-12-05T01:15:47+00:00"
+              },
+              {
+                "url": "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/",
+                "finding": "Unopened organizer lead from current Filmform calendar; structured Jan 24 2027 end conflicts with prose one year from Oct 4 2025. Verify original museum before eligibility.",
+                "checked_at": "2026-12-05T01:15:47+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+              "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+            ],
+            "latest_followup_at": "2026-12-05T01:15:47+00:00"
+          },
+          "source_packet": "research/source-packets/filmform.json",
+          "attempts": 1,
+          "last_obstacle": "Doggerland original ticket date/status missing; Spårvägsmuseet current exhibition dates conflict and original detail not yet read.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "moderna-museet-stockholm",
+          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "discovery_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "arkdes-events",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/arkdes-events.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "cinemateket-stockholm",
+          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "discovery_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
           "source_id": "visit-stockholm",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
           "discovery_urls": [
@@ -2473,50 +2605,6 @@
           "last_obstacle": "Full date/category filter results and original organizer checks outstanding.",
           "priority_lane": "completion"
         },
-        {
-          "source_id": "frim-stockholm",
-          "official_calendar_url": "https://frim-stockholm.se/en/events",
-          "discovery_urls": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/frim-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "moderna-museet-stockholm",
-          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-          "discovery_urls": [
-            "https://www.modernamuseet.se/en/stockholm/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "arkdes-events",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
-          "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
         {
           "source_id": "kulturhuset",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -2614,6 +2702,75 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "thirdplace-stockholm",
+          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+          "discovery_urls": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/thirdplace-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "startskott-stockholm",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+          "discovery_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/startskott-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "mdt",
+          "official_calendar_url": "https://mdtsthlm.se/kalender",
+          "discovery_urls": [
+            "https://mdtsthlm.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://mdtsthlm.se/cultural-policy-gathering-iii"
+            ],
+            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+            "leads": [
+              {
+                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://hojden.house/en/events/cultural-policy-gathering-iii"
+            ]
+          },
+          "source_packet": "research/source-packets/mdt.json",
+          "attempts": 1,
+          "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
           "discovery_urls": [
@@ -2650,50 +2807,6 @@
           "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
           "priority_lane": "completion"
         },
-        {
-          "source_id": "cinemateket-stockholm",
-          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-          "discovery_urls": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/cinemateket-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "thirdplace-stockholm",
-          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-          "discovery_urls": [
-            "https://luma.com/ThirdPlaceSTHLM"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/thirdplace-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "startskott-stockholm",
-          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-          "discovery_urls": [
-            "https://startskott.com/vad-hander-i-stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/startskott-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
         {
           "source_id": "resident-advisor",
           "official_calendar_url": "https://ra.co/events/se/Stockholm",
@@ -2769,82 +2882,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "slakthusguiden",
-          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-          "discovery_urls": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://slakthusguiden.se/en/evenemang"
-            ],
-            "unresolved_relevant_leads": [
-              "https://slakthusguiden.se/en/evenemang"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://slakthusguiden.se/en/evenemang"
-            ],
-            "attempted_urls": [],
-            "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://slakthusguiden.se/en/evenemang"
-            ]
-          },
-          "source_packet": "research/source-packets/slakthusguiden.json",
-          "attempts": 1,
-          "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "mdt",
-          "official_calendar_url": "https://mdtsthlm.se/kalender",
-          "discovery_urls": [
-            "https://mdtsthlm.se/kalender"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://mdtsthlm.se/cultural-policy-gathering-iii"
-            ],
-            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
-            "leads": [
-              {
-                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://hojden.house/en/events/cultural-policy-gathering-iii"
-            ]
-          },
-          "source_packet": "research/source-packets/mdt.json",
-          "attempts": 1,
-          "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "stockholm-filmfestival",
           "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
           "discovery_urls": [
@@ -2915,9 +2952,74 @@
           "attempts": 1,
           "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "stockholm-events-cross-index",
+          "official_calendar_url": "https://stockholm-events.com/",
+          "discovery_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://stockholm-events.com/"
+            ],
+            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://stockholm-events.com/"
+            ]
+          },
+          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+          "attempts": 1,
+          "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
+          "priority_lane": "discovery"
         }
       ],
       [
+        {
+          "source_id": "slakthusguiden",
+          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+          "discovery_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://slakthusguiden.se/en/evenemang"
+            ],
+            "unresolved_relevant_leads": [
+              "https://slakthusguiden.se/en/evenemang"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://slakthusguiden.se/en/evenemang"
+            ],
+            "attempted_urls": [],
+            "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://slakthusguiden.se/en/evenemang"
+            ]
+          },
+          "source_packet": "research/source-packets/slakthusguiden.json",
+          "attempts": 1,
+          "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "meetup-stockholm",
           "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
@@ -2997,74 +3099,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "kollektivet-livet",
-          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-          "discovery_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "attempted_urls": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ]
-          },
-          "source_packet": "research/source-packets/kollektivet-livet.json",
-          "attempts": 1,
-          "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "stockholm-events-cross-index",
-          "official_calendar_url": "https://stockholm-events.com/",
-          "discovery_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://stockholm-events.com/"
-            ],
-            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://stockholm-events.com/"
-            ]
-          },
-          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-          "attempts": 1,
-          "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "richter-holtermann",
           "official_calendar_url": "https://www.richterholtermann.com/",
           "discovery_urls": [
@@ -3119,6 +3153,46 @@
           "attempts": 1,
           "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "kollektivet-livet",
+          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+          "discovery_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ],
+            "attempted_urls": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ],
+            "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ]
+          },
+          "source_packet": "research/source-packets/kollektivet-livet.json",
+          "attempts": 1,
+          "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
+          "priority_lane": "completion"
         }
       ],
       [
@@ -3792,15 +3866,15 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "filmform",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
+          "https://frim-stockholm.se/en/events"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -3931,6 +4005,99 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "filmform",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T01:15:47+00:00",
+          "examined_listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+            "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T01:15:47+00:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "finding": "Read Upcoming and Current calendars. Upcoming has Dec 7 Doggerland at Klarabiografen 19:00, 140kr, and Dec 17 Exploratorium San Francisco (exclude location). Organizer Doggerland page confirms film/runtime/subtitles but ticket block exposed no session/date/status. Current overlaps include Stockholm Spårvägsmuseet exhibition with structured end Jan 24 2027 versus prose 'one year' from Oct 2025, requiring organizer resolution; other current physical shows Berlin, Davis, Malmö, London excluded location, streaming excluded physical-event fit. Not complete.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+              "finding": "Actual organizer detail read: Swedish dialogue/English subtitles, Kim Ekberg, 76 minutes; no readable date or bookable session in ticket block. Filmform listing says Dec 7 19:00 140kr; date/status unresolved.",
+              "checked_at": "2026-12-05T01:15:47+00:00"
+            },
+            {
+              "url": "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/",
+              "finding": "Unopened organizer lead from current Filmform calendar; structured Jan 24 2027 end conflicts with prose one year from Oct 4 2025. Verify original museum before eligibility.",
+              "checked_at": "2026-12-05T01:15:47+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+            "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+          ],
+          "latest_followup_at": "2026-12-05T01:15:47+00:00"
+        },
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 1,
+        "last_obstacle": "Doggerland original ticket date/status missing; Spårvägsmuseet current exhibition dates conflict and original detail not yet read.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
@@ -3976,48 +4143,6 @@
         "attempts": 1,
         "last_obstacle": "Full date/category filter results and original organizer checks outstanding.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "moderna-museet-stockholm",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "kulturhuset",
@@ -4116,6 +4241,73 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ]
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 1,
+        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -4151,48 +4343,6 @@
         "attempts": 1,
         "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "startskott-stockholm",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "resident-advisor",
@@ -4269,82 +4419,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "slakthusguiden",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "attempted_urls": [],
-          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ]
-        },
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 1,
-        "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ]
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 1,
-        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "stockholm-filmfestival",
         "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
         "discovery_urls": [
@@ -4415,6 +4489,71 @@
         "attempts": 1,
         "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
+        "discovery_urls": [
+          "https://stockholm-events.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 1,
+        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "attempted_urls": [],
+          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ]
+        },
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 1,
+        "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "meetup-stockholm",
@@ -4495,74 +4634,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kollektivet-livet",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "attempted_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ]
-        },
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 1,
-        "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "stockholm-events-cross-index",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 1,
-        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "richter-holtermann",
         "official_calendar_url": "https://www.richterholtermann.com/",
         "discovery_urls": [
@@ -4617,6 +4688,46 @@
         "attempts": 1,
         "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "attempted_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ]
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 1,
+        "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "stadsgardsterminalen",
@@ -4856,12 +4967,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "bfc69d692e670870d03698cb82128614757a29ac665ee4d01095482b2bd06943",
+  "draft_sha256": "e4fbba62b065454584fdf962d4774b7c97b9fa195b70aa38c3ff8d7b0e0f266b",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T01:15:27.054622+00:00",
+  "generated_at": "2026-12-05T01:16:15.811790+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/cyklopen/manual-20261205T011430-full-review.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/filmform/manual-20261205T011547-calendars-partial.json"
     ],
     "rejected": []
   },

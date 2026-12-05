@@ -1705,6 +1705,18 @@
           "https://cyklopen.se/events/autismgemenskap/2026-12-07/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/cyklopen/manual-20261205T011430-full-review.json"
+      },
+      {
+        "source_id": "filmform",
+        "checked_at": "2026-12-05T01:15:47+00:00",
+        "finding": "Read Upcoming and Current calendars. Upcoming has Dec 7 Doggerland at Klarabiografen 19:00, 140kr, and Dec 17 Exploratorium San Francisco (exclude location). Organizer Doggerland page confirms film/runtime/subtitles but ticket block exposed no session/date/status. Current overlaps include Stockholm Spårvägsmuseet exhibition with structured end Jan 24 2027 versus prose 'one year' from Oct 2025, requiring organizer resolution; other current physical shows Berlin, Davis, Malmö, London excluded location, streaming excluded physical-event fit. Not complete.",
+        "candidate_urls": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/",
+          "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+          "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/filmform/manual-20261205T011547-calendars-partial.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1731,6 +1743,12 @@
         "source_id": "cyklopen",
         "checked_at": "2026-12-05T01:14:30+00:00",
         "full_review_submitted": true
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/filmform/manual-20261205T011547-calendars-partial.json": {
+        "sha256": "bbf2ec4df03e685a319fb4c6f90ac10e3e4bbe4475bcd861464b9291388bbc3f",
+        "source_id": "filmform",
+        "checked_at": "2026-12-05T01:15:47+00:00",
+        "full_review_submitted": false
       }
     }
   },
@@ -1895,6 +1913,10 @@
       "cyklopen": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "filmform": {
+        "count": 1,
+        "last_obstacle": "Doggerland original ticket date/status missing; Spårvägsmuseet current exhibition dates conflict and original detail not yet read."
       }
     },
     "index_checks": {
@@ -3107,6 +3129,33 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-05T01:14:30+00:00"
+      },
+      "filmform": {
+        "checked_at": "2026-12-05T01:15:47+00:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/"
+        ],
+        "finding": "Read Upcoming and Current calendars. Upcoming has Dec 7 Doggerland at Klarabiografen 19:00, 140kr, and Dec 17 Exploratorium San Francisco (exclude location). Organizer Doggerland page confirms film/runtime/subtitles but ticket block exposed no session/date/status. Current overlaps include Stockholm Spårvägsmuseet exhibition with structured end Jan 24 2027 versus prose 'one year' from Oct 2025, requiring organizer resolution; other current physical shows Berlin, Davis, Malmö, London excluded location, streaming excluded physical-event fit. Not complete.",
+        "leads": [
+          {
+            "url": "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+            "finding": "Actual organizer detail read: Swedish dialogue/English subtitles, Kim Ekberg, 76 minutes; no readable date or bookable session in ticket block. Filmform listing says Dec 7 19:00 140kr; date/status unresolved.",
+            "checked_at": "2026-12-05T01:15:47+00:00"
+          },
+          {
+            "url": "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/",
+            "finding": "Unopened organizer lead from current Filmform calendar; structured Jan 24 2027 end conflicts with prose one year from Oct 4 2025. Verify original museum before eligibility.",
+            "checked_at": "2026-12-05T01:15:47+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://kulturhusetstadsteatern.se/bio/doggerland-english-subtitles",
+          "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/"
+        ],
+        "latest_followup_at": "2026-12-05T01:15:47+00:00"
       }
     }
   },
