@@ -2914,6 +2914,17 @@
           "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/manual-20261205175623676.json"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-05T17:56:53.495Z",
+        "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+        "candidate_urls": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://luma.com/5u4ul1o8",
+          "https://luma.com/kvqgze0r"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261205175653495.json"
       }
     ],
     "checkpoint_receipts": {
@@ -3210,6 +3221,12 @@
         "source_id": "visit-stockholm",
         "checked_at": "2026-12-05T17:56:23.676Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261205175653495.json": {
+        "sha256": "25063dc6d396060c36a1c6eb7c40e7b1eb913254683f6453fd31d4add4133f5e",
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-05T17:56:53.495Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -3384,8 +3401,8 @@
         "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "thirdplace-stockholm": {
-        "count": 2,
-        "last_obstacle": ""
+        "count": 3,
+        "last_obstacle": "Cross-index reconciliation required; no-fit review incomplete beyond organizer calendar."
       },
       "ronnells-antikvariat": {
         "count": 1,
@@ -5238,7 +5255,7 @@
         "listing_pages": [
           "https://luma.com/ThirdPlaceSTHLM"
         ],
-        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
+        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
         "leads": [
           {
             "url": "https://luma.com/h8yk8xjp",
@@ -5264,10 +5281,28 @@
             "url": "https://luma.com/sxlpk2ip",
             "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
             "checked_at": "2026-12-05T17:54:38.799Z"
+          },
+          {
+            "url": "https://luma.com/ThirdPlaceSTHLM",
+            "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+            "checked_at": "2026-12-05T17:56:53.495Z"
+          },
+          {
+            "url": "https://luma.com/5u4ul1o8",
+            "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+            "checked_at": "2026-12-05T17:56:53.495Z"
+          },
+          {
+            "url": "https://luma.com/kvqgze0r",
+            "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+            "checked_at": "2026-12-05T17:56:53.495Z"
           }
         ],
-        "unresolved_relevant_leads": [],
-        "latest_followup_at": "2026-12-05T17:54:38.799Z"
+        "unresolved_relevant_leads": [
+          "https://luma.com/5u4ul1o8",
+          "https://luma.com/kvqgze0r"
+        ],
+        "latest_followup_at": "2026-12-05T17:56:53.495Z"
       },
       "ronnells-antikvariat": {
         "checked_at": "2026-12-05T17:45:29.686Z",
