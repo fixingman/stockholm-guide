@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "REVIEW",
     "registry_count": 49,
-    "reviewed_count": 13,
+    "reviewed_count": 14,
     "blocked_count": 0,
-    "pending_count": 36,
+    "pending_count": 35,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -28,7 +28,8 @@
       "lumen-project",
       "varmeverket",
       "selam-music",
-      "cyklopen"
+      "cyklopen",
+      "ronnells-antikvariat"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -416,20 +417,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "ronnells-antikvariat",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "moderna-museet-stockholm",
         "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
         "discovery_urls": [
@@ -439,6 +426,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -674,20 +675,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "cinemateket-stockholm",
         "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
         "discovery_urls": [
@@ -713,6 +700,45 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ]
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 1,
+        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
         "priority_lane": "discovery"
       },
       {
@@ -858,45 +884,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ]
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 1,
-        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "konstrhall-c",
         "official_calendar_url": "https://konsthallc.se/",
         "discovery_urls": [
@@ -949,6 +936,34 @@
         "source_packet": "research/source-packets/stockholm-events-cross-index.json",
         "attempts": 1,
         "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
+        "discovery_urls": [
+          "https://www.richterholtermann.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.richterholtermann.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
         "priority_lane": "discovery"
       },
       {
@@ -1081,34 +1096,6 @@
         "attempts": 1,
         "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "richter-holtermann",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "eken-marknad",
@@ -2038,20 +2025,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "ronnells-antikvariat",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "moderna-museet-stockholm",
         "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
         "discovery_urls": [
@@ -2061,6 +2034,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2452,20 +2439,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "ronnells-antikvariat",
-          "official_calendar_url": "https://ronnells.se/?post_type=events",
-          "discovery_urls": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/ronnells-antikvariat.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "moderna-museet-stockholm",
           "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
           "discovery_urls": [
@@ -2475,6 +2448,20 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "arkdes-events",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/arkdes-events.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2712,20 +2699,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "arkdes-events",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
-          "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "cinemateket-stockholm",
           "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
           "discovery_urls": [
@@ -2751,6 +2724,45 @@
           "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "mdt",
+          "official_calendar_url": "https://mdtsthlm.se/kalender",
+          "discovery_urls": [
+            "https://mdtsthlm.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://mdtsthlm.se/cultural-policy-gathering-iii"
+            ],
+            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+            "leads": [
+              {
+                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://hojden.house/en/events/cultural-policy-gathering-iii"
+            ]
+          },
+          "source_packet": "research/source-packets/mdt.json",
+          "attempts": 1,
+          "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
           "priority_lane": "discovery"
         }
       ],
@@ -2898,45 +2910,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "mdt",
-          "official_calendar_url": "https://mdtsthlm.se/kalender",
-          "discovery_urls": [
-            "https://mdtsthlm.se/kalender"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://mdtsthlm.se/cultural-policy-gathering-iii"
-            ],
-            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
-            "leads": [
-              {
-                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://hojden.house/en/events/cultural-policy-gathering-iii"
-            ]
-          },
-          "source_packet": "research/source-packets/mdt.json",
-          "attempts": 1,
-          "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "konstrhall-c",
           "official_calendar_url": "https://konsthallc.se/",
           "discovery_urls": [
@@ -2989,6 +2962,34 @@
           "source_packet": "research/source-packets/stockholm-events-cross-index.json",
           "attempts": 1,
           "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "richter-holtermann",
+          "official_calendar_url": "https://www.richterholtermann.com/",
+          "discovery_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://www.richterholtermann.com/"
+            ],
+            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://www.richterholtermann.com/"
+            ]
+          },
+          "source_packet": "research/source-packets/richter-holtermann.json",
+          "attempts": 1,
+          "last_obstacle": "Retry direct and search alternate public organizer evidence.",
           "priority_lane": "discovery"
         }
       ],
@@ -3125,34 +3126,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "richter-holtermann",
-          "official_calendar_url": "https://www.richterholtermann.com/",
-          "discovery_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://www.richterholtermann.com/"
-            ],
-            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.richterholtermann.com/"
-            ]
-          },
-          "source_packet": "research/source-packets/richter-holtermann.json",
-          "attempts": 1,
-          "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "eken-marknad",
           "official_calendar_url": "https://www.ekenmarknad.se/",
           "discovery_urls": [
@@ -3230,9 +3203,7 @@
           "attempts": 2,
           "last_obstacle": "Need rendered or alternate current official member preview calendar.",
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "resident-advisor",
           "official_calendar_url": "https://ra.co/events/se/Stockholm",
@@ -3269,7 +3240,9 @@
           "attempts": 1,
           "last_obstacle": "Apply date window and inspect all relevant organizer detail pages.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "evenemangstockholm",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
@@ -3461,9 +3434,7 @@
           "attempts": 1,
           "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "stadsgardsterminalen",
           "official_calendar_url": "https://stadsgardsterminalen.com/program/",
@@ -3502,7 +3473,9 @@
           "attempts": 1,
           "last_obstacle": "Inspect further listing and original detail/ticket links; resolve overlap with Kollektivet Livet.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "bio-fagel-bla",
           "official_calendar_url": "https://biofagelbla.se/program/",
@@ -3700,7 +3673,7 @@
         }
       ]
     ],
-    "actionable_count": 36,
+    "actionable_count": 35,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "fotografiska",
@@ -3731,7 +3704,6 @@
       "eken-marknad",
       "sthlm-baile",
       "klubb-kaprifol",
-      "ronnells-antikvariat",
       "filmform",
       "frim-stockholm",
       "moderna-museet-stockholm",
@@ -4126,20 +4098,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "ronnells-antikvariat",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "moderna-museet-stockholm",
         "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
         "discovery_urls": [
@@ -4149,6 +4107,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -4384,20 +4356,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "cinemateket-stockholm",
         "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
         "discovery_urls": [
@@ -4423,6 +4381,45 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ]
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 1,
+        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
         "priority_lane": "discovery"
       },
       {
@@ -4568,45 +4565,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ]
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 1,
-        "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "konstrhall-c",
         "official_calendar_url": "https://konsthallc.se/",
         "discovery_urls": [
@@ -4659,6 +4617,34 @@
         "source_packet": "research/source-packets/stockholm-events-cross-index.json",
         "attempts": 1,
         "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
+        "discovery_urls": [
+          "https://www.richterholtermann.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.richterholtermann.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
         "priority_lane": "discovery"
       },
       {
@@ -4791,34 +4777,6 @@
         "attempts": 1,
         "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "richter-holtermann",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "eken-marknad",
@@ -5366,14 +5324,16 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "da17d2751d357f66b0e2e92867e125958d612c6f90f0909b1bbdae3ce6312c55",
+  "draft_sha256": "6e8721ee87b02f0f1d4f094ab9b269d3a90428e29c26c1334283cb7c41b21c1c",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T17:45:11.230133+00:00",
+  "generated_at": "2026-12-05T17:45:45.197173+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/ronnells-antikvariat/manual-20261205174529686.json"
+    ],
     "rejected": []
   },
-  "closure_stalled": true,
-  "closure_since": "2026-12-05T01:15:27.054622+00:00",
+  "closure_stalled": false,
+  "closure_since": "2026-12-05T17:45:45.197173+00:00",
   "stalled": false
 }
