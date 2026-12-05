@@ -1,0 +1,37 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "dansens-hus",
+  "checked_at": "2026-12-05T17:43:49.338Z",
+  "finding": "Official home/calendar and organizer-linked Ticketmaster index read. Ticketmaster independently confirms eight sessions and year; Dec 6 15:00 and Dec 12 15:00 flagged few or no seats, six other sessions have ticket links without explicit inventory guarantees. Calendar shows only Romeo and children's workshop before February among four initial results, but load-more and type/stage filters remain. Price not established.",
+  "listing_pages": [
+    "https://dansenshus.se/",
+    "https://dansenshus.se/program/",
+    "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus"
+  ],
+  "leads": [
+    {
+      "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+      "finding": "Eight scheduled sessions corroborated by Ticketmaster; no price established.",
+      "checked_at": "2026-12-05T17:43:49.338Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+      "finding": "35 results; eight in-window sessions, two flagged few or no seats, remaining six show ticket links. No seat counts or prices established.",
+      "checked_at": "2026-12-05T17:43:49.338Z"
+    },
+    {
+      "url": "https://dansenshus.se/program/",
+      "finding": "Initial four productions include Romeo, child workshop, and two February 2027 productions; load more and filters visible.",
+      "checked_at": "2026-12-05T17:43:49.338Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+    "https://dansenshus.se/program/",
+    "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Full calendar pagination/filter reconciliation and ticket price remain."
+}
