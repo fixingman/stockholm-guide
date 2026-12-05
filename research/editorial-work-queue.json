@@ -379,45 +379,86 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "moderna-museet-stockholm",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
         "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
+          "https://konsthallc.se/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
         "priority_lane": "discovery"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
         "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
+          "https://stockholm-events.com/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 1,
+        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
         "priority_lane": "discovery"
       },
       {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
         "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          "https://www.richterholtermann.com/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.richterholtermann.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
         "priority_lane": "discovery"
       },
       {
@@ -596,231 +637,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 1,
-        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "stockholm-events-cross-index",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 1,
-        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kulturhuset",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar text has no event records; alternate category pages required",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "latest_followup_at": "2026-12-04T13:42:58+01:00"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "sthlm-baile",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "examined_listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
-          "leads": [
-            {
-              "url": "https://debaser.se/kalender",
-              "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 1,
-        "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "examined_listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
-          "leads": [
-            {
-              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
-              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
-              "checked_at": "2026-12-05T01:16:23+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "latest_followup_at": "2026-12-05T01:16:23+00:00"
-        },
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "richter-holtermann",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
         "discovery_urls": [
@@ -915,6 +731,324 @@
         "attempts": 2,
         "last_obstacle": "Need rendered or alternate current official member preview calendar.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2"
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2",
+            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
+            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2"
+          ],
+          "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
+          "leads": [
+            {
+              "url": "https://arkdes.se/en/calendar/",
+              "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2",
+            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
+            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "unresolved_relevant_leads": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
+          "leads": [
+            {
+              "url": "https://startskott.com/vad-hander-i-stockholm",
+              "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/startskott-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "official_calendar_url": "https://debaser.se/kalender",
+        "discovery_urls": [
+          "https://debaser.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:49:30.225Z",
+          "examined_listing_pages": [
+            "https://debaser.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.instagram.com/sthlmbaile/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:49:30.225Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://debaser.se/kalender"
+          ],
+          "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
+          "leads": [
+            {
+              "url": "https://debaser.se/kalender",
+              "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.instagram.com/sthlmbaile/"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 1,
+        "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "examined_listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
+          "leads": [
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+              "checked_at": "2026-12-05T01:16:23+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "latest_followup_at": "2026-12-05T01:16:23+00:00"
+        },
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "finding": "Current exhibition index lists Monir Shahroudy Farmanfarmaian through Feb 28 2027, Jan Håfström through Mar 14 2027, Aage Gaup through Jan 24 2027, and long-duration collection exhibitions. Calendar date-specific scope and details not yet reconciled.",
+          "leads": [
+            {
+              "url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+              "finding": "Current exhibition index lists Monir Shahroudy Farmanfarmaian through Feb 28 2027, Jan Håfström through Mar 14 2027, Aage Gaup through Jan 24 2027, and long-duration collection exhibitions. Calendar date-specific scope and details not yet reconciled.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
+          "leads": [
+            {
+              "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+              "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "luma-stockholm",
@@ -1813,45 +1947,86 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "moderna-museet-stockholm",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
         "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
+          "https://konsthallc.se/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
         "priority_lane": "discovery"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
         "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
+          "https://stockholm-events.com/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 1,
+        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
         "priority_lane": "discovery"
       },
       {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
         "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          "https://www.richterholtermann.com/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.richterholtermann.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
         "priority_lane": "discovery"
       }
     ],
@@ -2200,45 +2375,86 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "moderna-museet-stockholm",
-          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "source_id": "konstrhall-c",
+          "official_calendar_url": "https://konsthallc.se/",
           "discovery_urls": [
-            "https://www.modernamuseet.se/en/stockholm/calendar/"
+            "https://konsthallc.se/"
           ],
-          "reason": "unreviewed",
+          "reason": "partial review",
           "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://konsthallc.se/"
+            ],
+            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://konsthallc.se/"
+            ]
+          },
+          "source_packet": "research/source-packets/konstrhall-c.json",
+          "attempts": 1,
+          "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
           "priority_lane": "discovery"
         },
         {
-          "source_id": "arkdes-events",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "source_id": "stockholm-events-cross-index",
+          "official_calendar_url": "https://stockholm-events.com/",
           "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
+            "https://stockholm-events.com/"
           ],
-          "reason": "unreviewed",
+          "reason": "partial review",
           "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 0,
-          "last_obstacle": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://stockholm-events.com/"
+            ],
+            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://stockholm-events.com/"
+            ]
+          },
+          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+          "attempts": 1,
+          "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
           "priority_lane": "discovery"
         },
         {
-          "source_id": "cinemateket-stockholm",
-          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "source_id": "richter-holtermann",
+          "official_calendar_url": "https://www.richterholtermann.com/",
           "discovery_urls": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            "https://www.richterholtermann.com/"
           ],
-          "reason": "unreviewed",
+          "reason": "partial review",
           "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/cinemateket-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://www.richterholtermann.com/"
+            ],
+            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://www.richterholtermann.com/"
+            ]
+          },
+          "source_packet": "research/source-packets/richter-holtermann.json",
+          "attempts": 1,
+          "last_obstacle": "Retry direct and search alternate public organizer evidence.",
           "priority_lane": "discovery"
         }
       ],
@@ -2419,233 +2635,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "startskott-stockholm",
-          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-          "discovery_urls": [
-            "https://startskott.com/vad-hander-i-stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/startskott-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "konstrhall-c",
-          "official_calendar_url": "https://konsthallc.se/",
-          "discovery_urls": [
-            "https://konsthallc.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://konsthallc.se/"
-            ],
-            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://konsthallc.se/"
-            ]
-          },
-          "source_packet": "research/source-packets/konstrhall-c.json",
-          "attempts": 1,
-          "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "stockholm-events-cross-index",
-          "official_calendar_url": "https://stockholm-events.com/",
-          "discovery_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://stockholm-events.com/"
-            ],
-            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://stockholm-events.com/"
-            ]
-          },
-          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-          "attempts": 1,
-          "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
-          "source_id": "kulturhuset",
-          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-          "discovery_urls": [
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "examined_listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
-            "leads": [
-              {
-                "url": "https://kulturhusetstadsteatern.se/kalender",
-                "finding": "Calendar text has no event records; alternate category pages required",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "latest_followup_at": "2026-12-04T13:42:58+01:00"
-          },
-          "source_packet": "research/source-packets/kulturhuset.json",
-          "attempts": 1,
-          "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "sthlm-baile",
-          "official_calendar_url": "https://debaser.se/kalender",
-          "discovery_urls": [
-            "https://debaser.se/kalender"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-05T17:49:30.225Z",
-            "examined_listing_pages": [
-              "https://debaser.se/kalender"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.instagram.com/sthlmbaile/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-05T17:49:30.225Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://debaser.se/kalender"
-            ],
-            "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
-            "leads": [
-              {
-                "url": "https://debaser.se/kalender",
-                "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.instagram.com/sthlmbaile/"
-            ],
-            "latest_followup_at": "2026-12-05T17:49:30.225Z"
-          },
-          "source_packet": "research/source-packets/sthlm-baile.json",
-          "attempts": 1,
-          "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "frim-stockholm",
-          "official_calendar_url": "https://frim-stockholm.se/en/events",
-          "discovery_urls": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-05T01:16:23+00:00",
-            "examined_listing_pages": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "unresolved_relevant_leads": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-05T01:16:23+00:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
-            "leads": [
-              {
-                "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
-                "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
-                "checked_at": "2026-12-05T01:16:23+00:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "latest_followup_at": "2026-12-05T01:16:23+00:00"
-          },
-          "source_packet": "research/source-packets/frim-stockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "richter-holtermann",
-          "official_calendar_url": "https://www.richterholtermann.com/",
-          "discovery_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://www.richterholtermann.com/"
-            ],
-            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.richterholtermann.com/"
-            ]
-          },
-          "source_packet": "research/source-packets/richter-holtermann.json",
-          "attempts": 1,
-          "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "mdt",
           "official_calendar_url": "https://mdtsthlm.se/kalender",
           "discovery_urls": [
@@ -2740,6 +2729,326 @@
           "attempts": 2,
           "last_obstacle": "Need rendered or alternate current official member preview calendar.",
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "arkdes-events",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "examined_listing_pages": [
+              "https://arkdes.se/en/calendar/",
+              "https://arkdes.se/en/calendar/?week_offset=1",
+              "https://arkdes.se/en/calendar/?week_offset=2"
+            ],
+            "unresolved_relevant_leads": [
+              "https://arkdes.se/en/calendar/",
+              "https://arkdes.se/en/calendar/?week_offset=1",
+              "https://arkdes.se/en/calendar/?week_offset=2",
+              "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
+              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
+              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
+              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
+              "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://arkdes.se/en/calendar/",
+              "https://arkdes.se/en/calendar/?week_offset=1",
+              "https://arkdes.se/en/calendar/?week_offset=2"
+            ],
+            "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
+            "leads": [
+              {
+                "url": "https://arkdes.se/en/calendar/",
+                "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
+                "checked_at": "2026-12-05T17:53:58.317Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://arkdes.se/en/calendar/",
+              "https://arkdes.se/en/calendar/?week_offset=1",
+              "https://arkdes.se/en/calendar/?week_offset=2",
+              "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
+              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
+              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
+              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
+              "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
+            ],
+            "latest_followup_at": "2026-12-05T17:53:58.317Z"
+          },
+          "source_packet": "research/source-packets/arkdes-events.json",
+          "attempts": 1,
+          "last_obstacle": "Further original details and full-window coverage needed.",
+          "priority_lane": "completion"
+        }
+      ],
+      [
+        {
+          "source_id": "kulturhuset",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "examined_listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+            "leads": [
+              {
+                "url": "https://kulturhusetstadsteatern.se/kalender",
+                "finding": "Calendar text has no event records; alternate category pages required",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender"
+            ],
+            "latest_followup_at": "2026-12-04T13:42:58+01:00"
+          },
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 1,
+          "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "startskott-stockholm",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+          "discovery_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "examined_listing_pages": [
+              "https://startskott.com/vad-hander-i-stockholm",
+              "https://startskott.com/event-stockholm-nasta-vecka"
+            ],
+            "unresolved_relevant_leads": [
+              "https://startskott.com/vad-hander-i-stockholm",
+              "https://startskott.com/event-stockholm-nasta-vecka"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://startskott.com/vad-hander-i-stockholm",
+              "https://startskott.com/event-stockholm-nasta-vecka"
+            ],
+            "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
+            "leads": [
+              {
+                "url": "https://startskott.com/vad-hander-i-stockholm",
+                "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
+                "checked_at": "2026-12-05T17:53:58.317Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://startskott.com/vad-hander-i-stockholm",
+              "https://startskott.com/event-stockholm-nasta-vecka"
+            ],
+            "latest_followup_at": "2026-12-05T17:53:58.317Z"
+          },
+          "source_packet": "research/source-packets/startskott-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Further original details and full-window coverage needed.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "sthlm-baile",
+          "official_calendar_url": "https://debaser.se/kalender",
+          "discovery_urls": [
+            "https://debaser.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T17:49:30.225Z",
+            "examined_listing_pages": [
+              "https://debaser.se/kalender"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.instagram.com/sthlmbaile/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T17:49:30.225Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://debaser.se/kalender"
+            ],
+            "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
+            "leads": [
+              {
+                "url": "https://debaser.se/kalender",
+                "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
+                "checked_at": "2026-12-05T17:49:30.225Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.instagram.com/sthlmbaile/"
+            ],
+            "latest_followup_at": "2026-12-05T17:49:30.225Z"
+          },
+          "source_packet": "research/source-packets/sthlm-baile.json",
+          "attempts": 1,
+          "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "frim-stockholm",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "discovery_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T01:16:23+00:00",
+            "examined_listing_pages": [
+              "https://frim-stockholm.se/en/events"
+            ],
+            "unresolved_relevant_leads": [
+              "https://frim-stockholm.se/en/events"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T01:16:23+00:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://frim-stockholm.se/en/events"
+            ],
+            "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
+            "leads": [
+              {
+                "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+                "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+                "checked_at": "2026-12-05T01:16:23+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://frim-stockholm.se/en/events"
+            ],
+            "latest_followup_at": "2026-12-05T01:16:23+00:00"
+          },
+          "source_packet": "research/source-packets/frim-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "moderna-museet-stockholm",
+          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "discovery_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "examined_listing_pages": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/"
+            ],
+            "finding": "Current exhibition index lists Monir Shahroudy Farmanfarmaian through Feb 28 2027, Jan Håfström through Mar 14 2027, Aage Gaup through Jan 24 2027, and long-duration collection exhibitions. Calendar date-specific scope and details not yet reconciled.",
+            "leads": [
+              {
+                "url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+                "finding": "Current exhibition index lists Monir Shahroudy Farmanfarmaian through Feb 28 2027, Jan Håfström through Mar 14 2027, Aage Gaup through Jan 24 2027, and long-duration collection exhibitions. Calendar date-specific scope and details not yet reconciled.",
+                "checked_at": "2026-12-05T17:53:58.317Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/"
+            ],
+            "latest_followup_at": "2026-12-05T17:53:58.317Z"
+          },
+          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Further original details and full-window coverage needed.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "cinemateket-stockholm",
+          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "discovery_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "examined_listing_pages": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T17:53:58.317Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            ],
+            "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
+            "leads": [
+              {
+                "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+                "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
+                "checked_at": "2026-12-05T17:53:58.317Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            ],
+            "latest_followup_at": "2026-12-05T17:53:58.317Z"
+          },
+          "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Further original details and full-window coverage needed.",
+          "priority_lane": "completion"
         }
       ],
       [
@@ -3682,45 +3991,86 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "moderna-museet-stockholm",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
         "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
+          "https://konsthallc.se/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
         "priority_lane": "discovery"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
         "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
+          "https://stockholm-events.com/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 1,
+        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
         "priority_lane": "discovery"
       },
       {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
         "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          "https://www.richterholtermann.com/"
         ],
-        "reason": "unreviewed",
+        "reason": "partial review",
         "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.richterholtermann.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
         "priority_lane": "discovery"
       },
       {
@@ -3899,231 +4249,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 1,
-        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "stockholm-events-cross-index",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 1,
-        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kulturhuset",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar text has no event records; alternate category pages required",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "latest_followup_at": "2026-12-04T13:42:58+01:00"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "sthlm-baile",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "examined_listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
-          "leads": [
-            {
-              "url": "https://debaser.se/kalender",
-              "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 1,
-        "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "examined_listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
-          "leads": [
-            {
-              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
-              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
-              "checked_at": "2026-12-05T01:16:23+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "latest_followup_at": "2026-12-05T01:16:23+00:00"
-        },
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "richter-holtermann",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
         "discovery_urls": [
@@ -4218,6 +4343,324 @@
         "attempts": 2,
         "last_obstacle": "Need rendered or alternate current official member preview calendar.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2"
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2",
+            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
+            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2"
+          ],
+          "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
+          "leads": [
+            {
+              "url": "https://arkdes.se/en/calendar/",
+              "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/",
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/calendar/?week_offset=2",
+            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
+            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
+            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "kulturhuset",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender"
+          ],
+          "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "unresolved_relevant_leads": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
+          "leads": [
+            {
+              "url": "https://startskott.com/vad-hander-i-stockholm",
+              "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://startskott.com/vad-hander-i-stockholm",
+            "https://startskott.com/event-stockholm-nasta-vecka"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/startskott-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "official_calendar_url": "https://debaser.se/kalender",
+        "discovery_urls": [
+          "https://debaser.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:49:30.225Z",
+          "examined_listing_pages": [
+            "https://debaser.se/kalender"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.instagram.com/sthlmbaile/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:49:30.225Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://debaser.se/kalender"
+          ],
+          "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
+          "leads": [
+            {
+              "url": "https://debaser.se/kalender",
+              "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.instagram.com/sthlmbaile/"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 1,
+        "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "examined_listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
+          "leads": [
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+              "checked_at": "2026-12-05T01:16:23+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "latest_followup_at": "2026-12-05T01:16:23+00:00"
+        },
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "finding": "Current exhibition index lists Monir Shahroudy Farmanfarmaian through Feb 28 2027, Jan Håfström through Mar 14 2027, Aage Gaup through Jan 24 2027, and long-duration collection exhibitions. Calendar date-specific scope and details not yet reconciled.",
+          "leads": [
+            {
+              "url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+              "finding": "Current exhibition index lists Monir Shahroudy Farmanfarmaian through Feb 28 2027, Jan Håfström through Mar 14 2027, Aage Gaup through Jan 24 2027, and long-duration collection exhibitions. Calendar date-specific scope and details not yet reconciled.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "examined_listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:53:58.317Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
+          "leads": [
+            {
+              "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+              "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
+              "checked_at": "2026-12-05T17:53:58.317Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "latest_followup_at": "2026-12-05T17:53:58.317Z"
+        },
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Further original details and full-window coverage needed.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "luma-stockholm",
@@ -4775,12 +5218,15 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "af2b7479f1a7a08060f07aae27f0d1817129ade929a5e55ff39eb78ad3194bdb",
+  "draft_sha256": "732fca0f9e3f1862047c10058421a45b2a03e622cb761d70d28c08286761c8fa",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T17:52:22.534832+00:00",
+  "generated_at": "2026-12-05T17:54:14.970647+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/andētāg/manual-full-20261205175200846.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/arkdes-events/manual-20261205175358317.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/cinemateket-stockholm/manual-20261205175358317.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/moderna-museet-stockholm/manual-20261205175358317.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/manual-20261205175358317.json"
     ],
     "rejected": [
       {
