@@ -5418,12 +5418,15 @@
   },
   "draft_sha256": "f0c532f43e71ff046d37cc1d51a9b1743e9cd931567e0336d3ce1b979ecb1963",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T17:47:40.772753+00:00",
+  "generated_at": "2026-12-05T17:48:39.114732+00:00",
   "checkpoint_inbox": {
-    "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-20261205174723766.json"
-    ],
-    "rejected": []
+    "accepted": [],
+    "rejected": [
+      {
+        "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",
+        "error": "unresolved leads prevent completion"
+      }
+    ]
   },
   "closure_stalled": false,
   "closure_since": "2026-12-05T17:45:45.197173+00:00",
