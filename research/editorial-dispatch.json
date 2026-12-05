@@ -5,42 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-05T17:57:16.404802+00:00",
-  "draft_blob_sha": "6dfce5f4dae04d94d965e77298b624db3ec6ac2c",
+  "generated_at": "2026-12-05T18:04:29.663461+00:00",
+  "draft_blob_sha": "d7d3d6f41d1784ffe94f318ca6059bd41350b450",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 20,
   "registered_count": 49,
   "pending_count": 29,
   "jobs": [
-    {
-      "source_id": "luma-stockholm",
-      "official_url": "https://luma.com/stockholm",
-      "first_page_url": "https://luma.com/stockholm",
-      "discovery_urls": [
-        "https://luma.com/stockholm",
-        "https://luma.com/discover/stockholm/arts",
-        "https://luma.com/discover/stockholm/tech",
-        "https://luma.com/stockholmdesign"
-      ],
-      "saved_lead": {
-        "url": "https://luma.com/stockholm",
-        "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
-        "checked_at": "2026-12-05T17:56:23.676Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 6,
-      "remaining_urls": [
-        "https://luma.com/stockholm",
-        "https://luma.com/discover/stockholm/arts",
-        "https://luma.com/discover/stockholm/tech",
-        "https://luma.com/stockholmdesign",
-        "https://luma.com/5u4ul1o8",
-        "https://luma.com/kvqgze0r"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/"
-    },
     {
       "source_id": "kulturhuset",
       "official_url": "https://kulturhusetstadsteatern.se/",
@@ -83,6 +55,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/"
+    },
+    {
+      "source_id": "konstrhall-c",
+      "official_url": "https://konsthallc.se/",
+      "first_page_url": "https://konsthallc.se/",
+      "discovery_urls": [
+        "https://konsthallc.se/"
+      ],
+      "saved_lead": {
+        "url": "https://konsthallc.se/",
+        "finding": "Official homepage redirects to www and renders Loading... only.",
+        "checked_at": "2026-12-05T17:54:38.799Z"
+      },
+      "saved_checked_at": "2026-12-04T13:45:23+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://konsthallc.se/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/konstrhall-c/"
     }
   ],
   "publication_minimum_met": true,
