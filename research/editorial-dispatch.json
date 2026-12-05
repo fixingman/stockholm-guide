@@ -5,14 +5,42 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-05T17:56:13.263283+00:00",
-  "draft_blob_sha": "9e18cbc8d2e75d3daa5e2a520a4f400f96054b1a",
+  "generated_at": "2026-12-05T17:56:43.993014+00:00",
+  "draft_blob_sha": "39d65e987e78dc5f0b432bdbb886107cf6d114b5",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 20,
   "registered_count": 49,
   "pending_count": 29,
   "jobs": [
+    {
+      "source_id": "luma-stockholm",
+      "official_url": "https://luma.com/stockholm",
+      "first_page_url": "https://luma.com/stockholm",
+      "discovery_urls": [
+        "https://luma.com/stockholm",
+        "https://luma.com/discover/stockholm/arts",
+        "https://luma.com/discover/stockholm/tech",
+        "https://luma.com/stockholmdesign"
+      ],
+      "saved_lead": {
+        "url": "https://luma.com/stockholm",
+        "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+        "checked_at": "2026-12-05T17:56:23.676Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 6,
+      "remaining_urls": [
+        "https://luma.com/stockholm",
+        "https://luma.com/discover/stockholm/arts",
+        "https://luma.com/discover/stockholm/tech",
+        "https://luma.com/stockholmdesign",
+        "https://luma.com/5u4ul1o8",
+        "https://luma.com/kvqgze0r"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/"
+    },
     {
       "source_id": "kulturhuset",
       "official_url": "https://kulturhusetstadsteatern.se/",
@@ -26,53 +54,35 @@
         "checked_at": "2026-12-04T13:42:58+01:00"
       },
       "saved_checked_at": "2026-12-04T13:42:58+01:00",
-      "unresolved_count": 1,
+      "unresolved_count": 2,
       "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/kalender"
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
     },
     {
-      "source_id": "luma-stockholm",
-      "official_url": "https://luma.com/stockholm",
-      "first_page_url": "https://luma.com/stockholm",
+      "source_id": "kollektivet-livet",
+      "official_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+      "first_page_url": "https://kollektivetlivet.se/evenemang-biljetter/",
       "discovery_urls": [
-        "https://luma.com/stockholm",
-        "https://luma.com/discover/stockholm/arts",
-        "https://luma.com/discover/stockholm/tech",
-        "https://luma.com/stockholmdesign"
+        "https://kollektivetlivet.se/evenemang-biljetter/",
+        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
       ],
-      "saved_lead": null,
+      "saved_lead": {
+        "url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+        "checked_at": "2026-12-05T17:55:18.041Z"
+      },
       "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 4,
+      "unresolved_count": 2,
       "remaining_urls": [
-        "https://luma.com/stockholm",
-        "https://luma.com/discover/stockholm/arts",
-        "https://luma.com/discover/stockholm/tech",
-        "https://luma.com/stockholmdesign"
+        "https://kollektivetlivet.se/evenemang-biljetter/",
+        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/"
-    },
-    {
-      "source_id": "visit-stockholm",
-      "official_url": "https://www.visitstockholm.com/events/",
-      "first_page_url": "https://www.visitstockholm.com/events/",
-      "discovery_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-04T13:45:23+01:00",
-      "unresolved_count": 4,
-      "remaining_urls": [
-        "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-        "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
-        "https://upplev.stockholm/aktuellt/?pl=434&t=event",
-        "https://www.visitstockholm.com/events/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/"
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/"
     }
   ],
   "publication_minimum_met": true,
@@ -80,7 +90,9 @@
   "pool_audit_errors": [
     "https://acceleratorsu.art/en/evenemang/christina-wurm: no matching genuine reviewed_leads source record for original event URL",
     "https://acceleratorsu.art/en/evenemang/the-ground-between-us: no matching genuine reviewed_leads source record for original event URL",
-    "https://acceleratorsu.art/en/evenemang/doni-dabla: no matching genuine reviewed_leads source record for original event URL"
+    "https://acceleratorsu.art/en/evenemang/doni-dabla: no matching genuine reviewed_leads source record for original event URL",
+    "https://luma.com/5u4ul1o8: no matching genuine reviewed_leads source record for original event URL",
+    "https://luma.com/kvqgze0r: no matching genuine reviewed_leads source record for original event URL"
   ],
   "note": "One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."
 }

@@ -1065,6 +1065,42 @@
         "booking_status": "required_unverified",
         "notes": "Original ongoing experience, opening hours and prices confirmed; no end date claimed."
       }
+    },
+    {
+      "source_id": "luma-stockholm",
+      "url": "https://luma.com/5u4ul1o8",
+      "title": "A Thousand and One Shades of Nar — Mina Dastanian",
+      "dates": "11 Dec · from 18:00",
+      "venue": "ThirdPlace Art Gallery, Rödabergsgatan 11A",
+      "price": "Not stated",
+      "description": "Persian miniature painting, ceramics and sculpture at a Yalda-inspired vernissage.",
+      "booking": "Registration requested; price not stated",
+      "event_start": "2026-12-11T18:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "organizer_source_url": "https://luma.com/5u4ul1o8",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original host page explicitly dates event; no inventory claim."
+      }
+    },
+    {
+      "source_id": "luma-stockholm",
+      "url": "https://luma.com/kvqgze0r",
+      "title": "Passing and Departing",
+      "dates": "12 Dec · 17:00",
+      "venue": "ThirdPlace, Rödabergsgatan 11A",
+      "price": "200 SEK",
+      "description": "Solo Persian santur performance by Babak Moshiri.",
+      "booking": "Ticket link displayed; inventory unverified",
+      "event_start": "2026-12-12T17:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "organizer_source_url": "https://luma.com/kvqgze0r",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original host page explicitly confirms date/time and price."
+      }
     }
   ],
   "unavailable": [],
@@ -2050,6 +2086,18 @@
         "title": "ANDETAG — the breathing art experience",
         "url": "https://www.andetag.museum/en/stockholm/what-kind-of-experience/",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "title": "A Thousand and One Shades of Nar — Mina Dastanian",
+        "url": "https://luma.com/5u4ul1o8",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "title": "Passing and Departing",
+        "url": "https://luma.com/kvqgze0r",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -2802,6 +2850,70 @@
           "https://www.tickster.com/se/sv/events/in/stockholm"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/manual-20261205175518041.json"
+      },
+      {
+        "source_id": "dansens-hus",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "finding": "Official calendar shows Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, then February shows. Romeo has eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19; linked Ticketmaster says few or no seats Dec6/Dec12 matinees, not a guarantee of other inventory. Dec19 workshop restricted ages 9–11. Load more not accessible and price not established.",
+        "candidate_urls": [
+          "https://dansenshus.se/",
+          "https://dansenshus.se/program/",
+          "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+          "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+          "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-20261205175623676.json"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
+        "candidate_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261205175623676.json"
+      },
+      {
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "finding": "Homepage retry returned verification challenge, no full program.",
+        "candidate_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/manual-20261205175623676.json"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+        "candidate_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign",
+          "https://luma.com/5u4ul1o8",
+          "https://luma.com/kvqgze0r"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/manual-20261205175623676.json"
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "finding": "Official festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
+        "candidate_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/manual-20261205175623676.json"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "finding": "Official current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
+        "candidate_urls": [
+          "https://www.visitstockholm.com/events/",
+          "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/manual-20261205175623676.json"
       }
     ],
     "checkpoint_receipts": {
@@ -3062,6 +3174,42 @@
         "source_id": "tickster-stockholm",
         "checked_at": "2026-12-05T17:55:18.041Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-20261205175623676.json": {
+        "sha256": "d519687b697b6208f9ba5e6c8eb819f8f7a070333e215e4e3c92a70c4a55406a",
+        "source_id": "dansens-hus",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261205175623676.json": {
+        "sha256": "4c730c4129525044172c9621b145c820bd3a0b9fee713668583fe81582ebed6b",
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/manual-20261205175623676.json": {
+        "sha256": "3556580f9a3b09896c13e77bdec5ee877e79408f2e00d2de46e70b70922b3ed2",
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/manual-20261205175623676.json": {
+        "sha256": "e56e8938c3883b9366b1e22decde93e698ebb0480aab90df666b461e033a3f35",
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/manual-20261205175623676.json": {
+        "sha256": "30f5cdb7fee61d630c8cf0a741ff219028841b57610f04fc1af46aa0025de35f",
+        "source_id": "stockholm-filmfestival",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/manual-20261205175623676.json": {
+        "sha256": "842528e802e8ec29e341a25c3f309191a96d2ec04b9b6a994d668d8811fdefd9",
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-05T17:56:23.676Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -3092,12 +3240,12 @@
         "last_obstacle": "Official calendar inaccessible; need alternate official programme."
       },
       "dansens-hus": {
-        "count": 3,
-        "last_obstacle": "Full calendar pagination/filter reconciliation and ticket price remain."
+        "count": 4,
+        "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "kulturhuset": {
-        "count": 1,
-        "last_obstacle": "Inspect categories and full date-window results in rendered calendar; verify original details."
+        "count": 2,
+        "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "accelerator": {
         "count": 3,
@@ -3128,16 +3276,16 @@
         "last_obstacle": "Final freshness/availability remains to recheck."
       },
       "stockholm-filmfestival": {
-        "count": 2,
-        "last_obstacle": "Need rendered or alternate current official member preview calendar."
+        "count": 3,
+        "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "andētāg": {
         "count": 3,
         "last_obstacle": ""
       },
       "visit-stockholm": {
-        "count": 2,
-        "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding."
+        "count": 3,
+        "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "konstrhall-c": {
         "count": 2,
@@ -3172,8 +3320,8 @@
         "last_obstacle": "Incomplete rendered scope or original details."
       },
       "luma-stockholm": {
-        "count": 1,
-        "last_obstacle": "Check individual original event URLs and dates across all four indexes."
+        "count": 2,
+        "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "meetup-stockholm": {
         "count": 2,
@@ -3232,8 +3380,8 @@
         "last_obstacle": ""
       },
       "frim-stockholm": {
-        "count": 1,
-        "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review."
+        "count": 2,
+        "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "thirdplace-stockholm": {
         "count": 2,
@@ -3777,7 +3925,7 @@
           "https://dansenshus.se/program/",
           "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus"
         ],
-        "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.\nTwo official detail pages read. Romeo & Julia lists eight in-window performances, 75 minutes, main stage Barnhusgatan 12–14, Ticketmaster link; price and inventory not established. Only in-window Christmas workshop is Dec 19 13:00 for ages 9–11, 50 SEK; exclude as child-only programming. Remaining full calendar/category and booking reconciliation needed.\nOfficial home/calendar and organizer-linked Ticketmaster index read. Ticketmaster independently confirms eight sessions and year; Dec 6 15:00 and Dec 12 15:00 flagged few or no seats, six other sessions have ticket links without explicit inventory guarantees. Calendar shows only Romeo and children's workshop before February among four initial results, but load-more and type/stage filters remain. Price not established.",
+        "finding": "Calendar has type/stage filters and a Show more button. Visible list runs Nov 26–Dec 3 ORE, Dec 4–Jan 31 Romeo & Julia, Dec 19–30 dance workshops, Feb 12–13 next performance; further pagination not yet exercised. Romeo detail confirms 75 minutes, main stage Barnhusgatan 12–14, Dec 6 15:00, Dec 10/11 19:00, Dec 12 15/19, Dec 13 15, Dec 19 15/19. Workshop detail Dec 19 13:00, 60 minutes, 50 SEK; age/level restrictions need assessment. Neither ticket inventory established.\nTwo official detail pages read. Romeo & Julia lists eight in-window performances, 75 minutes, main stage Barnhusgatan 12–14, Ticketmaster link; price and inventory not established. Only in-window Christmas workshop is Dec 19 13:00 for ages 9–11, 50 SEK; exclude as child-only programming. Remaining full calendar/category and booking reconciliation needed.\nOfficial home/calendar and organizer-linked Ticketmaster index read. Ticketmaster independently confirms eight sessions and year; Dec 6 15:00 and Dec 12 15:00 flagged few or no seats, six other sessions have ticket links without explicit inventory guarantees. Calendar shows only Romeo and children's workshop before February among four initial results, but load-more and type/stage filters remain. Price not established.\nOfficial calendar shows Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, then February shows. Romeo has eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19; linked Ticketmaster says few or no seats Dec6/Dec12 matinees, not a guarantee of other inventory. Dec19 workshop restricted ages 9–11. Load more not accessible and price not established.",
         "leads": [
           {
             "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
@@ -3813,15 +3961,41 @@
             "url": "https://dansenshus.se/program/",
             "finding": "Initial four productions include Romeo, child workshop, and two February 2027 productions; load more and filters visible.",
             "checked_at": "2026-12-05T17:43:49.338Z"
+          },
+          {
+            "url": "https://dansenshus.se/",
+            "finding": "Official calendar shows Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, then February shows. Romeo has eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19; linked Ticketmaster says few or no seats Dec6/Dec12 matinees, not a guarantee of other inventory. Dec19 workshop restricted ages 9–11. Load more not accessible and price not established.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://dansenshus.se/program/",
+            "finding": "Official calendar shows Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, then February shows. Romeo has eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19; linked Ticketmaster says few or no seats Dec6/Dec12 matinees, not a guarantee of other inventory. Dec19 workshop restricted ages 9–11. Load more not accessible and price not established.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "finding": "Official calendar shows Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, then February shows. Romeo has eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19; linked Ticketmaster says few or no seats Dec6/Dec12 matinees, not a guarantee of other inventory. Dec19 workshop restricted ages 9–11. Load more not accessible and price not established.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+            "finding": "Official calendar shows Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, then February shows. Romeo has eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19; linked Ticketmaster says few or no seats Dec6/Dec12 matinees, not a guarantee of other inventory. Dec19 workshop restricted ages 9–11. Load more not accessible and price not established.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+            "finding": "Official calendar shows Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, then February shows. Romeo has eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19; linked Ticketmaster says few or no seats Dec6/Dec12 matinees, not a guarantee of other inventory. Dec19 workshop restricted ages 9–11. Load more not accessible and price not established.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
           "https://dansenshus.se/",
           "https://dansenshus.se/program/",
-          "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus"
+          "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+          "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
         ],
-        "latest_followup_at": "2026-12-05T17:43:49.338Z"
+        "latest_followup_at": "2026-12-05T17:56:23.676Z"
       },
       "kulturhuset": {
         "checked_at": "2026-12-04T13:42:58+01:00",
@@ -3831,18 +4005,24 @@
           "https://kulturhusetstadsteatern.se/",
           "https://kulturhusetstadsteatern.se/kalender"
         ],
-        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.",
+        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.",
         "leads": [
           {
             "url": "https://kulturhusetstadsteatern.se/kalender",
             "finding": "Calendar text has no event records; alternate category pages required",
             "checked_at": "2026-12-04T13:42:58+01:00"
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/",
+            "finding": "Homepage retry returned verification challenge, no full program.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://kulturhusetstadsteatern.se/kalender"
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/"
         ],
-        "latest_followup_at": "2026-12-04T13:42:58+01:00"
+        "latest_followup_at": "2026-12-05T17:56:23.676Z"
       },
       "accelerator": {
         "checked_at": "2026-12-04T13:42:58+01:00",
@@ -4153,7 +4333,9 @@
         "checked_at": "2026-12-04T13:45:23+01:00",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
-        "listing_pages": [],
+        "listing_pages": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
         "attempted_urls": [
           "https://www.stockholmfilmfestival.se/en/festival",
           "https://www.stockholmfilmfestival.se/festival",
@@ -4161,7 +4343,7 @@
           "https://www.stockholmfilmfestival.se/",
           "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
         ],
-        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.",
+        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.\nOfficial festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
         "leads": [
           {
             "url": "https://www.stockholmfilmfestival.se/faq",
@@ -4175,6 +4357,11 @@
             "url": "https://www.stockholmfilmfestival.se/en/festival",
             "finding": "JavaScript disabled shell; member previews described without dates.",
             "checked_at": "2026-12-05T17:44:47.813Z"
+          },
+          {
+            "url": "https://www.stockholmfilmfestival.se/en/festival",
+            "finding": "Official festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -4185,7 +4372,7 @@
           "https://www.stockholmfilmfestival.se/en/",
           "https://www.stockholmfilmfestival.se/"
         ],
-        "latest_followup_at": "2026-12-05T17:44:47.813Z"
+        "latest_followup_at": "2026-12-05T17:56:23.676Z"
       },
       "andētāg": {
         "checked_at": "2026-12-04T13:45:23+01:00",
@@ -4321,7 +4508,7 @@
           "https://upplev.stockholm/aktuellt/?pl=434&t=event"
         ],
         "attempted_urls": [],
-        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.",
+        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.\nOfficial current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
         "leads": [
           {
             "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
@@ -4350,15 +4537,26 @@
             "url": "https://upplev.stockholm/aktuellt/?pl=434&t=event",
             "finding": "City calendar: Dec 6 Aqualumen 16–22; Dec 12 and 13 Aqualumen + Radio Sauna 16–22; individual details linked.",
             "checked_at": "2026-12-05T17:44:06.662Z"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/",
+            "finding": "Official current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19",
+            "finding": "Official current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
           "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
           "https://upplev.stockholm/aktuellt/?pl=434&t=event",
-          "https://www.visitstockholm.com/events/"
+          "https://www.visitstockholm.com/events/",
+          "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
         ],
-        "latest_followup_at": "2026-12-05T17:44:06.662Z"
+        "latest_followup_at": "2026-12-05T17:56:23.676Z"
       },
       "konstrhall-c": {
         "checked_at": "2026-12-04T13:45:23+01:00",
@@ -4562,7 +4760,7 @@
       },
       "luma-stockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-04T13:50:07+01:00",
+        "latest_followup_at": "2026-12-05T17:56:23.676Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -4572,13 +4770,46 @@
           "https://luma.com/stockholmdesign"
         ],
         "attempted_urls": [],
-        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
-        "leads": [],
+        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.\nAll four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+        "leads": [
+          {
+            "url": "https://luma.com/stockholm",
+            "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/arts",
+            "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/tech",
+            "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://luma.com/stockholmdesign",
+            "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://luma.com/5u4ul1o8",
+            "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://luma.com/kvqgze0r",
+            "finding": "All four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
+          }
+        ],
         "unresolved_relevant_leads": [
           "https://luma.com/stockholm",
           "https://luma.com/discover/stockholm/arts",
           "https://luma.com/discover/stockholm/tech",
-          "https://luma.com/stockholmdesign"
+          "https://luma.com/stockholmdesign",
+          "https://luma.com/5u4ul1o8",
+          "https://luma.com/kvqgze0r"
         ]
       },
       "meetup-stockholm": {
@@ -4982,18 +5213,23 @@
         "listing_pages": [
           "https://frim-stockholm.se/en/events"
         ],
-        "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
+        "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
         "leads": [
           {
             "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
             "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
             "checked_at": "2026-12-05T01:16:23+00:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events",
+            "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
+            "checked_at": "2026-12-05T17:56:23.676Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://frim-stockholm.se/en/events"
         ],
-        "latest_followup_at": "2026-12-05T01:16:23+00:00"
+        "latest_followup_at": "2026-12-05T17:56:23.676Z"
       },
       "thirdplace-stockholm": {
         "checked_at": "2026-12-05T17:44:47.813Z",
