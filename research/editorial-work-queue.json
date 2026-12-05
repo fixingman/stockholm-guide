@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "REVIEW",
     "registry_count": 49,
-    "reviewed_count": 12,
+    "reviewed_count": 13,
     "blocked_count": 0,
-    "pending_count": 37,
+    "pending_count": 36,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -27,7 +27,8 @@
       "mint",
       "lumen-project",
       "varmeverket",
-      "selam-music"
+      "selam-music",
+      "cyklopen"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -409,20 +410,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "cyklopen",
-        "official_calendar_url": "https://cyklopen.se/kalender/",
-        "discovery_urls": [
-          "https://cyklopen.se/kalender/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cyklopen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "ronnells-antikvariat",
         "official_calendar_url": "https://ronnells.se/?post_type=events",
         "discovery_urls": [
@@ -432,6 +419,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -609,20 +610,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "filmform",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "frim-stockholm",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
@@ -646,6 +633,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -784,20 +785,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "cinemateket-stockholm",
         "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
         "discovery_urls": [
@@ -821,6 +808,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -937,20 +938,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
         "discovery_urls": [
@@ -1032,6 +1019,33 @@
         "source_packet": "research/source-packets/stockholm-filmfestival.json",
         "attempts": 1,
         "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
+        "discovery_urls": [
+          "https://konsthallc.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
         "priority_lane": "discovery"
       },
       {
@@ -1153,33 +1167,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 1,
-        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "stockholm-events-cross-index",
         "official_calendar_url": "https://stockholm-events.com/",
         "discovery_urls": [
@@ -1233,6 +1220,34 @@
         "source_packet": "research/source-packets/richter-holtermann.json",
         "attempts": 1,
         "last_obstacle": "Retry direct and search alternate public organizer evidence.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "eken-marknad",
+        "official_calendar_url": "https://www.ekenmarknad.se/",
+        "discovery_urls": [
+          "https://www.ekenmarknad.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.ekenmarknad.se/"
+          ],
+          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.ekenmarknad.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/eken-marknad.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
         "priority_lane": "discovery"
       },
       {
@@ -1351,34 +1366,6 @@
         "attempts": 1,
         "last_obstacle": "Find readable official listing or alternate public organizer pages.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "eken-marknad",
-        "official_calendar_url": "https://www.ekenmarknad.se/",
-        "discovery_urls": [
-          "https://www.ekenmarknad.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/eken-marknad.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "nattoga",
@@ -1877,20 +1864,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "cyklopen",
-        "official_calendar_url": "https://cyklopen.se/kalender/",
-        "discovery_urls": [
-          "https://cyklopen.se/kalender/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cyklopen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "ronnells-antikvariat",
         "official_calendar_url": "https://ronnells.se/?post_type=events",
         "discovery_urls": [
@@ -1900,6 +1873,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2285,20 +2272,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "cyklopen",
-          "official_calendar_url": "https://cyklopen.se/kalender/",
-          "discovery_urls": [
-            "https://cyklopen.se/kalender/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/cyklopen.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "ronnells-antikvariat",
           "official_calendar_url": "https://ronnells.se/?post_type=events",
           "discovery_urls": [
@@ -2308,6 +2281,20 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/ronnells-antikvariat.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "filmform",
+          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+          "discovery_urls": [
+            "https://www.filmform.com/calendar-upcoming/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/filmform.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2487,20 +2474,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "filmform",
-          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-          "discovery_urls": [
-            "https://www.filmform.com/calendar-upcoming/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/filmform.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "frim-stockholm",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
           "discovery_urls": [
@@ -2524,6 +2497,20 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "arkdes-events",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/arkdes-events.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2664,20 +2651,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "arkdes-events",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
-          "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "cinemateket-stockholm",
           "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
           "discovery_urls": [
@@ -2701,6 +2674,20 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/thirdplace-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "startskott-stockholm",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+          "discovery_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2819,20 +2806,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "startskott-stockholm",
-          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-          "discovery_urls": [
-            "https://startskott.com/vad-hander-i-stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/startskott-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "mdt",
           "official_calendar_url": "https://mdtsthlm.se/kalender",
           "discovery_urls": [
@@ -2914,6 +2887,33 @@
           "source_packet": "research/source-packets/stockholm-filmfestival.json",
           "attempts": 1,
           "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "konstrhall-c",
+          "official_calendar_url": "https://konsthallc.se/",
+          "discovery_urls": [
+            "https://konsthallc.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://konsthallc.se/"
+            ],
+            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://konsthallc.se/"
+            ]
+          },
+          "source_packet": "research/source-packets/konstrhall-c.json",
+          "attempts": 1,
+          "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
           "priority_lane": "discovery"
         }
       ],
@@ -3037,33 +3037,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "konstrhall-c",
-          "official_calendar_url": "https://konsthallc.se/",
-          "discovery_urls": [
-            "https://konsthallc.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://konsthallc.se/"
-            ],
-            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://konsthallc.se/"
-            ]
-          },
-          "source_packet": "research/source-packets/konstrhall-c.json",
-          "attempts": 1,
-          "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "stockholm-events-cross-index",
           "official_calendar_url": "https://stockholm-events.com/",
           "discovery_urls": [
@@ -3117,6 +3090,34 @@
           "source_packet": "research/source-packets/richter-holtermann.json",
           "attempts": 1,
           "last_obstacle": "Retry direct and search alternate public organizer evidence.",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "eken-marknad",
+          "official_calendar_url": "https://www.ekenmarknad.se/",
+          "discovery_urls": [
+            "https://www.ekenmarknad.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://www.ekenmarknad.se/"
+            ],
+            "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://www.ekenmarknad.se/"
+            ]
+          },
+          "source_packet": "research/source-packets/eken-marknad.json",
+          "attempts": 1,
+          "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
           "priority_lane": "discovery"
         }
       ],
@@ -3239,34 +3240,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "eken-marknad",
-          "official_calendar_url": "https://www.ekenmarknad.se/",
-          "discovery_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://www.ekenmarknad.se/"
-            ],
-            "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.ekenmarknad.se/"
-            ]
-          },
-          "source_packet": "research/source-packets/eken-marknad.json",
-          "attempts": 1,
-          "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "nattoga",
           "official_calendar_url": "https://ra.co/promoters/131068",
           "discovery_urls": [
@@ -3343,9 +3316,7 @@
           "attempts": 1,
           "last_obstacle": "Read December listings and booking details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "klubb-kaprifol",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -3387,7 +3358,7 @@
         }
       ]
     ],
-    "actionable_count": 37,
+    "actionable_count": 36,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "fotografiska",
@@ -3418,7 +3389,6 @@
       "eken-marknad",
       "sthlm-baile",
       "klubb-kaprifol",
-      "cyklopen",
       "ronnells-antikvariat",
       "filmform",
       "frim-stockholm",
@@ -3808,20 +3778,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "cyklopen",
-        "official_calendar_url": "https://cyklopen.se/kalender/",
-        "discovery_urls": [
-          "https://cyklopen.se/kalender/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cyklopen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "ronnells-antikvariat",
         "official_calendar_url": "https://ronnells.se/?post_type=events",
         "discovery_urls": [
@@ -3831,6 +3787,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -4008,20 +3978,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "filmform",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "frim-stockholm",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
@@ -4045,6 +4001,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -4183,20 +4153,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "cinemateket-stockholm",
         "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
         "discovery_urls": [
@@ -4220,6 +4176,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -4336,20 +4306,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
         "discovery_urls": [
@@ -4431,6 +4387,33 @@
         "source_packet": "research/source-packets/stockholm-filmfestival.json",
         "attempts": 1,
         "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
+        "discovery_urls": [
+          "https://konsthallc.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 1,
+        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
         "priority_lane": "discovery"
       },
       {
@@ -4552,33 +4535,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 1,
-        "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "stockholm-events-cross-index",
         "official_calendar_url": "https://stockholm-events.com/",
         "discovery_urls": [
@@ -4632,6 +4588,34 @@
         "source_packet": "research/source-packets/richter-holtermann.json",
         "attempts": 1,
         "last_obstacle": "Retry direct and search alternate public organizer evidence.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "eken-marknad",
+        "official_calendar_url": "https://www.ekenmarknad.se/",
+        "discovery_urls": [
+          "https://www.ekenmarknad.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.ekenmarknad.se/"
+          ],
+          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.ekenmarknad.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/eken-marknad.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
         "priority_lane": "discovery"
       },
       {
@@ -4750,34 +4734,6 @@
         "attempts": 1,
         "last_obstacle": "Find readable official listing or alternate public organizer pages.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "eken-marknad",
-        "official_calendar_url": "https://www.ekenmarknad.se/",
-        "discovery_urls": [
-          "https://www.ekenmarknad.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/eken-marknad.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "nattoga",
@@ -4900,16 +4856,16 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "d7a43d891346b48dd845c1c558a9c95fb9347b156a54e47a37339d54b25455d6",
+  "draft_sha256": "bfc69d692e670870d03698cb82128614757a29ac665ee4d01095482b2bd06943",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T01:13:58.806423+00:00",
+  "generated_at": "2026-12-05T01:15:27.054622+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/andētāg/manual-20261205T011315-session-status.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/cyklopen/manual-20261205T011430-full-review.json"
     ],
     "rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-05T01:12:55.010882+00:00",
+  "closure_since": "2026-12-05T01:15:27.054622+00:00",
   "stalled": false
 }

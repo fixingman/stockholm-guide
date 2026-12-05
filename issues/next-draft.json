@@ -702,6 +702,60 @@
         "booking_status": "not_required",
         "notes": "Official detail confirms date/time and free entry without registration. No claim about remaining capacity; refresh before delivery."
       }
+    },
+    {
+      "source_id": "cyklopen",
+      "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-08/",
+      "title": "Öppen ateljé + Öppet bibliotek — 8 December",
+      "dates": "08 Dec 2026 · studio 18:00–21:00, library 18:00–20:00",
+      "venue": "Cyklopen, Stockholm",
+      "price": "Free",
+      "description": "Open studio with painting, printmaking and sewing materials; bring your own project or use materials freely. Open library alongside.",
+      "booking": "Open studio welcomes everyone; no booking requirement stated.",
+      "event_start": "2026-12-08T18:00:00+01:00",
+      "event_end": "2026-12-08T21:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-05T01:14:30+00:00",
+        "organizer_source_url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-08/",
+        "event_status": "scheduled",
+        "booking_status": "not_required"
+      }
+    },
+    {
+      "source_id": "cyklopen",
+      "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+      "title": "Öppen ateljé + Öppet bibliotek — 15 December",
+      "dates": "15 Dec 2026 · studio 18:00–21:00, library 18:00–20:00",
+      "venue": "Cyklopen, Stockholm",
+      "price": "Free",
+      "description": "Open studio with painting, printmaking and sewing materials; bring your own project or use materials freely. Open library alongside.",
+      "booking": "Open studio welcomes everyone; no booking requirement stated.",
+      "event_start": "2026-12-15T18:00:00+01:00",
+      "event_end": "2026-12-15T21:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-05T01:14:30+00:00",
+        "organizer_source_url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+        "event_status": "scheduled",
+        "booking_status": "not_required"
+      }
+    },
+    {
+      "source_id": "cyklopen",
+      "url": "https://cyklopen.se/events/cyklopen-13-ar/",
+      "title": "Cyklopen 13 år — födelsedagsfest",
+      "dates": "12 Dec 2026 · 18:00–23:00",
+      "venue": "Cyklopen, Stockholm",
+      "price": "Recommended admission 150 SEK",
+      "description": "Thirteenth birthday celebration with live music and DJs, including Ms. K and Baskunskap B3B.",
+      "booking": "Preregistration required through organizer-linked form; form is open but capacity unverified.",
+      "event_start": "2026-12-12T18:00:00+01:00",
+      "event_end": "2026-12-12T23:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-05T01:14:30+00:00",
+        "organizer_source_url": "https://cyklopen.se/events/cyklopen-13-ar/",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
     }
   ],
   "unavailable": [],
@@ -1104,6 +1158,37 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Current Swedish official events calendar explicitly shows no entries for December 2026; next announced event is March 5–7 2027. English index corroborates next festival, with November archive entries. December window contains no listed event."
         }
+      },
+      {
+        "source_id": "cyklopen",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-05T01:14:30+00:00",
+        "checked_urls": [
+          "https://cyklopen.se/kalender/",
+          "https://cyklopen.se/events/cyklopen-13-ar/",
+          "https://forms.gle/JQCfEHUQzFrv1FG18",
+          "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-08/",
+          "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+          "https://cyklopen.se/events/autismgemenskap/2026-12-07/"
+        ],
+        "finding": "Calendar lists Dec 5 (outside window), Dec 7 support meeting (excluded for fit), Dec 8 and 15 free open studio/library and Dec 12 birthday. All four in-window original pages read. Calendar ends Dec 15 with no next/load-more controls; recurring studio ends Dec 15. Birthday structured date/body agree Dec 12. Three suitable events verified; registration form open without capacity guarantee.",
+        "reviewer": "Codex manual editorial researcher",
+        "review_method": "public_browser",
+        "candidate_urls": [
+          "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-08/",
+          "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+          "https://cyklopen.se/events/cyklopen-13-ar/"
+        ],
+        "window_review": {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://cyklopen.se/kalender/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Entire rendered calendar lists five dates Dec 5–15, ending with recurring studio's final Dec 15 session; no additional calendar pagination controls. Individually read every in-window event detail; excluded support meeting, retained two free studios and birthday, recording registration uncertainty."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1291,6 +1376,24 @@
         "source_id": "accelerator",
         "title": "DONI D’ALBA",
         "url": "https://acceleratorsu.art/en/evenemang/doni-dabla/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "cyklopen",
+        "title": "Öppen ateljé + Öppet bibliotek — 8 December",
+        "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-08/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "cyklopen",
+        "title": "Öppen ateljé + Öppet bibliotek — 15 December",
+        "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "cyklopen",
+        "title": "Cyklopen 13 år — födelsedagsfest",
+        "url": "https://cyklopen.se/events/cyklopen-13-ar/",
         "verification_status": "verified_eligible"
       }
     ],
@@ -1588,6 +1691,20 @@
           "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/andētāg/manual-20261205T011315-session-status.json"
+      },
+      {
+        "source_id": "cyklopen",
+        "checked_at": "2026-12-05T01:14:30+00:00",
+        "finding": "Calendar lists Dec 5 (outside window), Dec 7 support meeting (excluded for fit), Dec 8 and 15 free open studio/library and Dec 12 birthday. All four in-window original pages read. Calendar ends Dec 15 with no next/load-more controls; recurring studio ends Dec 15. Birthday structured date/body agree Dec 12. Three suitable events verified; registration form open without capacity guarantee.",
+        "candidate_urls": [
+          "https://cyklopen.se/kalender/",
+          "https://cyklopen.se/events/cyklopen-13-ar/",
+          "https://forms.gle/JQCfEHUQzFrv1FG18",
+          "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-08/",
+          "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+          "https://cyklopen.se/events/autismgemenskap/2026-12-07/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/cyklopen/manual-20261205T011430-full-review.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1608,6 +1725,12 @@
         "source_id": "andētāg",
         "checked_at": "2026-12-05T01:13:15+00:00",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/cyklopen/manual-20261205T011430-full-review.json": {
+        "sha256": "086d716b3d728cf5acdb70da092f2f5d846990f44fe24e28b9cde7facaf831d6",
+        "source_id": "cyklopen",
+        "checked_at": "2026-12-05T01:14:30+00:00",
+        "full_review_submitted": true
       }
     }
   },
@@ -1768,6 +1891,10 @@
       "klubb-kaprifol": {
         "count": 1,
         "last_obstacle": "Verify current organizer programme via alternate public search."
+      },
+      "cyklopen": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -2942,6 +3069,44 @@
         "unresolved_relevant_leads": [
           "https://klubb-kaprifol.se/"
         ]
+      },
+      "cyklopen": {
+        "checked_at": "2026-12-05T01:14:30+00:00",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "finding": "Calendar lists Dec 5 (outside window), Dec 7 support meeting (excluded for fit), Dec 8 and 15 free open studio/library and Dec 12 birthday. All four in-window original pages read. Calendar ends Dec 15 with no next/load-more controls; recurring studio ends Dec 15. Birthday structured date/body agree Dec 12. Three suitable events verified; registration form open without capacity guarantee.",
+        "leads": [
+          {
+            "url": "https://cyklopen.se/events/cyklopen-13-ar/",
+            "finding": "12 Dec 2026 18:00–23:00, Cyklopen birthday with Ms K and Baskunskap B3B DJs, recommended admission 150 SEK, preregistration required. Structured date and body both December 12; heading '13.12' refers to thirteenth birthday and is retained as ambiguity, not substituted for date.",
+            "checked_at": "2026-12-05T01:14:30+00:00"
+          },
+          {
+            "url": "https://forms.gle/JQCfEHUQzFrv1FG18",
+            "finding": "Organizer-linked public registration form opens, asks name, personal number and email; no closed/sold-out notice. No form entry or submission; remaining capacity unverified.",
+            "checked_at": "2026-12-05T01:14:30+00:00"
+          },
+          {
+            "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-08/",
+            "finding": "8 Dec 2026 18:00–21:00 open studio free materials and creation; library 18–20. All studio participation explicitly free. Weekly recurrence ends Dec 15.",
+            "checked_at": "2026-12-05T01:14:30+00:00"
+          },
+          {
+            "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+            "finding": "15 Dec 2026 18:00–21:00, same free open studio, library 18–20; original dated page read individually.",
+            "checked_at": "2026-12-05T01:14:30+00:00"
+          },
+          {
+            "url": "https://cyklopen.se/events/autismgemenskap/2026-12-07/",
+            "finding": "Dec 7 19:00–21:00 open autism community conversation, no registration. Excluded editorially: support/social meeting rather than cultural programme; recurrence body clarifies this date is open meeting.",
+            "checked_at": "2026-12-05T01:14:30+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-05T01:14:30+00:00"
       }
     }
   },
