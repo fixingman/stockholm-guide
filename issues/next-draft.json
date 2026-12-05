@@ -1758,6 +1758,18 @@
           "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-20261205174349338.json"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-05T17:44:06.662Z",
+        "finding": "Two saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.",
+        "candidate_urls": [
+          "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+          "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+          "https://www.nobelprizemuseum.se/nobel-week-lights/",
+          "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/manual-20261205174406662.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1813,6 +1825,12 @@
         "sha256": "3a3d2d8eeb759062f8aa218d50f8e6625d256a3005d415d94a7554b9a29cc00b",
         "source_id": "dansens-hus",
         "checked_at": "2026-12-05T17:43:49.338Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/manual-20261205174406662.json": {
+        "sha256": "f908b8bd634dcff562cd751449ce1b166e459ef0560c9f447526ec370a7190e3",
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-05T17:44:06.662Z",
         "full_review_submitted": false
       }
     }
@@ -1888,8 +1906,8 @@
         "last_obstacle": "Yoga session availability and ongoing artwork scope remain unresolved. Snowman sold out, excluded."
       },
       "visit-stockholm": {
-        "count": 1,
-        "last_obstacle": "Full date/category filter results and original organizer checks outstanding."
+        "count": 2,
+        "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding."
       },
       "konstrhall-c": {
         "count": 1,
@@ -2810,10 +2828,11 @@
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
-          "https://www.visitstockholm.com/events/"
+          "https://www.visitstockholm.com/events/",
+          "https://upplev.stockholm/aktuellt/?pl=434&t=event"
         ],
         "attempted_urls": [],
-        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
+        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.",
         "leads": [
           {
             "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
@@ -2822,12 +2841,35 @@
           {
             "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
             "finding": "Index lead"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "finding": "Dec 5–13 free light art festival, links to Nobel Prize Museum.",
+            "checked_at": "2026-12-05T17:44:06.662Z"
+          },
+          {
+            "url": "https://www.nobelprizemuseum.se/nobel-week-lights/",
+            "finding": "Organizer confirms 5–13 Dec 2026, 19 artworks, city centre and Tensta, free entry.",
+            "checked_at": "2026-12-05T17:44:06.662Z"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
+            "checked_at": "2026-12-05T17:44:06.662Z"
+          },
+          {
+            "url": "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "finding": "City calendar: Dec 6 Aqualumen 16–22; Dec 12 and 13 Aqualumen + Radio Sauna 16–22; individual details linked.",
+            "checked_at": "2026-12-05T17:44:06.662Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-          "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
-        ]
+          "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+          "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+          "https://www.visitstockholm.com/events/"
+        ],
+        "latest_followup_at": "2026-12-05T17:44:06.662Z"
       },
       "konstrhall-c": {
         "checked_at": "2026-12-04T13:45:23+01:00",

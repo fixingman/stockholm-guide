@@ -600,6 +600,122 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "attempted_urls": [],
+          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Dec 5–13 free light art festival, links to Nobel Prize Museum.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.nobelprizemuseum.se/nobel-week-lights/",
+              "finding": "Organizer confirms 5–13 Dec 2026, 19 artworks, city centre and Tensta, free entry.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+              "finding": "City calendar: Dec 6 Aqualumen 16–22; Dec 12 and 13 Aqualumen + Radio Sauna 16–22; individual details linked.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/"
+          ],
+          "latest_followup_at": "2026-12-05T17:44:06.662Z"
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "filmform",
         "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
         "discovery_urls": [
@@ -648,95 +764,6 @@
         "source_packet": "research/source-packets/filmform.json",
         "attempts": 1,
         "last_obstacle": "Doggerland original ticket date/status missing; Spårvägsmuseet current exhibition dates conflict and original detail not yet read.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "attempted_urls": [],
-          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
-          "leads": [
-            {
-              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-              "finding": "Index lead"
-            },
-            {
-              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
-              "finding": "Index lead"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
-          ]
-        },
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Full date/category filter results and original organizer checks outstanding.",
         "priority_lane": "completion"
       },
       {
@@ -2572,6 +2599,124 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "visit-stockholm",
+          "official_calendar_url": "https://www.visitstockholm.com/events/",
+          "discovery_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "examined_listing_pages": [
+              "https://www.visitstockholm.com/events/",
+              "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+              "https://www.visitstockholm.com/events/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.visitstockholm.com/events/",
+              "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+            ],
+            "attempted_urls": [],
+            "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.",
+            "leads": [
+              {
+                "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+                "finding": "Index lead"
+              },
+              {
+                "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+                "finding": "Index lead"
+              },
+              {
+                "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+                "finding": "Dec 5–13 free light art festival, links to Nobel Prize Museum.",
+                "checked_at": "2026-12-05T17:44:06.662Z"
+              },
+              {
+                "url": "https://www.nobelprizemuseum.se/nobel-week-lights/",
+                "finding": "Organizer confirms 5–13 Dec 2026, 19 artworks, city centre and Tensta, free entry.",
+                "checked_at": "2026-12-05T17:44:06.662Z"
+              },
+              {
+                "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+                "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
+                "checked_at": "2026-12-05T17:44:06.662Z"
+              },
+              {
+                "url": "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+                "finding": "City calendar: Dec 6 Aqualumen 16–22; Dec 12 and 13 Aqualumen + Radio Sauna 16–22; individual details linked.",
+                "checked_at": "2026-12-05T17:44:06.662Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+              "https://www.visitstockholm.com/events/"
+            ],
+            "latest_followup_at": "2026-12-05T17:44:06.662Z"
+          },
+          "source_packet": "research/source-packets/visit-stockholm.json",
+          "attempts": 2,
+          "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "arkdes-events",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/arkdes-events.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "cinemateket-stockholm",
+          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "discovery_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "thirdplace-stockholm",
+          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+          "discovery_urls": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/thirdplace-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
           "source_id": "filmform",
           "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
           "discovery_urls": [
@@ -2620,97 +2765,6 @@
           "source_packet": "research/source-packets/filmform.json",
           "attempts": 1,
           "last_obstacle": "Doggerland original ticket date/status missing; Spårvägsmuseet current exhibition dates conflict and original detail not yet read.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "arkdes-events",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
-          "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "cinemateket-stockholm",
-          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-          "discovery_urls": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/cinemateket-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "thirdplace-stockholm",
-          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-          "discovery_urls": [
-            "https://luma.com/ThirdPlaceSTHLM"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/thirdplace-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
-          "source_id": "visit-stockholm",
-          "official_calendar_url": "https://www.visitstockholm.com/events/",
-          "discovery_urls": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "examined_listing_pages": [
-              "https://www.visitstockholm.com/events/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-              "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.visitstockholm.com/events/"
-            ],
-            "attempted_urls": [],
-            "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
-            "leads": [
-              {
-                "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-                "finding": "Index lead"
-              },
-              {
-                "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
-                "finding": "Index lead"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-              "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
-            ]
-          },
-          "source_packet": "research/source-packets/visit-stockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Full date/category filter results and original organizer checks outstanding.",
           "priority_lane": "completion"
         },
         {
@@ -4178,6 +4232,122 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "attempted_urls": [],
+          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Dec 5–13 free light art festival, links to Nobel Prize Museum.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.nobelprizemuseum.se/nobel-week-lights/",
+              "finding": "Organizer confirms 5–13 Dec 2026, 19 artworks, city centre and Tensta, free entry.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+              "finding": "City calendar: Dec 6 Aqualumen 16–22; Dec 12 and 13 Aqualumen + Radio Sauna 16–22; individual details linked.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/"
+          ],
+          "latest_followup_at": "2026-12-05T17:44:06.662Z"
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "arkdes-events",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "filmform",
         "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
         "discovery_urls": [
@@ -4226,95 +4396,6 @@
         "source_packet": "research/source-packets/filmform.json",
         "attempts": 1,
         "last_obstacle": "Doggerland original ticket date/status missing; Spårvägsmuseet current exhibition dates conflict and original detail not yet read.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "attempted_urls": [],
-          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.",
-          "leads": [
-            {
-              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-              "finding": "Index lead"
-            },
-            {
-              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
-              "finding": "Index lead"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
-            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
-          ]
-        },
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Full date/category filter results and original organizer checks outstanding.",
         "priority_lane": "completion"
       },
       {
@@ -5168,11 +5249,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "27787d942b40c2e8c647636c06116ca861b5a0e865685ed1008a67071af47440",
+  "draft_sha256": "3285c1bd9ec93900272d63429ec9af0c3a06e251c0489a8a2a8bd03b1272bfab",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T17:44:04.944196+00:00",
+  "generated_at": "2026-12-05T17:44:30.498079+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/manual-20261205174406662.json"
+    ],
     "rejected": []
   },
   "closure_stalled": true,
