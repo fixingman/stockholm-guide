@@ -1566,6 +1566,16 @@
           "https://acceleratorsu.art/en/evenemang/drowsy/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/accelerator/20261204T221932-01.json"
+      },
+      {
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-05T01:12:09+00:00",
+        "finding": "Original podcast detail and organizer-linked public ticket product read in browser. Both confirm 6 December 2026 14:00–15:00, adult 250 SEK; detail names Annie on ground floor. Ticket screen loaded selected December 6 and 14:00–15:00 with adult subtotal 250 SEK; no cart action performed, remaining inventory not established. Partial detail follow-up only, not a full-window source review.",
+        "candidate_urls": [
+          "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+          "https://tickets-stockholm.fotografiska.com/productDetail/244015?lang=en"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-20261205T011209-podcast.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1573,6 +1583,12 @@
         "sha256": "a870b2a6ce5cee4c7b97b9abd583db8f17c99fe6d1934af10e77b8c360149221",
         "source_id": "accelerator",
         "checked_at": "2026-12-04T22:19:32+01:00",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-20261205T011209-podcast.json": {
+        "sha256": "9410ffec03d21705633ba67cbda26821569cbda9b873d2a27cb13eab891165cb",
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-05T01:12:09+00:00",
         "full_review_submitted": false
       }
     }
@@ -1596,8 +1612,8 @@
         "last_obstacle": "Homepage challenge resolved with direct retry; ticket inventory not verified."
       },
       "fotografiska": {
-        "count": 3,
-        "last_obstacle": "Upcoming exhibition tab and new exhibition detail verified and reconciled; remaining saved event and recurring activity pool reconciliation outstanding."
+        "count": 4,
+        "last_obstacle": "Other saved Fotografiska listing/exhibition/event leads require verification; source remains partial."
       },
       "mdt": {
         "count": 1,
@@ -2002,7 +2018,7 @@
           "https://stockholm.fotografiska.com/en/exhibition/upcoming"
         ],
         "attempted_urls": [],
-        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.\nCurrent and upcoming exhibition tabs and main event calendar reopened. Upcoming tab lists Women Behind the Camera, 1848–1968, and original detail confirms 5 December 2026–11 April 2027, Fotografiska Stockholm, Stadsgårdshamnen 22, museum open 10:00–23:00 daily; exhibition ticket link shown, live inventory not checked. Main event calendar still lists six dated entries and recurring activities; 11 December drag explicitly sold out. Remaining event pool reconciliation and eligibility checks are not complete.",
+        "finding": "All Events lists six dated December entries in window and recurring tours; main calendar extends to January, category and December overview pages examined. Six dated original details and four recurring/overview details read. Dec 11 drag show explicitly sold out; Dec 19 added show separately listed. Annual course is a 12-session SEK 28,000 programme, not a standalone outing; stroller tour targets parents with infants, youth tour targets teens/young adults; document editorial fit before inclusion. Exhibitions and current ticket calendar remain to be inspected, as do exact additional category leads and ticket status. Do not mark complete yet. New checkpoint: Current exhibition index lists exactly four ongoing exhibitions; all four detail pages read. Current ticket index confirms Dec 6 live podcast 250 SEK, Dec 11 drag fully booked, Dec 12 photojournalism talk 195 SEK, Dec 13 Holdovers 195 SEK, Dec 19 additional drag show 295 SEK; a Buy now link also appears on fully booked rows, so not inventory proof. General admission 195 SEK, guided tour 195 SEK, stroller tour 195 SEK. Save these facts alongside prior event/category checks; remaining reconciliation of recurring activities and eligibility is pending.\nCurrent and upcoming exhibition tabs and main event calendar reopened. Upcoming tab lists Women Behind the Camera, 1848–1968, and original detail confirms 5 December 2026–11 April 2027, Fotografiska Stockholm, Stadsgårdshamnen 22, museum open 10:00–23:00 daily; exhibition ticket link shown, live inventory not checked. Main event calendar still lists six dated entries and recurring activities; 11 December drag explicitly sold out. Remaining event pool reconciliation and eligibility checks are not complete.\nOriginal podcast detail and organizer-linked public ticket product read in browser. Both confirm 6 December 2026 14:00–15:00, adult 250 SEK; detail names Annie on ground floor. Ticket screen loaded selected December 6 and 14:00–15:00 with adult subtotal 250 SEK; no cart action performed, remaining inventory not established. Partial detail follow-up only, not a full-window source review.",
         "leads": [
           {
             "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
@@ -2073,12 +2089,21 @@
             "url": "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
             "finding": "5 Dec 2026–11 Apr 2027; Swedish women photographers, group exhibition; original organizer detail confirms dates and venue; ticket link shown; live inventory unknown.",
             "checked_at": "2026-12-04T22:14:30+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
+            "finding": "Live Podcast with Till Sängs: Malena Ivarsson and Samanda Ekman; 6 Dec 2026 14:00–15:00 in Annie, ground floor, Fotografiska Stadsgårdshamnen 22. Regular 250 SEK, student/youth 195, member 165 with login. Public ticket product corroborates date/time and regular/student/youth prices; inventory unverified.",
+            "checked_at": "2026-12-05T01:12:09+00:00"
+          },
+          {
+            "url": "https://tickets-stockholm.fotografiska.com/productDetail/244015?lang=en",
+            "finding": "Public product loaded selected Sunday 6 December 2026, 14:00–15:00; adult 250 SEK, student and youth 195 SEK. No purchase/cart action or inventory guarantee.",
+            "checked_at": "2026-12-05T01:12:09+00:00"
           }
         ],
         "unresolved_relevant_leads": [
           "https://stockholm.fotografiska.com/en/exhibition",
           "https://tickets-stockholm.fotografiska.com/events/?lang=en",
-          "https://stockholm.fotografiska.com/en/events/live-podcast-with-till-sangs",
           "https://stockholm.fotografiska.com/en/events/the-stories-behind-arets-bild",
           "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
           "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
@@ -2090,7 +2115,7 @@
           "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
           "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt"
         ],
-        "latest_followup_at": "2026-12-04T22:14:30+01:00"
+        "latest_followup_at": "2026-12-05T01:12:09+00:00"
       },
       "mdt": {
         "checked_at": "2026-12-04T13:35:05+01:00",
