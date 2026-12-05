@@ -382,34 +382,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "stockholm-events-cross-index",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 1,
-        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
         "discovery_urls": [
@@ -577,6 +549,61 @@
         "source_packet": "research/source-packets/visit-stockholm.json",
         "attempts": 2,
         "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "attempted_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+          "leads": [
+            {
+              "url": "https://kollektivetlivet.se/evenemang-biljetter/",
+              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ]
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
         "priority_lane": "completion"
       },
       {
@@ -1102,6 +1129,448 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "attempted_urls": [],
+          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+          "leads": [
+            {
+              "url": "https://nattljud.se/en",
+              "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ]
+        },
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "resident-advisor",
+        "official_calendar_url": "https://ra.co/events/se/Stockholm",
+        "discovery_urls": [
+          "https://ra.co/events/se/Stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "attempted_urls": [],
+          "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
+          "leads": [
+            {
+              "url": "https://ra.co/events/se/Stockholm",
+              "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/events/se/Stockholm"
+          ]
+        },
+        "source_packet": "research/source-packets/resident-advisor.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+          "leads": [
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "attempted_urls": [],
+          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.\nChronological cross-venue index has December section and linked organizer calendars; portions explicitly sourced November 23. Need original checks and whole in-window slice.",
+          "leads": [
+            {
+              "url": "https://slakthusguiden.se/en/evenemang",
+              "finding": "Chronological cross-venue index has December section and linked organizer calendars; portions explicitly sourced November 23. Need original checks and whole in-window slice.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ]
+        },
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "meetup-stockholm",
+        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
+        "discovery_urls": [
+          "https://www.meetup.com/find/se--stockholm/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "attempted_urls": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.\nCity page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
+          "leads": [
+            {
+              "url": "https://www.meetup.com/find/se--stockholm/",
+              "finding": "City page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ]
+        },
+        "source_packet": "research/source-packets/meetup-stockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "attempted_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+          "leads": [
+            {
+              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+              "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ]
+        },
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
+        "discovery_urls": [
+          "https://stockholm-events.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://stockholm-events.com/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stockholm-events.com/"
+          ],
+          "attempted_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.",
+          "leads": [
+            {
+              "url": "https://stockholm-events.com/",
+              "finding": "Direct retry returns no readable lines; no coverage claim.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "discovery_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "attempted_urls": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.\nDirect program returns request verification challenge. Alternate official program needed.",
+          "leads": [
+            {
+              "url": "https://stadsgardsterminalen.com/program/",
+              "finding": "Direct program returns request verification challenge. Alternate official program needed.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/program/"
+          ]
+        },
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "bio-fagel-bla",
+        "official_calendar_url": "https://biofagelbla.se/program/",
+        "discovery_urls": [
+          "https://biofagelbla.se/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "attempted_urls": [
+            "https://biofagelbla.se/program/"
+          ],
+          "finding": "Public programme includes Dec 7 Paper Tiger 17:30 and You Can See Everything 19:50, Dec 8 Jävla karlar 15:00 and Wild Horse Nine 17:30. Extensive schedule requires full-window and editorial fit review.\nLive program shows Dec 6 Advent screening Fanny and Alexander complete version 10:00 (breakfast and lunch), regular films thereafter. Need remaining window and special screening details.",
+          "leads": [
+            {
+              "url": "https://biofagelbla.se/program/",
+              "finding": "Live program shows Dec 6 Advent screening Fanny and Alexander complete version 10:00 (breakfast and lunch), regular films thereafter. Need remaining window and special screening details.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/program/"
+          ]
+        },
+        "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "nattoga",
+        "official_calendar_url": "https://ra.co/promoters/131068",
+        "discovery_urls": [
+          "https://ra.co/promoters/131068"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "attempted_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.\nOfficial RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.",
+          "leads": [
+            {
+              "url": "https://ra.co/promoters/131068",
+              "finding": "Official RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ]
+        },
+        "source_packet": "research/source-packets/nattoga.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "luma-stockholm",
         "official_calendar_url": "https://luma.com/stockholm",
         "discovery_urls": [
@@ -1151,389 +1620,6 @@
         "source_packet": "research/source-packets/luma-stockholm.json",
         "attempts": 1,
         "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattljud",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "attempted_urls": [],
-          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ]
-        },
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "resident-advisor",
-        "official_calendar_url": "https://ra.co/events/se/Stockholm",
-        "discovery_urls": [
-          "https://ra.co/events/se/Stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "attempted_urls": [],
-          "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm"
-          ]
-        },
-        "source_packet": "research/source-packets/resident-advisor.json",
-        "attempts": 1,
-        "last_obstacle": "Apply date window and inspect all relevant organizer detail pages.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "attempted_urls": [],
-          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ]
-        },
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect December date-filtered calendar and categories.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "slakthusguiden",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "attempted_urls": [],
-          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ]
-        },
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 1,
-        "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "meetup-stockholm",
-        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
-        "discovery_urls": [
-          "https://www.meetup.com/find/se--stockholm/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "attempted_urls": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ]
-        },
-        "source_packet": "research/source-packets/meetup-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Retry alternate public search and verify actual event details and date-window coverage.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "tickster-stockholm",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "attempted_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ]
-        },
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect complete December 6–19 listing, including pagination and original organizer status.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "attempted_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ]
-        },
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 1,
-        "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "stadsgardsterminalen",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "attempted_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ]
-        },
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect further listing and original detail/ticket links; resolve overlap with Kollektivet Livet.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "bio-fagel-bla",
-        "official_calendar_url": "https://biofagelbla.se/program/",
-        "discovery_urls": [
-          "https://biofagelbla.se/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://biofagelbla.se/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://biofagelbla.se/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://biofagelbla.se/program/"
-          ],
-          "attempted_urls": [
-            "https://biofagelbla.se/program/"
-          ],
-          "finding": "Public programme includes Dec 7 Paper Tiger 17:30 and You Can See Everything 19:50, Dec 8 Jävla karlar 15:00 and Wild Horse Nine 17:30. Extensive schedule requires full-window and editorial fit review.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://biofagelbla.se/program/"
-          ]
-        },
-        "source_packet": "research/source-packets/bio-fagel-bla.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect complete dates and distinguish special programming from routine screenings; verify ticket links.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattoga",
-        "official_calendar_url": "https://ra.co/promoters/131068",
-        "discovery_urls": [
-          "https://ra.co/promoters/131068"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://ra.co/promoters/131068"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/promoters/131068"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://ra.co/promoters/131068"
-          ],
-          "attempted_urls": [
-            "https://ra.co/promoters/131068"
-          ],
-          "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://ra.co/promoters/131068"
-          ]
-        },
-        "source_packet": "research/source-packets/nattoga.json",
-        "attempts": 1,
-        "last_obstacle": "Find dated official events via alternate search and organizer channels.",
         "priority_lane": "completion"
       }
     ],
@@ -1881,34 +1967,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "stockholm-events-cross-index",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 1,
-        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
         "discovery_urls": [
@@ -2003,6 +2061,80 @@
         "attempts": 2,
         "last_obstacle": "Need rendered or alternate current official member preview calendar.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "attempted_urls": [],
+          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Dec 5–13 free light art festival, links to Nobel Prize Museum.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.nobelprizemuseum.se/nobel-week-lights/",
+              "finding": "Organizer confirms 5–13 Dec 2026, 19 artworks, city centre and Tensta, free entry.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+              "finding": "City calendar: Dec 6 Aqualumen 16–22; Dec 12 and 13 Aqualumen + Radio Sauna 16–22; individual details linked.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/"
+          ],
+          "latest_followup_at": "2026-12-05T17:44:06.662Z"
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding.",
+        "priority_lane": "completion"
       }
     ],
     "research_waves": [
@@ -2350,34 +2482,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "stockholm-events-cross-index",
-          "official_calendar_url": "https://stockholm-events.com/",
-          "discovery_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://stockholm-events.com/"
-            ],
-            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://stockholm-events.com/"
-            ]
-          },
-          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-          "attempts": 1,
-          "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "mdt",
           "official_calendar_url": "https://mdtsthlm.se/kalender",
           "discovery_urls": [
@@ -2472,9 +2576,7 @@
           "attempts": 2,
           "last_obstacle": "Need rendered or alternate current official member preview calendar.",
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "visit-stockholm",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -2547,6 +2649,63 @@
           "source_packet": "research/source-packets/visit-stockholm.json",
           "attempts": 2,
           "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding.",
+          "priority_lane": "completion"
+        }
+      ],
+      [
+        {
+          "source_id": "kollektivet-livet",
+          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+          "discovery_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+            ],
+            "attempted_urls": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ],
+            "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+            "leads": [
+              {
+                "url": "https://kollektivetlivet.se/evenemang-biljetter/",
+                "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              },
+              {
+                "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+                "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+            ]
+          },
+          "source_packet": "research/source-packets/kollektivet-livet.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
         },
         {
@@ -3076,6 +3235,450 @@
       ],
       [
         {
+          "source_id": "nattljud",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://nattljud.se/en"
+            ],
+            "unresolved_relevant_leads": [
+              "https://nattljud.se/en"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://nattljud.se/en"
+            ],
+            "attempted_urls": [],
+            "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+            "leads": [
+              {
+                "url": "https://nattljud.se/en",
+                "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://nattljud.se/en"
+            ]
+          },
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "resident-advisor",
+          "official_calendar_url": "https://ra.co/events/se/Stockholm",
+          "discovery_urls": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://ra.co/events/se/Stockholm"
+            ],
+            "unresolved_relevant_leads": [
+              "https://ra.co/events/se/Stockholm"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://ra.co/events/se/Stockholm"
+            ],
+            "attempted_urls": [],
+            "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
+            "leads": [
+              {
+                "url": "https://ra.co/events/se/Stockholm",
+                "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://ra.co/events/se/Stockholm"
+            ]
+          },
+          "source_packet": "research/source-packets/resident-advisor.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "evenemangstockholm",
+          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+          "discovery_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "attempted_urls": [],
+            "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+            "leads": [
+              {
+                "url": "https://www.evenemangstockholm.se/karta",
+                "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.evenemangstockholm.se/karta"
+            ]
+          },
+          "source_packet": "research/source-packets/evenemangstockholm.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "slakthusguiden",
+          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+          "discovery_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://slakthusguiden.se/en/evenemang"
+            ],
+            "unresolved_relevant_leads": [
+              "https://slakthusguiden.se/en/evenemang"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://slakthusguiden.se/en/evenemang"
+            ],
+            "attempted_urls": [],
+            "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.\nChronological cross-venue index has December section and linked organizer calendars; portions explicitly sourced November 23. Need original checks and whole in-window slice.",
+            "leads": [
+              {
+                "url": "https://slakthusguiden.se/en/evenemang",
+                "finding": "Chronological cross-venue index has December section and linked organizer calendars; portions explicitly sourced November 23. Need original checks and whole in-window slice.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://slakthusguiden.se/en/evenemang"
+            ]
+          },
+          "source_packet": "research/source-packets/slakthusguiden.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "meetup-stockholm",
+          "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
+          "discovery_urls": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://www.meetup.com/find/se--stockholm/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.meetup.com/find/se--stockholm/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.meetup.com/find/se--stockholm/"
+            ],
+            "attempted_urls": [
+              "https://www.meetup.com/find/se--stockholm/"
+            ],
+            "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.\nCity page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
+            "leads": [
+              {
+                "url": "https://www.meetup.com/find/se--stockholm/",
+                "finding": "City page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.meetup.com/find/se--stockholm/"
+            ]
+          },
+          "source_packet": "research/source-packets/meetup-stockholm.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "tickster-stockholm",
+          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+          "discovery_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "attempted_urls": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+            "leads": [
+              {
+                "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+                "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ]
+          },
+          "source_packet": "research/source-packets/tickster-stockholm.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        }
+      ],
+      [
+        {
+          "source_id": "stockholm-events-cross-index",
+          "official_calendar_url": "https://stockholm-events.com/",
+          "discovery_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://stockholm-events.com/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://stockholm-events.com/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://stockholm-events.com/"
+            ],
+            "attempted_urls": [
+              "https://stockholm-events.com/"
+            ],
+            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.",
+            "leads": [
+              {
+                "url": "https://stockholm-events.com/",
+                "finding": "Direct retry returns no readable lines; no coverage claim.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://stockholm-events.com/"
+            ]
+          },
+          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "stadsgardsterminalen",
+          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+          "discovery_urls": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://stadsgardsterminalen.com/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://stadsgardsterminalen.com/program/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://stadsgardsterminalen.com/program/"
+            ],
+            "attempted_urls": [
+              "https://stadsgardsterminalen.com/program/"
+            ],
+            "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.\nDirect program returns request verification challenge. Alternate official program needed.",
+            "leads": [
+              {
+                "url": "https://stadsgardsterminalen.com/program/",
+                "finding": "Direct program returns request verification challenge. Alternate official program needed.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://stadsgardsterminalen.com/program/"
+            ]
+          },
+          "source_packet": "research/source-packets/stadsgardsterminalen.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "bio-fagel-bla",
+          "official_calendar_url": "https://biofagelbla.se/program/",
+          "discovery_urls": [
+            "https://biofagelbla.se/program/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://biofagelbla.se/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://biofagelbla.se/program/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://biofagelbla.se/program/"
+            ],
+            "attempted_urls": [
+              "https://biofagelbla.se/program/"
+            ],
+            "finding": "Public programme includes Dec 7 Paper Tiger 17:30 and You Can See Everything 19:50, Dec 8 Jävla karlar 15:00 and Wild Horse Nine 17:30. Extensive schedule requires full-window and editorial fit review.\nLive program shows Dec 6 Advent screening Fanny and Alexander complete version 10:00 (breakfast and lunch), regular films thereafter. Need remaining window and special screening details.",
+            "leads": [
+              {
+                "url": "https://biofagelbla.se/program/",
+                "finding": "Live program shows Dec 6 Advent screening Fanny and Alexander complete version 10:00 (breakfast and lunch), regular films thereafter. Need remaining window and special screening details.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://biofagelbla.se/program/"
+            ]
+          },
+          "source_packet": "research/source-packets/bio-fagel-bla.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "nattoga",
+          "official_calendar_url": "https://ra.co/promoters/131068",
+          "discovery_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://ra.co/promoters/131068"
+            ],
+            "unresolved_relevant_leads": [
+              "https://ra.co/promoters/131068"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://ra.co/promoters/131068"
+            ],
+            "attempted_urls": [
+              "https://ra.co/promoters/131068"
+            ],
+            "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.\nOfficial RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.",
+            "leads": [
+              {
+                "url": "https://ra.co/promoters/131068",
+                "finding": "Official RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://ra.co/promoters/131068"
+            ]
+          },
+          "source_packet": "research/source-packets/nattoga.json",
+          "attempts": 2,
+          "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "luma-stockholm",
           "official_calendar_url": "https://luma.com/stockholm",
           "discovery_urls": [
@@ -3125,391 +3728,6 @@
           "source_packet": "research/source-packets/luma-stockholm.json",
           "attempts": 1,
           "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "nattljud",
-          "official_calendar_url": "https://nattljud.se/en",
-          "discovery_urls": [
-            "https://nattljud.se/en"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://nattljud.se/en"
-            ],
-            "unresolved_relevant_leads": [
-              "https://nattljud.se/en"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://nattljud.se/en"
-            ],
-            "attempted_urls": [],
-            "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://nattljud.se/en"
-            ]
-          },
-          "source_packet": "research/source-packets/nattljud.json",
-          "attempts": 1,
-          "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "resident-advisor",
-          "official_calendar_url": "https://ra.co/events/se/Stockholm",
-          "discovery_urls": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://ra.co/events/se/Stockholm"
-            ],
-            "unresolved_relevant_leads": [
-              "https://ra.co/events/se/Stockholm"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://ra.co/events/se/Stockholm"
-            ],
-            "attempted_urls": [],
-            "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://ra.co/events/se/Stockholm"
-            ]
-          },
-          "source_packet": "research/source-packets/resident-advisor.json",
-          "attempts": 1,
-          "last_obstacle": "Apply date window and inspect all relevant organizer detail pages.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "evenemangstockholm",
-          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-          "discovery_urls": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "attempted_urls": [],
-            "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.evenemangstockholm.se/karta"
-            ]
-          },
-          "source_packet": "research/source-packets/evenemangstockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Inspect December date-filtered calendar and categories.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "slakthusguiden",
-          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-          "discovery_urls": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://slakthusguiden.se/en/evenemang"
-            ],
-            "unresolved_relevant_leads": [
-              "https://slakthusguiden.se/en/evenemang"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://slakthusguiden.se/en/evenemang"
-            ],
-            "attempted_urls": [],
-            "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://slakthusguiden.se/en/evenemang"
-            ]
-          },
-          "source_packet": "research/source-packets/slakthusguiden.json",
-          "attempts": 1,
-          "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "meetup-stockholm",
-          "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
-          "discovery_urls": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "attempted_urls": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ]
-          },
-          "source_packet": "research/source-packets/meetup-stockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Retry alternate public search and verify actual event details and date-window coverage.",
-          "priority_lane": "completion"
-        }
-      ],
-      [
-        {
-          "source_id": "tickster-stockholm",
-          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-          "discovery_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "attempted_urls": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ]
-          },
-          "source_packet": "research/source-packets/tickster-stockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Inspect complete December 6–19 listing, including pagination and original organizer status.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "kollektivet-livet",
-          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-          "discovery_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "attempted_urls": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ]
-          },
-          "source_packet": "research/source-packets/kollektivet-livet.json",
-          "attempts": 1,
-          "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "stadsgardsterminalen",
-          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-          "discovery_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "attempted_urls": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://stadsgardsterminalen.com/program/"
-            ]
-          },
-          "source_packet": "research/source-packets/stadsgardsterminalen.json",
-          "attempts": 1,
-          "last_obstacle": "Inspect further listing and original detail/ticket links; resolve overlap with Kollektivet Livet.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "bio-fagel-bla",
-          "official_calendar_url": "https://biofagelbla.se/program/",
-          "discovery_urls": [
-            "https://biofagelbla.se/program/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://biofagelbla.se/program/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://biofagelbla.se/program/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://biofagelbla.se/program/"
-            ],
-            "attempted_urls": [
-              "https://biofagelbla.se/program/"
-            ],
-            "finding": "Public programme includes Dec 7 Paper Tiger 17:30 and You Can See Everything 19:50, Dec 8 Jävla karlar 15:00 and Wild Horse Nine 17:30. Extensive schedule requires full-window and editorial fit review.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://biofagelbla.se/program/"
-            ]
-          },
-          "source_packet": "research/source-packets/bio-fagel-bla.json",
-          "attempts": 1,
-          "last_obstacle": "Inspect complete dates and distinguish special programming from routine screenings; verify ticket links.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "nattoga",
-          "official_calendar_url": "https://ra.co/promoters/131068",
-          "discovery_urls": [
-            "https://ra.co/promoters/131068"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://ra.co/promoters/131068"
-            ],
-            "unresolved_relevant_leads": [
-              "https://ra.co/promoters/131068"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://ra.co/promoters/131068"
-            ],
-            "attempted_urls": [
-              "https://ra.co/promoters/131068"
-            ],
-            "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://ra.co/promoters/131068"
-            ]
-          },
-          "source_packet": "research/source-packets/nattoga.json",
-          "attempts": 1,
-          "last_obstacle": "Find dated official events via alternate search and organizer channels.",
           "priority_lane": "completion"
         }
       ]
@@ -3892,34 +4110,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "stockholm-events-cross-index",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 1,
-        "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
         "discovery_urls": [
@@ -4087,6 +4277,61 @@
         "source_packet": "research/source-packets/visit-stockholm.json",
         "attempts": 2,
         "last_obstacle": "Original dated city details, exact pool deduplication and complete index scope outstanding.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "attempted_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+          "leads": [
+            {
+              "url": "https://kollektivetlivet.se/evenemang-biljetter/",
+              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ]
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
         "priority_lane": "completion"
       },
       {
@@ -4612,6 +4857,448 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "attempted_urls": [],
+          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+          "leads": [
+            {
+              "url": "https://nattljud.se/en",
+              "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ]
+        },
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "resident-advisor",
+        "official_calendar_url": "https://ra.co/events/se/Stockholm",
+        "discovery_urls": [
+          "https://ra.co/events/se/Stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://ra.co/events/se/Stockholm"
+          ],
+          "attempted_urls": [],
+          "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
+          "leads": [
+            {
+              "url": "https://ra.co/events/se/Stockholm",
+              "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/events/se/Stockholm"
+          ]
+        },
+        "source_packet": "research/source-packets/resident-advisor.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+          "leads": [
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "attempted_urls": [],
+          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.\nChronological cross-venue index has December section and linked organizer calendars; portions explicitly sourced November 23. Need original checks and whole in-window slice.",
+          "leads": [
+            {
+              "url": "https://slakthusguiden.se/en/evenemang",
+              "finding": "Chronological cross-venue index has December section and linked organizer calendars; portions explicitly sourced November 23. Need original checks and whole in-window slice.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://slakthusguiden.se/en/evenemang"
+          ]
+        },
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "meetup-stockholm",
+        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
+        "discovery_urls": [
+          "https://www.meetup.com/find/se--stockholm/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "attempted_urls": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ],
+          "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.\nCity page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
+          "leads": [
+            {
+              "url": "https://www.meetup.com/find/se--stockholm/",
+              "finding": "City page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.meetup.com/find/se--stockholm/"
+          ]
+        },
+        "source_packet": "research/source-packets/meetup-stockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "attempted_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+          "leads": [
+            {
+              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+              "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ]
+        },
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "official_calendar_url": "https://stockholm-events.com/",
+        "discovery_urls": [
+          "https://stockholm-events.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://stockholm-events.com/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stockholm-events.com/"
+          ],
+          "attempted_urls": [
+            "https://stockholm-events.com/"
+          ],
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.",
+          "leads": [
+            {
+              "url": "https://stockholm-events.com/",
+              "finding": "Direct retry returns no readable lines; no coverage claim.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm-events.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "discovery_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "attempted_urls": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.\nDirect program returns request verification challenge. Alternate official program needed.",
+          "leads": [
+            {
+              "url": "https://stadsgardsterminalen.com/program/",
+              "finding": "Direct program returns request verification challenge. Alternate official program needed.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/program/"
+          ]
+        },
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "bio-fagel-bla",
+        "official_calendar_url": "https://biofagelbla.se/program/",
+        "discovery_urls": [
+          "https://biofagelbla.se/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "attempted_urls": [
+            "https://biofagelbla.se/program/"
+          ],
+          "finding": "Public programme includes Dec 7 Paper Tiger 17:30 and You Can See Everything 19:50, Dec 8 Jävla karlar 15:00 and Wild Horse Nine 17:30. Extensive schedule requires full-window and editorial fit review.\nLive program shows Dec 6 Advent screening Fanny and Alexander complete version 10:00 (breakfast and lunch), regular films thereafter. Need remaining window and special screening details.",
+          "leads": [
+            {
+              "url": "https://biofagelbla.se/program/",
+              "finding": "Live program shows Dec 6 Advent screening Fanny and Alexander complete version 10:00 (breakfast and lunch), regular films thereafter. Need remaining window and special screening details.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/program/"
+          ]
+        },
+        "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "nattoga",
+        "official_calendar_url": "https://ra.co/promoters/131068",
+        "discovery_urls": [
+          "https://ra.co/promoters/131068"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "attempted_urls": [
+            "https://ra.co/promoters/131068"
+          ],
+          "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.\nOfficial RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.",
+          "leads": [
+            {
+              "url": "https://ra.co/promoters/131068",
+              "finding": "Official RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://ra.co/promoters/131068"
+          ]
+        },
+        "source_packet": "research/source-packets/nattoga.json",
+        "attempts": 2,
+        "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "luma-stockholm",
         "official_calendar_url": "https://luma.com/stockholm",
         "discovery_urls": [
@@ -4662,399 +5349,28 @@
         "attempts": 1,
         "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattljud",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "attempted_urls": [],
-          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ]
-        },
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect complete December 6–19 date-filtered listings and verify original organizers.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "resident-advisor",
-        "official_calendar_url": "https://ra.co/events/se/Stockholm",
-        "discovery_urls": [
-          "https://ra.co/events/se/Stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "attempted_urls": [],
-          "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm"
-          ]
-        },
-        "source_packet": "research/source-packets/resident-advisor.json",
-        "attempts": 1,
-        "last_obstacle": "Apply date window and inspect all relevant organizer detail pages.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "attempted_urls": [],
-          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ]
-        },
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect December date-filtered calendar and categories.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "slakthusguiden",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "attempted_urls": [],
-          "finding": "Public event index includes recurring sports and Eken Christmas market. Eken header and body give differing hours (12–17 versus 11–17); organizer confirmation required. Listing is extensive and window coverage not yet complete.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://slakthusguiden.se/en/evenemang"
-          ]
-        },
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 1,
-        "last_obstacle": "Resolve market dates/hours from organizer; inspect remaining window and deduplicate.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "meetup-stockholm",
-        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
-        "discovery_urls": [
-          "https://www.meetup.com/find/se--stockholm/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "attempted_urls": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ]
-        },
-        "source_packet": "research/source-packets/meetup-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Retry alternate public search and verify actual event details and date-window coverage.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "tickster-stockholm",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "attempted_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ]
-        },
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect complete December 6–19 listing, including pagination and original organizer status.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "attempted_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ]
-        },
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 1,
-        "last_obstacle": "Load further listings, inspect event details and reconcile duplicate Stadsgårdsterminalen listings.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "stadsgardsterminalen",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "attempted_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ]
-        },
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect further listing and original detail/ticket links; resolve overlap with Kollektivet Livet.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "bio-fagel-bla",
-        "official_calendar_url": "https://biofagelbla.se/program/",
-        "discovery_urls": [
-          "https://biofagelbla.se/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://biofagelbla.se/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://biofagelbla.se/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://biofagelbla.se/program/"
-          ],
-          "attempted_urls": [
-            "https://biofagelbla.se/program/"
-          ],
-          "finding": "Public programme includes Dec 7 Paper Tiger 17:30 and You Can See Everything 19:50, Dec 8 Jävla karlar 15:00 and Wild Horse Nine 17:30. Extensive schedule requires full-window and editorial fit review.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://biofagelbla.se/program/"
-          ]
-        },
-        "source_packet": "research/source-packets/bio-fagel-bla.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect complete dates and distinguish special programming from routine screenings; verify ticket links.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattoga",
-        "official_calendar_url": "https://ra.co/promoters/131068",
-        "discovery_urls": [
-          "https://ra.co/promoters/131068"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://ra.co/promoters/131068"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/promoters/131068"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://ra.co/promoters/131068"
-          ],
-          "attempted_urls": [
-            "https://ra.co/promoters/131068"
-          ],
-          "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://ra.co/promoters/131068"
-          ]
-        },
-        "source_packet": "research/source-packets/nattoga.json",
-        "attempts": 1,
-        "last_obstacle": "Find dated official events via alternate search and organizer channels.",
-        "priority_lane": "completion"
       }
     ],
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "960673cd444d8a8ac8151079160432df545555d0988738e1d6a2dd085406160b",
+  "draft_sha256": "046b445b613d0a2af7a7e83ce6991c53cdd33aefbd0026ff9f5ced5dfeb6bf33",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T17:55:10.105942+00:00",
+  "generated_at": "2026-12-05T17:55:50.428673+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/bio-fagel-bla/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattoga/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/slakthusguiden/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stadsgardsterminalen/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/manual-20261205175518041.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/manual-20261205175518041.json"
+    ],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",
