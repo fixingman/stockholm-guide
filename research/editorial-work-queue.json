@@ -453,7 +453,6 @@
             "https://www.andetag.museum/en/stockholm/tickets/"
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
             "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
@@ -470,7 +469,7 @@
             "https://www.andetag.museum/en/stockholm/tickets/"
           ],
           "attempted_urls": [],
-          "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+          "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.\nActual browser follow-up: Snowman museum page offers booking but linked official Understory session explicitly says slutsålt (sold out) and is disabled; exclude from eligible pool. Art Yoga original and organizer-linked experience confirm Dec 9 and 16 17:00–18:00 at Kungsgatan 39, from 320 SEK/person; date buttons disabled despite book links, so availability remains unresolved. Source partial: ongoing installation and complete scope still require review.",
           "leads": [
             {
               "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
@@ -479,16 +478,36 @@
             {
               "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
               "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+              "finding": "11 Dec 2026 20:00; 26-minute album, 20 places, regular 240 SEK/student-senior 200/youth 125. Museum Book link conflicts with official linked booking session sold out. Not eligible.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
+            },
+            {
+              "url": "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e/scheduled/time?from=2026-12-11",
+              "finding": "Official booking displays disabled 20:00–21:30 session, Howard Blake The Snowman, Kungsgatan 39, explicitly slutsålt. 90-minute booked experience differs from 26-minute album duration.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "finding": "Slow yoga with Fabian Macklin, Wednesdays 17:00, booking online required; arrive before doors close at 17.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
+            },
+            {
+              "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+              "finding": "Upcoming dates explicitly Dec 9 and Dec 16 2026 17:00–18:00 Kungsgatan 39, then Jan 6 2027; from 320 SEK/person. Calendar date buttons disabled despite booking links; no inventory claim.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
             "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ]
+          ],
+          "latest_followup_at": "2026-12-05T01:13:15+00:00"
         },
         "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences.",
+        "attempts": 2,
+        "last_obstacle": "Yoga session availability and ongoing artwork scope remain unresolved. Snowman sold out, excluded.",
         "priority_lane": "completion"
       },
       {
@@ -2312,7 +2331,6 @@
               "https://www.andetag.museum/en/stockholm/tickets/"
             ],
             "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
               "https://www.andetag.museum/en/stockholm/art-yoga/"
             ],
             "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
@@ -2329,7 +2347,7 @@
               "https://www.andetag.museum/en/stockholm/tickets/"
             ],
             "attempted_urls": [],
-            "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+            "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.\nActual browser follow-up: Snowman museum page offers booking but linked official Understory session explicitly says slutsålt (sold out) and is disabled; exclude from eligible pool. Art Yoga original and organizer-linked experience confirm Dec 9 and 16 17:00–18:00 at Kungsgatan 39, from 320 SEK/person; date buttons disabled despite book links, so availability remains unresolved. Source partial: ongoing installation and complete scope still require review.",
             "leads": [
               {
                 "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
@@ -2338,16 +2356,36 @@
               {
                 "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
                 "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+                "finding": "11 Dec 2026 20:00; 26-minute album, 20 places, regular 240 SEK/student-senior 200/youth 125. Museum Book link conflicts with official linked booking session sold out. Not eligible.",
+                "checked_at": "2026-12-05T01:13:15+00:00"
+              },
+              {
+                "url": "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e/scheduled/time?from=2026-12-11",
+                "finding": "Official booking displays disabled 20:00–21:30 session, Howard Blake The Snowman, Kungsgatan 39, explicitly slutsålt. 90-minute booked experience differs from 26-minute album duration.",
+                "checked_at": "2026-12-05T01:13:15+00:00"
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+                "finding": "Slow yoga with Fabian Macklin, Wednesdays 17:00, booking online required; arrive before doors close at 17.",
+                "checked_at": "2026-12-05T01:13:15+00:00"
+              },
+              {
+                "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+                "finding": "Upcoming dates explicitly Dec 9 and Dec 16 2026 17:00–18:00 Kungsgatan 39, then Jan 6 2027; from 320 SEK/person. Calendar date buttons disabled despite booking links; no inventory claim.",
+                "checked_at": "2026-12-05T01:13:15+00:00"
               }
             ],
             "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
               "https://www.andetag.museum/en/stockholm/art-yoga/"
-            ]
+            ],
+            "latest_followup_at": "2026-12-05T01:13:15+00:00"
           },
           "source_packet": "research/source-packets/andētāg.json",
-          "attempts": 1,
-          "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences.",
+          "attempts": 2,
+          "last_obstacle": "Yoga session availability and ongoing artwork scope remain unresolved. Snowman sold out, excluded.",
           "priority_lane": "completion"
         },
         {
@@ -3814,7 +3852,6 @@
             "https://www.andetag.museum/en/stockholm/tickets/"
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
             "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
@@ -3831,7 +3868,7 @@
             "https://www.andetag.museum/en/stockholm/tickets/"
           ],
           "attempted_urls": [],
-          "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+          "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.\nActual browser follow-up: Snowman museum page offers booking but linked official Understory session explicitly says slutsålt (sold out) and is disabled; exclude from eligible pool. Art Yoga original and organizer-linked experience confirm Dec 9 and 16 17:00–18:00 at Kungsgatan 39, from 320 SEK/person; date buttons disabled despite book links, so availability remains unresolved. Source partial: ongoing installation and complete scope still require review.",
           "leads": [
             {
               "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
@@ -3840,16 +3877,36 @@
             {
               "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
               "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+              "finding": "11 Dec 2026 20:00; 26-minute album, 20 places, regular 240 SEK/student-senior 200/youth 125. Museum Book link conflicts with official linked booking session sold out. Not eligible.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
+            },
+            {
+              "url": "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e/scheduled/time?from=2026-12-11",
+              "finding": "Official booking displays disabled 20:00–21:30 session, Howard Blake The Snowman, Kungsgatan 39, explicitly slutsålt. 90-minute booked experience differs from 26-minute album duration.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "finding": "Slow yoga with Fabian Macklin, Wednesdays 17:00, booking online required; arrive before doors close at 17.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
+            },
+            {
+              "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+              "finding": "Upcoming dates explicitly Dec 9 and Dec 16 2026 17:00–18:00 Kungsgatan 39, then Jan 6 2027; from 320 SEK/person. Calendar date buttons disabled despite booking links; no inventory claim.",
+              "checked_at": "2026-12-05T01:13:15+00:00"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
             "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ]
+          ],
+          "latest_followup_at": "2026-12-05T01:13:15+00:00"
         },
         "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences.",
+        "attempts": 2,
+        "last_obstacle": "Yoga session availability and ongoing artwork scope remain unresolved. Snowman sold out, excluded.",
         "priority_lane": "completion"
       },
       {
@@ -4843,12 +4900,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "8ba59d15b1de463f44a1f4bb1adf06ffe725141bf83edb2fc1afb836051dabdc",
+  "draft_sha256": "d7a43d891346b48dd845c1c558a9c95fb9347b156a54e47a37339d54b25455d6",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T01:12:55.010882+00:00",
+  "generated_at": "2026-12-05T01:13:58.806423+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-20261205T011209-podcast.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/andētāg/manual-20261205T011315-session-status.json"
     ],
     "rejected": []
   },

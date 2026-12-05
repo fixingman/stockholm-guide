@@ -1576,6 +1576,18 @@
           "https://tickets-stockholm.fotografiska.com/productDetail/244015?lang=en"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-20261205T011209-podcast.json"
+      },
+      {
+        "source_id": "andētāg",
+        "checked_at": "2026-12-05T01:13:15+00:00",
+        "finding": "Actual browser follow-up: Snowman museum page offers booking but linked official Understory session explicitly says slutsålt (sold out) and is disabled; exclude from eligible pool. Art Yoga original and organizer-linked experience confirm Dec 9 and 16 17:00–18:00 at Kungsgatan 39, from 320 SEK/person; date buttons disabled despite book links, so availability remains unresolved. Source partial: ongoing installation and complete scope still require review.",
+        "candidate_urls": [
+          "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+          "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e/scheduled/time?from=2026-12-11",
+          "https://www.andetag.museum/en/stockholm/art-yoga/",
+          "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/andētāg/manual-20261205T011315-session-status.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1589,6 +1601,12 @@
         "sha256": "9410ffec03d21705633ba67cbda26821569cbda9b873d2a27cb13eab891165cb",
         "source_id": "fotografiska",
         "checked_at": "2026-12-05T01:12:09+00:00",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/andētāg/manual-20261205T011315-session-status.json": {
+        "sha256": "0493ebd20028ace76881aa94950c5d5ae4e9e21f5ab9f4dd231b7ca7ee47aae8",
+        "source_id": "andētāg",
+        "checked_at": "2026-12-05T01:13:15+00:00",
         "full_review_submitted": false
       }
     }
@@ -1660,8 +1678,8 @@
         "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
       },
       "andētāg": {
-        "count": 1,
-        "last_obstacle": "Read listening detail and booking status; verify yoga dates and other current experiences."
+        "count": 2,
+        "last_obstacle": "Yoga session availability and ongoing artwork scope remain unresolved. Snowman sold out, excluded."
       },
       "visit-stockholm": {
         "count": 1,
@@ -2505,7 +2523,7 @@
           "https://www.andetag.museum/en/stockholm/tickets/"
         ],
         "attempted_urls": [],
-        "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.",
+        "finding": "Listening series current autumn list ends Dec 11 Howard Blake The Snowman, spring starts Jan 15. Dec 11 row has both Book and Closed text, exact availability not established. Art Yoga weekly Wed at 17 with online booking, Dec 9/16 potential dates; actual session dates need checking. Christmas page promotes gifts/private visits rather than dated public events. Ongoing immersive artwork and other experience pages still need complete scope/booking reconciliation.\nActual browser follow-up: Snowman museum page offers booking but linked official Understory session explicitly says slutsålt (sold out) and is disabled; exclude from eligible pool. Art Yoga original and organizer-linked experience confirm Dec 9 and 16 17:00–18:00 at Kungsgatan 39, from 320 SEK/person; date buttons disabled despite book links, so availability remains unresolved. Source partial: ongoing installation and complete scope still require review.",
         "leads": [
           {
             "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
@@ -2514,12 +2532,32 @@
           {
             "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
             "finding": "Weekly Wednesday 17:00; online booking required. Verify Dec 9 and 16."
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
+            "finding": "11 Dec 2026 20:00; 26-minute album, 20 places, regular 240 SEK/student-senior 200/youth 125. Museum Book link conflicts with official linked booking session sold out. Not eligible.",
+            "checked_at": "2026-12-05T01:13:15+00:00"
+          },
+          {
+            "url": "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e/scheduled/time?from=2026-12-11",
+            "finding": "Official booking displays disabled 20:00–21:30 session, Howard Blake The Snowman, Kungsgatan 39, explicitly slutsålt. 90-minute booked experience differs from 26-minute album duration.",
+            "checked_at": "2026-12-05T01:13:15+00:00"
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "finding": "Slow yoga with Fabian Macklin, Wednesdays 17:00, booking online required; arrive before doors close at 17.",
+            "checked_at": "2026-12-05T01:13:15+00:00"
+          },
+          {
+            "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+            "finding": "Upcoming dates explicitly Dec 9 and Dec 16 2026 17:00–18:00 Kungsgatan 39, then Jan 6 2027; from 320 SEK/person. Calendar date buttons disabled despite booking links; no inventory claim.",
+            "checked_at": "2026-12-05T01:13:15+00:00"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://www.andetag.museum/en/stockholm/listening-evenings/howard-blake-the-snowman/",
           "https://www.andetag.museum/en/stockholm/art-yoga/"
-        ]
+        ],
+        "latest_followup_at": "2026-12-05T01:13:15+00:00"
       },
       "visit-stockholm": {
         "checked_at": "2026-12-04T13:45:23+01:00",
