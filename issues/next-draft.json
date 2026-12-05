@@ -1770,6 +1770,26 @@
           "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/manual-20261205174406662.json"
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "checked_at": "2026-12-05T17:44:47.813Z",
+        "finding": "Original English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.",
+        "candidate_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/manual-20261205174447813.json"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-05T17:44:47.813Z",
+        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.",
+        "candidate_urls": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://luma.com/h8yk8xjp",
+          "https://luma.com/sxlpk2ip"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261205174447813.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1831,6 +1851,18 @@
         "sha256": "f908b8bd634dcff562cd751449ce1b166e459ef0560c9f447526ec370a7190e3",
         "source_id": "visit-stockholm",
         "checked_at": "2026-12-05T17:44:06.662Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/manual-20261205174447813.json": {
+        "sha256": "9d7be370419c702a22443790f3e9f97d091fe8297a2164564bfddcb739c50133",
+        "source_id": "stockholm-filmfestival",
+        "checked_at": "2026-12-05T17:44:47.813Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261205174447813.json": {
+        "sha256": "5a2f129b5c84c48f3c87d9acb0494cd950919333d669db55d5624a85310aeba5",
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-05T17:44:47.813Z",
         "full_review_submitted": false
       }
     }
@@ -1898,8 +1930,8 @@
         "last_obstacle": "Final freshness/availability remains to recheck."
       },
       "stockholm-filmfestival": {
-        "count": 1,
-        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening."
+        "count": 2,
+        "last_obstacle": "Need rendered or alternate current official member preview calendar."
       },
       "andētāg": {
         "count": 2,
@@ -2004,6 +2036,10 @@
       "frim-stockholm": {
         "count": 1,
         "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review."
+      },
+      "thirdplace-stockholm": {
+        "count": 1,
+        "last_obstacle": "Need dated organizer evidence for Show & Tell."
       }
     },
     "index_checks": {
@@ -2755,7 +2791,7 @@
           "https://www.stockholmfilmfestival.se/",
           "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
         ],
-        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.",
         "leads": [
           {
             "url": "https://www.stockholmfilmfestival.se/faq",
@@ -2764,6 +2800,11 @@
           {
             "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
             "finding": "Indexed archive; direct read JS-only."
+          },
+          {
+            "url": "https://www.stockholmfilmfestival.se/en/festival",
+            "finding": "JavaScript disabled shell; member previews described without dates.",
+            "checked_at": "2026-12-05T17:44:47.813Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -2773,7 +2814,8 @@
           "https://www.stockholmfilmfestival.se/festival",
           "https://www.stockholmfilmfestival.se/en/",
           "https://www.stockholmfilmfestival.se/"
-        ]
+        ],
+        "latest_followup_at": "2026-12-05T17:44:47.813Z"
       },
       "andētāg": {
         "checked_at": "2026-12-04T13:45:23+01:00",
@@ -3321,6 +3363,31 @@
           "https://frim-stockholm.se/en/events"
         ],
         "latest_followup_at": "2026-12-05T01:16:23+00:00"
+      },
+      "thirdplace-stockholm": {
+        "checked_at": "2026-12-05T17:44:47.813Z",
+        "window_start": "2026-12-06",
+        "window_end": "2026-12-19",
+        "listing_pages": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.",
+        "leads": [
+          {
+            "url": "https://luma.com/h8yk8xjp",
+            "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
+            "checked_at": "2026-12-05T17:44:47.813Z"
+          },
+          {
+            "url": "https://luma.com/sxlpk2ip",
+            "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
+            "checked_at": "2026-12-05T17:44:47.813Z"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://luma.com/h8yk8xjp"
+        ],
+        "latest_followup_at": "2026-12-05T17:44:47.813Z"
       }
     }
   },
