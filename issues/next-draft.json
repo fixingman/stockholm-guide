@@ -1727,6 +1727,15 @@
           "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261205T011623-concert-partial.json"
+      },
+      {
+        "source_id": "fallan",
+        "checked_at": "2026-12-05T09:03:28+01:00",
+        "finding": "Official Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.",
+        "candidate_urls": [
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/fallan/20261205-market-conflict.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1764,6 +1773,12 @@
         "sha256": "0637f84257b53ac5c10c27c835f18cd745bc5ac3d8a39536ba77a8c706270dd3",
         "source_id": "frim-stockholm",
         "checked_at": "2026-12-05T01:16:23+00:00",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/fallan/20261205-market-conflict.json": {
+        "sha256": "a73492d43c5b856d189157654f817f0c2c01bb783ed0afcb8437031bbd33f8ca",
+        "source_id": "fallan",
+        "checked_at": "2026-12-05T09:03:28+01:00",
         "full_review_submitted": false
       }
     }
@@ -1847,8 +1862,8 @@
         "last_obstacle": "Retry rendered official site and alternative public organizer information; no full review."
       },
       "fallan": {
-        "count": 1,
-        "last_obstacle": "Confirm Eken market dates/times, dedup and ticket terms; original organizer site unreadable."
+        "count": 2,
+        "last_obstacle": "Conflicting official date/time; Jonas detail inaccessible; verify market organizer and remaining events."
       },
       "varmeverket": {
         "count": 1,
@@ -2774,7 +2789,7 @@
           "https://www.fallan.nu/whats-on"
         ],
         "attempted_urls": [],
-        "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.",
+        "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.\nOfficial Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.",
         "leads": [
           {
             "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
@@ -2799,6 +2814,11 @@
           {
             "url": "https://www.fallan.nu/whats-on/slakta-comedy",
             "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "finding": "Header Dec 6 2026 11–16; body Sunday Dec 5 12–16; door tickets, no price, Förbindelsehallen; conflict unresolved.",
+            "checked_at": "2026-12-05T09:03:28+01:00"
           }
         ],
         "unresolved_relevant_leads": [
@@ -2808,7 +2828,8 @@
           "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
           "https://www.fallan.nu/whats-on/cory-wong",
           "https://www.fallan.nu/whats-on/slakta-comedy"
-        ]
+        ],
+        "latest_followup_at": "2026-12-05T09:03:28+01:00"
       },
       "varmeverket": {
         "checked_at": "2026-12-04T13:50:07+01:00",

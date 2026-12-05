@@ -5,38 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-05T02:27:31.043113+00:00",
-  "draft_blob_sha": "51bb742cce28637576897c217bca2a86fc65cc3c",
+  "generated_at": "2026-12-05T08:04:03.167179+00:00",
+  "draft_blob_sha": "9cfa34913fca842554dddb7b89184fbd2b993478",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 13,
   "registered_count": 49,
   "pending_count": 36,
   "jobs": [
-    {
-      "source_id": "fallan",
-      "official_url": "https://www.fallan.nu/whats-on",
-      "first_page_url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-      "discovery_urls": [
-        "https://www.fallan.nu/whats-on"
-      ],
-      "saved_lead": {
-        "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-        "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
-      },
-      "saved_checked_at": "2026-12-04T13:45:23+01:00",
-      "unresolved_count": 6,
-      "remaining_urls": [
-        "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-        "https://www.fallan.nu/whats-on/jonas-lundqvist",
-        "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-        "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-        "https://www.fallan.nu/whats-on/cory-wong",
-        "https://www.fallan.nu/whats-on/slakta-comedy"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/fallan/"
-    },
     {
       "source_id": "dansens-hus",
       "official_url": "https://dansenshus.se/",
@@ -77,6 +53,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/"
+    },
+    {
+      "source_id": "kulturhuset",
+      "official_url": "https://kulturhusetstadsteatern.se/",
+      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
+      "discovery_urls": [
+        "https://kulturhusetstadsteatern.se/"
+      ],
+      "saved_lead": {
+        "url": "https://kulturhusetstadsteatern.se/kalender",
+        "finding": "Calendar text has no event records; alternate category pages required",
+        "checked_at": "2026-12-04T13:42:58+01:00"
+      },
+      "saved_checked_at": "2026-12-04T13:42:58+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://kulturhusetstadsteatern.se/kalender"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
     }
   ],
   "publication_minimum_met": false,
