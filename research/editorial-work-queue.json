@@ -424,15 +424,15 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
         "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/frim-stockholm.json",
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -614,20 +614,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "moderna-museet-stockholm",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "arkdes-events",
         "official_calendar_url": "https://arkdes.se/en/calendar/",
         "discovery_urls": [
@@ -651,6 +637,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -747,70 +747,46 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "luma-stockholm",
-        "official_calendar_url": "https://luma.com/stockholm",
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
-          "https://luma.com/stockholm",
-          "https://luma.com/discover/stockholm/arts",
-          "https://luma.com/discover/stockholm/tech",
-          "https://luma.com/stockholmdesign"
+          "https://frim-stockholm.se/en/events"
         ],
         "reason": "partial review",
         "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
+          "checked_at": "2026-12-05T01:16:23+00:00",
           "examined_listing_pages": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
+            "https://frim-stockholm.se/en/events"
           ],
           "unresolved_relevant_leads": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
+            "https://frim-stockholm.se/en/events"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
         "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "checked_at": "2026-12-05T01:16:23+00:00",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
+            "https://frim-stockholm.se/en/events"
           ],
-          "attempted_urls": [],
-          "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
-          "leads": [],
+          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
+          "leads": [
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+              "checked_at": "2026-12-05T01:16:23+00:00"
+            }
+          ],
           "unresolved_relevant_leads": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
-          ]
+            "https://frim-stockholm.se/en/events"
+          ],
+          "latest_followup_at": "2026-12-05T01:16:23+00:00"
         },
-        "source_packet": "research/source-packets/luma-stockholm.json",
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 1,
-        "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
+        "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "startskott-stockholm",
@@ -864,6 +840,103 @@
         "attempts": 1,
         "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "discovery_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+          ],
+          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+          "leads": [
+            {
+              "url": "https://www.stockholmfilmfestival.se/faq",
+              "finding": "Festival Nov 11–22; year-round member screenings."
+            },
+            {
+              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+              "finding": "Indexed archive; direct read JS-only."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.stockholmfilmfestival.se/faq",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "attempts": 1,
+        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "official_calendar_url": "https://luma.com/stockholm",
+        "discovery_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "attempted_urls": [],
+          "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ]
+        },
+        "source_packet": "research/source-packets/luma-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "nattljud",
@@ -940,88 +1013,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "evenemangstockholm",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "attempted_urls": [],
-          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ]
-        },
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect December date-filtered calendar and categories.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "stockholm-filmfestival",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-        "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
-          "leads": [
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Festival Nov 11–22; year-round member screenings."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Indexed archive; direct read JS-only."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
-        "attempts": 1,
-        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "konstrhall-c",
         "official_calendar_url": "https://konsthallc.se/",
         "discovery_urls": [
@@ -1075,6 +1066,71 @@
         "attempts": 1,
         "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
+        "discovery_urls": [
+          "https://www.richterholtermann.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.richterholtermann.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Inspect December date-filtered calendar and categories.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "slakthusguiden",
@@ -1153,6 +1209,34 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "eken-marknad",
+        "official_calendar_url": "https://www.ekenmarknad.se/",
+        "discovery_urls": [
+          "https://www.ekenmarknad.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.ekenmarknad.se/"
+          ],
+          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.ekenmarknad.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/eken-marknad.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "tickster-stockholm",
         "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
         "discovery_urls": [
@@ -1190,62 +1274,6 @@
         "attempts": 1,
         "last_obstacle": "Inspect complete December 6–19 listing, including pagination and original organizer status.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "richter-holtermann",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "eken-marknad",
-        "official_calendar_url": "https://www.ekenmarknad.se/",
-        "discovery_urls": [
-          "https://www.ekenmarknad.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/eken-marknad.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "kollektivet-livet",
@@ -1915,15 +1943,15 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
         "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/frim-stockholm.json",
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2323,15 +2351,15 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "frim-stockholm",
-          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "source_id": "moderna-museet-stockholm",
+          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
           "discovery_urls": [
-            "https://frim-stockholm.se/en/events"
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
           ],
           "reason": "unreviewed",
           "resume_hint": null,
           "prior_index_check": null,
-          "source_packet": "research/source-packets/frim-stockholm.json",
+          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2515,20 +2543,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "moderna-museet-stockholm",
-          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-          "discovery_urls": [
-            "https://www.modernamuseet.se/en/stockholm/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "arkdes-events",
           "official_calendar_url": "https://arkdes.se/en/calendar/",
           "discovery_urls": [
@@ -2552,6 +2566,20 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "thirdplace-stockholm",
+          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+          "discovery_urls": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/thirdplace-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2650,70 +2678,46 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "luma-stockholm",
-          "official_calendar_url": "https://luma.com/stockholm",
+          "source_id": "frim-stockholm",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
           "discovery_urls": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
+            "https://frim-stockholm.se/en/events"
           ],
           "reason": "partial review",
           "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
+            "checked_at": "2026-12-05T01:16:23+00:00",
             "examined_listing_pages": [
-              "https://luma.com/stockholm",
-              "https://luma.com/discover/stockholm/arts",
-              "https://luma.com/discover/stockholm/tech",
-              "https://luma.com/stockholmdesign"
+              "https://frim-stockholm.se/en/events"
             ],
             "unresolved_relevant_leads": [
-              "https://luma.com/stockholm",
-              "https://luma.com/discover/stockholm/arts",
-              "https://luma.com/discover/stockholm/tech",
-              "https://luma.com/stockholmdesign"
+              "https://frim-stockholm.se/en/events"
             ],
             "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
           },
           "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "checked_at": "2026-12-05T01:16:23+00:00",
             "window_start": "2026-12-06",
             "window_end": "2026-12-19",
             "listing_pages": [
-              "https://luma.com/stockholm",
-              "https://luma.com/discover/stockholm/arts",
-              "https://luma.com/discover/stockholm/tech",
-              "https://luma.com/stockholmdesign"
+              "https://frim-stockholm.se/en/events"
             ],
-            "attempted_urls": [],
-            "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
-            "leads": [],
+            "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
+            "leads": [
+              {
+                "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+                "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+                "checked_at": "2026-12-05T01:16:23+00:00"
+              }
+            ],
             "unresolved_relevant_leads": [
-              "https://luma.com/stockholm",
-              "https://luma.com/discover/stockholm/arts",
-              "https://luma.com/discover/stockholm/tech",
-              "https://luma.com/stockholmdesign"
-            ]
+              "https://frim-stockholm.se/en/events"
+            ],
+            "latest_followup_at": "2026-12-05T01:16:23+00:00"
           },
-          "source_packet": "research/source-packets/luma-stockholm.json",
+          "source_packet": "research/source-packets/frim-stockholm.json",
           "attempts": 1,
-          "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
+          "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "thirdplace-stockholm",
-          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-          "discovery_urls": [
-            "https://luma.com/ThirdPlaceSTHLM"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/thirdplace-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "startskott-stockholm",
@@ -2767,9 +2771,106 @@
           "attempts": 1,
           "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "stockholm-filmfestival",
+          "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+          "discovery_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://www.stockholmfilmfestival.se/en/festival",
+              "https://www.stockholmfilmfestival.se/festival",
+              "https://www.stockholmfilmfestival.se/en/",
+              "https://www.stockholmfilmfestival.se/",
+              "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+            ],
+            "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+            "leads": [
+              {
+                "url": "https://www.stockholmfilmfestival.se/faq",
+                "finding": "Festival Nov 11–22; year-round member screenings."
+              },
+              {
+                "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+                "finding": "Indexed archive; direct read JS-only."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.stockholmfilmfestival.se/faq",
+              "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+              "https://www.stockholmfilmfestival.se/en/festival",
+              "https://www.stockholmfilmfestival.se/festival",
+              "https://www.stockholmfilmfestival.se/en/",
+              "https://www.stockholmfilmfestival.se/"
+            ]
+          },
+          "source_packet": "research/source-packets/stockholm-filmfestival.json",
+          "attempts": 1,
+          "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
+          "priority_lane": "discovery"
         }
       ],
       [
+        {
+          "source_id": "luma-stockholm",
+          "official_calendar_url": "https://luma.com/stockholm",
+          "discovery_urls": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://luma.com/stockholm",
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech",
+              "https://luma.com/stockholmdesign"
+            ],
+            "unresolved_relevant_leads": [
+              "https://luma.com/stockholm",
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech",
+              "https://luma.com/stockholmdesign"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://luma.com/stockholm",
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech",
+              "https://luma.com/stockholmdesign"
+            ],
+            "attempted_urls": [],
+            "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://luma.com/stockholm",
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech",
+              "https://luma.com/stockholmdesign"
+            ]
+          },
+          "source_packet": "research/source-packets/luma-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
@@ -2845,88 +2946,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "evenemangstockholm",
-          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-          "discovery_urls": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "attempted_urls": [],
-            "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.evenemangstockholm.se/karta"
-            ]
-          },
-          "source_packet": "research/source-packets/evenemangstockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Inspect December date-filtered calendar and categories.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "stockholm-filmfestival",
-          "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-          "discovery_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://www.stockholmfilmfestival.se/en/festival",
-              "https://www.stockholmfilmfestival.se/festival",
-              "https://www.stockholmfilmfestival.se/en/",
-              "https://www.stockholmfilmfestival.se/",
-              "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-            ],
-            "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
-            "leads": [
-              {
-                "url": "https://www.stockholmfilmfestival.se/faq",
-                "finding": "Festival Nov 11–22; year-round member screenings."
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-                "finding": "Indexed archive; direct read JS-only."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.stockholmfilmfestival.se/faq",
-              "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "https://www.stockholmfilmfestival.se/en/festival",
-              "https://www.stockholmfilmfestival.se/festival",
-              "https://www.stockholmfilmfestival.se/en/",
-              "https://www.stockholmfilmfestival.se/"
-            ]
-          },
-          "source_packet": "research/source-packets/stockholm-filmfestival.json",
-          "attempts": 1,
-          "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "konstrhall-c",
           "official_calendar_url": "https://konsthallc.se/",
           "discovery_urls": [
@@ -2980,9 +2999,74 @@
           "attempts": 1,
           "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "richter-holtermann",
+          "official_calendar_url": "https://www.richterholtermann.com/",
+          "discovery_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://www.richterholtermann.com/"
+            ],
+            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://www.richterholtermann.com/"
+            ]
+          },
+          "source_packet": "research/source-packets/richter-holtermann.json",
+          "attempts": 1,
+          "last_obstacle": "Retry direct and search alternate public organizer evidence.",
+          "priority_lane": "discovery"
         }
       ],
       [
+        {
+          "source_id": "evenemangstockholm",
+          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+          "discovery_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "attempted_urls": [],
+            "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://www.evenemangstockholm.se/karta"
+            ]
+          },
+          "source_packet": "research/source-packets/evenemangstockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Inspect December date-filtered calendar and categories.",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "slakthusguiden",
           "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
@@ -3060,6 +3144,34 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "eken-marknad",
+          "official_calendar_url": "https://www.ekenmarknad.se/",
+          "discovery_urls": [
+            "https://www.ekenmarknad.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-04T13:50:07+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://www.ekenmarknad.se/"
+            ],
+            "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
+            "leads": [],
+            "unresolved_relevant_leads": [
+              "https://www.ekenmarknad.se/"
+            ]
+          },
+          "source_packet": "research/source-packets/eken-marknad.json",
+          "attempts": 1,
+          "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "tickster-stockholm",
           "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
           "discovery_urls": [
@@ -3097,62 +3209,6 @@
           "attempts": 1,
           "last_obstacle": "Inspect complete December 6–19 listing, including pagination and original organizer status.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "richter-holtermann",
-          "official_calendar_url": "https://www.richterholtermann.com/",
-          "discovery_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://www.richterholtermann.com/"
-            ],
-            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.richterholtermann.com/"
-            ]
-          },
-          "source_packet": "research/source-packets/richter-holtermann.json",
-          "attempts": 1,
-          "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "eken-marknad",
-          "official_calendar_url": "https://www.ekenmarknad.se/",
-          "discovery_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-04T13:50:07+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://www.ekenmarknad.se/"
-            ],
-            "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
-            "leads": [],
-            "unresolved_relevant_leads": [
-              "https://www.ekenmarknad.se/"
-            ]
-          },
-          "source_packet": "research/source-packets/eken-marknad.json",
-          "attempts": 1,
-          "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
-          "priority_lane": "discovery"
         },
         {
           "source_id": "kollektivet-livet",
@@ -3866,15 +3922,15 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "source_id": "moderna-museet-stockholm",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
         "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/frim-stockholm.json",
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -4056,20 +4112,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "moderna-museet-stockholm",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "arkdes-events",
         "official_calendar_url": "https://arkdes.se/en/calendar/",
         "discovery_urls": [
@@ -4093,6 +4135,20 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -4189,70 +4245,46 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "luma-stockholm",
-        "official_calendar_url": "https://luma.com/stockholm",
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
-          "https://luma.com/stockholm",
-          "https://luma.com/discover/stockholm/arts",
-          "https://luma.com/discover/stockholm/tech",
-          "https://luma.com/stockholmdesign"
+          "https://frim-stockholm.se/en/events"
         ],
         "reason": "partial review",
         "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
+          "checked_at": "2026-12-05T01:16:23+00:00",
           "examined_listing_pages": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
+            "https://frim-stockholm.se/en/events"
           ],
           "unresolved_relevant_leads": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
+            "https://frim-stockholm.se/en/events"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
         "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "checked_at": "2026-12-05T01:16:23+00:00",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
+            "https://frim-stockholm.se/en/events"
           ],
-          "attempted_urls": [],
-          "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
-          "leads": [],
+          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.",
+          "leads": [
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+              "checked_at": "2026-12-05T01:16:23+00:00"
+            }
+          ],
           "unresolved_relevant_leads": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
-          ]
+            "https://frim-stockholm.se/en/events"
+          ],
+          "latest_followup_at": "2026-12-05T01:16:23+00:00"
         },
-        "source_packet": "research/source-packets/luma-stockholm.json",
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 1,
-        "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
+        "last_obstacle": "Numerous original concert detail pages and ongoing Remnants exhibition remain; listing alone not full review.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "startskott-stockholm",
@@ -4306,6 +4338,103 @@
         "attempts": 1,
         "last_obstacle": "Direct primary calendar inaccessible twice; alternate coorganizer detail found, full-window listing unresolved.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
+        "discovery_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
+          ],
+          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
+          "leads": [
+            {
+              "url": "https://www.stockholmfilmfestival.se/faq",
+              "finding": "Festival Nov 11–22; year-round member screenings."
+            },
+            {
+              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+              "finding": "Indexed archive; direct read JS-only."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.stockholmfilmfestival.se/faq",
+            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+            "https://www.stockholmfilmfestival.se/en/festival",
+            "https://www.stockholmfilmfestival.se/festival",
+            "https://www.stockholmfilmfestival.se/en/",
+            "https://www.stockholmfilmfestival.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/stockholm-filmfestival.json",
+        "attempts": 1,
+        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "official_calendar_url": "https://luma.com/stockholm",
+        "discovery_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "attempted_urls": [],
+          "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ]
+        },
+        "source_packet": "research/source-packets/luma-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Check individual original event URLs and dates across all four indexes.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "nattljud",
@@ -4382,88 +4511,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "evenemangstockholm",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "attempted_urls": [],
-          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ]
-        },
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Inspect December date-filtered calendar and categories.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "stockholm-filmfestival",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-        "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.",
-          "leads": [
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Festival Nov 11–22; year-round member screenings."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Indexed archive; direct read JS-only."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
-        "attempts": 1,
-        "last_obstacle": "Needs rendered current festival/member preview listing and verification of any in-window member screening.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "konstrhall-c",
         "official_calendar_url": "https://konsthallc.se/",
         "discovery_urls": [
@@ -4517,6 +4564,71 @@
         "attempts": 1,
         "last_obstacle": "Retry primary and alternate public search; inspect configured indexes.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "richter-holtermann",
+        "official_calendar_url": "https://www.richterholtermann.com/",
+        "discovery_urls": [
+          "https://www.richterholtermann.com/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.richterholtermann.com/"
+          ],
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.richterholtermann.com/"
+          ]
+        },
+        "source_packet": "research/source-packets/richter-holtermann.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Inspect December date-filtered calendar and categories.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "slakthusguiden",
@@ -4595,6 +4707,34 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "eken-marknad",
+        "official_calendar_url": "https://www.ekenmarknad.se/",
+        "discovery_urls": [
+          "https://www.ekenmarknad.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-04T13:50:07+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://www.ekenmarknad.se/"
+          ],
+          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
+          "leads": [],
+          "unresolved_relevant_leads": [
+            "https://www.ekenmarknad.se/"
+          ]
+        },
+        "source_packet": "research/source-packets/eken-marknad.json",
+        "attempts": 1,
+        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "tickster-stockholm",
         "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
         "discovery_urls": [
@@ -4632,62 +4772,6 @@
         "attempts": 1,
         "last_obstacle": "Inspect complete December 6–19 listing, including pagination and original organizer status.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "richter-holtermann",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search alternate public organizer evidence.",
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "eken-marknad",
-        "official_calendar_url": "https://www.ekenmarknad.se/",
-        "discovery_urls": [
-          "https://www.ekenmarknad.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-04T13:50:07+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.",
-          "leads": [],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/"
-          ]
-        },
-        "source_packet": "research/source-packets/eken-marknad.json",
-        "attempts": 1,
-        "last_obstacle": "Retry direct and search organizer; verify actual dates and hours before inclusion.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "kollektivet-livet",
@@ -4967,12 +5051,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "e4fbba62b065454584fdf962d4774b7c97b9fa195b70aa38c3ff8d7b0e0f266b",
+  "draft_sha256": "a7f6cf4e44b582642efc45673142a091f350dc9e3eec43b8e65bab00afe29d56",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-05T01:16:15.811790+00:00",
+  "generated_at": "2026-12-05T01:16:55.616586+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/filmform/manual-20261205T011547-calendars-partial.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261205T011623-concert-partial.json"
     ],
     "rejected": []
   },
