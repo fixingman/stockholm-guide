@@ -1,0 +1,55 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "checked_at": "2026-12-05T17:54:38.799Z",
+  "source_id": "the-well-zone",
+  "finding": "Whole winter event page shows November 17, 24 and 27 only, repeated across sections; no December events. Organizer-linked booking calendar explicitly states there are no courses/events; no eligible special events in window.",
+  "listing_pages": [
+    "https://www.thewellzone.se/events",
+    "https://www.getmana.app/s/thewellzone/courses"
+  ],
+  "leads": [
+    {
+      "url": "https://www.thewellzone.se/events",
+      "finding": "Whole winter event page shows November 17, 24 and 27 only, repeated across sections; no December events.",
+      "checked_at": "2026-12-05T17:54:38.799Z"
+    },
+    {
+      "url": "https://www.getmana.app/s/thewellzone/courses",
+      "finding": "Organizer-linked booking calendar explicitly states there are no courses/events; no eligible special events in window.",
+      "checked_at": "2026-12-05T17:54:38.799Z"
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://www.thewellzone.se/events",
+    "https://www.getmana.app/s/thewellzone/courses"
+  ],
+  "last_obstacle": "",
+  "events": [],
+  "source_scan": {
+    "source_id": "the-well-zone",
+    "status": "reviewed_no_fit",
+    "checked_at": "2026-12-05T17:54:38.799Z",
+    "checked_urls": [
+      "https://www.thewellzone.se/events",
+      "https://www.getmana.app/s/thewellzone/courses"
+    ],
+    "finding": "Whole winter event page shows November 17, 24 and 27 only, repeated across sections; no December events. Organizer-linked booking calendar explicitly states there are no courses/events; no eligible special events in window.",
+    "reviewer": "ChatGPT manual editorial researcher",
+    "review_method": "public_original_pages",
+    "candidate_urls": [],
+    "window_review": {
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-19",
+      "listing_pages": [
+        "https://www.thewellzone.se/events",
+        "https://www.getmana.app/s/thewellzone/courses"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Whole winter event page shows November 17, 24 and 27 only, repeated across sections; no December events. Organizer-linked booking calendar explicitly states there are no courses/events; no eligible special events in window."
+    }
+  }
+}
