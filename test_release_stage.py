@@ -8,6 +8,19 @@ from payload_integrity import html_digest
 from release_stage import early_images, readiness, seal_bundle, RUNTIME
 
 class ReleaseStageTests(unittest.TestCase):
+    def test_ranking_only_new_or_missing_pool_records_need_work(self):
+        from editorial_ranking import audit, score
+        a, b = "https://example.org/a", "https://example.org/b"
+        issue = {"top3":[{"url":a}], "calendar_only_events":[{"url":b}],
+                 "editorial_ranking":{"rows":{a:{"scores":[5,5,5,5,5,0],"reason":"Distinctive"}}}}
+        self.assertEqual(score([5,5,5,5,5,0]),80)
+        self.assertEqual(score([5,5,5,5,5,5]),100)
+        self.assertEqual(audit(issue)["missing_urls"],[b])
+        issue["editorial_ranking"]["rows"][b] = {"scores":[2,2,2,2,2,0]}
+        self.assertTrue(audit(issue)["ok"])
+        issue["editorial_ranking"]["rows"][a]["scores"] = [5,5,5,5,5,True]
+        self.assertFalse(audit(issue)["ok"])
+
     def test_bad_image_stops_before_render(self):
         issue = {"top3": [{"title": str(i), "image_url": f"https://example.org/{i}.jpg",
                           "image_verified": True} for i in range(3)]}
