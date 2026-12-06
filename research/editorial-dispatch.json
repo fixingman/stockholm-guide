@@ -5,13 +5,13 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T08:56:17.421132+00:00",
-  "draft_blob_sha": "1f5838e381d17aff3bf63319281b57b40b35676b",
+  "generated_at": "2026-12-06T08:59:33.498794+00:00",
+  "draft_blob_sha": "440c4e247d8ef091d608881f06861321726821ea",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
-  "reviewed_count": 25,
+  "reviewed_count": 26,
   "registered_count": 49,
-  "pending_count": 24,
+  "pending_count": 23,
   "jobs": [
     {
       "source_id": "startskott-stockholm",
@@ -47,24 +47,24 @@
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/sthlm-baile/"
     },
     {
-      "source_id": "cinemateket-stockholm",
-      "official_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-      "first_page_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+      "source_id": "nattljud",
+      "official_url": "https://nattljud.se/en",
+      "first_page_url": "https://nattljud.se/en",
       "discovery_urls": [
-        "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        "https://nattljud.se/en"
       ],
       "saved_lead": {
-        "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
-        "checked_at": "2026-12-05T17:53:58.317Z"
+        "url": "https://nattljud.se/en",
+        "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+        "checked_at": "2026-12-05T17:55:18.041Z"
       },
-      "saved_checked_at": "2026-12-05T17:53:58.317Z",
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
       "unresolved_count": 1,
       "remaining_urls": [
-        "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        "https://nattljud.se/en"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/cinemateket-stockholm/"
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
     }
   ],
   "publication_minimum_met": true,

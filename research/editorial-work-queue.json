@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 49,
-    "reviewed_count": 25,
+    "reviewed_count": 26,
     "blocked_count": 0,
-    "pending_count": 24,
+    "pending_count": 23,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -40,7 +40,8 @@
       "ronnells-antikvariat",
       "filmform",
       "moderna-museet-stockholm",
-      "arkdes-events"
+      "arkdes-events",
+      "cinemateket-stockholm"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -1485,48 +1486,6 @@
         "source_packet": "research/source-packets/sthlm-baile.json",
         "attempts": 1,
         "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "examined_listing_pages": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
-          "leads": [
-            {
-              "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-              "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
-              "checked_at": "2026-12-05T17:53:58.317Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "latest_followup_at": "2026-12-05T17:53:58.317Z"
-        },
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Further original details and full-window coverage needed.",
         "priority_lane": "completion"
       },
       {
@@ -4314,48 +4273,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "cinemateket-stockholm",
-          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-          "discovery_urls": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-05T17:53:58.317Z",
-            "examined_listing_pages": [
-              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-05T17:53:58.317Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-            ],
-            "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
-            "leads": [
-              {
-                "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-                "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
-                "checked_at": "2026-12-05T17:53:58.317Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-            ],
-            "latest_followup_at": "2026-12-05T17:53:58.317Z"
-          },
-          "source_packet": "research/source-packets/cinemateket-stockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Further original details and full-window coverage needed.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
           "discovery_urls": [
@@ -4483,9 +4400,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "slakthusguiden",
           "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
@@ -4528,7 +4443,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "meetup-stockholm",
           "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
@@ -4756,7 +4673,7 @@
         }
       ]
     ],
-    "actionable_count": 24,
+    "actionable_count": 23,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -4780,7 +4697,6 @@
       "eken-marknad",
       "sthlm-baile",
       "frim-stockholm",
-      "cinemateket-stockholm",
       "thirdplace-stockholm",
       "startskott-stockholm"
     ],
@@ -6230,48 +6146,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "cinemateket-stockholm",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "examined_listing_pages": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
-          "leads": [
-            {
-              "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-              "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
-              "checked_at": "2026-12-05T17:53:58.317Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "latest_followup_at": "2026-12-05T17:53:58.317Z"
-        },
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Further original details and full-window coverage needed.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -6672,12 +6546,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "361b89eef2bd33938d73ebc879527ee063275b627e3925200441ab57fffda137",
+  "draft_sha256": "93ef675d986b764a2e18f0ad2fae10bae332555014120d764cc340b869211105",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T08:56:17.421132+00:00",
+  "generated_at": "2026-12-06T08:59:33.498794+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261206085602197.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/cinemateket-stockholm/manual-full-20261206085915142.json"
     ],
     "rejected": [
       {
@@ -6687,6 +6561,6 @@
     ]
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-06T00:52:00.066365+00:00",
+  "closure_since": "2026-12-06T08:59:33.498794+00:00",
   "stalled": false
 }
