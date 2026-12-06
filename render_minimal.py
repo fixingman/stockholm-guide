@@ -11,7 +11,9 @@ ROOT = Path(__file__).resolve().parent
 def render(data_path, output_path, asset_base_url):
     guide = enhance(json.loads(Path(data_path).read_text(encoding="utf-8")))
     for section in ("top3", "new_discoveries", "worth_reconsidering", "unavailable"):
-        assert guide.get(section), f"Missing section: {section}"
+        assert isinstance(guide.get(section), list), f"Missing or invalid section: {section}"
+        if section != "unavailable":
+            assert guide[section], f"Missing section: {section}"
         for i, item in enumerate(guide[section]):
             fields = ("title", "dates", "url", "price", "booking") if section=="unavailable" else ("title","dates","url","price","booking","description","venue")
             assert all(item.get(key) for key in fields), f"Missing event data: {section}[{i}]"
