@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 49,
-    "reviewed_count": 24,
+    "reviewed_count": 25,
     "blocked_count": 0,
-    "pending_count": 25,
+    "pending_count": 24,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -31,6 +31,7 @@
       "mint",
       "lumen-project",
       "kollektivet-livet",
+      "stadsgardsterminalen",
       "the-well-zone",
       "varmeverket",
       "klubb-kaprifol",
@@ -1544,51 +1545,6 @@
           ]
         },
         "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "stadsgardsterminalen",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "attempted_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.\nDirect program returns request verification challenge. Alternate official program needed.",
-          "leads": [
-            {
-              "url": "https://stadsgardsterminalen.com/program/",
-              "finding": "Direct program returns request verification challenge. Alternate official program needed.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ]
-        },
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
         "attempts": 2,
         "last_obstacle": "Incomplete rendered scope or original details.",
         "priority_lane": "completion"
@@ -3914,51 +3870,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "stadsgardsterminalen",
-          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-          "discovery_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-05T17:55:18.041Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "attempted_urls": [
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.\nDirect program returns request verification challenge. Alternate official program needed.",
-            "leads": [
-              {
-                "url": "https://stadsgardsterminalen.com/program/",
-                "finding": "Direct program returns request verification challenge. Alternate official program needed.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://stadsgardsterminalen.com/program/"
-            ]
-          },
-          "source_packet": "research/source-packets/stadsgardsterminalen.json",
-          "attempts": 2,
-          "last_obstacle": "Incomplete rendered scope or original details.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "bio-fagel-bla",
           "official_calendar_url": "https://biofagelbla.se/program/",
           "discovery_urls": [
@@ -4002,9 +3913,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "nattoga",
           "official_calendar_url": "https://ra.co/promoters/131068",
@@ -4052,7 +3961,7 @@
         }
       ]
     ],
-    "actionable_count": 25,
+    "actionable_count": 24,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -4070,7 +3979,6 @@
       "tickster-stockholm",
       "stockholm-events-cross-index",
       "richter-holtermann",
-      "stadsgardsterminalen",
       "bio-fagel-bla",
       "opi-lab",
       "nattoga",
@@ -5589,51 +5497,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "stadsgardsterminalen",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "attempted_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "finding": "Listing through Dec 17 includes Dec 8 Mental Cruelty, Dec 10 Året Var extra date, Dec 11 ShitKid and sold-out Året Var, Dec 12 Larz Kristerz, Korsvägen and Vinterland Releaseparty, Dec 14 The Ocean, Dec 15 hubris. + Solár, Dec 17 free Marshall Live From KL. Load-more link means Dec 18–19 coverage unresolved.\nDirect program returns request verification challenge. Alternate official program needed.",
-          "leads": [
-            {
-              "url": "https://stadsgardsterminalen.com/program/",
-              "finding": "Direct program returns request verification challenge. Alternate official program needed.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stadsgardsterminalen.com/program/"
-          ]
-        },
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "bio-fagel-bla",
         "official_calendar_url": "https://biofagelbla.se/program/",
         "discovery_urls": [
@@ -5727,12 +5590,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "474690ce398c3aee7bb6583f7fa4201e02339007ea75651b85f1745b932527bc",
+  "draft_sha256": "b32af1f2e28049386a6d3e2cf82f2760ee7bafbb5cd49509085979d4ca16af9c",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T00:51:13.985891+00:00",
+  "generated_at": "2026-12-06T00:52:00.066365+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/manual-full-20261206005056864.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stadsgardsterminalen/manual-full-20261206005144353.json"
     ],
     "rejected": [
       {
@@ -5742,6 +5605,6 @@
     ]
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-06T00:51:13.985891+00:00",
+  "closure_since": "2026-12-06T00:52:00.066365+00:00",
   "stalled": false
 }
