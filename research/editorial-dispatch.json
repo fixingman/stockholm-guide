@@ -5,34 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T12:54:10.664278+00:00",
-  "draft_blob_sha": "2a899e24110b647d37c8b5c7020c17aad7866490",
+  "generated_at": "2026-12-06T12:54:19.368327+00:00",
+  "draft_blob_sha": "76b2713715522e4d9fea68eacd0d8286c06bd145",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
   "registered_count": 49,
   "pending_count": 18,
   "jobs": [
-    {
-      "source_id": "nattljud",
-      "official_url": "https://nattljud.se/en",
-      "first_page_url": "https://nattljud.se/en",
-      "discovery_urls": [
-        "https://nattljud.se/en"
-      ],
-      "saved_lead": {
-        "url": "https://nattljud.se/en",
-        "finding": "Date-grouped index provides the above candidates and date/genre/venue controls; displayed list is capped at 200.",
-        "checked_at": "2026-12-06T11:57:05.881Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://nattljud.se/en"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
-    },
     {
       "source_id": "stockholm-events-cross-index",
       "official_url": "https://stockholm-events.com/",
@@ -72,6 +52,30 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
+    },
+    {
+      "source_id": "startskott-stockholm",
+      "official_url": "https://startskott.com/vad-hander-i-stockholm",
+      "first_page_url": "https://startskott.com/vad-hander-i-stockholm",
+      "discovery_urls": [
+        "https://startskott.com/vad-hander-i-stockholm"
+      ],
+      "saved_lead": {
+        "url": "https://startskott.com/vad-hander-i-stockholm",
+        "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
+        "checked_at": "2026-12-05T17:53:58.317Z"
+      },
+      "saved_checked_at": "2026-12-05T17:53:58.317Z",
+      "unresolved_count": 5,
+      "remaining_urls": [
+        "https://startskott.com/vad-hander-i-stockholm",
+        "https://startskott.com/event-stockholm-nasta-vecka",
+        "https://luma.com/h8cyycpl",
+        "https://startskott.com/vecka/2026-v51",
+        "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/"
     }
   ],
   "publication_minimum_met": true,

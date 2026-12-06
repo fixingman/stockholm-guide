@@ -6864,6 +6864,28 @@
           "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/followup-2026-12-06T12-53-25-995Z.json"
+      },
+      {
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T12:54:13.265Z",
+        "finding": "December count 495; date filter available. Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12. Attempted remaining date slice using observed filter parameters, inaccessible.",
+        "candidate_urls": [
+          "https://nattljud.se/en",
+          "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+          "https://nattljud.se/en?from=2026-12-13&to=2026-12-19"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/retry-2026-12-06T12-54-13-265Z.json"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T12:54:13.265Z",
+        "finding": "790 events; first page through Dec 6. Fresh page 2 through Dec 9: You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara. Page 3 link opened; older crawl not accepted as current inventory.",
+        "candidate_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/retry-2026-12-06T12-54-13-265Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7508,6 +7530,18 @@
         "source_id": "tickster-stockholm",
         "checked_at": "2026-12-06T12:53:25.995Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/retry-2026-12-06T12-54-13-265Z.json": {
+        "sha256": "2a8e5bfc380ac9a0366b69ea9e0e817db755a337af6b7502aa5e1aa47766c6ce",
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T12:54:13.265Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/retry-2026-12-06T12-54-13-265Z.json": {
+        "sha256": "97297bcd642cafa1b3be37979a2bd7574c722eebd7a2676de66e63a8c0a50bf8",
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T12:54:13.265Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7602,8 +7636,8 @@
         "last_obstacle": ""
       },
       "nattljud": {
-        "count": 3,
-        "last_obstacle": "Need remaining date slice and organizer originals."
+        "count": 4,
+        "last_obstacle": "Remaining date slice and organizer originals pending."
       },
       "resident-advisor": {
         "count": 4,
@@ -7626,8 +7660,8 @@
         "last_obstacle": "Full city and category inventory not established."
       },
       "tickster-stockholm": {
-        "count": 4,
-        "last_obstacle": "Further pagination and organizer original review."
+        "count": 5,
+        "last_obstacle": "More pagination and organizer originals required."
       },
       "stockholm-events-cross-index": {
         "count": 3,
@@ -9346,14 +9380,15 @@
       },
       "nattljud": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T11:57:05.881Z",
+        "latest_followup_at": "2026-12-06T12:54:13.265Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
-          "https://nattljud.se/en"
+          "https://nattljud.se/en",
+          "https://nattljud.se/en?from=2026-12-01&to=2026-12-31"
         ],
         "attempted_urls": [],
-        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.",
+        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.\nDecember count 495; date filter available. Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12. Attempted remaining date slice using observed filter parameters, inaccessible.",
         "leads": [
           {
             "url": "https://nattljud.se/en",
@@ -9364,10 +9399,27 @@
             "url": "https://nattljud.se/en",
             "finding": "Date-grouped index provides the above candidates and date/genre/venue controls; displayed list is capped at 200.",
             "checked_at": "2026-12-06T11:57:05.881Z"
+          },
+          {
+            "url": "https://nattljud.se/en",
+            "finding": "December count 495; date filter available.",
+            "checked_at": "2026-12-06T12:54:13.265Z"
+          },
+          {
+            "url": "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+            "finding": "Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12.",
+            "checked_at": "2026-12-06T12:54:13.265Z"
+          },
+          {
+            "url": "https://nattljud.se/en?from=2026-12-13&to=2026-12-19",
+            "finding": "Attempted remaining date slice using observed filter parameters, inaccessible.",
+            "checked_at": "2026-12-06T12:54:13.265Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://nattljud.se/en"
+          "https://nattljud.se/en",
+          "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+          "https://nattljud.se/en?from=2026-12-13&to=2026-12-19"
         ]
       },
       "resident-advisor": {
@@ -10152,7 +10204,7 @@
       },
       "tickster-stockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T12:53:25.995Z",
+        "latest_followup_at": "2026-12-06T12:54:13.265Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -10163,7 +10215,7 @@
         "attempted_urls": [
           "https://www.tickster.com/se/sv/events/in/stockholm"
         ],
-        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.\nCurrent count 790; first 16 entries through Dec 6. Fresh page 2 through Dec 9. New leads You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara; other tickets and recurring admissions. Page 3 link opened, returned older crawl; not accepted as current window inventory.",
+        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.\nCurrent count 790; first 16 entries through Dec 6. Fresh page 2 through Dec 9. New leads You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara; other tickets and recurring admissions. Page 3 link opened, returned older crawl; not accepted as current window inventory.\n790 events; first page through Dec 6. Fresh page 2 through Dec 9: You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara. Page 3 link opened; older crawl not accepted as current inventory.",
         "leads": [
           {
             "url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -10189,11 +10241,27 @@
             "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
             "finding": "Page 3 link opened, returned older crawl; not accepted as current window inventory.",
             "checked_at": "2026-12-06T12:53:25.995Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+            "finding": "790 events; first page through Dec 6.",
+            "checked_at": "2026-12-06T12:54:13.265Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
+            "finding": "Fresh page 2 through Dec 9: You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara.",
+            "checked_at": "2026-12-06T12:54:13.265Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
+            "finding": "Page 3 link opened; older crawl not accepted as current inventory.",
+            "checked_at": "2026-12-06T12:54:13.265Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://www.tickster.com/se/sv/events/in/stockholm",
-          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16"
         ]
       },
       "stockholm-events-cross-index": {
