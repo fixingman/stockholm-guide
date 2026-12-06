@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T14:04:32.330141+00:00",
-  "draft_blob_sha": "e6de9920d5ab66e5f53361f4d9a069c5736d681b",
+  "generated_at": "2026-12-06T14:06:50.626899+00:00",
+  "draft_blob_sha": "1ac626469a2c4fbb7e89dced60bd492a994c24fb",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -53,29 +53,6 @@
   ],
   "jobs": [
     {
-      "source_id": "visit-stockholm",
-      "official_url": "https://www.visitstockholm.com/events/",
-      "first_page_url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
-      "discovery_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "saved_lead": {
-        "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
-        "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
-        "checked_at": "2026-12-05T17:44:06.662Z"
-      },
-      "saved_checked_at": "2026-12-04T13:45:23+01:00",
-      "unresolved_count": 4,
-      "remaining_urls": [
-        "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
-        "https://upplev.stockholm/aktuellt/?pl=434&t=event",
-        "https://www.visitstockholm.com/events/",
-        "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/"
-    },
-    {
       "source_id": "meetup-stockholm",
       "official_url": "https://www.meetup.com/find/se--stockholm/",
       "first_page_url": "https://www.meetup.com/find/se--stockholm/",
@@ -115,6 +92,28 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
+    },
+    {
+      "source_id": "nattljud",
+      "official_url": "https://nattljud.se/en",
+      "first_page_url": "https://nattljud.se/en",
+      "discovery_urls": [
+        "https://nattljud.se/en"
+      ],
+      "saved_lead": {
+        "url": "https://nattljud.se/en",
+        "finding": "December count 495; date filter available.",
+        "checked_at": "2026-12-06T12:54:13.265Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 3,
+      "remaining_urls": [
+        "https://nattljud.se/en",
+        "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+        "https://nattljud.se/en?from=2026-12-13&to=2026-12-19"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
     }
   ],
   "publication_minimum_met": true,
