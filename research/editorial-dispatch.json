@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T14:12:08.890822+00:00",
-  "draft_blob_sha": "1a1986fba81d33fbce79dba28388c95d2d0170de",
+  "generated_at": "2026-12-06T14:12:53.833903+00:00",
+  "draft_blob_sha": "4729b0b3d7dbf60555ab742e7984e06aa5461f82",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -73,27 +73,6 @@
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/"
     },
     {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
-      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
-      "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "saved_lead": {
-        "url": "https://kulturhusetstadsteatern.se/kalender",
-        "finding": "Calendar has no dated listings; embeds tix system.",
-        "checked_at": "2026-12-06T12:53:25.995Z"
-      },
-      "saved_checked_at": "2026-12-04T13:42:58+01:00",
-      "unresolved_count": 2,
-      "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
-    },
-    {
       "source_id": "nattljud",
       "official_url": "https://nattljud.se/en",
       "first_page_url": "https://nattljud.se/en",
@@ -114,6 +93,28 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
+    },
+    {
+      "source_id": "resident-advisor",
+      "official_url": "https://ra.co/events/se/Stockholm",
+      "first_page_url": "https://ra.co/events/se/Stockholm",
+      "discovery_urls": [
+        "https://ra.co/events/se/Stockholm"
+      ],
+      "saved_lead": {
+        "url": "https://ra.co/events/se/Stockholm",
+        "finding": "Direct page: 50 upcoming events, no dated cards; today's indexed copy shows 58 and dated Dec 11–12 cards.",
+        "checked_at": "2026-12-06T14:03:33.091Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 3,
+      "remaining_urls": [
+        "https://ra.co/events/se/Stockholm",
+        "https://ra.co/events/se/stockholm?startDate=2026-12-11",
+        "https://ra.co/events/se/Stockholm?page=2"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
     }
   ],
   "publication_minimum_met": true,
