@@ -1,0 +1,208 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "fallan",
+  "checked_at": "2026-12-06T09:34:17.408Z",
+  "finding": "Venue's entire chronological issue window exhausted, all six detail pages read. Three market listings consolidated into one multi-date event; precise Sunday hours deliberately withheld because venue contradicts itself. City dates corroborate all three; Saturday hours verified. Two concerts and comedy premiere verified, ticket price unknown for comedy. All event identities reconciled, no remaining unreviewed listing; unknown optional fields disclosed.",
+  "listing_pages": [
+    "https://www.fallan.nu/whats-on"
+  ],
+  "leads": [
+    {
+      "url": "https://www.fallan.nu/whats-on",
+      "finding": "Entire date slice: six entries Dec6–17, next Dec31.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+      "finding": "Dec6 2026 header confirms date; body contains wrong weekday/date and differing hours. Market dates independently corroborated by Visit Stockholm. No exact Sunday time claimed.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+      "finding": "Dec12 header/body agree date and 11–17; door tickets.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "finding": "Dec13 date agrees in header and body, hours conflict. No exact Sunday time claimed.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+      "finding": "Dec12 doors 19, 18+, Luger, Ticketmaster linked.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/event/440586814",
+      "finding": "Dec12 20:00 show, 500 SEK including service fee, 18+; no inventory claim.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/cory-wong",
+      "finding": "Dec17 concert, 18+, Ticketmaster linked.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/event/1556817079",
+      "finding": "Dec17 20:00 show, 650 SEK standing including service fee, 18+; no inventory claim.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+      "finding": "Dec17 18:30–22:30, BAR15 Stora Skorstensgatan 6, 18+, premiere stand-up plus art and music.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
+      "finding": "Linked checkout inaccessible, price and inventory not inferred.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.visitstockholm.com/events/eken-julmarknad/next/",
+      "finding": "City lists exact dates Dec6,12,13 but not times.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.welma.se/stockholm/tips/evenemang/eken-julmarknad/",
+      "finding": "Secondary guide confirms both weekends and different hours; not used as original exact time.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    },
+    {
+      "url": "https://www.ekenmarknad.se/",
+      "finding": "Organizer site no readable lines.",
+      "checked_at": "2026-12-06T09:34:17.408Z"
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://www.fallan.nu/whats-on",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+    "https://www.fallan.nu/whats-on/jonas-lundqvist",
+    "https://www.ticketmaster.se/event/440586814",
+    "https://www.fallan.nu/whats-on/cory-wong",
+    "https://www.ticketmaster.se/event/1556817079",
+    "https://www.fallan.nu/whats-on/slakta-comedy",
+    "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
+    "https://www.visitstockholm.com/events/eken-julmarknad/next/",
+    "https://www.welma.se/stockholm/tips/evenemang/eken-julmarknad/",
+    "https://www.ekenmarknad.se/"
+  ],
+  "last_obstacle": "Exact Sunday market hours and comedy price unknown; explicitly disclosed, no invented pin.",
+  "events": [
+    {
+      "source_id": "fallan",
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+      "title": "Eken Christmas Market",
+      "dates": "6, 12 & 13 Dec · 12 Dec 11:00–17:00; Sunday hours conflict, confirm before visiting",
+      "venue": "Förbindelsehallen, Slakthusområdet",
+      "price": "Door price not verified on original venue page",
+      "description": "Seasonal market with handmade objects, second-hand fashion and design. Three dates confirmed, exact Sunday hours not reliable.",
+      "booking": "Door tickets; confirm Sunday opening hours with organizer",
+      "final_review": {
+        "checked_at": "2026-12-06T09:34:17.408Z",
+        "organizer_source_url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original venue detail checked. Any unverified timing, price or inventory explicitly disclosed."
+      }
+    },
+    {
+      "source_id": "fallan",
+      "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+      "title": "Jonas Lundqvist",
+      "dates": "12 Dec · doors 19:00, show 20:00",
+      "venue": "Fållan, Hallgränd 19",
+      "price": "500 SEK",
+      "description": "Swedish singer-songwriter on tour for his new album.",
+      "booking": "Ticketmaster; age 18+, inventory unverified",
+      "event_start": "2026-12-12T20:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:34:17.408Z",
+        "organizer_source_url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original venue detail checked. Any unverified timing, price or inventory explicitly disclosed."
+      }
+    },
+    {
+      "source_id": "fallan",
+      "url": "https://www.fallan.nu/whats-on/cory-wong",
+      "title": "Cory Wong — The Fretboard Odyssey",
+      "dates": "17 Dec · doors 19:00, show 20:00",
+      "venue": "Fållan, Hallgränd 19",
+      "price": "650 SEK standing",
+      "description": "Guitar-led funk and fusion concert with guest musicians.",
+      "booking": "Ticketmaster; age 18+, inventory unverified",
+      "event_start": "2026-12-17T20:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:34:17.408Z",
+        "organizer_source_url": "https://www.fallan.nu/whats-on/cory-wong",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original venue detail checked. Any unverified timing, price or inventory explicitly disclosed."
+      }
+    },
+    {
+      "source_id": "fallan",
+      "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+      "title": "Slakta Comedy — premiere",
+      "dates": "17 Dec · 18:30–22:30",
+      "venue": "BAR15, Stora Skorstensgatan 6",
+      "price": "Price not verified",
+      "description": "Stand-up premiere combining comedy, an art opening and music.",
+      "booking": "Tickster link; age 18+, price and inventory unverified",
+      "event_start": "2026-12-17T18:30:00+01:00",
+      "event_end": "2026-12-17T22:30:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:34:17.408Z",
+        "organizer_source_url": "https://www.fallan.nu/whats-on/slakta-comedy",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original venue detail checked. Any unverified timing, price or inventory explicitly disclosed."
+      }
+    }
+  ],
+  "source_scan": {
+    "source_id": "fallan",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-06T09:34:17.408Z",
+    "checked_urls": [
+      "https://www.fallan.nu/whats-on",
+      "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+      "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+      "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "https://www.fallan.nu/whats-on/jonas-lundqvist",
+      "https://www.ticketmaster.se/event/440586814",
+      "https://www.fallan.nu/whats-on/cory-wong",
+      "https://www.ticketmaster.se/event/1556817079",
+      "https://www.fallan.nu/whats-on/slakta-comedy",
+      "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
+      "https://www.visitstockholm.com/events/eken-julmarknad/next/",
+      "https://www.welma.se/stockholm/tips/evenemang/eken-julmarknad/",
+      "https://www.ekenmarknad.se/"
+    ],
+    "finding": "Venue's entire chronological issue window exhausted, all six detail pages read. Three market listings consolidated into one multi-date event; precise Sunday hours deliberately withheld because venue contradicts itself. City dates corroborate all three; Saturday hours verified. Two concerts and comedy premiere verified, ticket price unknown for comedy. All event identities reconciled, no remaining unreviewed listing; unknown optional fields disclosed.",
+    "reviewer": "ChatGPT manual editorial researcher",
+    "review_method": "public_original_pages",
+    "candidate_urls": [
+      "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+      "https://www.fallan.nu/whats-on/jonas-lundqvist",
+      "https://www.fallan.nu/whats-on/cory-wong",
+      "https://www.fallan.nu/whats-on/slakta-comedy"
+    ],
+    "window_review": {
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-19",
+      "listing_pages": [
+        "https://www.fallan.nu/whats-on"
+      ],
+      "pagination_status": "window_exhausted",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Calendar starts Dec6 and lists all six entries before jumping to Dec31; all six originals read, market dates consolidated, ticket checkout attempted for each concert/comedy. Unknown optional prices/hours not presented as confirmed."
+    }
+  }
+}
