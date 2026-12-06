@@ -1,0 +1,63 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "frim-stockholm",
+  "checked_at": "2026-12-06T17:10:52.327Z",
+  "finding": "Reopened every six remaining linked detail pages and FRIM's about page. Calendar includes external event tips; FRIM organizer status for these six is not established by its about page. Event-specific date, venue and booking facts documented; independent organizer confirmation still required for partner events.",
+  "listing_pages": [
+    "https://frim-stockholm.se/en/events"
+  ],
+  "leads": [
+    {
+      "url": "https://frim-stockholm.se/en/events",
+      "finding": "Chronological index lists 19 total overlapping/in-window entries including two outside Stockholm area (Norrköping, Uppsala); next event Jan 17. All six remaining detail pages reachable by clicking the index.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    },
+    {
+      "url": "https://frim-stockholm.se/en/p/about",
+      "finding": "FRIM itself organizes monthly concerts, specifically at Fylkingen, Krematoriet, Källerbyn and Rönnells; its wider calendar solicits concert tips. Khimaira and Larry's Corner entries do not explicitly identify FRIM as organizer.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/carl-boson",
+      "finding": "Dec 6 13:00 vernissage and music, exhibition remains during December; no exhibition closing date or venue opening times.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+      "finding": "Dec 7 19:00 one-hour solo violin, Sofiagatan 1, entry 18:45–19:00, mandatory registration via Khimaira contact.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/hjulkonsert",
+      "finding": "Dec 10 19:00, Mikael Augustsson, Eva and Anna Lindal plus guests, same venue and mandatory registration.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/skogen",
+      "finding": "Dec 11 19:00 record release, same venue and mandatory registration.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/makadam",
+      "finding": "Dec 12 16:00, 150 SEK includes Schubert/Chopin record, ensemble named, mandatory registration through venue contact.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+      "finding": "Dec 19 doors 19:30, concert 20:00, 150 SEK, limited seating and direct advance-payment instructions. No explicit FRIM organizer statement.",
+      "checked_at": "2026-12-06T17:10:52.327Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://frim-stockholm.se/en/events/carl-boson",
+    "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+    "https://frim-stockholm.se/en/events/hjulkonsert",
+    "https://frim-stockholm.se/en/events/skogen",
+    "https://frim-stockholm.se/en/events/makadam",
+    "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "FRIM calendar includes outside organizers; verify event-specific organizer authority rather than assume."
+}
