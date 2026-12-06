@@ -19,6 +19,7 @@ def discovery_urls(src):
         if src.get(key):
             urls.append(src[key])
     urls.extend(src.get("additional_discovery_urls") or [])
+    urls.extend(src.get("alternate_public_research_urls") or [])
     return list(dict.fromkeys(urls))
 
 
