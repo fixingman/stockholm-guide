@@ -1137,6 +1137,111 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.\nOfficial alternative category pages expose programme cards missing from static calendar. Theatre homepage lists premieres Ge mig handen Dec 10 and Stilleben Dec 11; concert index has December section with Silent Night Dec 18, The Deadlians, Barnens Julvärld and Gospel Christmas Sing Along. Details and other categories remain to reconcile.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Homepage retry returned verification challenge, no full program.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+              "checked_at": "2026-12-05T19:55:46.841Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar has no dated listings; embeds tix system.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
+              "finding": "Actual linked iframe inaccessible.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
+              "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
+              "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Homepage shows theatre premieres and author talk Dec 8"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Calendar shell contains no dated rows in retrieved text"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Stage index lists productions across seven stage groups"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/konserter",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Concert index has month-separated listings and Dec 18 Silent Night"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "latest_followup_at": "2026-12-06T17:40:18.665Z"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 6,
+        "last_obstacle": "Date-filtered calendar not exposed in retrieved text; category and detail reconciliation incomplete.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -1343,83 +1448,6 @@
         "source_packet": "research/source-packets/evenemangstockholm.json",
         "attempts": 6,
         "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "kulturhuset",
-        "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar text has no event records; alternate category pages required",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/",
-              "finding": "Homepage retry returned verification challenge, no full program.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/",
-              "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
-              "checked_at": "2026-12-05T19:55:46.841Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar has no dated listings; embeds tix system.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
-              "finding": "Actual linked iframe inaccessible.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
-              "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
-              "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
-              "checked_at": "2026-12-06T14:12:33.343Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "latest_followup_at": "2026-12-06T14:12:33.343Z"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 5,
-        "last_obstacle": "Individual original verified; complete official calendar still outstanding.",
         "priority_lane": "completion"
       }
     ],
@@ -2455,6 +2483,111 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.\nOfficial alternative category pages expose programme cards missing from static calendar. Theatre homepage lists premieres Ge mig handen Dec 10 and Stilleben Dec 11; concert index has December section with Silent Night Dec 18, The Deadlians, Barnens Julvärld and Gospel Christmas Sing Along. Details and other categories remain to reconcile.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Homepage retry returned verification challenge, no full program.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+              "checked_at": "2026-12-05T19:55:46.841Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar has no dated listings; embeds tix system.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
+              "finding": "Actual linked iframe inaccessible.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
+              "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
+              "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Homepage shows theatre premieres and author talk Dec 8"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Calendar shell contains no dated rows in retrieved text"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Stage index lists productions across seven stage groups"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/konserter",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Concert index has month-separated listings and Dec 18 Silent Night"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "latest_followup_at": "2026-12-06T17:40:18.665Z"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 6,
+        "last_obstacle": "Date-filtered calendar not exposed in retrieved text; category and detail reconciliation incomplete.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -2569,98 +2702,6 @@
         "source_packet": "research/source-packets/visit-stockholm.json",
         "attempts": 6,
         "last_obstacle": "Exact date filter inaccessible.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.evenemangstockholm.se/karta",
-            "https://www.evenemangstockholm.se/kalender",
-            "https://www.evenemangstockholm.se/december"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta",
-            "https://www.evenemangstockholm.se/kalender",
-            "https://www.evenemangstockholm.se/december"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T14:12:33.343Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.evenemangstockholm.se/karta",
-            "https://www.evenemangstockholm.se/kalender",
-            "https://www.evenemangstockholm.se/december"
-          ],
-          "attempted_urls": [],
-          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.\nMap links to day-by-day calendar. Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.\nNew monthly index updated Dec 6, 311 lines; date, type, price filters and linked daily calendar. First displayed section Dec 6, further dates need traversal; not full review.\nMonthly index: 80 of 407 dated listings visible through Dec 11; 12 of 192 ongoing. Candidate details individually followed; full later date slice remains. Nalen confirms free vernissage Dec 10 17–19, RSVP linked, Nalen Restaurang Regeringsgatan 74; experimental photography exhibition continues December–January. Playhouse confirms Dec 8 19:00, duration approx 100 min, English staged reading of Jenna Fincken's work in progress, ticket link, price not stated. ABF coorganizer confirms Dec 11 and 12 18:00 at Teater Reflex, Italian with Swedish/English phone subtitles, 220 SEK plus fee, reduced 180 plus fee, ticket link.",
-          "leads": [
-            {
-              "url": "https://www.evenemangstockholm.se/karta",
-              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.evenemangstockholm.se/karta",
-              "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
-              "checked_at": "2026-12-06T12:48:12.408Z"
-            },
-            {
-              "url": "https://www.evenemangstockholm.se/karta",
-              "finding": "Map links to day-by-day calendar.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.evenemangstockholm.se/kalender",
-              "finding": "Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.evenemangstockholm.se/december",
-              "finding": "New monthly index updated Dec 6, 311 lines; date, type, price filters and linked daily calendar. First displayed section Dec 6, further dates need traversal; not full review.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://www.evenemangstockholm.se/december",
-              "finding": "Monthly index: 80 of 407 dated listings visible through Dec 11; 12 of 192 ongoing. Candidate details individually followed; full later date slice remains.",
-              "checked_at": "2026-12-06T14:12:33.343Z"
-            },
-            {
-              "url": "https://nalen.com/sv/konsert/vernissage-vanessa-wall",
-              "finding": "Nalen confirms free vernissage Dec 10 17–19, RSVP linked, Nalen Restaurang Regeringsgatan 74; experimental photography exhibition continues December–January.",
-              "checked_at": "2026-12-06T14:12:33.343Z"
-            },
-            {
-              "url": "https://playhouseteater.se/reading/reading-the-awake/",
-              "finding": "Playhouse confirms Dec 8 19:00, duration approx 100 min, English staged reading of Jenna Fincken's work in progress, ticket link, price not stated.",
-              "checked_at": "2026-12-06T14:12:33.343Z"
-            },
-            {
-              "url": "https://abfstockholm.se/evenemang/non-ci-resta-che-piangere-nothing-left-to-do-but-cry/",
-              "finding": "ABF coorganizer confirms Dec 11 and 12 18:00 at Teater Reflex, Italian with Swedish/English phone subtitles, 220 SEK plus fee, reduced 180 plus fee, ticket link.",
-              "checked_at": "2026-12-06T14:12:33.343Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta",
-            "https://www.evenemangstockholm.se/kalender",
-            "https://www.evenemangstockholm.se/december"
-          ]
-        },
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 6,
-        "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
         "priority_lane": "completion"
       }
     ],
@@ -3697,6 +3738,111 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "kulturhuset",
+          "research_tier": "core",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "examined_listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/stadsteatern",
+              "https://kulturhusetstadsteatern.se/konserter"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/stadsteatern",
+              "https://kulturhusetstadsteatern.se/konserter"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:42:58+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/stadsteatern",
+              "https://kulturhusetstadsteatern.se/konserter"
+            ],
+            "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.\nOfficial alternative category pages expose programme cards missing from static calendar. Theatre homepage lists premieres Ge mig handen Dec 10 and Stilleben Dec 11; concert index has December section with Silent Night Dec 18, The Deadlians, Barnens Julvärld and Gospel Christmas Sing Along. Details and other categories remain to reconcile.",
+            "leads": [
+              {
+                "url": "https://kulturhusetstadsteatern.se/kalender",
+                "finding": "Calendar text has no event records; alternate category pages required",
+                "checked_at": "2026-12-04T13:42:58+01:00"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/",
+                "finding": "Homepage retry returned verification challenge, no full program.",
+                "checked_at": "2026-12-05T17:56:23.676Z"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/",
+                "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+                "checked_at": "2026-12-05T19:55:46.841Z"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/kalender",
+                "finding": "Calendar has no dated listings; embeds tix system.",
+                "checked_at": "2026-12-06T12:53:25.995Z"
+              },
+              {
+                "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
+                "finding": "Actual linked iframe inaccessible.",
+                "checked_at": "2026-12-06T12:53:25.995Z"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
+                "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
+                "checked_at": "2026-12-06T12:53:25.995Z"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
+                "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
+                "checked_at": "2026-12-06T14:12:33.343Z"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/",
+                "checked_at": "2026-12-06T17:40:18.665Z",
+                "finding": "Homepage shows theatre premieres and author talk Dec 8"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/kalender",
+                "checked_at": "2026-12-06T17:40:18.665Z",
+                "finding": "Calendar shell contains no dated rows in retrieved text"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+                "checked_at": "2026-12-06T17:40:18.665Z",
+                "finding": "Stage index lists productions across seven stage groups"
+              },
+              {
+                "url": "https://kulturhusetstadsteatern.se/konserter",
+                "checked_at": "2026-12-06T17:40:18.665Z",
+                "finding": "Concert index has month-separated listings and Dec 18 Silent Night"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/stadsteatern",
+              "https://kulturhusetstadsteatern.se/konserter"
+            ],
+            "latest_followup_at": "2026-12-06T17:40:18.665Z"
+          },
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 6,
+          "last_obstacle": "Date-filtered calendar not exposed in retrieved text; category and detail reconciliation incomplete.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "visit-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -3812,7 +3958,9 @@
           "attempts": 6,
           "last_obstacle": "Exact date filter inaccessible.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
@@ -3903,85 +4051,6 @@
           "source_packet": "research/source-packets/evenemangstockholm.json",
           "attempts": 6,
           "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
-          "priority_lane": "completion"
-        }
-      ],
-      [
-        {
-          "source_id": "kulturhuset",
-          "research_tier": "core",
-          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-          "discovery_urls": [
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "examined_listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:42:58+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender"
-            ],
-            "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
-            "leads": [
-              {
-                "url": "https://kulturhusetstadsteatern.se/kalender",
-                "finding": "Calendar text has no event records; alternate category pages required",
-                "checked_at": "2026-12-04T13:42:58+01:00"
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/",
-                "finding": "Homepage retry returned verification challenge, no full program.",
-                "checked_at": "2026-12-05T17:56:23.676Z"
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/",
-                "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
-                "checked_at": "2026-12-05T19:55:46.841Z"
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/kalender",
-                "finding": "Calendar has no dated listings; embeds tix system.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
-                "finding": "Actual linked iframe inaccessible.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
-                "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
-                "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
-                "checked_at": "2026-12-06T14:12:33.343Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/"
-            ],
-            "latest_followup_at": "2026-12-06T14:12:33.343Z"
-          },
-          "source_packet": "research/source-packets/kulturhuset.json",
-          "attempts": 5,
-          "last_obstacle": "Individual original verified; complete official calendar still outstanding.",
           "priority_lane": "completion"
         }
       ]
@@ -5034,6 +5103,111 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "examined_listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:42:58+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.\nOfficial alternative category pages expose programme cards missing from static calendar. Theatre homepage lists premieres Ge mig handen Dec 10 and Stilleben Dec 11; concert index has December section with Silent Night Dec 18, The Deadlians, Barnens Julvärld and Gospel Christmas Sing Along. Details and other categories remain to reconcile.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar text has no event records; alternate category pages required",
+              "checked_at": "2026-12-04T13:42:58+01:00"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Homepage retry returned verification challenge, no full program.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
+              "checked_at": "2026-12-05T19:55:46.841Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "finding": "Calendar has no dated listings; embeds tix system.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
+              "finding": "Actual linked iframe inaccessible.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
+              "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
+              "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Homepage shows theatre premieres and author talk Dec 8"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/kalender",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Calendar shell contains no dated rows in retrieved text"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Stage index lists productions across seven stage groups"
+            },
+            {
+              "url": "https://kulturhusetstadsteatern.se/konserter",
+              "checked_at": "2026-12-06T17:40:18.665Z",
+              "finding": "Concert index has month-separated listings and Dec 18 Silent Night"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "latest_followup_at": "2026-12-06T17:40:18.665Z"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 6,
+        "last_obstacle": "Date-filtered calendar not exposed in retrieved text; category and detail reconciliation incomplete.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -5241,93 +5415,18 @@
         "attempts": 6,
         "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "kulturhuset",
-        "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:42:58+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender"
-          ],
-          "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar text has no event records; alternate category pages required",
-              "checked_at": "2026-12-04T13:42:58+01:00"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/",
-              "finding": "Homepage retry returned verification challenge, no full program.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/",
-              "finding": "Three explicitly dated leads: Nils Holgersson Dec 6, Ge mig handen Dec 10, Arne Lygre Dec 8; additional theatre, exhibition and concert links.",
-              "checked_at": "2026-12-05T19:55:46.841Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/kalender",
-              "finding": "Calendar has no dated listings; embeds tix system.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
-              "finding": "Actual linked iframe inaccessible.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
-              "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
-              "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
-              "checked_at": "2026-12-06T14:12:33.343Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/"
-          ],
-          "latest_followup_at": "2026-12-06T14:12:33.343Z"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 5,
-        "last_obstacle": "Individual original verified; complete official calendar still outstanding.",
-        "priority_lane": "completion"
       }
     ],
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "40c778598ed511ff5fc2d078b63ec3ba3ea03921fb222f39439786ce1bfb4308",
+  "draft_sha256": "72f030507bccdb61b7fe4aa1d9469f68951ce098851e1aadc82921fb859faf0b",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-06T17:37:58.594938+00:00",
+  "generated_at": "2026-12-06T17:40:34.249132+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/owner-rehearsal-20261206174018665.json"
+    ],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",

@@ -8100,6 +8100,18 @@
           "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/venue-originals-2026-12-06T17-18-50-735Z.json"
+      },
+      {
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-06T17:40:18.665Z",
+        "finding": "Official alternative category pages expose programme cards missing from static calendar. Theatre homepage lists premieres Ge mig handen Dec 10 and Stilleben Dec 11; concert index has December section with Silent Night Dec 18, The Deadlians, Barnens Julvärld and Gospel Christmas Sing Along. Details and other categories remain to reconcile.",
+        "candidate_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/owner-rehearsal-20261206174018665.json"
       }
     ],
     "checkpoint_receipts": {
@@ -8912,6 +8924,12 @@
         "source_id": "frim-stockholm",
         "checked_at": "2026-12-06T17:18:50.735Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/owner-rehearsal-20261206174018665.json": {
+        "sha256": "eae7a63be352b4dff7234049772da9227d686b3430d21bf5a173ad49c2081f14",
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-06T17:40:18.665Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -8946,8 +8964,8 @@
         "last_obstacle": ""
       },
       "kulturhuset": {
-        "count": 5,
-        "last_obstacle": "Individual original verified; complete official calendar still outstanding."
+        "count": 6,
+        "last_obstacle": "Date-filtered calendar not exposed in retrieved text; category and detail reconciliation incomplete."
       },
       "accelerator": {
         "count": 4,
@@ -9786,9 +9804,11 @@
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender"
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
         ],
-        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
+        "finding": "Main calendar loads only search/header in text view; homepage lists separate theatre, exhibition and concert sections, with Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10 and Arne Lygre talk Dec 8. Many other titles lack dates on homepage. Need category calendars, actual detail pages and date filtering; not a full-window review.\nHomepage retry returned verification challenge, no full program.\nCalendar renders no event records; official homepage independently confirms Nils Holgersson premiere Dec 6, Ge mig handen premiere Dec 10, Arne Lygre author conversation Dec 8, and lists exhibitions and concerts for detail review.\nCalendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.\nOfficial coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.\nOfficial alternative category pages expose programme cards missing from static calendar. Theatre homepage lists premieres Ge mig handen Dec 10 and Stilleben Dec 11; concert index has December section with Silent Night Dec 18, The Deadlians, Barnens Julvärld and Gospel Christmas Sing Along. Details and other categories remain to reconcile.",
         "leads": [
           {
             "url": "https://kulturhusetstadsteatern.se/kalender",
@@ -9824,13 +9844,35 @@
             "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
             "finding": "Official coorganizer detail confirms Friday Dec 11 17–21, free entry, beginner partner-dance crash course and live acoustic social dance, floor 3 jam session.",
             "checked_at": "2026-12-06T14:12:33.343Z"
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/",
+            "checked_at": "2026-12-06T17:40:18.665Z",
+            "finding": "Homepage shows theatre premieres and author talk Dec 8"
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/kalender",
+            "checked_at": "2026-12-06T17:40:18.665Z",
+            "finding": "Calendar shell contains no dated rows in retrieved text"
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+            "checked_at": "2026-12-06T17:40:18.665Z",
+            "finding": "Stage index lists productions across seven stage groups"
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/konserter",
+            "checked_at": "2026-12-06T17:40:18.665Z",
+            "finding": "Concert index has month-separated listings and Dec 18 Silent Night"
           }
         ],
         "unresolved_relevant_leads": [
           "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/"
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
         ],
-        "latest_followup_at": "2026-12-06T14:12:33.343Z"
+        "latest_followup_at": "2026-12-06T17:40:18.665Z"
       },
       "accelerator": {
         "checked_at": "2026-12-04T13:42:58+01:00",

@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T17:37:58.594938+00:00",
-  "draft_blob_sha": "579f48bd28be01784a73862e61017ca459d82638",
+  "generated_at": "2026-12-06T17:40:34.249132+00:00",
+  "draft_blob_sha": "20196554a484bacd49bc722597bf488f5c7bd4ac",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 33,
@@ -63,27 +63,6 @@
   ],
   "jobs": [
     {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
-      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
-      "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "saved_lead": {
-        "url": "https://kulturhusetstadsteatern.se/kalender",
-        "finding": "Calendar has no dated listings; embeds tix system.",
-        "checked_at": "2026-12-06T12:53:25.995Z"
-      },
-      "saved_checked_at": "2026-12-04T13:42:58+01:00",
-      "unresolved_count": 2,
-      "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
-    },
-    {
       "source_id": "tickster-stockholm",
       "official_url": "https://www.tickster.com/se/sv/events/in/stockholm",
       "first_page_url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -126,6 +105,29 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
+    },
+    {
+      "source_id": "kulturhuset",
+      "official_url": "https://kulturhusetstadsteatern.se/",
+      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
+      "discovery_urls": [
+        "https://kulturhusetstadsteatern.se/"
+      ],
+      "saved_lead": {
+        "url": "https://kulturhusetstadsteatern.se/kalender",
+        "checked_at": "2026-12-06T17:40:18.665Z",
+        "finding": "Calendar shell contains no dated rows in retrieved text"
+      },
+      "saved_checked_at": "2026-12-04T13:42:58+01:00",
+      "unresolved_count": 4,
+      "remaining_urls": [
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
     }
   ],
   "publication_minimum_met": true,
