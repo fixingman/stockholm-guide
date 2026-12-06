@@ -40,7 +40,8 @@ class DeliveryGuardTests(unittest.TestCase):
         self.assertNotIn("Unavailable / sold out", html)
         self.assertEqual(report["total_event_rows"], 22)
         self.assertEqual(report["section_titles"], ["Top 3 picks", "New discoveries", "Worth reconsidering"])
-        self.assertIn(data["disclaimer"], html)
+        from html import unescape
+        self.assertIn(data["disclaimer"], unescape(html))
         from email_client_qa import inspect_static
         self.assertTrue(inspect_static(html)["ok"])
         self.assertFalse(inspect_static(html.replace("New discoveries", "Wrong heading", 1))["ok"])
