@@ -1,0 +1,36 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "nattoga",
+  "checked_at": "2026-12-06T09:04:14.867Z",
+  "finding": "Found two original promoter events via targeted indexed RA search. One in window with age conflict, another outside. No exhaustive promoter schedule.",
+  "listing_pages": [
+    "https://ra.co/promoters/131068"
+  ],
+  "leads": [
+    {
+      "url": "https://ra.co/promoters/131068",
+      "finding": "Official promoter profile opened but rendered no event schedule.",
+      "checked_at": "2026-12-06T09:04:14.867Z"
+    },
+    {
+      "url": "https://ra.co/events/2595461",
+      "finding": "Organizer event page Dahlia Nights, 12 Dec 22–06, Gazebo Upplagsvägen 22 Skogås, 450 SEK; organizer text age 23+ conflicts with metadata 21+; buy-ticket link shown, inventory not verified.",
+      "checked_at": "2026-12-06T09:04:14.867Z"
+    },
+    {
+      "url": "https://ra.co/events/2563160",
+      "finding": "Organizer event dated 31 Dec, outside edition.",
+      "checked_at": "2026-12-06T09:04:14.867Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://ra.co/promoters/131068",
+    "https://ra.co/events/2595461"
+  ],
+  "resolved_urls": [
+    "https://ra.co/events/2563160"
+  ],
+  "last_obstacle": "Promoter calendar not rendered; age requirements conflict for Dec12."
+}
