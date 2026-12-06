@@ -1,0 +1,43 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "kulturhuset",
+  "checked_at": "2026-12-06T17:40:18.665Z",
+  "finding": "Official alternative category pages expose programme cards missing from static calendar. Theatre homepage lists premieres Ge mig handen Dec 10 and Stilleben Dec 11; concert index has December section with Silent Night Dec 18, The Deadlians, Barnens Julvärld and Gospel Christmas Sing Along. Details and other categories remain to reconcile.",
+  "listing_pages": [
+    "https://kulturhusetstadsteatern.se/",
+    "https://kulturhusetstadsteatern.se/kalender",
+    "https://kulturhusetstadsteatern.se/stadsteatern",
+    "https://kulturhusetstadsteatern.se/konserter"
+  ],
+  "leads": [
+    {
+      "url": "https://kulturhusetstadsteatern.se/",
+      "checked_at": "2026-12-06T17:40:18.665Z",
+      "finding": "Homepage shows theatre premieres and author talk Dec 8"
+    },
+    {
+      "url": "https://kulturhusetstadsteatern.se/kalender",
+      "checked_at": "2026-12-06T17:40:18.665Z",
+      "finding": "Calendar shell contains no dated rows in retrieved text"
+    },
+    {
+      "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+      "checked_at": "2026-12-06T17:40:18.665Z",
+      "finding": "Stage index lists productions across seven stage groups"
+    },
+    {
+      "url": "https://kulturhusetstadsteatern.se/konserter",
+      "checked_at": "2026-12-06T17:40:18.665Z",
+      "finding": "Concert index has month-separated listings and Dec 18 Silent Night"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://kulturhusetstadsteatern.se/kalender",
+    "https://kulturhusetstadsteatern.se/stadsteatern",
+    "https://kulturhusetstadsteatern.se/konserter"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Date-filtered calendar not exposed in retrieved text; category and detail reconciliation incomplete."
+}
