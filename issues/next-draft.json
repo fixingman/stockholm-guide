@@ -6886,6 +6886,17 @@
           "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/retry-2026-12-06T12-54-13-265Z.json"
+      },
+      {
+        "source_id": "resident-advisor",
+        "checked_at": "2026-12-06T14:03:33.091Z",
+        "finding": "Direct index still returns 50 upcoming events without cards; today's search-indexed copy exposes 58 upcoming and dated Dec 11–12 cards including Magda + Art Alfie, Peggy Gou, Spice 99, Dirty Hands and Dahlia Nights. Date-filtered indexed view and page=2 indexed excerpt expose further listings through Dec 19. Counts disagree; not full review.",
+        "candidate_urls": [
+          "https://ra.co/events/se/Stockholm",
+          "https://ra.co/events/se/stockholm?startDate=2026-12-11",
+          "https://ra.co/events/se/Stockholm?page=2"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/dated-index-2026-12-06T14-03-33-091Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7542,6 +7553,12 @@
         "source_id": "tickster-stockholm",
         "checked_at": "2026-12-06T12:54:13.265Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/dated-index-2026-12-06T14-03-33-091Z.json": {
+        "sha256": "d4c3c5850d438b9cac0aa11c6022e1d29510b23bf521ff71501acf2188fe3199",
+        "source_id": "resident-advisor",
+        "checked_at": "2026-12-06T14:03:33.091Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7640,8 +7657,8 @@
         "last_obstacle": "Remaining date slice and organizer originals pending."
       },
       "resident-advisor": {
-        "count": 4,
-        "last_obstacle": "Event inventory missing from rendered page."
+        "count": 5,
+        "last_obstacle": "Direct index missing cards; indexed inventory and organizer details not exhaustive."
       },
       "evenemangstockholm": {
         "count": 4,
@@ -9424,7 +9441,7 @@
       },
       "resident-advisor": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T12:50:52.170Z",
+        "latest_followup_at": "2026-12-06T14:03:33.091Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -9433,7 +9450,7 @@
           "https://ra.co/events/se/Stockholm?page=3"
         ],
         "attempted_urls": [],
-        "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.\nReviewed current search-indexed official chronological pages 1–3 and publisher detail pages for visible dated candidates. Direct calendar rendering incomplete; full live window not independently established. Nine eligible event records; duplicate and access-restricted listings dispositioned.\nLive rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
+        "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.\nReviewed current search-indexed official chronological pages 1–3 and publisher detail pages for visible dated candidates. Direct calendar rendering incomplete; full live window not independently established. Nine eligible event records; duplicate and access-restricted listings dispositioned.\nLive rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.\nDirect index still returns 50 upcoming events without cards; today's search-indexed copy exposes 58 upcoming and dated Dec 11–12 cards including Magda + Art Alfie, Peggy Gou, Spice 99, Dirty Hands and Dahlia Nights. Date-filtered indexed view and page=2 indexed excerpt expose further listings through Dec 19. Counts disagree; not full review.",
         "leads": [
           {
             "url": "https://ra.co/events/se/Stockholm",
@@ -9569,10 +9586,27 @@
             "url": "https://ra.co/events/se/Stockholm",
             "finding": "Live rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
             "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://ra.co/events/se/Stockholm",
+            "finding": "Direct page: 50 upcoming events, no dated cards; today's indexed copy shows 58 and dated Dec 11–12 cards.",
+            "checked_at": "2026-12-06T14:03:33.091Z"
+          },
+          {
+            "url": "https://ra.co/events/se/stockholm?startDate=2026-12-11",
+            "finding": "Today's indexed date-filtered view shows Dec 11–12 events including KIOSK, Younger Than Me, Dahlia Nights and Spice 99.",
+            "checked_at": "2026-12-06T14:03:33.091Z"
+          },
+          {
+            "url": "https://ra.co/events/se/Stockholm?page=2",
+            "finding": "Today's indexed page 2 references Dec 18 and 19; full inventory not yet inspected.",
+            "checked_at": "2026-12-06T14:03:33.091Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://ra.co/events/se/Stockholm"
+          "https://ra.co/events/se/Stockholm",
+          "https://ra.co/events/se/stockholm?startDate=2026-12-11",
+          "https://ra.co/events/se/Stockholm?page=2"
         ]
       },
       "evenemangstockholm": {

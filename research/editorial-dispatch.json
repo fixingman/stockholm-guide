@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T13:05:25.479876+00:00",
-  "draft_blob_sha": "76b2713715522e4d9fea68eacd0d8286c06bd145",
+  "generated_at": "2026-12-06T14:03:50.205884+00:00",
+  "draft_blob_sha": "d13ac492f7e6d5f220e74a78a54ff208f7522b0a",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -53,26 +53,6 @@
   ],
   "jobs": [
     {
-      "source_id": "resident-advisor",
-      "official_url": "https://ra.co/events/se/Stockholm",
-      "first_page_url": "https://ra.co/events/se/Stockholm",
-      "discovery_urls": [
-        "https://ra.co/events/se/Stockholm"
-      ],
-      "saved_lead": {
-        "url": "https://ra.co/events/se/Stockholm",
-        "finding": "Live rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
-        "checked_at": "2026-12-06T12:50:52.170Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://ra.co/events/se/Stockholm"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
-    },
-    {
       "source_id": "startskott-stockholm",
       "official_url": "https://startskott.com/vad-hander-i-stockholm",
       "first_page_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -118,6 +98,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/"
+    },
+    {
+      "source_id": "meetup-stockholm",
+      "official_url": "https://www.meetup.com/find/se--stockholm/",
+      "first_page_url": "https://www.meetup.com/find/se--stockholm/",
+      "discovery_urls": [
+        "https://www.meetup.com/find/se--stockholm/"
+      ],
+      "saved_lead": {
+        "url": "https://www.meetup.com/find/se--stockholm/",
+        "finding": "Popular index displays eight selected cards, see-all link; not complete inventory.",
+        "checked_at": "2026-12-06T12:53:25.995Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.meetup.com/find/se--stockholm/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/"
     }
   ],
   "publication_minimum_met": true,
