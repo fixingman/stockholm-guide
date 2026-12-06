@@ -5,6 +5,29 @@ from editorial_dispatch import make_dispatch
 from editorial_queue import plan
 
 class DispatchTests(unittest.TestCase):
+    def test_known_unresolved_lead_does_not_hide_unexamined_official_alternative(self):
+        now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")
+        primary="https://a.example/events"
+        alternate="https://a.example/calendar"
+        stuck="https://a.example/conflicting-event"
+        registry={"sources":[{"id":"a","official_calendar_url":primary,
+                              "alternate_public_research_urls":[alternate],
+                              "editorial_instructions":"Use the official calendar filter."}]}
+        draft={"issue_number":"007","window_start":"2026-12-06","window_end":"2026-12-19",
+               "research_coverage":{"source_scans":[],"eligible_verified_events":[]},
+               "review_progress":{"index_checks":{"a":{"checked_at":now.isoformat(),
+                   "window_start":"2026-12-06","window_end":"2026-12-19",
+                   "listing_pages":[primary],"unresolved_relevant_leads":[stuck],
+                   "leads":[{"url":stuck,"finding":"Conflicting venue"}]}},
+                   "attempts":{"a":{"count":2,"last_obstacle":"Conflicting venue"}}}}
+        q=plan(draft,registry,now=now)
+        r={"queue":q,"action":"RESUME","planned_publication":"2026-12-06T09:00:00+01:00"}
+        job=make_dispatch(r,draft,json.dumps(draft).encode(),{},registry,now)["jobs"][0]
+        self.assertEqual(job["first_page_url"],alternate)
+        self.assertEqual(job["last_obstacle"],"Conflicting venue")
+        self.assertEqual(job["remaining_urls"],[stuck])
+        self.assertEqual(job["editorial_instructions"],"Use the official calendar filter.")
+
     def test_compact_job_and_rotation(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")
         registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d")]}
