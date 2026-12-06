@@ -1,0 +1,74 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "fallan",
+  "checked_at": "2026-12-06T00:37:49.078Z",
+  "finding": "Exhausted entire date slice and all six original details. Jonas and Cory showtimes and ticket prices established from linked ticket pages. Slakta event verified, price unknown. Market dates established, contradictory Sunday hours remain unresolved; no full review claimed. Candidate records retained in leads pending reconciliation.",
+  "listing_pages": [
+    "https://www.fallan.nu/whats-on"
+  ],
+  "leads": [
+    {
+      "url": "https://www.fallan.nu/whats-on",
+      "finding": "Complete chronological list in window: Dec 6, 12, 13 Eken market; Dec 12 Jonas; Dec 17 Cory Wong and Slakta Comedy. Next event Dec 31.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+      "finding": "Dec 6 date header, 11–16; body says Sunday Dec 5, 12–16. Inconsistent dates/hours.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+      "finding": "Dec 12 header 11–17; body Saturday Dec 12 11–17.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "finding": "Dec 13 header 11–17; body Sunday Dec 13 12–16; conflicting hours.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+      "finding": "Dec 12 doors 19, Fållan, age 18, organizer links Ticketmaster.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/event/440586814",
+      "finding": "Dec 12 show 20:00; 500 SEK including service fee; ticket-selection interface, remaining inventory not established.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/cory-wong",
+      "finding": "Dec 17 doors 19, Fretboard Odyssey with guest musicians, age 18.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/event/1556817079",
+      "finding": "Dec 17 show 20:00; 650 SEK standing including service fee; ticket-selection interface, no inventory guarantee.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+      "finding": "Dec 17 18:30–22:30, BAR15 Stora Skorstensgatan 6, age 18; stand-up, art and music.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    },
+    {
+      "url": "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
+      "finding": "Organizer-linked checkout inaccessible to web tool; exact ticket price and remaining inventory unverified.",
+      "checked_at": "2026-12-06T00:37:49.078Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+    "https://www.fallan.nu/whats-on/slakta-comedy"
+  ],
+  "resolved_urls": [
+    "https://www.fallan.nu/whats-on/jonas-lundqvist",
+    "https://www.fallan.nu/whats-on/cory-wong"
+  ],
+  "last_obstacle": "Market hours conflict in venue pages; organizer site unreadable. Slakta ticket checkout inaccessible; price unknown."
+}
