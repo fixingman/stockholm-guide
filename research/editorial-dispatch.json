@@ -5,34 +5,53 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T12:54:36.769122+00:00",
+  "generated_at": "2026-12-06T13:05:25.479876+00:00",
   "draft_blob_sha": "76b2713715522e4d9fea68eacd0d8286c06bd145",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
-  "registered_count": 49,
-  "pending_count": 18,
-  "jobs": [
+  "registered_count": 46,
+  "pending_count": 15,
+  "actionable_count": 11,
+  "historical_registry_count": 49,
+  "policy_deferred_sources": [
+    {
+      "source_id": "stockholm-filmfestival",
+      "research_tier": "seasonal",
+      "reason": "outside configured season"
+    },
     {
       "source_id": "stockholm-events-cross-index",
-      "official_url": "https://stockholm-events.com/",
-      "first_page_url": "https://stockholm-events.com/",
-      "discovery_urls": [
-        "https://stockholm-events.com/"
-      ],
-      "saved_lead": {
-        "url": "https://stockholm-events.com/",
-        "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
-        "checked_at": "2026-12-06T12:50:06.406Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://stockholm-events.com/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/"
+      "research_tier": "retired",
+      "reason": "retired"
     },
+    {
+      "source_id": "eken-marknad",
+      "research_tier": "retired",
+      "reason": "retired"
+    },
+    {
+      "source_id": "mdt",
+      "research_tier": "fallback",
+      "reason": "documented blocked_after_retry; retry next issue"
+    },
+    {
+      "source_id": "konstrhall-c",
+      "research_tier": "fallback",
+      "reason": "documented blocked_after_retry; retry next issue"
+    },
+    {
+      "source_id": "richter-holtermann",
+      "research_tier": "fallback",
+      "reason": "documented blocked_after_retry; retry next issue"
+    },
+    {
+      "source_id": "opi-lab",
+      "research_tier": "fallback",
+      "reason": "documented blocked_after_retry; retry next issue"
+    }
+  ],
+  "jobs": [
     {
       "source_id": "resident-advisor",
       "official_url": "https://ra.co/events/se/Stockholm",
@@ -76,6 +95,29 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/"
+    },
+    {
+      "source_id": "visit-stockholm",
+      "official_url": "https://www.visitstockholm.com/events/",
+      "first_page_url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+      "discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "saved_lead": {
+        "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+        "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
+        "checked_at": "2026-12-05T17:44:06.662Z"
+      },
+      "saved_checked_at": "2026-12-04T13:45:23+01:00",
+      "unresolved_count": 4,
+      "remaining_urls": [
+        "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+        "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+        "https://www.visitstockholm.com/events/",
+        "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/"
     }
   ],
   "publication_minimum_met": true,

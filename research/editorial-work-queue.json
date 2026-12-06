@@ -6,15 +6,54 @@
   "queue": {
     "publication_minimum_met": true,
     "minimum_reviewed_count": 18,
-    "target_reviewed_count": 49,
+    "target_reviewed_count": 46,
     "issue_number": "007",
     "window_start": "2026-12-06",
     "window_end": "2026-12-19",
     "stage": "CURATE",
-    "registry_count": 49,
+    "registry_count": 46,
     "reviewed_count": 31,
-    "blocked_count": 7,
-    "pending_count": 18,
+    "blocked_count": 4,
+    "pending_count": 15,
+    "historical_registry_count": 49,
+    "policy_deferred_count": 7,
+    "policy_deferred_sources": [
+      {
+        "source_id": "stockholm-filmfestival",
+        "research_tier": "seasonal",
+        "reason": "outside configured season"
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "research_tier": "retired",
+        "reason": "retired"
+      },
+      {
+        "source_id": "eken-marknad",
+        "research_tier": "retired",
+        "reason": "retired"
+      },
+      {
+        "source_id": "mdt",
+        "research_tier": "fallback",
+        "reason": "documented blocked_after_retry; retry next issue"
+      },
+      {
+        "source_id": "konstrhall-c",
+        "research_tier": "fallback",
+        "reason": "documented blocked_after_retry; retry next issue"
+      },
+      {
+        "source_id": "richter-holtermann",
+        "research_tier": "fallback",
+        "reason": "documented blocked_after_retry; retry next issue"
+      },
+      {
+        "source_id": "opi-lab",
+        "research_tier": "fallback",
+        "reason": "documented blocked_after_retry; retry next issue"
+      }
+    ],
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -50,16 +89,14 @@
     ],
     "blocked_ids": [
       "mdt",
-      "stockholm-filmfestival",
       "konstrhall-c",
-      "stockholm-events-cross-index",
       "richter-holtermann",
-      "opi-lab",
-      "eken-marknad"
+      "opi-lab"
     ],
     "next_sources": [
       {
         "source_id": "luma-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://luma.com/stockholm",
         "discovery_urls": [
           "https://luma.com/stockholm",
@@ -518,6 +555,7 @@
       },
       {
         "source_id": "resident-advisor",
+        "research_tier": "core",
         "official_calendar_url": "https://ra.co/events/se/Stockholm",
         "discovery_urls": [
           "https://ra.co/events/se/Stockholm"
@@ -695,6 +733,7 @@
       },
       {
         "source_id": "frim-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
           "https://frim-stockholm.se/en/events"
@@ -967,6 +1006,7 @@
       },
       {
         "source_id": "thirdplace-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
           "https://luma.com/ThirdPlaceSTHLM"
@@ -1163,6 +1203,7 @@
       },
       {
         "source_id": "startskott-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
         "discovery_urls": [
           "https://startskott.com/vad-hander-i-stockholm"
@@ -1252,6 +1293,7 @@
       },
       {
         "source_id": "visit-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
@@ -1348,6 +1390,7 @@
       },
       {
         "source_id": "meetup-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
         "discovery_urls": [
           "https://www.meetup.com/find/se--stockholm/"
@@ -1418,6 +1461,7 @@
       },
       {
         "source_id": "kulturhuset",
+        "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
         "discovery_urls": [
           "https://kulturhusetstadsteatern.se/"
@@ -1489,6 +1533,7 @@
       },
       {
         "source_id": "tickster-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
         "discovery_urls": [
           "https://www.tickster.com/se/sv/events/in/stockholm"
@@ -1577,6 +1622,7 @@
       },
       {
         "source_id": "nattljud",
+        "research_tier": "core",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
           "https://nattljud.se/en"
@@ -1646,6 +1692,7 @@
       },
       {
         "source_id": "evenemangstockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.evenemangstockholm.se/karta",
         "discovery_urls": [
           "https://www.evenemangstockholm.se/karta"
@@ -1705,579 +1752,12 @@
         "attempts": 4,
         "last_obstacle": "Alternative inventory accessible but full date slice and originals not reconciled.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "source_packet": "research/source-packets/mdt.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.\nVerified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.\nDirect open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window. Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Direct calendar open unavailable; indexed result shows December 2026 and Dec2 First Run.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kommande",
-              "finding": "Direct upcoming page unavailable; indexed results indicate Dec9 Cultural Policy Gathering III.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/en/calendar",
-              "finding": "English calendar inaccessible.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Original coorganizer page explicitly confirms Dec9 2026 at Höjden Studios in Älvsjö, open dance class 9:15–10:45 free and open to all; symposium 11–16, registration requested, lunch/fika included; MDT, Höjden and Danscentrum named.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Direct open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kommande",
-              "finding": "Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar"
-          ],
-          "latest_followup_at": "2026-12-06T12:50:52.170Z"
-        },
-        "resume_hint": null,
-        "attempts": 4,
-        "last_obstacle": "Calendar and upcoming page unavailable directly."
-      },
-      {
-        "source_id": "stockholm-filmfestival",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-        "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
-        ],
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "attempted_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.\nOfficial festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.\nActual direct read: JS-disabled shell only. Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates. Actual direct read: JS-disabled shell, no dates. Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.\nJavaScript-disabled fallback, no dated programme. Same fallback; indexed official preview page mentions November 6 release, no verified December date. Indexed official FAQ confirms main festival 11–22 November 2026, outside issue. Indexed article says Tuesday Dec 16 and film year 2025; Dec 16 2026 is Wednesday, so not verified as current event; members-only.",
-          "leads": [
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Festival Nov 11–22; year-round member screenings."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Indexed archive; direct read JS-only."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "JavaScript disabled shell; member previews described without dates.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "Official festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "Actual direct read: JS-disabled shell only.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/forhandsvisningar",
-              "finding": "Actual direct read: JS-disabled shell, no dates.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "JavaScript-disabled fallback, no dated programme.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Same fallback; indexed official preview page mentions November 6 release, no verified December date.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Indexed official FAQ confirms main festival 11–22 November 2026, outside issue.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/artiklar/artikel/nasta-medlemsvisning-nouvelle-vague",
-              "finding": "Indexed article says Tuesday Dec 16 and film year 2025; Dec 16 2026 is Wednesday, so not verified as current event; members-only.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/forhandsvisningar"
-          ],
-          "latest_followup_at": "2026-12-06T12:53:25.995Z"
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/forhandsvisningar"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 5,
-        "last_obstacle": "Current-year member preview programme cannot be exhaustively established."
-      },
-      {
-        "source_id": "konstrhall-c",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://konsthallc.se/",
-            "https://www.konsthallc.se/"
-          ],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.\nFresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.\nRedirected to www and only Loading text. Redirect target displays Loading only.",
-          "leads": [
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Official homepage redirects to www and renders Loading... only.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
-              "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Redirect to www; one-line Loading... response.",
-              "checked_at": "2026-12-06T08:05:07.240Z"
-            },
-            {
-              "url": "https://www.konsthallc.se/",
-              "finding": "Rendered text contains only Loading...; no dates or events.",
-              "checked_at": "2026-12-06T08:05:07.240Z"
-            },
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Redirected to www and only Loading text.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.konsthallc.se/",
-              "finding": "Redirect target displays Loading only.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "latest_followup_at": "2026-12-06T12:53:25.995Z"
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://konsthallc.se/",
-            "https://www.konsthallc.se/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 4,
-        "last_obstacle": "No new official dated inventory; alternative broad search yielded other galleries, not current official exhibition."
-      },
-      {
-        "source_id": "stockholm-events-cross-index",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:50:06.406Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stockholm-events.com/"
-          ],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.\nDirect open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
-          "leads": [
-            {
-              "url": "https://stockholm-events.com/",
-              "finding": "Direct retry returns no readable lines; no coverage claim.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://stockholm-events.com/",
-              "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
-              "checked_at": "2026-12-06T12:50:06.406Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://stockholm-events.com/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 3,
-        "last_obstacle": "Live calendar unreadable; indexed excerpt incomplete and originals pending."
-      },
-      {
-        "source_id": "richter-holtermann",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:53:25.995Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.richterholtermann.com/"
-          ],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.\nDirect official homepage inaccessible; indexed official text confirms November 12 opening. Secondary Konstindex gives November 13–December 5, outside window; no official closing date or successor confirmed.\nDirect open inaccessible; indexed official homepage crawled 3 weeks ago still lists Postliminal, no closing date. Indexed past exhibitions page contains historical shows; no verified successor in current issue.",
-          "leads": [
-            {
-              "url": "https://www.richterholtermann.com/",
-              "finding": "Official homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
-              "finding": "Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.richterholtermann.com/",
-              "finding": "Direct open failed; indexed official text confirms November 12 opening, no closing date.",
-              "checked_at": "2026-12-06T08:49:00+00:00"
-            },
-            {
-              "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
-              "finding": "Secondary listing explicitly dates exhibition November 13–December 5 2026.",
-              "checked_at": "2026-12-06T08:49:00+00:00"
-            },
-            {
-              "url": "https://www.richterholtermann.com/",
-              "finding": "Direct open inaccessible; indexed official homepage crawled 3 weeks ago still lists Postliminal, no closing date.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.richterholtermann.com/gallery",
-              "finding": "Indexed past exhibitions page contains historical shows; no verified successor in current issue.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.richterholtermann.com/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 4,
-        "last_obstacle": "No live official date or current exhibition inventory."
-      },
-      {
-        "source_id": "opi-lab",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.of-public-interest.com/calendar",
-        "discovery_urls": [
-          "https://www.of-public-interest.com/calendar"
-        ],
-        "source_packet": "research/source-packets/opi-lab.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:53:25.995Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "attempted_urls": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.\nOfficial calendar links to actual embedded calendar; iframe returns Preview Disabled for This Session, not event inventory.\nOfficial page exposes event calendar iframe; venue address Gröndalsvägen 1. Actual embedded calendar opened; five lines, no dated programme.",
-          "leads": [
-            {
-              "url": "https://www.of-public-interest.com/calendar",
-              "finding": "Official calendar loads iframe rather than text schedule.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-              "finding": "Linked iframe reports Preview Disabled for This Session; current program not readable.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.of-public-interest.com/calendar",
-              "finding": "Official calendar exposes iframe link and venue address Gröndalsvägen 1.",
-              "checked_at": "2026-12-06T08:49:00Z"
-            },
-            {
-              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-              "finding": "Embedded calendar returns Preview Disabled for This Session.",
-              "checked_at": "2026-12-06T08:49:00Z"
-            },
-            {
-              "url": "https://www.of-public-interest.com/calendar",
-              "finding": "Official page exposes event calendar iframe; venue address Gröndalsvägen 1.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-              "finding": "Actual embedded calendar opened; five lines, no dated programme.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar",
-            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar",
-            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 4,
-        "last_obstacle": "Calendar inventory not available in readable text."
-      },
-      {
-        "source_id": "eken-marknad",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.ekenmarknad.se/",
-        "discovery_urls": [
-          "https://www.ekenmarknad.se/"
-        ],
-        "source_packet": "research/source-packets/eken-marknad.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:50:52.170Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.fallan.nu/whats-on",
-            "https://www.ekenmarknad.se/"
-          ],
-          "attempted_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.\nActual direct retry: zero readable lines. Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch. Dec 12 header/body agree 11–17; door tickets. Dec 13 header 11–17; body 12–16. Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours. Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.\nDirect organizer site zero readable lines. Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header. Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
-          "leads": [
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "No readable lines from official domain.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on",
-              "finding": "Fållan venue calendar lists three in-window market days but times conflict with saved details.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "Organizer website opened again; no readable content returned.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Venue date header Dec 6 11–16; body Sunday Dec 5 12–16. Conflict.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Venue date header and body Dec 12 11–17 agree.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Venue date header Dec 13 11–17; body Sunday Dec 13 12–16. Conflict.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "Actual direct retry: zero readable lines.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 header/body agree 11–17; door tickets.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17; body 12–16.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/events/eken-julmarknad/next/",
-              "finding": "Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.mitti.se/nyheter/tva-helger-med-julmarknad-i-slaktis-6.3.395641.8b6ae2eb4b",
-              "finding": "Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "Direct organizer site zero readable lines.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.fallan.nu/whats-on",
-            "https://www.ekenmarknad.se/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 5,
-        "last_obstacle": "Conflicting times/dates and inaccessible organizer."
       }
     ],
     "research_batch": [
       {
         "source_id": "luma-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://luma.com/stockholm",
         "discovery_urls": [
           "https://luma.com/stockholm",
@@ -2736,6 +2216,7 @@
       },
       {
         "source_id": "resident-advisor",
+        "research_tier": "core",
         "official_calendar_url": "https://ra.co/events/se/Stockholm",
         "discovery_urls": [
           "https://ra.co/events/se/Stockholm"
@@ -2913,6 +2394,7 @@
       },
       {
         "source_id": "frim-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
           "https://frim-stockholm.se/en/events"
@@ -3185,6 +2667,7 @@
       },
       {
         "source_id": "thirdplace-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
           "https://luma.com/ThirdPlaceSTHLM"
@@ -3381,6 +2864,7 @@
       },
       {
         "source_id": "startskott-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
         "discovery_urls": [
           "https://startskott.com/vad-hander-i-stockholm"
@@ -3470,6 +2954,7 @@
       },
       {
         "source_id": "visit-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
@@ -3569,6 +3054,7 @@
       [
         {
           "source_id": "luma-stockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://luma.com/stockholm",
           "discovery_urls": [
             "https://luma.com/stockholm",
@@ -4027,6 +3513,7 @@
         },
         {
           "source_id": "resident-advisor",
+          "research_tier": "core",
           "official_calendar_url": "https://ra.co/events/se/Stockholm",
           "discovery_urls": [
             "https://ra.co/events/se/Stockholm"
@@ -4204,6 +3691,7 @@
         },
         {
           "source_id": "frim-stockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
           "discovery_urls": [
             "https://frim-stockholm.se/en/events"
@@ -4476,6 +3964,7 @@
         },
         {
           "source_id": "thirdplace-stockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
           "discovery_urls": [
             "https://luma.com/ThirdPlaceSTHLM"
@@ -4672,6 +4161,7 @@
         },
         {
           "source_id": "startskott-stockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
           "discovery_urls": [
             "https://startskott.com/vad-hander-i-stockholm"
@@ -4761,6 +4251,7 @@
         },
         {
           "source_id": "visit-stockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
           "discovery_urls": [
             "https://www.visitstockholm.com/events/"
@@ -4859,6 +4350,7 @@
       [
         {
           "source_id": "meetup-stockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
           "discovery_urls": [
             "https://www.meetup.com/find/se--stockholm/"
@@ -4929,6 +4421,7 @@
         },
         {
           "source_id": "kulturhuset",
+          "research_tier": "core",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
           "discovery_urls": [
             "https://kulturhusetstadsteatern.se/"
@@ -5000,6 +4493,7 @@
         },
         {
           "source_id": "tickster-stockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
           "discovery_urls": [
             "https://www.tickster.com/se/sv/events/in/stockholm"
@@ -5088,6 +4582,7 @@
         },
         {
           "source_id": "nattljud",
+          "research_tier": "core",
           "official_calendar_url": "https://nattljud.se/en",
           "discovery_urls": [
             "https://nattljud.se/en"
@@ -5157,6 +4652,7 @@
         },
         {
           "source_id": "evenemangstockholm",
+          "research_tier": "core",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
           "discovery_urls": [
             "https://www.evenemangstockholm.se/karta"
@@ -5216,585 +4712,14 @@
           "attempts": 4,
           "last_obstacle": "Alternative inventory accessible but full date slice and originals not reconciled.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "mdt",
-          "reason": "retry documented blocked source via official alternatives",
-          "official_calendar_url": "https://mdtsthlm.se/kalender",
-          "discovery_urls": [
-            "https://mdtsthlm.se/kalender"
-          ],
-          "source_packet": "research/source-packets/mdt.json",
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://mdtsthlm.se/cultural-policy-gathering-iii"
-            ],
-            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.\nVerified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.\nDirect open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window. Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
-            "leads": [
-              {
-                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-              },
-              {
-                "url": "https://mdtsthlm.se/kalender",
-                "finding": "Actual direct retry: URL not accessible via web tool.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              },
-              {
-                "url": "https://mdtsthlm.se/kalender",
-                "finding": "Direct calendar open unavailable; indexed result shows December 2026 and Dec2 First Run.",
-                "checked_at": "2026-12-06T09:36:35.744Z"
-              },
-              {
-                "url": "https://mdtsthlm.se/kommande",
-                "finding": "Direct upcoming page unavailable; indexed results indicate Dec9 Cultural Policy Gathering III.",
-                "checked_at": "2026-12-06T09:36:35.744Z"
-              },
-              {
-                "url": "https://mdtsthlm.se/en/calendar",
-                "finding": "English calendar inaccessible.",
-                "checked_at": "2026-12-06T09:36:35.744Z"
-              },
-              {
-                "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-                "finding": "Original coorganizer page explicitly confirms Dec9 2026 at Höjden Studios in Älvsjö, open dance class 9:15–10:45 free and open to all; symposium 11–16, registration requested, lunch/fika included; MDT, Höjden and Danscentrum named.",
-                "checked_at": "2026-12-06T09:36:35.744Z"
-              },
-              {
-                "url": "https://mdtsthlm.se/kalender",
-                "finding": "Direct open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              },
-              {
-                "url": "https://mdtsthlm.se/kommande",
-                "finding": "Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar"
-            ],
-            "latest_followup_at": "2026-12-06T12:50:52.170Z"
-          },
-          "resume_hint": null,
-          "attempts": 4,
-          "last_obstacle": "Calendar and upcoming page unavailable directly."
-        }
-      ],
-      [
-        {
-          "source_id": "stockholm-filmfestival",
-          "reason": "retry documented blocked source via official alternatives",
-          "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-          "discovery_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival"
-          ],
-          "source_packet": "research/source-packets/stockholm-filmfestival.json",
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.stockholmfilmfestival.se/en/festival",
-              "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-            ],
-            "attempted_urls": [
-              "https://www.stockholmfilmfestival.se/en/festival",
-              "https://www.stockholmfilmfestival.se/festival",
-              "https://www.stockholmfilmfestival.se/en/",
-              "https://www.stockholmfilmfestival.se/",
-              "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-            ],
-            "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.\nOfficial festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.\nActual direct read: JS-disabled shell only. Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates. Actual direct read: JS-disabled shell, no dates. Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.\nJavaScript-disabled fallback, no dated programme. Same fallback; indexed official preview page mentions November 6 release, no verified December date. Indexed official FAQ confirms main festival 11–22 November 2026, outside issue. Indexed article says Tuesday Dec 16 and film year 2025; Dec 16 2026 is Wednesday, so not verified as current event; members-only.",
-            "leads": [
-              {
-                "url": "https://www.stockholmfilmfestival.se/faq",
-                "finding": "Festival Nov 11–22; year-round member screenings."
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-                "finding": "Indexed archive; direct read JS-only."
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/festival",
-                "finding": "JavaScript disabled shell; member previews described without dates.",
-                "checked_at": "2026-12-05T17:44:47.813Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/festival",
-                "finding": "Official festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
-                "checked_at": "2026-12-05T17:56:23.676Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/festival",
-                "finding": "Actual direct read: JS-disabled shell only.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-                "finding": "Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/forhandsvisningar",
-                "finding": "Actual direct read: JS-disabled shell, no dates.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/faq",
-                "finding": "Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/festival",
-                "finding": "JavaScript-disabled fallback, no dated programme.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-                "finding": "Same fallback; indexed official preview page mentions November 6 release, no verified December date.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/faq",
-                "finding": "Indexed official FAQ confirms main festival 11–22 November 2026, outside issue.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.stockholmfilmfestival.se/artiklar/artikel/nasta-medlemsvisning-nouvelle-vague",
-                "finding": "Indexed article says Tuesday Dec 16 and film year 2025; Dec 16 2026 is Wednesday, so not verified as current event; members-only.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.stockholmfilmfestival.se/faq",
-              "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "https://www.stockholmfilmfestival.se/en/festival",
-              "https://www.stockholmfilmfestival.se/festival",
-              "https://www.stockholmfilmfestival.se/en/",
-              "https://www.stockholmfilmfestival.se/",
-              "https://www.stockholmfilmfestival.se/forhandsvisningar"
-            ],
-            "latest_followup_at": "2026-12-06T12:53:25.995Z"
-          },
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "examined_listing_pages": [
-              "https://www.stockholmfilmfestival.se/en/festival",
-              "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.stockholmfilmfestival.se/faq",
-              "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "https://www.stockholmfilmfestival.se/en/festival",
-              "https://www.stockholmfilmfestival.se/festival",
-              "https://www.stockholmfilmfestival.se/en/",
-              "https://www.stockholmfilmfestival.se/",
-              "https://www.stockholmfilmfestival.se/forhandsvisningar"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "attempts": 5,
-          "last_obstacle": "Current-year member preview programme cannot be exhaustively established."
-        },
-        {
-          "source_id": "konstrhall-c",
-          "reason": "retry documented blocked source via official alternatives",
-          "official_calendar_url": "https://konsthallc.se/",
-          "discovery_urls": [
-            "https://konsthallc.se/"
-          ],
-          "source_packet": "research/source-packets/konstrhall-c.json",
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://konsthallc.se/",
-              "https://www.konsthallc.se/"
-            ],
-            "attempted_urls": [
-              "https://konsthallc.se/"
-            ],
-            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.\nFresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.\nRedirected to www and only Loading text. Redirect target displays Loading only.",
-            "leads": [
-              {
-                "url": "https://konsthallc.se/",
-                "finding": "Official homepage redirects to www and renders Loading... only.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
-                "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://konsthallc.se/",
-                "finding": "Redirect to www; one-line Loading... response.",
-                "checked_at": "2026-12-06T08:05:07.240Z"
-              },
-              {
-                "url": "https://www.konsthallc.se/",
-                "finding": "Rendered text contains only Loading...; no dates or events.",
-                "checked_at": "2026-12-06T08:05:07.240Z"
-              },
-              {
-                "url": "https://konsthallc.se/",
-                "finding": "Redirected to www and only Loading text.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.konsthallc.se/",
-                "finding": "Redirect target displays Loading only.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://konsthallc.se/"
-            ],
-            "latest_followup_at": "2026-12-06T12:53:25.995Z"
-          },
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "examined_listing_pages": [
-              "https://konsthallc.se/",
-              "https://www.konsthallc.se/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://konsthallc.se/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "attempts": 4,
-          "last_obstacle": "No new official dated inventory; alternative broad search yielded other galleries, not current official exhibition."
-        },
-        {
-          "source_id": "stockholm-events-cross-index",
-          "reason": "retry documented blocked source via official alternatives",
-          "official_calendar_url": "https://stockholm-events.com/",
-          "discovery_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-06T12:50:06.406Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://stockholm-events.com/"
-            ],
-            "attempted_urls": [
-              "https://stockholm-events.com/"
-            ],
-            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.\nDirect open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
-            "leads": [
-              {
-                "url": "https://stockholm-events.com/",
-                "finding": "Direct retry returns no readable lines; no coverage claim.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              },
-              {
-                "url": "https://stockholm-events.com/",
-                "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
-                "checked_at": "2026-12-06T12:50:06.406Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://stockholm-events.com/"
-            ]
-          },
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://stockholm-events.com/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://stockholm-events.com/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "attempts": 3,
-          "last_obstacle": "Live calendar unreadable; indexed excerpt incomplete and originals pending."
-        },
-        {
-          "source_id": "richter-holtermann",
-          "reason": "retry documented blocked source via official alternatives",
-          "official_calendar_url": "https://www.richterholtermann.com/",
-          "discovery_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "source_packet": "research/source-packets/richter-holtermann.json",
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-06T12:53:25.995Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.richterholtermann.com/"
-            ],
-            "attempted_urls": [
-              "https://www.richterholtermann.com/"
-            ],
-            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.\nDirect official homepage inaccessible; indexed official text confirms November 12 opening. Secondary Konstindex gives November 13–December 5, outside window; no official closing date or successor confirmed.\nDirect open inaccessible; indexed official homepage crawled 3 weeks ago still lists Postliminal, no closing date. Indexed past exhibitions page contains historical shows; no verified successor in current issue.",
-            "leads": [
-              {
-                "url": "https://www.richterholtermann.com/",
-                "finding": "Official homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
-                "finding": "Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://www.richterholtermann.com/",
-                "finding": "Direct open failed; indexed official text confirms November 12 opening, no closing date.",
-                "checked_at": "2026-12-06T08:49:00+00:00"
-              },
-              {
-                "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
-                "finding": "Secondary listing explicitly dates exhibition November 13–December 5 2026.",
-                "checked_at": "2026-12-06T08:49:00+00:00"
-              },
-              {
-                "url": "https://www.richterholtermann.com/",
-                "finding": "Direct open inaccessible; indexed official homepage crawled 3 weeks ago still lists Postliminal, no closing date.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.richterholtermann.com/gallery",
-                "finding": "Indexed past exhibitions page contains historical shows; no verified successor in current issue.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.richterholtermann.com/"
-            ]
-          },
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.richterholtermann.com/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.richterholtermann.com/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "attempts": 4,
-          "last_obstacle": "No live official date or current exhibition inventory."
-        },
-        {
-          "source_id": "opi-lab",
-          "reason": "retry documented blocked source via official alternatives",
-          "official_calendar_url": "https://www.of-public-interest.com/calendar",
-          "discovery_urls": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "source_packet": "research/source-packets/opi-lab.json",
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-06T12:53:25.995Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.of-public-interest.com/calendar"
-            ],
-            "attempted_urls": [
-              "https://www.of-public-interest.com/calendar"
-            ],
-            "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.\nOfficial calendar links to actual embedded calendar; iframe returns Preview Disabled for This Session, not event inventory.\nOfficial page exposes event calendar iframe; venue address Gröndalsvägen 1. Actual embedded calendar opened; five lines, no dated programme.",
-            "leads": [
-              {
-                "url": "https://www.of-public-interest.com/calendar",
-                "finding": "Official calendar loads iframe rather than text schedule.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-                "finding": "Linked iframe reports Preview Disabled for This Session; current program not readable.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://www.of-public-interest.com/calendar",
-                "finding": "Official calendar exposes iframe link and venue address Gröndalsvägen 1.",
-                "checked_at": "2026-12-06T08:49:00Z"
-              },
-              {
-                "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-                "finding": "Embedded calendar returns Preview Disabled for This Session.",
-                "checked_at": "2026-12-06T08:49:00Z"
-              },
-              {
-                "url": "https://www.of-public-interest.com/calendar",
-                "finding": "Official page exposes event calendar iframe; venue address Gröndalsvägen 1.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-                "finding": "Actual embedded calendar opened; five lines, no dated programme.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.of-public-interest.com/calendar",
-              "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
-            ]
-          },
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.of-public-interest.com/calendar"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.of-public-interest.com/calendar",
-              "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "attempts": 4,
-          "last_obstacle": "Calendar inventory not available in readable text."
-        },
-        {
-          "source_id": "eken-marknad",
-          "reason": "retry documented blocked source via official alternatives",
-          "official_calendar_url": "https://www.ekenmarknad.se/",
-          "discovery_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "source_packet": "research/source-packets/eken-marknad.json",
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-06T12:50:52.170Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.fallan.nu/whats-on",
-              "https://www.ekenmarknad.se/"
-            ],
-            "attempted_urls": [
-              "https://www.ekenmarknad.se/"
-            ],
-            "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.\nActual direct retry: zero readable lines. Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch. Dec 12 header/body agree 11–17; door tickets. Dec 13 header 11–17; body 12–16. Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours. Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.\nDirect organizer site zero readable lines. Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header. Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
-            "leads": [
-              {
-                "url": "https://www.ekenmarknad.se/",
-                "finding": "No readable lines from official domain.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on",
-                "finding": "Fållan venue calendar lists three in-window market days but times conflict with saved details.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              },
-              {
-                "url": "https://www.ekenmarknad.se/",
-                "finding": "Organizer website opened again; no readable content returned.",
-                "checked_at": "2026-12-06T00:37:59.098Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-                "finding": "Venue date header Dec 6 11–16; body Sunday Dec 5 12–16. Conflict.",
-                "checked_at": "2026-12-06T00:37:59.098Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-                "finding": "Venue date header and body Dec 12 11–17 agree.",
-                "checked_at": "2026-12-06T00:37:59.098Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-                "finding": "Venue date header Dec 13 11–17; body Sunday Dec 13 12–16. Conflict.",
-                "checked_at": "2026-12-06T00:37:59.098Z"
-              },
-              {
-                "url": "https://www.ekenmarknad.se/",
-                "finding": "Actual direct retry: zero readable lines.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-                "finding": "Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-                "finding": "Dec 12 header/body agree 11–17; door tickets.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-                "finding": "Dec 13 header 11–17; body 12–16.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.visitstockholm.com/events/eken-julmarknad/next/",
-                "finding": "Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.mitti.se/nyheter/tva-helger-med-julmarknad-i-slaktis-6.3.395641.8b6ae2eb4b",
-                "finding": "Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
-                "checked_at": "2026-12-06T00:53:05.512Z"
-              },
-              {
-                "url": "https://www.ekenmarknad.se/",
-                "finding": "Direct organizer site zero readable lines.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-                "finding": "Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-                "finding": "Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.ekenmarknad.se/",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
-            ]
-          },
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.fallan.nu/whats-on",
-              "https://www.ekenmarknad.se/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.ekenmarknad.se/",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "attempts": 5,
-          "last_obstacle": "Conflicting times/dates and inaccessible organizer."
         }
       ]
     ],
-    "actionable_count": 18,
+    "actionable_count": 11,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
       "kulturhuset",
-      "stockholm-filmfestival",
       "visit-stockholm",
       "konstrhall-c",
       "nattljud",
@@ -5803,18 +4728,17 @@
       "luma-stockholm",
       "meetup-stockholm",
       "tickster-stockholm",
-      "stockholm-events-cross-index",
       "richter-holtermann",
       "opi-lab",
-      "eken-marknad",
       "frim-stockholm",
       "thirdplace-stockholm",
       "startskott-stockholm"
     ],
-    "batch_note": "Execute all remaining waves, not just wave one. After each source commit, reload the canonical draft, exclude run-local attempted IDs, and continue. Partial/blocked sources remain outstanding; no source or candidate completion quota.",
+    "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
       {
         "source_id": "luma-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://luma.com/stockholm",
         "discovery_urls": [
           "https://luma.com/stockholm",
@@ -6273,6 +5197,7 @@
       },
       {
         "source_id": "resident-advisor",
+        "research_tier": "core",
         "official_calendar_url": "https://ra.co/events/se/Stockholm",
         "discovery_urls": [
           "https://ra.co/events/se/Stockholm"
@@ -6450,6 +5375,7 @@
       },
       {
         "source_id": "frim-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
         "discovery_urls": [
           "https://frim-stockholm.se/en/events"
@@ -6722,6 +5648,7 @@
       },
       {
         "source_id": "thirdplace-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
           "https://luma.com/ThirdPlaceSTHLM"
@@ -6918,6 +5845,7 @@
       },
       {
         "source_id": "startskott-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
         "discovery_urls": [
           "https://startskott.com/vad-hander-i-stockholm"
@@ -7007,6 +5935,7 @@
       },
       {
         "source_id": "visit-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
@@ -7103,6 +6032,7 @@
       },
       {
         "source_id": "meetup-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
         "discovery_urls": [
           "https://www.meetup.com/find/se--stockholm/"
@@ -7173,6 +6103,7 @@
       },
       {
         "source_id": "kulturhuset",
+        "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
         "discovery_urls": [
           "https://kulturhusetstadsteatern.se/"
@@ -7244,6 +6175,7 @@
       },
       {
         "source_id": "tickster-stockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
         "discovery_urls": [
           "https://www.tickster.com/se/sv/events/in/stockholm"
@@ -7332,6 +6264,7 @@
       },
       {
         "source_id": "nattljud",
+        "research_tier": "core",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
           "https://nattljud.se/en"
@@ -7401,6 +6334,7 @@
       },
       {
         "source_id": "evenemangstockholm",
+        "research_tier": "core",
         "official_calendar_url": "https://www.evenemangstockholm.se/karta",
         "discovery_urls": [
           "https://www.evenemangstockholm.se/karta"
@@ -7460,582 +6394,14 @@
         "attempts": 4,
         "last_obstacle": "Alternative inventory accessible but full date slice and originals not reconciled.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "source_packet": "research/source-packets/mdt.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.\nVerified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.\nDirect open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window. Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Direct calendar open unavailable; indexed result shows December 2026 and Dec2 First Run.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kommande",
-              "finding": "Direct upcoming page unavailable; indexed results indicate Dec9 Cultural Policy Gathering III.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/en/calendar",
-              "finding": "English calendar inaccessible.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Original coorganizer page explicitly confirms Dec9 2026 at Höjden Studios in Älvsjö, open dance class 9:15–10:45 free and open to all; symposium 11–16, registration requested, lunch/fika included; MDT, Höjden and Danscentrum named.",
-              "checked_at": "2026-12-06T09:36:35.744Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Direct open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://mdtsthlm.se/kommande",
-              "finding": "Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar"
-          ],
-          "latest_followup_at": "2026-12-06T12:50:52.170Z"
-        },
-        "resume_hint": null,
-        "attempts": 4,
-        "last_obstacle": "Calendar and upcoming page unavailable directly."
-      },
-      {
-        "source_id": "stockholm-filmfestival",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-        "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
-        ],
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "attempted_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.\nOfficial festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.\nActual direct read: JS-disabled shell only. Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates. Actual direct read: JS-disabled shell, no dates. Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.\nJavaScript-disabled fallback, no dated programme. Same fallback; indexed official preview page mentions November 6 release, no verified December date. Indexed official FAQ confirms main festival 11–22 November 2026, outside issue. Indexed article says Tuesday Dec 16 and film year 2025; Dec 16 2026 is Wednesday, so not verified as current event; members-only.",
-          "leads": [
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Festival Nov 11–22; year-round member screenings."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Indexed archive; direct read JS-only."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "JavaScript disabled shell; member previews described without dates.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "Official festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "Actual direct read: JS-disabled shell only.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/forhandsvisningar",
-              "finding": "Actual direct read: JS-disabled shell, no dates.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "JavaScript-disabled fallback, no dated programme.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Same fallback; indexed official preview page mentions November 6 release, no verified December date.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Indexed official FAQ confirms main festival 11–22 November 2026, outside issue.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/artiklar/artikel/nasta-medlemsvisning-nouvelle-vague",
-              "finding": "Indexed article says Tuesday Dec 16 and film year 2025; Dec 16 2026 is Wednesday, so not verified as current event; members-only.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/forhandsvisningar"
-          ],
-          "latest_followup_at": "2026-12-06T12:53:25.995Z"
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/forhandsvisningar"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 5,
-        "last_obstacle": "Current-year member preview programme cannot be exhaustively established."
-      },
-      {
-        "source_id": "konstrhall-c",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://konsthallc.se/",
-            "https://www.konsthallc.se/"
-          ],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.\nFresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.\nRedirected to www and only Loading text. Redirect target displays Loading only.",
-          "leads": [
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Official homepage redirects to www and renders Loading... only.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
-              "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Redirect to www; one-line Loading... response.",
-              "checked_at": "2026-12-06T08:05:07.240Z"
-            },
-            {
-              "url": "https://www.konsthallc.se/",
-              "finding": "Rendered text contains only Loading...; no dates or events.",
-              "checked_at": "2026-12-06T08:05:07.240Z"
-            },
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Redirected to www and only Loading text.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.konsthallc.se/",
-              "finding": "Redirect target displays Loading only.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "latest_followup_at": "2026-12-06T12:53:25.995Z"
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://konsthallc.se/",
-            "https://www.konsthallc.se/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 4,
-        "last_obstacle": "No new official dated inventory; alternative broad search yielded other galleries, not current official exhibition."
-      },
-      {
-        "source_id": "stockholm-events-cross-index",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://stockholm-events.com/",
-        "discovery_urls": [
-          "https://stockholm-events.com/"
-        ],
-        "source_packet": "research/source-packets/stockholm-events-cross-index.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:50:06.406Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://stockholm-events.com/"
-          ],
-          "attempted_urls": [
-            "https://stockholm-events.com/"
-          ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.\nDirect open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
-          "leads": [
-            {
-              "url": "https://stockholm-events.com/",
-              "finding": "Direct retry returns no readable lines; no coverage claim.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://stockholm-events.com/",
-              "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
-              "checked_at": "2026-12-06T12:50:06.406Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://stockholm-events.com/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm-events.com/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 3,
-        "last_obstacle": "Live calendar unreadable; indexed excerpt incomplete and originals pending."
-      },
-      {
-        "source_id": "richter-holtermann",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.richterholtermann.com/",
-        "discovery_urls": [
-          "https://www.richterholtermann.com/"
-        ],
-        "source_packet": "research/source-packets/richter-holtermann.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:53:25.995Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.richterholtermann.com/"
-          ],
-          "attempted_urls": [
-            "https://www.richterholtermann.com/"
-          ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.\nDirect official homepage inaccessible; indexed official text confirms November 12 opening. Secondary Konstindex gives November 13–December 5, outside window; no official closing date or successor confirmed.\nDirect open inaccessible; indexed official homepage crawled 3 weeks ago still lists Postliminal, no closing date. Indexed past exhibitions page contains historical shows; no verified successor in current issue.",
-          "leads": [
-            {
-              "url": "https://www.richterholtermann.com/",
-              "finding": "Official homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
-              "finding": "Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.richterholtermann.com/",
-              "finding": "Direct open failed; indexed official text confirms November 12 opening, no closing date.",
-              "checked_at": "2026-12-06T08:49:00+00:00"
-            },
-            {
-              "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
-              "finding": "Secondary listing explicitly dates exhibition November 13–December 5 2026.",
-              "checked_at": "2026-12-06T08:49:00+00:00"
-            },
-            {
-              "url": "https://www.richterholtermann.com/",
-              "finding": "Direct open inaccessible; indexed official homepage crawled 3 weeks ago still lists Postliminal, no closing date.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.richterholtermann.com/gallery",
-              "finding": "Indexed past exhibitions page contains historical shows; no verified successor in current issue.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.richterholtermann.com/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.richterholtermann.com/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 4,
-        "last_obstacle": "No live official date or current exhibition inventory."
-      },
-      {
-        "source_id": "opi-lab",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.of-public-interest.com/calendar",
-        "discovery_urls": [
-          "https://www.of-public-interest.com/calendar"
-        ],
-        "source_packet": "research/source-packets/opi-lab.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:53:25.995Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "attempted_urls": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.\nOfficial calendar links to actual embedded calendar; iframe returns Preview Disabled for This Session, not event inventory.\nOfficial page exposes event calendar iframe; venue address Gröndalsvägen 1. Actual embedded calendar opened; five lines, no dated programme.",
-          "leads": [
-            {
-              "url": "https://www.of-public-interest.com/calendar",
-              "finding": "Official calendar loads iframe rather than text schedule.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-              "finding": "Linked iframe reports Preview Disabled for This Session; current program not readable.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.of-public-interest.com/calendar",
-              "finding": "Official calendar exposes iframe link and venue address Gröndalsvägen 1.",
-              "checked_at": "2026-12-06T08:49:00Z"
-            },
-            {
-              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-              "finding": "Embedded calendar returns Preview Disabled for This Session.",
-              "checked_at": "2026-12-06T08:49:00Z"
-            },
-            {
-              "url": "https://www.of-public-interest.com/calendar",
-              "finding": "Official page exposes event calendar iframe; venue address Gröndalsvägen 1.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
-              "finding": "Actual embedded calendar opened; five lines, no dated programme.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar",
-            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.of-public-interest.com/calendar"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar",
-            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 4,
-        "last_obstacle": "Calendar inventory not available in readable text."
-      },
-      {
-        "source_id": "eken-marknad",
-        "reason": "retry documented blocked source via official alternatives",
-        "official_calendar_url": "https://www.ekenmarknad.se/",
-        "discovery_urls": [
-          "https://www.ekenmarknad.se/"
-        ],
-        "source_packet": "research/source-packets/eken-marknad.json",
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T12:50:52.170Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.fallan.nu/whats-on",
-            "https://www.ekenmarknad.se/"
-          ],
-          "attempted_urls": [
-            "https://www.ekenmarknad.se/"
-          ],
-          "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.\nActual direct retry: zero readable lines. Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch. Dec 12 header/body agree 11–17; door tickets. Dec 13 header 11–17; body 12–16. Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours. Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.\nDirect organizer site zero readable lines. Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header. Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
-          "leads": [
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "No readable lines from official domain.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on",
-              "finding": "Fållan venue calendar lists three in-window market days but times conflict with saved details.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "Organizer website opened again; no readable content returned.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Venue date header Dec 6 11–16; body Sunday Dec 5 12–16. Conflict.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Venue date header and body Dec 12 11–17 agree.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Venue date header Dec 13 11–17; body Sunday Dec 13 12–16. Conflict.",
-              "checked_at": "2026-12-06T00:37:59.098Z"
-            },
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "Actual direct retry: zero readable lines.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 header/body agree 11–17; door tickets.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17; body 12–16.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/events/eken-julmarknad/next/",
-              "finding": "Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.mitti.se/nyheter/tva-helger-med-julmarknad-i-slaktis-6.3.395641.8b6ae2eb4b",
-              "finding": "Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
-              "checked_at": "2026-12-06T00:53:05.512Z"
-            },
-            {
-              "url": "https://www.ekenmarknad.se/",
-              "finding": "Direct organizer site zero readable lines.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
-          ]
-        },
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.fallan.nu/whats-on",
-            "https://www.ekenmarknad.se/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.ekenmarknad.se/",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "attempts": 5,
-        "last_obstacle": "Conflicting times/dates and inaccessible organizer."
       }
     ],
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
   "draft_sha256": "9481e1eece9e6b3898a0f84ac62f41f1ef6a34468f61d0aaa99138496c12de82",
-  "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T12:54:36.769122+00:00",
+  "registry_sha256": "d59051bfbef832742d909e4bade3736c823ed8aaabf7b6ae1219a717c7ab979a",
+  "generated_at": "2026-12-06T13:05:25.479876+00:00",
   "checkpoint_inbox": {
     "accepted": [],
     "rejected": [
