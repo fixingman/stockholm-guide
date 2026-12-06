@@ -10,6 +10,7 @@ on:
       - editorial_queue.py
       - owner_issue_preflight.py
       - release_stage.py
+      - editorial_ranking.py
       - test_release_stage.py
       - delivery_guard.py
       - optimize_issue_images.py
@@ -33,6 +34,7 @@ on:
       - editorial_queue.py
       - owner_issue_preflight.py
       - release_stage.py
+      - editorial_ranking.py
       - test_release_stage.py
       - delivery_guard.py
       - optimize_issue_images.py
@@ -101,7 +103,9 @@ jobs:
                    f"**{q['reviewed_count']}/{q['registry_count']} reviewed; {q['blocked_count']} documented blocked; {q['pending_count']} still require work.**",
                    f"Next action: {stage['next_action']}",
                    "Next sources: "+', '.join(x['source_id'] for x in q['next_sources']),
+                   f"Editorial ranking: {stage['ranking']['ranked_count']}/{stage['ranking']['pool_count']}",
                    *['- '+e for e in stage['repair_errors']],
+                   *(['- '+e for e in stage['ranking']['errors']] if stage['ranking_required'] else []),
                    "This workflow does not send email or authorize subscriber delivery."]
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
               f.write('\n'.join(summary)+'\n')
@@ -120,7 +124,7 @@ jobs:
           retention-days: 14
   validate-owner-draft:
     needs: inspect-draft
-    if: github.ref == 'refs/heads/main' && needs.inspect-draft.outputs.image_candidates == 'true' && needs.inspect-draft.outputs.owner_only == 'true'
+    if: github.ref == 'refs/heads/main' && needs.inspect-draft.outputs.image_candidates == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 24
     permissions:
@@ -138,7 +142,9 @@ jobs:
           import json
           from pathlib import Path
           issue=json.loads(Path('issues/next-draft.json').read_text())
-          assert issue['release_mode']=='owner_only'
+          assert issue['release_mode'] in ('owner_only','production')
+          issue['source_release_mode']=issue['release_mode']
+          issue['release_mode']='owner_only'
           issue['rehearsal']=True
           issue['visual_test']=True
           Path('release/owner-input.json').write_text(json.dumps(issue))
