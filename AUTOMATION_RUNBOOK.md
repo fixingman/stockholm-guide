@@ -7,6 +7,55 @@ all live registered sources (currently **49**). Missing, partial, stale, blocked
 and probe-only records never count. Report exact coverage and remaining IDs.
 Every event, image, freshness, privacy and duplicate-delivery gate still applies.
 
+## Pool-first editorial curation
+
+Research and curation are separate. After the genuine coverage minimum is met,
+rank the **existing canonical verified event pool**, not new web-search results.
+Read the event records across all four selection sections together, joining
+eligible_verified_events to full saved event details by exact original URL.
+Exclude elapsed, cancelled or confirmed sold-out opportunities from new featured
+shortlists. Preserve evidence and reconcile exclusions through the existing
+strict pool rules. Consider the entire remaining pool, not only the first
+source, most recent checkpoint, or events with readily available images.
+
+Score candidate editorial merit on five 0–5 dimensions (weighted to 80 points):
+
+- Unusual or memorable experience: 25 points.
+- Artistic or cultural substance: 20 points.
+- Timeliness and limited opportunity: 15 points.
+- Discovery value for Stockholm residents: 10 points.
+- Accessibility and practicality: 10 points.
+
+Add a **seasonal distinctiveness bonus of 0–20 points** (0–5 scaled to 20).
+Zero is neutral for a non-seasonal event or a conventional seasonal format;
+it does not reduce its base score. Reward a rare, inventive or locally
+distinctive interpretation of Christmas, Lucia, Midsummer, Nobel Week or other
+relevant seasons/traditions, compared with what is normally available during
+that season. A holiday label alone, conventional church Christmas concert,
+ordinary market or generic seasonal party earns no automatic bonus. An
+alternative theatre Christmas cabaret, experimental Lucia performance or
+unusual seasonal experience may merit a substantial bonus if supported by
+its saved description. No seasonal quota, and no inferred facts merely to
+justify a score. A genuinely exceptional non-seasonal event can still win.
+
+Shortlist on editorial merit first. Compare the finalists to actual featured
+history and diversify the final three across experience types, avoiding
+near-duplicates and overrepresented organizers. Record brief reasons for
+shortlisting and for any replacement, distinguishing known facts from editorial
+judgment; insufficient detail is a reason for targeted clarification rather
+than guessing. Do not equate popularity, ease of finding images, venue size or
+familiarity with quality.
+
+Only after shortlist selection, revisit the original pages for missing facts,
+required final event freshness, booking status and exact-event photo identity.
+Use saved review evidence when it is still within the applicable gate; never
+advance its timestamp without actual re-review. If an authentic image cannot
+pass the existing release gate, use the next comparably strong candidate.
+Do not rerun discovery merely to rank events. Ongoing unfinished source jobs
+remain separate; all source, calendar, event-pool, freshness, image, history,
+visual, privacy and delivery safeguards remain unchanged. Preserve all eligible
+URLs exactly once across newsletter and calendar.
+
 ## Existing task responsibilities
 
 - **Stockholm Guide Editorial Review** is the active resumable researcher. Save
