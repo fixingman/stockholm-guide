@@ -5,55 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T12:51:27.630959+00:00",
-  "draft_blob_sha": "d23208c74c9c58637689123eabe5294f55d74d87",
+  "generated_at": "2026-12-06T12:53:49.052971+00:00",
+  "draft_blob_sha": "9b951429f3631ed6e9994d44e02c5912e026c3fd",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
   "registered_count": 49,
   "pending_count": 18,
   "jobs": [
-    {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
-      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
-      "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "saved_lead": {
-        "url": "https://kulturhusetstadsteatern.se/kalender",
-        "finding": "Calendar text has no event records; alternate category pages required",
-        "checked_at": "2026-12-04T13:42:58+01:00"
-      },
-      "saved_checked_at": "2026-12-04T13:42:58+01:00",
-      "unresolved_count": 2,
-      "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
-    },
-    {
-      "source_id": "meetup-stockholm",
-      "official_url": "https://www.meetup.com/find/se--stockholm/",
-      "first_page_url": "https://www.meetup.com/find/se--stockholm/",
-      "discovery_urls": [
-        "https://www.meetup.com/find/se--stockholm/"
-      ],
-      "saved_lead": {
-        "url": "https://www.meetup.com/find/se--stockholm/",
-        "finding": "City page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
-        "checked_at": "2026-12-05T17:55:18.041Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.meetup.com/find/se--stockholm/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/"
-    },
     {
       "source_id": "nattljud",
       "official_url": "https://nattljud.se/en",
@@ -73,6 +32,46 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
+    },
+    {
+      "source_id": "evenemangstockholm",
+      "official_url": "https://www.evenemangstockholm.se/karta",
+      "first_page_url": "https://www.evenemangstockholm.se/karta",
+      "discovery_urls": [
+        "https://www.evenemangstockholm.se/karta"
+      ],
+      "saved_lead": {
+        "url": "https://www.evenemangstockholm.se/karta",
+        "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
+        "checked_at": "2026-12-06T12:48:12.408Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.evenemangstockholm.se/karta"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/"
+    },
+    {
+      "source_id": "tickster-stockholm",
+      "official_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+      "first_page_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+      "discovery_urls": [
+        "https://www.tickster.com/se/sv/events/in/stockholm"
+      ],
+      "saved_lead": {
+        "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "finding": "Date-sorted first page contains Dec 4 and Dec 6 listings, 793 total, next-page link; organizer details and duplicate sessions not yet reconciled.",
+        "checked_at": "2026-12-06T12:49:23.325Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.tickster.com/se/sv/events/in/stockholm"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/"
     }
   ],
   "publication_minimum_met": true,
