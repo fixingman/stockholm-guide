@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T12:53:49.052971+00:00",
-  "draft_blob_sha": "9b951429f3631ed6e9994d44e02c5912e026c3fd",
+  "generated_at": "2026-12-06T12:53:57.594925+00:00",
+  "draft_blob_sha": "2a899e24110b647d37c8b5c7020c17aad7866490",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -34,44 +34,44 @@
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
     },
     {
-      "source_id": "evenemangstockholm",
-      "official_url": "https://www.evenemangstockholm.se/karta",
-      "first_page_url": "https://www.evenemangstockholm.se/karta",
+      "source_id": "stockholm-events-cross-index",
+      "official_url": "https://stockholm-events.com/",
+      "first_page_url": "https://stockholm-events.com/",
       "discovery_urls": [
-        "https://www.evenemangstockholm.se/karta"
+        "https://stockholm-events.com/"
       ],
       "saved_lead": {
-        "url": "https://www.evenemangstockholm.se/karta",
-        "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
-        "checked_at": "2026-12-06T12:48:12.408Z"
+        "url": "https://stockholm-events.com/",
+        "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
+        "checked_at": "2026-12-06T12:50:06.406Z"
       },
       "saved_checked_at": "2026-12-04T13:50:07+01:00",
       "unresolved_count": 1,
       "remaining_urls": [
-        "https://www.evenemangstockholm.se/karta"
+        "https://stockholm-events.com/"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/"
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/"
     },
     {
-      "source_id": "tickster-stockholm",
-      "official_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-      "first_page_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+      "source_id": "resident-advisor",
+      "official_url": "https://ra.co/events/se/Stockholm",
+      "first_page_url": "https://ra.co/events/se/Stockholm",
       "discovery_urls": [
-        "https://www.tickster.com/se/sv/events/in/stockholm"
+        "https://ra.co/events/se/Stockholm"
       ],
       "saved_lead": {
-        "url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "finding": "Date-sorted first page contains Dec 4 and Dec 6 listings, 793 total, next-page link; organizer details and duplicate sessions not yet reconciled.",
-        "checked_at": "2026-12-06T12:49:23.325Z"
+        "url": "https://ra.co/events/se/Stockholm",
+        "finding": "Live rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
+        "checked_at": "2026-12-06T12:50:52.170Z"
       },
       "saved_checked_at": "2026-12-04T13:50:07+01:00",
       "unresolved_count": 1,
       "remaining_urls": [
-        "https://www.tickster.com/se/sv/events/in/stockholm"
+        "https://ra.co/events/se/Stockholm"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/"
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
     }
   ],
   "publication_minimum_met": true,

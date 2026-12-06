@@ -6843,6 +6843,27 @@
           "https://www.stockholmfilmfestival.se/artiklar/artikel/nasta-medlemsvisning-nouvelle-vague"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/followup-2026-12-06T12-53-25-995Z.json"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "checked_at": "2026-12-06T12:53:25.995Z",
+        "finding": "Map links to day-by-day calendar. Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.",
+        "candidate_urls": [
+          "https://www.evenemangstockholm.se/karta",
+          "https://www.evenemangstockholm.se/kalender"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/followup-2026-12-06T12-53-25-995Z.json"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T12:53:25.995Z",
+        "finding": "Current count 790; first 16 entries through Dec 6. Fresh page 2 through Dec 9. New leads You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara; other tickets and recurring admissions. Page 3 link opened, returned older crawl; not accepted as current window inventory.",
+        "candidate_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/followup-2026-12-06T12-53-25-995Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7475,6 +7496,18 @@
         "source_id": "stockholm-filmfestival",
         "checked_at": "2026-12-06T12:53:25.995Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/followup-2026-12-06T12-53-25-995Z.json": {
+        "sha256": "d1d22e2b02aa7c3dba96dc782cf727f38ed5f71fe0e94ebbcf79931670f74a94",
+        "source_id": "evenemangstockholm",
+        "checked_at": "2026-12-06T12:53:25.995Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/followup-2026-12-06T12-53-25-995Z.json": {
+        "sha256": "c7618cc53082a209e779673cc54cca2c13b7478b0d1a05de9b33c7c744fc2982",
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T12:53:25.995Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7577,8 +7610,8 @@
         "last_obstacle": "Event inventory missing from rendered page."
       },
       "evenemangstockholm": {
-        "count": 3,
-        "last_obstacle": "Map pagination and organizer originals not yet checked."
+        "count": 4,
+        "last_obstacle": "Alternative inventory accessible but full date slice and originals not reconciled."
       },
       "slakthusguiden": {
         "count": 3,
@@ -7593,8 +7626,8 @@
         "last_obstacle": "Full city and category inventory not established."
       },
       "tickster-stockholm": {
-        "count": 3,
-        "last_obstacle": "Remaining pagination through Dec 19 and original event reconciliation."
+        "count": 4,
+        "last_obstacle": "Further pagination and organizer original review."
       },
       "stockholm-events-cross-index": {
         "count": 3,
@@ -9492,14 +9525,15 @@
       },
       "evenemangstockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T12:48:12.408Z",
+        "latest_followup_at": "2026-12-06T12:53:25.995Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
-          "https://www.evenemangstockholm.se/karta"
+          "https://www.evenemangstockholm.se/karta",
+          "https://www.evenemangstockholm.se/kalender"
         ],
         "attempted_urls": [],
-        "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.",
+        "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.\nMap links to day-by-day calendar. Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.",
         "leads": [
           {
             "url": "https://www.evenemangstockholm.se/karta",
@@ -9510,10 +9544,21 @@
             "url": "https://www.evenemangstockholm.se/karta",
             "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
             "checked_at": "2026-12-06T12:48:12.408Z"
+          },
+          {
+            "url": "https://www.evenemangstockholm.se/karta",
+            "finding": "Map links to day-by-day calendar.",
+            "checked_at": "2026-12-06T12:53:25.995Z"
+          },
+          {
+            "url": "https://www.evenemangstockholm.se/kalender",
+            "finding": "Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.",
+            "checked_at": "2026-12-06T12:53:25.995Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://www.evenemangstockholm.se/karta"
+          "https://www.evenemangstockholm.se/karta",
+          "https://www.evenemangstockholm.se/kalender"
         ]
       },
       "slakthusguiden": {
@@ -10107,16 +10152,18 @@
       },
       "tickster-stockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T12:49:23.325Z",
+        "latest_followup_at": "2026-12-06T12:53:25.995Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
+          "https://www.tickster.com/se/sv/events/in/stockholm",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
         ],
         "attempted_urls": [
           "https://www.tickster.com/se/sv/events/in/stockholm"
         ],
-        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.",
+        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.\nCurrent count 790; first 16 entries through Dec 6. Fresh page 2 through Dec 9. New leads You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara; other tickets and recurring admissions. Page 3 link opened, returned older crawl; not accepted as current window inventory.",
         "leads": [
           {
             "url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -10127,10 +10174,26 @@
             "url": "https://www.tickster.com/se/sv/events/in/stockholm",
             "finding": "Date-sorted first page contains Dec 4 and Dec 6 listings, 793 total, next-page link; organizer details and duplicate sessions not yet reconciled.",
             "checked_at": "2026-12-06T12:49:23.325Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+            "finding": "Current count 790; first 16 entries through Dec 6.",
+            "checked_at": "2026-12-06T12:53:25.995Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
+            "finding": "Fresh page 2 through Dec 9. New leads You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara; other tickets and recurring admissions.",
+            "checked_at": "2026-12-06T12:53:25.995Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
+            "finding": "Page 3 link opened, returned older crawl; not accepted as current window inventory.",
+            "checked_at": "2026-12-06T12:53:25.995Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
+          "https://www.tickster.com/se/sv/events/in/stockholm",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
         ]
       },
       "stockholm-events-cross-index": {
