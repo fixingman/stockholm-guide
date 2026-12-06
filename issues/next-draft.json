@@ -1209,6 +1209,44 @@
         "booking_status": "unknown",
         "notes": "Conflicting organizer booking wording retained, signup by Dec 8 advised; no capacity or confirmed registration claim. Calendar only."
       }
+    },
+    {
+      "url": "https://luma.com/0b8o2vq2",
+      "title": "Morning Rave at Third Place #3",
+      "dates": "18 Dec · 06:30–09:00; music from 07:00",
+      "price": "Free",
+      "description": "Early-morning winter DJ dance session and social gathering, with breakfast available separately.",
+      "booking": "Registration required; capacity unverified",
+      "event_start": "2026-12-18T06:30:00+01:00",
+      "event_end": "2026-12-18T09:00:00+01:00",
+      "source_id": "thirdplace-stockholm",
+      "venue": "ThirdPlace, Rödabergsgatan 11A, Stockholm",
+      "final_review": {
+        "checked_at": "2026-12-06T00:28:09.953Z",
+        "organizer_source_url": "https://luma.com/0b8o2vq2",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Actual host-published event page checked; no remaining inventory claim."
+      }
+    },
+    {
+      "url": "https://luma.com/zuvtt6em",
+      "title": "House of Hive & ThirdPlace Party",
+      "dates": "19 Dec · 19:00–01:00 (20 Dec)",
+      "price": "120 SEK",
+      "description": "Fourth edition of a collaborative underground music and creative social night.",
+      "booking": "Ticket link displayed; remaining inventory unverified",
+      "event_start": "2026-12-19T19:00:00+01:00",
+      "event_end": "2026-12-20T01:00:00+01:00",
+      "source_id": "thirdplace-stockholm",
+      "venue": "ThirdPlace, Rödabergsgatan 11A, Stockholm",
+      "final_review": {
+        "checked_at": "2026-12-06T00:28:09.953Z",
+        "organizer_source_url": "https://luma.com/zuvtt6em",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Actual host-published event page checked; no remaining inventory claim."
+      }
     }
   ],
   "unavailable": [],
@@ -2297,6 +2335,18 @@
         "title": "Drowsy",
         "url": "https://acceleratorsu.art/en/evenemang/drowsy/",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "title": "Morning Rave at Third Place #3",
+        "url": "https://luma.com/0b8o2vq2",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "title": "House of Hive & ThirdPlace Party",
+        "url": "https://luma.com/zuvtt6em",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -3170,6 +3220,23 @@
           "https://acceleratorsu.art/en/evenemang/doni-dabla/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/accelerator/manual-full-20261206002724110.json"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-06T00:28:09.953Z",
+        "finding": "Venue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.",
+        "candidate_urls": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://www.third-place.se/events",
+          "https://luma.com/user/ThirdPlaceSTHLM",
+          "https://luma.com/h8yk8xjp",
+          "https://luma.com/sxlpk2ip",
+          "https://luma.com/5u4ul1o8",
+          "https://luma.com/kvqgze0r",
+          "https://luma.com/0b8o2vq2",
+          "https://luma.com/zuvtt6em"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261206002809953.json"
       }
     ],
     "checkpoint_receipts": {
@@ -3490,6 +3557,12 @@
         "source_id": "accelerator",
         "checked_at": "2026-12-06T00:27:24.110Z",
         "full_review_submitted": true
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261206002809953.json": {
+        "sha256": "7759ab561720446be6e6d4e0d416b8112b4e778c7ecec320013dfde6f06f6b63",
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-06T00:28:09.953Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -3664,8 +3737,8 @@
         "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "thirdplace-stockholm": {
-        "count": 3,
-        "last_obstacle": "Cross-index reconciliation required; no-fit review incomplete beyond organizer calendar."
+        "count": 4,
+        "last_obstacle": "Host calendars omit actual December events; completeness not established. Correct prior no-fit scan and existing Luma provenance, retain partial status until full scope established."
       },
       "ronnells-antikvariat": {
         "count": 1,
@@ -5616,9 +5689,11 @@
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
-          "https://luma.com/ThirdPlaceSTHLM"
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://www.third-place.se/events",
+          "https://luma.com/user/ThirdPlaceSTHLM"
         ],
-        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.",
         "leads": [
           {
             "url": "https://luma.com/h8yk8xjp",
@@ -5659,13 +5734,57 @@
             "url": "https://luma.com/kvqgze0r",
             "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
             "checked_at": "2026-12-05T17:56:53.495Z"
+          },
+          {
+            "url": "https://luma.com/ThirdPlaceSTHLM",
+            "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://www.third-place.se/events",
+            "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://luma.com/user/ThirdPlaceSTHLM",
+            "finding": "Host profile opened; no additional dated list established.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://luma.com/h8yk8xjp",
+            "finding": "Original ticket page explicitly Past Event, excluded.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://luma.com/sxlpk2ip",
+            "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://luma.com/5u4ul1o8",
+            "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://luma.com/kvqgze0r",
+            "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://luma.com/0b8o2vq2",
+            "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
+          },
+          {
+            "url": "https://luma.com/zuvtt6em",
+            "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
+            "checked_at": "2026-12-06T00:28:09.953Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://luma.com/5u4ul1o8",
-          "https://luma.com/kvqgze0r"
+          "https://luma.com/ThirdPlaceSTHLM"
         ],
-        "latest_followup_at": "2026-12-05T17:56:53.495Z"
+        "latest_followup_at": "2026-12-06T00:28:09.953Z"
       },
       "ronnells-antikvariat": {
         "checked_at": "2026-12-05T17:45:29.686Z",
