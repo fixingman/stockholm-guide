@@ -4449,6 +4449,20 @@
           "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/richter-holtermann/closing-date-20261206-0849.json"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-06T08:56:02.197Z",
+        "finding": "Direct current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.",
+        "candidate_urls": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://www.third-place.se/events",
+          "https://luma.com/5u4ul1o8",
+          "https://luma.com/kvqgze0r",
+          "https://luma.com/0b8o2vq2",
+          "https://luma.com/zuvtt6em"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261206085602197.json"
       }
     ],
     "checkpoint_receipts": {
@@ -4877,6 +4891,12 @@
         "source_id": "richter-holtermann",
         "checked_at": "2026-12-06T08:49:00+00:00",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261206085602197.json": {
+        "sha256": "e574e99381b065d1845fa56a8a06c8ab1fb5847f29d7a1f6420bc5cf5614520f",
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-06T08:56:02.197Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -5051,8 +5071,8 @@
         "last_obstacle": "FRIM calendar is a shared concert-tip index, and six partner organizer original pages remain unconfirmed."
       },
       "thirdplace-stockholm": {
-        "count": 5,
-        "last_obstacle": "Official calendar omits confirmed December events; cannot establish exhaustive program."
+        "count": 6,
+        "last_obstacle": "Incomplete organizer calendars, possible additional recurring activities."
       },
       "ronnells-antikvariat": {
         "count": 1,
@@ -7818,7 +7838,7 @@
           "https://www.third-place.se/events",
           "https://luma.com/user/ThirdPlaceSTHLM"
         ],
-        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.",
+        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.\nDirect current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.",
         "leads": [
           {
             "url": "https://luma.com/h8yk8xjp",
@@ -7934,12 +7954,42 @@
             "url": "https://luma.com/zuvtt6em",
             "finding": "19 Dec Saturday 19:00–01:00, 120 SEK, get ticket displayed; remaining capacity unverified.",
             "checked_at": "2026-12-06T00:49:09.310Z"
+          },
+          {
+            "url": "https://luma.com/ThirdPlaceSTHLM",
+            "finding": "Upcoming public calendar displays only September Short Film Night, despite December host events.",
+            "checked_at": "2026-12-06T08:56:02.197Z"
+          },
+          {
+            "url": "https://www.third-place.se/events",
+            "finding": "Official venue events listing starts with 24 September 2026 Short Film Night, stale for December.",
+            "checked_at": "2026-12-06T08:56:02.197Z"
+          },
+          {
+            "url": "https://luma.com/5u4ul1o8",
+            "finding": "Pooyeh Mobini host, Friday Dec 11 2026 from 18:00; registration displayed, price unspecified.",
+            "checked_at": "2026-12-06T08:56:02.197Z"
+          },
+          {
+            "url": "https://luma.com/kvqgze0r",
+            "finding": "Pooyeh Mobini host, Saturday Dec 12 2026 17:00, santur performance, 200 SEK ticket option.",
+            "checked_at": "2026-12-06T08:56:02.197Z"
+          },
+          {
+            "url": "https://luma.com/0b8o2vq2",
+            "finding": "Mobini and Carlos Delima hosts, Friday Dec 18, opening 06:30, free registration required.",
+            "checked_at": "2026-12-06T08:56:02.197Z"
+          },
+          {
+            "url": "https://luma.com/zuvtt6em",
+            "finding": "Mobini and Ron Saha hosts, Saturday Dec 19 19:00–01:00, 120 SEK ticket option.",
+            "checked_at": "2026-12-06T08:56:02.197Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://luma.com/ThirdPlaceSTHLM"
         ],
-        "latest_followup_at": "2026-12-06T00:49:09.310Z"
+        "latest_followup_at": "2026-12-06T08:56:02.197Z"
       },
       "ronnells-antikvariat": {
         "checked_at": "2026-12-05T17:45:29.686Z",
