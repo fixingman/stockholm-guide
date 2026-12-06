@@ -7,6 +7,70 @@ all live registered sources (currently **49**). Missing, partial, stale, blocked
 and probe-only records never count. Report exact coverage and remaining IDs.
 Every event, image, freshness, privacy and duplicate-delivery gate still applies.
 
+## Stage-based continuation (Issue 008 onward)
+
+One active preparation worker owns the saved editorial work. The existing
+GitHub draft-progress workflow emits next-issue-progress/continuation.json
+with exact source commit, draft blob, next_action, ranking gaps and named
+repair errors. Match the actual canonical draft blob before reusing a report.
+A stale report is not an instruction to restart. Respect the active 72-hour
+window and the live lifecycle queue. Issue 007's delivered owner test is
+recorded in issues/owner-rehearsal-history.json; do not resend it, even after
+the separate unsent reader-feedback revision. The history contains only
+verified public issue/window/artifact IDs, no mailbox or Gmail receipt details.
+Append a new record only after actual verified Inbox and exact MIME readback.
+It releases prior-window protection and advances issue numbering independently
+of current.json; it is not subscriber authorization.
+
+- RESEARCH: resolve actual outstanding source jobs using saved evidence,
+  unexamined official alternate pages and specific remaining leads. Save
+  genuine checkpoint packets before continuing. Never loop on a known
+  unresolved conflict; document it and move to another distinct actionable job.
+  Full source closure requires the unchanged strict audit. Aim at every active
+  source, minimum 18; do not count deferrals or discard difficult core sources.
+- RANK: when minimum is met, save incremental editorial_ranking.rows on the
+  canonical draft, keyed by exact eligible event URL. Each row has scores
+  [unusual,culture,timeliness,discovery,access,seasonal], six integer judgments
+  from 0 to 5; weights 25/20/15/10/10/20. Add brief reason for newsletter
+  selections. Only calendar-only excluded candidates may instead carry
+  excluded and reason (e.g. elapsed). Audit via editorial_ranking.py; keep
+  completed rows, score only missing or materially changed events, reconcile
+  removed URLs. This records judgment, not factual proof. Persist batches;
+  do not redo source discovery to rank. Starting Issue 008, complete ranking
+  is part of draft-readiness checks.
+- CURATE / FINISH_EDITORIAL: assign all sections, preserving exact-once pool
+  accounting, and resolve only the specific missing/stale facts in the
+  continuation report. Save a partial draft with candidate Top 3 photos early.
+  GitHub checks anonymous download, decoded dimensions and format before
+  expensive browser QA; consult owner-draft-repair-evidence for actual failed
+  URL. Fix only the failed photo/event or comparable alternate, not the
+  entire edition. Real image identity review and final network checks remain.
+- VALIDATE: save editorially_complete only after actual evidence. Let GitHub
+  validate the exact commit; reuse successful matching artifacts, never
+  manufacture validation or poll blindly. An isolated owner-only copy of
+  a production candidate is a NO EMAIL visual rehearsal, not a change to
+  the canonical release mode. Full production release still needs its own
+  separate exact production validation and authorization.
+- PRIVATE_DELIVERY_CHECK: the fully-validated-owner-draft artifact now
+  contains the already-bound smoke delivery manifest, five checked files,
+  runtime ZIP and bundle-index.json with file hashes. Download one artifact,
+  verify hashes and exact issue/source identity; unpack the embedded runtime
+  and verify runtime-manifest.json. Do not mix mutable branch files or
+  rebuild validated HTML. On actual explicit authorization for that exact
+  owner test only, search both Gmail Sent accounts, execute the bundled
+  owner_delivery_handoff.py with genuine private stdin, require actual
+  SEND_OWNER_ONCE / authorized true, send one exact [TEST] HTML with empty
+  CC/BCC, verify actual Inbox and decoded MIME hash. Record verified receipt
+  privately. If authorization or runtime is unavailable, stop with actual
+  error; never bypass. If already sent or uncertain, verify the existing
+  message and never retry blindly. Do not enable subscriber delivery.
+
+The worker does not need a new scheduled task per stage. Preserve successful
+outputs, correct only the named failed stage, and return a concrete commit,
+artifact/run ID or actual tool error. A green public CI is not delivery.
+The Sunday production release remains paused until explicitly re-enabled;
+no paid scraping or external model services are introduced.
+
 ## Pool-first editorial curation
 
 Research and curation are separate. After the genuine coverage minimum is met,
