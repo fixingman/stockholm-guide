@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 49,
-    "reviewed_count": 23,
+    "reviewed_count": 24,
     "blocked_count": 0,
-    "pending_count": 26,
+    "pending_count": 25,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -30,6 +30,7 @@
       "index",
       "mint",
       "lumen-project",
+      "kollektivet-livet",
       "the-well-zone",
       "varmeverket",
       "klubb-kaprifol",
@@ -754,92 +755,6 @@
         "source_packet": "research/source-packets/visit-stockholm.json",
         "attempts": 3,
         "last_obstacle": "Remaining scope or original event reconciliation needed.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/",
-            "https://kollektivetlivet.se/event/powerpoints-langburk/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T00:49:36.203Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "attempted_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.\nBoth registered indexes opened and partner calendar compared; verified metal bill and identified actual missing late-window rows. More original event details and pagination needed.",
-          "leads": [
-            {
-              "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-              "finding": "Rendered index lists December 8 through 17 and a load-more control; multiple snapshots differ slightly. Full window not yet established from this index.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "finding": "Tickster now displays just The Crown 18 Dec and Taake 5 Feb 2027; only Crown in window.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://stadsgardsterminalen.com/program/",
-              "finding": "Partner calendar reaches Dec 19 (Julen Enligt Timo), includes hubris Dec 15, Marshall Dec 17, Crown Dec 18; also load-more.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
-              "finding": "Dec 8 doors 18:30, ends 22:30, 350–400 SEK, large stage; 18+ or 13+ with guardian, organizer ticket link.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://kollektivetlivet.se/event/powerpoints-langburk/",
-              "finding": "Initial direct click returns one-line request challenge; listing states free entry 8 Dec.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/",
-            "https://kollektivetlivet.se/event/powerpoints-langburk/"
-          ]
-        },
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 3,
-        "last_obstacle": "Load-more and distinct in-window details need reconciliation.",
         "priority_lane": "completion"
       },
       {
@@ -3204,92 +3119,6 @@
       ],
       [
         {
-          "source_id": "kollektivet-livet",
-          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-          "discovery_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://kollektivetlivet.se/evenemang-biljetter/",
-              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kollektivetlivet.se/evenemang-biljetter/",
-              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "https://stadsgardsterminalen.com/program/",
-              "https://kollektivetlivet.se/event/powerpoints-langburk/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-06T00:49:36.203Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://kollektivetlivet.se/evenemang-biljetter/",
-              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "https://stadsgardsterminalen.com/program/"
-            ],
-            "attempted_urls": [
-              "https://kollektivetlivet.se/evenemang-biljetter/"
-            ],
-            "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.\nBoth registered indexes opened and partner calendar compared; verified metal bill and identified actual missing late-window rows. More original event details and pagination needed.",
-            "leads": [
-              {
-                "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-                "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              },
-              {
-                "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-                "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              },
-              {
-                "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-                "finding": "Rendered index lists December 8 through 17 and a load-more control; multiple snapshots differ slightly. Full window not yet established from this index.",
-                "checked_at": "2026-12-06T00:49:36.203Z"
-              },
-              {
-                "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-                "finding": "Tickster now displays just The Crown 18 Dec and Taake 5 Feb 2027; only Crown in window.",
-                "checked_at": "2026-12-06T00:49:36.203Z"
-              },
-              {
-                "url": "https://stadsgardsterminalen.com/program/",
-                "finding": "Partner calendar reaches Dec 19 (Julen Enligt Timo), includes hubris Dec 15, Marshall Dec 17, Crown Dec 18; also load-more.",
-                "checked_at": "2026-12-06T00:49:36.203Z"
-              },
-              {
-                "url": "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
-                "finding": "Dec 8 doors 18:30, ends 22:30, 350–400 SEK, large stage; 18+ or 13+ with guardian, organizer ticket link.",
-                "checked_at": "2026-12-06T00:49:36.203Z"
-              },
-              {
-                "url": "https://kollektivetlivet.se/event/powerpoints-langburk/",
-                "finding": "Initial direct click returns one-line request challenge; listing states free entry 8 Dec.",
-                "checked_at": "2026-12-06T00:49:36.203Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://kollektivetlivet.se/evenemang-biljetter/",
-              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "https://stadsgardsterminalen.com/program/",
-              "https://kollektivetlivet.se/event/powerpoints-langburk/"
-            ]
-          },
-          "source_packet": "research/source-packets/kollektivet-livet.json",
-          "attempts": 3,
-          "last_obstacle": "Load-more and distinct in-window details need reconciliation.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "eken-marknad",
           "official_calendar_url": "https://www.ekenmarknad.se/",
           "discovery_urls": [
@@ -3592,9 +3421,7 @@
           "attempts": 2,
           "last_obstacle": "Original program inaccessible or incomplete.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "opi-lab",
           "official_calendar_url": "https://www.of-public-interest.com/calendar",
@@ -3644,7 +3471,9 @@
           "attempts": 2,
           "last_obstacle": "Original program inaccessible or incomplete.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "startskott-stockholm",
           "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -3860,9 +3689,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "evenemangstockholm",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
@@ -3905,7 +3732,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "slakthusguiden",
           "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
@@ -4128,9 +3957,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "bio-fagel-bla",
           "official_calendar_url": "https://biofagelbla.se/program/",
@@ -4175,7 +4002,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "nattoga",
           "official_calendar_url": "https://ra.co/promoters/131068",
@@ -4223,7 +4052,7 @@
         }
       ]
     ],
-    "actionable_count": 26,
+    "actionable_count": 25,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -4240,7 +4069,6 @@
       "meetup-stockholm",
       "tickster-stockholm",
       "stockholm-events-cross-index",
-      "kollektivet-livet",
       "richter-holtermann",
       "stadsgardsterminalen",
       "bio-fagel-bla",
@@ -4967,92 +4795,6 @@
         "source_packet": "research/source-packets/visit-stockholm.json",
         "attempts": 3,
         "last_obstacle": "Remaining scope or original event reconciliation needed.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/",
-            "https://kollektivetlivet.se/event/powerpoints-langburk/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T00:49:36.203Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "attempted_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.\nBoth registered indexes opened and partner calendar compared; verified metal bill and identified actual missing late-window rows. More original event details and pagination needed.",
-          "leads": [
-            {
-              "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-              "finding": "Rendered index lists December 8 through 17 and a load-more control; multiple snapshots differ slightly. Full window not yet established from this index.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "finding": "Tickster now displays just The Crown 18 Dec and Taake 5 Feb 2027; only Crown in window.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://stadsgardsterminalen.com/program/",
-              "finding": "Partner calendar reaches Dec 19 (Julen Enligt Timo), includes hubris Dec 15, Marshall Dec 17, Crown Dec 18; also load-more.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
-              "finding": "Dec 8 doors 18:30, ends 22:30, 350–400 SEK, large stage; 18+ or 13+ with guardian, organizer ticket link.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            },
-            {
-              "url": "https://kollektivetlivet.se/event/powerpoints-langburk/",
-              "finding": "Initial direct click returns one-line request challenge; listing states free entry 8 Dec.",
-              "checked_at": "2026-12-06T00:49:36.203Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-            "https://stadsgardsterminalen.com/program/",
-            "https://kollektivetlivet.se/event/powerpoints-langburk/"
-          ]
-        },
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 3,
-        "last_obstacle": "Load-more and distinct in-window details need reconciliation.",
         "priority_lane": "completion"
       },
       {
@@ -5985,12 +5727,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "3c3cf30040ccc2228e79d8d7afe88b5d21fb804ae397b955ea57897d891b2ad0",
+  "draft_sha256": "474690ce398c3aee7bb6583f7fa4201e02339007ea75651b85f1745b932527bc",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T00:49:51.772380+00:00",
+  "generated_at": "2026-12-06T00:51:13.985891+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/manual-20261206004936203.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/manual-full-20261206005056864.json"
     ],
     "rejected": [
       {
@@ -6000,6 +5742,6 @@
     ]
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-06T00:34:33.535619+00:00",
+  "closure_since": "2026-12-06T00:51:13.985891+00:00",
   "stalled": false
 }
