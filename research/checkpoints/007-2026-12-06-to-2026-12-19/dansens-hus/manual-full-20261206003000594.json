@@ -1,0 +1,146 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "dansens-hus",
+  "checked_at": "2026-12-06T00:30:00.594Z",
+  "finding": "Both language calendars and organizer-wide Ticketmaster date-ordered index reconcile the full Dec6–19 window: eight sessions of one eligible dance production and one child-only workshop. Programme pagination after February is out of window; alternate ticket index covers dates past Dec19. Price unavailable from readable ticket page; calendar-only with explicit unknown. No remaining event identities.",
+  "listing_pages": [
+    "https://dansenshus.se/",
+    "https://dansenshus.se/program/",
+    "https://dansenshus.se/en/program/",
+    "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+    "https://www.ticketmaster.se/artist/dansens-hus-biljetter/884186?eventId=662115&rtype=301_expired",
+    "https://www.ticketmaster.se/venue/dansens-hus-stora-scen-stockholm-biljetter/cha/450"
+  ],
+  "leads": [
+    {
+      "url": "https://dansenshus.se/",
+      "finding": "Official homepage links programme, holiday workshop and February/April productions.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://dansenshus.se/program/",
+      "finding": "Unfiltered Swedish calendar chronological initial four productions: Romeo & Julia Dec4–Jan31, holiday workshop Dec19–30, Feb12–13 and Feb18–19. Show-more after February.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://dansenshus.se/en/program/",
+      "finding": "English unfiltered programme confirms same four productions and chronology, next items after issue window.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+      "finding": "75 minutes, main stage Barnhusgatan 12–14, 7+; eight issue sessions Dec6 15, Dec10/11 19, Dec12 15/19, Dec13 15, Dec19 15/19. Official ticket link.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+      "finding": "Only Dec19 13:00 in-window, 60 min, 50 SEK, ages 9–11 beginner; excluded for target audience.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+      "finding": "34 results; all eight show dates match. Dec6 and Dec12 matinees flagged few or no seats; no positive availability assertion for other sessions.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/artist/dansens-hus-biljetter/884186?eventId=662115&rtype=301_expired",
+      "finding": "Alternative full Dansens Hus organizer ticket index lists chronological date slice Dec6–19: eight show sessions and one children's workshop, followed by Dec20. No other in-window productions listed. This corroborates both unfiltered organizer calendars despite show-more control.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/venue/dansens-hus-stora-scen-stockholm-biljetter/cha/450",
+      "finding": "Main-stage ticket index independently corroborates all eight show sessions, then Dec20.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-biljetter/941141773",
+      "finding": "Actual Dec6 15:00 ticket page confirms date/venue/age, seat map UI; no readable price or remaining count.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://dansenshus.se/biljettinformation/",
+      "finding": "Ticket policy links, no performance-specific price.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    },
+    {
+      "url": "https://dansenshus.se/biljettinformation/biljetter/",
+      "finding": "General ticket information, not a confirmed Romeo price.",
+      "checked_at": "2026-12-06T00:30:00.594Z"
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://dansenshus.se/",
+    "https://dansenshus.se/program/",
+    "https://dansenshus.se/en/program/",
+    "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+    "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+    "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+    "https://www.ticketmaster.se/artist/dansens-hus-biljetter/884186?eventId=662115&rtype=301_expired",
+    "https://www.ticketmaster.se/venue/dansens-hus-stora-scen-stockholm-biljetter/cha/450",
+    "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-biljetter/941141773",
+    "https://dansenshus.se/biljettinformation/",
+    "https://dansenshus.se/biljettinformation/biljetter/"
+  ],
+  "last_obstacle": "Exact performance price and seat inventory not readable; no inferred claim.",
+  "events": [
+    {
+      "source_id": "dansens-hus",
+      "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+      "title": "Romeo & Julia — Death of Love",
+      "dates": "6 Dec 15:00; 10–11 Dec 19:00; 12 Dec 15:00/19:00; 13 Dec 15:00; 19 Dec 15:00/19:00 · 75 min",
+      "venue": "Dansens Hus, main stage, Barnhusgatan 12–14, Stockholm",
+      "price": "Check Ticketmaster; performance price not published in readable pages",
+      "description": "Fredrik Benke Rydman reinterprets Shakespeare's lovers through contemporary dance and questions about love in the age of AI. Age 7+, flashing lights and loud sound.",
+      "booking": "Ticketmaster; 6 and 12 Dec matinees flagged few or no seats; other dated links displayed without inventory guarantee.",
+      "final_review": {
+        "checked_at": "2026-12-06T00:30:00.594Z",
+        "organizer_source_url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Eight exact sessions verified on organizer and linked ticket indexes; no live inventory or price claim."
+      }
+    }
+  ],
+  "source_scan": {
+    "source_id": "dansens-hus",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-06T00:30:00.594Z",
+    "checked_urls": [
+      "https://dansenshus.se/",
+      "https://dansenshus.se/program/",
+      "https://dansenshus.se/en/program/",
+      "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+      "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
+      "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+      "https://www.ticketmaster.se/artist/dansens-hus-biljetter/884186?eventId=662115&rtype=301_expired",
+      "https://www.ticketmaster.se/venue/dansens-hus-stora-scen-stockholm-biljetter/cha/450",
+      "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-biljetter/941141773",
+      "https://dansenshus.se/biljettinformation/",
+      "https://dansenshus.se/biljettinformation/biljetter/"
+    ],
+    "finding": "Both language calendars and organizer-wide Ticketmaster date-ordered index reconcile the full Dec6–19 window: eight sessions of one eligible dance production and one child-only workshop. Programme pagination after February is out of window; alternate ticket index covers dates past Dec19. Price unavailable from readable ticket page; calendar-only with explicit unknown. No remaining event identities.",
+    "reviewer": "ChatGPT manual editorial researcher",
+    "review_method": "public_original_pages",
+    "candidate_urls": [
+      "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/"
+    ],
+    "window_review": {
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-19",
+      "listing_pages": [
+        "https://dansenshus.se/",
+        "https://dansenshus.se/program/",
+        "https://dansenshus.se/en/program/",
+        "https://www.ticketmaster.se/artist/1012509?brand=se_dansenshus",
+        "https://www.ticketmaster.se/artist/dansens-hus-biljetter/884186?eventId=662115&rtype=301_expired",
+        "https://www.ticketmaster.se/venue/dansens-hus-stora-scen-stockholm-biljetter/cha/450"
+      ],
+      "pagination_status": "window_exhausted",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Swedish and English unfiltered chronological calendars advance to February after two December programmes; all-venue linked ticket index confirms only eight Romeo sessions and child workshop before Dec20; both original details read, age-ineligible workshop excluded, one eligible canonical production reconciled."
+    }
+  }
+}
