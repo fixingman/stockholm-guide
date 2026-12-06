@@ -2931,6 +2931,60 @@
         "booking_status": "not_required",
         "notes": "Original organizer event detail reviewed; live capacity not verified."
       }
+    },
+    {
+      "source_id": "startskott-stockholm",
+      "url": "https://www.nobelprizemuseum.se/program/konst-i-det-offentliga-rummet/",
+      "title": "Konst i staden — Art in the city",
+      "dates": "11 Dec · 18:00–19:00",
+      "venue": "Nobel Prize Museum, Stortorget 2, Stockholm",
+      "price": "160 SEK; reduced 120 SEK",
+      "description": "English-language panel on temporary public art and how it changes our relationship with urban space.",
+      "booking": "Ticket link shown; capacity unverified",
+      "event_start": "2026-12-11T18:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T14:32:26.058Z",
+        "organizer_source_url": "https://www.nobelprizemuseum.se/program/konst-i-det-offentliga-rummet/",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Direct organizer page inspected; no live inventory guarantee."
+      }
+    },
+    {
+      "source_id": "startskott-stockholm",
+      "url": "https://www.nobelprizemuseum.se/en/event/tides-of-autonomy/",
+      "title": "Tides of Autonomy — live spoken word",
+      "dates": "11 Dec · 19:00",
+      "venue": "Rödbodtorget, by The Sea is History installation, Stockholm",
+      "price": "Free",
+      "description": "Live poetry by Ajibola Omokanye in dialogue with Teddy Goitom’s light-art installation; organizer language versions disagree, so language not claimed.",
+      "booking": "No preregistration",
+      "event_start": "2026-12-11T19:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T14:32:26.058Z",
+        "organizer_source_url": "https://www.nobelprizemuseum.se/en/event/tides-of-autonomy/",
+        "event_status": "scheduled",
+        "booking_status": "not_required",
+        "notes": "Direct organizer page inspected; no live inventory guarantee."
+      }
+    },
+    {
+      "source_id": "startskott-stockholm",
+      "url": "https://www.kva.se/evenemang/the-nobel-lectures-2026/",
+      "title": "The Nobel Lectures 2026",
+      "dates": "8 Dec · doors 08:30; lectures 10:00–12:10 and 14:00–15:15",
+      "venue": "Aula Magna, Stockholm University, Frescativägen, Stockholm",
+      "price": "Free",
+      "description": "Official public lectures in physics, chemistry and economic sciences, with separate registrations for the two sessions.",
+      "booking": "Registration required for in-person attendance; capacity unverified",
+      "event_start": "2026-12-08T10:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T14:32:26.058Z",
+        "organizer_source_url": "https://www.kva.se/evenemang/the-nobel-lectures-2026/",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Direct organizer page inspected; no live inventory guarantee."
+      }
     }
   ],
   "unavailable": [],
@@ -5262,6 +5316,24 @@
         "title": "Folklig dans för alla — live folk dance",
         "url": "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "title": "Konst i staden — Art in the city",
+        "url": "https://www.nobelprizemuseum.se/program/konst-i-det-offentliga-rummet/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "title": "Tides of Autonomy — live spoken word",
+        "url": "https://www.nobelprizemuseum.se/en/event/tides-of-autonomy/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "title": "The Nobel Lectures 2026",
+        "url": "https://www.kva.se/evenemang/the-nobel-lectures-2026/",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -7172,6 +7244,22 @@
           "https://kulturhusetstadsteatern.se/dans/folklig-dans-for-alla"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/verified-events-2026-12-06T14-12-33-343Z.json"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "checked_at": "2026-12-06T14:32:26.058Z",
+        "finding": "Week 50 lists 55 and week 51 lists 27; examined portions of both and followed three original public programme pages. Main page states 2 events today. Designer Games Night original omits date; no full-window closure. Three original details verified; excluded existing exact URL/title duplicates.",
+        "candidate_urls": [
+          "https://startskott.com/vad-hander-i-stockholm",
+          "https://startskott.com/event-stockholm-nasta-vecka",
+          "https://startskott.com/vecka/2026-v50",
+          "https://startskott.com/vecka/2026-v51",
+          "https://www.nobelprizemuseum.se/program/konst-i-det-offentliga-rummet/",
+          "https://www.nobelprizemuseum.se/en/event/tides-of-autonomy/",
+          "https://www.kva.se/evenemang/the-nobel-lectures-2026/",
+          "https://luma.com/h8cyycpl"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/nobel-originals-2026-12-06T14-32-26-058Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7900,6 +7988,12 @@
         "source_id": "kulturhuset",
         "checked_at": "2026-12-06T14:12:33.343Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/nobel-originals-2026-12-06T14-32-26-058Z.json": {
+        "sha256": "a8e4b7ad01af6f0ad606bd3629711cf37102126f8c5b8eaa4a40d97d8174ea15",
+        "source_id": "startskott-stockholm",
+        "checked_at": "2026-12-06T14:32:26.058Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -8098,8 +8192,8 @@
         "last_obstacle": ""
       },
       "startskott-stockholm": {
-        "count": 4,
-        "last_obstacle": "Full week listings and organizer originals not reconciled."
+        "count": 5,
+        "last_obstacle": "Remaining weekly cards and original detail dates not reconciled."
       }
     },
     "index_checks": {
@@ -12602,9 +12696,10 @@
         "listing_pages": [
           "https://startskott.com/vad-hander-i-stockholm",
           "https://startskott.com/event-stockholm-nasta-vecka",
-          "https://startskott.com/vecka/2026-v51"
+          "https://startskott.com/vecka/2026-v51",
+          "https://startskott.com/vecka/2026-v50"
         ],
-        "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.\nWeek50 discovery refreshed and two cross-listed original leads inspected; partial only.\nWeek 51 shows 27 listings, 25 free, through Dec 19. Includes Dec 14 3D workshop, Dec 16 Designer Games Night, Dec 19 Creativity & Computation; waitlist flags on Town Hall, AI & education and Build Your Best Year. Organizer registration open; Cartographers game at Dotter Voltaire, date absent from rendered original, conflicting index dates need resolution. Organizer confirms Dec 19 2026 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity/technology discussion, fika available to purchase, RSVP requested. Original workshop page opened; session details still to verify.\nDec 6 updated index now reports 55 next-week events (previously 54), 119 upcoming overall. Newly surfaced leads: ReCapNet Dec 7–8 at KTH, Nordic VC Nights Dec 7 16:30–19:30 Epicenter, Open Floor #2 Dec 8 08–10 Next Gen Retail Hub. Laser workshop Dec 7 restricted to ages 14–25. Index is youth-oriented; original eligibility and second week still unresolved.",
+        "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.\nWeek50 discovery refreshed and two cross-listed original leads inspected; partial only.\nWeek 51 shows 27 listings, 25 free, through Dec 19. Includes Dec 14 3D workshop, Dec 16 Designer Games Night, Dec 19 Creativity & Computation; waitlist flags on Town Hall, AI & education and Build Your Best Year. Organizer registration open; Cartographers game at Dotter Voltaire, date absent from rendered original, conflicting index dates need resolution. Organizer confirms Dec 19 2026 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity/technology discussion, fika available to purchase, RSVP requested. Original workshop page opened; session details still to verify.\nDec 6 updated index now reports 55 next-week events (previously 54), 119 upcoming overall. Newly surfaced leads: ReCapNet Dec 7–8 at KTH, Nordic VC Nights Dec 7 16:30–19:30 Epicenter, Open Floor #2 Dec 8 08–10 Next Gen Retail Hub. Laser workshop Dec 7 restricted to ages 14–25. Index is youth-oriented; original eligibility and second week still unresolved.\nWeek 50 lists 55 and week 51 lists 27; examined portions of both and followed three original public programme pages. Main page states 2 events today. Designer Games Night original omits date; no full-window closure. Three original details verified; excluded existing exact URL/title duplicates.",
         "leads": [
           {
             "url": "https://startskott.com/vad-hander-i-stockholm",
@@ -12650,6 +12745,46 @@
             "url": "https://startskott.com/vad-hander-i-stockholm",
             "finding": "Dec 6 updated index now reports 55 next-week events (previously 54), 119 upcoming overall. Newly surfaced leads: ReCapNet Dec 7–8 at KTH, Nordic VC Nights Dec 7 16:30–19:30 Epicenter, Open Floor #2 Dec 8 08–10 Next Gen Retail Hub. Laser workshop Dec 7 restricted to ages 14–25. Index is youth-oriented; original eligibility and second week still unresolved.",
             "checked_at": "2026-12-06T14:04:12.511Z"
+          },
+          {
+            "url": "https://startskott.com/vad-hander-i-stockholm",
+            "finding": "2 events today, 55 next week",
+            "checked_at": "2026-12-06T14:32:26.058Z"
+          },
+          {
+            "url": "https://startskott.com/event-stockholm-nasta-vecka",
+            "finding": "55 listings, 46 free; focus ages 16–25, tech/startup/networking",
+            "checked_at": "2026-12-06T14:32:26.058Z"
+          },
+          {
+            "url": "https://startskott.com/vecka/2026-v50",
+            "finding": "Compact chronological weekly listing confirms 55 events Dec 7–13",
+            "checked_at": "2026-12-06T14:32:26.058Z"
+          },
+          {
+            "url": "https://startskott.com/vecka/2026-v51",
+            "finding": "27 listings Dec 14–20; includes specialist and waitlist events",
+            "checked_at": "2026-12-06T14:32:26.058Z"
+          },
+          {
+            "url": "https://www.nobelprizemuseum.se/program/konst-i-det-offentliga-rummet/",
+            "finding": "Konst i staden — Art in the city; 11 Dec · 18:00–19:00; Nobel Prize Museum, Stortorget 2, Stockholm; 160 SEK; reduced 120 SEK; English-language panel on temporary public art and how it changes our relationship with urban space.; Ticket link shown; capacity unverified",
+            "checked_at": "2026-12-06T14:32:26.058Z"
+          },
+          {
+            "url": "https://www.nobelprizemuseum.se/en/event/tides-of-autonomy/",
+            "finding": "Tides of Autonomy — live spoken word; 11 Dec · 19:00; Rödbodtorget, by The Sea is History installation, Stockholm; Free; Live poetry by Ajibola Omokanye in dialogue with Teddy Goitom’s light-art installation; organizer language versions disagree, so language not claimed.; No preregistration",
+            "checked_at": "2026-12-06T14:32:26.058Z"
+          },
+          {
+            "url": "https://www.kva.se/evenemang/the-nobel-lectures-2026/",
+            "finding": "The Nobel Lectures 2026; 8 Dec · doors 08:30; lectures 10:00–12:10 and 14:00–15:15; Aula Magna, Stockholm University, Frescativägen, Stockholm; Free; Official public lectures in physics, chemistry and economic sciences, with separate registrations for the two sessions.; Registration required for in-person attendance; capacity unverified",
+            "checked_at": "2026-12-06T14:32:26.058Z"
+          },
+          {
+            "url": "https://luma.com/h8cyycpl",
+            "finding": "Actual organizer page opened; Cartographers game and Dotter Voltaire confirmed; date absent.",
+            "checked_at": "2026-12-06T14:32:26.058Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -12657,9 +12792,10 @@
           "https://startskott.com/event-stockholm-nasta-vecka",
           "https://luma.com/h8cyycpl",
           "https://startskott.com/vecka/2026-v51",
-          "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop"
+          "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
+          "https://startskott.com/vecka/2026-v50"
         ],
-        "latest_followup_at": "2026-12-06T14:04:12.511Z"
+        "latest_followup_at": "2026-12-06T14:32:26.058Z"
       }
     }
   },
