@@ -1,0 +1,38 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "stockholm-filmfestival",
+  "checked_at": "2026-12-06T00:53:05.512Z",
+  "finding": "Actual direct read: JS-disabled shell only. Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates. Actual direct read: JS-disabled shell, no dates. Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
+  "listing_pages": [],
+  "leads": [
+    {
+      "url": "https://www.stockholmfilmfestival.se/en/festival",
+      "finding": "Actual direct read: JS-disabled shell only.",
+      "checked_at": "2026-12-06T00:53:05.512Z"
+    },
+    {
+      "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+      "finding": "Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates.",
+      "checked_at": "2026-12-06T00:53:05.512Z"
+    },
+    {
+      "url": "https://www.stockholmfilmfestival.se/forhandsvisningar",
+      "finding": "Actual direct read: JS-disabled shell, no dates.",
+      "checked_at": "2026-12-06T00:53:05.512Z"
+    },
+    {
+      "url": "https://www.stockholmfilmfestival.se/faq",
+      "finding": "Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
+      "checked_at": "2026-12-06T00:53:05.512Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://www.stockholmfilmfestival.se/en/festival",
+    "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+    "https://www.stockholmfilmfestival.se/forhandsvisningar"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Rendered dated programme unavailable; official indexed search helps but cannot establish full current window."
+}
