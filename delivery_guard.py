@@ -98,7 +98,9 @@ def assess(data, html, *, network=False, checker=image_delivery_check, require_f
     errors, warnings = [], []
     audit = EmailStructure()
     audit.feed(html)
-    sections = ["Top 3 picks", "New discoveries", "Worth reconsidering", "Unavailable / sold out"]
+    sections = ["Top 3 picks", "New discoveries", "Worth reconsidering"]
+    if data.get("unavailable"):
+        sections.append("Unavailable / sold out")
     expected_events = sum(len(data.get(k, [])) for k in SECTIONS)
     if not data.get("issue_number") or not data.get("date_range"):
         errors.append("Missing issue number or date range")
@@ -108,7 +110,7 @@ def assess(data, html, *, network=False, checker=image_delivery_check, require_f
         errors.append("HTML too large for conservative Gmail clipping limit")
     if "<script" in html.lower():
         errors.append("Scripts in email HTML")
-    if audit.sections != sections or audit.black_strips != 4:
+    if audit.sections != sections or audit.black_strips != len(sections):
         errors.append("Missing or altered black section-title strips")
     if len([x for x in audit.clickable_items if x[0] == "top-thumb-link"]) != 3:
         errors.append("Expected three clickable Top 3 image slots")
