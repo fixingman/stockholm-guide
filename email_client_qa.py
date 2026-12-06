@@ -15,8 +15,10 @@ def inspect_static(html):
     parser=EmailStructure()
     parser.feed(html)
     errors=[]
-    if "<h1 " not in html or html.count("<h2 ")!=4:
-        errors.append("Missing one H1 and four H2 section headings")
+    required = ["Top 3 picks", "New discoveries", "Worth reconsidering"]
+    allowed = (required, required + ["Unavailable / sold out"])
+    if html.count("<h1 ") != 1 or html.count("<h2 ") != len(parser.sections):
+        errors.append("Missing one H1 or inconsistent H2 section headings")
     if "prefers-color-scheme: dark" not in html:
         errors.append("No progressive dark-mode styles")
     if 'name="viewport"' not in html:
@@ -27,8 +29,8 @@ def inspect_static(html):
         errors.append("Image elements must have meaningful nonempty alt text")
     if "display:none" not in html or "max-height:0" not in html:
         errors.append("Hidden inbox preheader absent")
-    if not parser.sections or len(parser.sections)!=4:
-        errors.append("Four readable section headings missing")
+    if parser.sections not in allowed:
+        errors.append("Required section headings missing, duplicated or out of order")
     return {"ok":not errors,"errors":errors,"headings":parser.sections,"image_count":len(parser.images)}
 
 
@@ -38,6 +40,7 @@ def check_browser(html_file, output):
     except ImportError as e:
         raise RuntimeError("Install playwright and chromium for browser QA") from e
     results=[]
+    expected_headings = inspect_static(html_file.read_text())["headings"]
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True)
         for width in (320,390,650):
@@ -54,12 +57,14 @@ def check_browser(html_file, output):
                   viewport: window.innerWidth,
                   heading1: document.querySelectorAll('h1').length,
                   heading2: document.querySelectorAll('h2').length,
+                  sectionNames: [...document.querySelectorAll('h2.section-heading')].map(h => h.textContent.trim()),
                   visibleEventLinks: [...document.querySelectorAll('a.event-card-link')].every(a => a.getBoundingClientRect().width > 0),
                   imgCount: document.querySelectorAll('img').length,
                   bg: getComputedStyle(document.querySelector('.shell')).backgroundColor
                 })""")
                 ok=(measured["docWidth"]<=width+2 and measured["heading1"]==1
-                    and measured["heading2"]==4 and measured["visibleEventLinks"])
+                    and measured["heading2"]==len(expected_headings)
+                    and measured["sectionNames"]==expected_headings and measured["visibleEventLinks"])
                 results.append({"width":width,"scheme":scheme,"ok":ok,**measured})
                 context.close()
         browser.close()
