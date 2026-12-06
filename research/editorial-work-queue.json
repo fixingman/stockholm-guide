@@ -1357,51 +1357,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "tickster-stockholm",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "attempted_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
-          "leads": [
-            {
-              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
-              "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ]
-        },
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -1495,6 +1450,56 @@
         "source_packet": "research/source-packets/evenemangstockholm.json",
         "attempts": 3,
         "last_obstacle": "Map pagination and organizer originals not yet checked.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T12:49:23.325Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "attempted_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.",
+          "leads": [
+            {
+              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+              "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+              "finding": "Date-sorted first page contains Dec 4 and Dec 6 listings, 793 total, next-page link; organizer details and duplicate sessions not yet reconciled.",
+              "checked_at": "2026-12-06T12:49:23.325Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ]
+        },
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Remaining pagination through Dec 19 and original event reconciliation.",
         "priority_lane": "completion"
       },
       {
@@ -4481,51 +4486,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "tickster-stockholm",
-          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-          "discovery_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-05T17:55:18.041Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "attempted_urls": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ],
-            "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
-            "leads": [
-              {
-                "url": "https://www.tickster.com/se/sv/events/in/stockholm",
-                "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.tickster.com/se/sv/events/in/stockholm"
-            ]
-          },
-          "source_packet": "research/source-packets/tickster-stockholm.json",
-          "attempts": 2,
-          "last_obstacle": "Incomplete rendered scope or original details.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
           "discovery_urls": [
@@ -4619,6 +4579,56 @@
           "source_packet": "research/source-packets/evenemangstockholm.json",
           "attempts": 3,
           "last_obstacle": "Map pagination and organizer originals not yet checked.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "tickster-stockholm",
+          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+          "discovery_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-06T12:49:23.325Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "attempted_urls": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ],
+            "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.",
+            "leads": [
+              {
+                "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+                "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              },
+              {
+                "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+                "finding": "Date-sorted first page contains Dec 4 and Dec 6 listings, 793 total, next-page link; organizer details and duplicate sessions not yet reconciled.",
+                "checked_at": "2026-12-06T12:49:23.325Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.tickster.com/se/sv/events/in/stockholm"
+            ]
+          },
+          "source_packet": "research/source-packets/tickster-stockholm.json",
+          "attempts": 3,
+          "last_obstacle": "Remaining pagination through Dec 19 and original event reconciliation.",
           "priority_lane": "completion"
         },
         {
@@ -6434,51 +6444,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "tickster-stockholm",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "attempted_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
-          "leads": [
-            {
-              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
-              "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ]
-        },
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -6572,6 +6537,56 @@
         "source_packet": "research/source-packets/evenemangstockholm.json",
         "attempts": 3,
         "last_obstacle": "Map pagination and organizer originals not yet checked.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T12:49:23.325Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "attempted_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.",
+          "leads": [
+            {
+              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+              "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+              "finding": "Date-sorted first page contains Dec 4 and Dec 6 listings, 793 total, next-page link; organizer details and duplicate sessions not yet reconciled.",
+              "checked_at": "2026-12-06T12:49:23.325Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ]
+        },
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Remaining pagination through Dec 19 and original event reconciliation.",
         "priority_lane": "completion"
       },
       {
@@ -7064,12 +7079,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "67f56b09f8d6c80ae30c37c5ac08c181cb6e06562832f20deb12015fb85ff660",
+  "draft_sha256": "087f6b25f3b7e59ea9e78e55a5ffb6211226ab178405d5717bf7e02751b52a3b",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T12:48:28.891533+00:00",
+  "generated_at": "2026-12-06T12:49:39.281786+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/map-2026-12-06T12-48-12-408Z.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/index-2026-12-06T12-49-23-325Z.json"
     ],
     "rejected": [
       {

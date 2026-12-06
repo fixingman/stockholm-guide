@@ -5,34 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T12:48:28.891533+00:00",
-  "draft_blob_sha": "66f9dc7f25412cfb9704fdf74d0ca873a06b795d",
+  "generated_at": "2026-12-06T12:49:39.281786+00:00",
+  "draft_blob_sha": "e37d30f30ae842bbbd89612f18064380132ba1db",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
   "registered_count": 49,
   "pending_count": 18,
   "jobs": [
-    {
-      "source_id": "tickster-stockholm",
-      "official_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-      "first_page_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-      "discovery_urls": [
-        "https://www.tickster.com/se/sv/events/in/stockholm"
-      ],
-      "saved_lead": {
-        "url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
-        "checked_at": "2026-12-05T17:55:18.041Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.tickster.com/se/sv/events/in/stockholm"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/"
-    },
     {
       "source_id": "stockholm-events-cross-index",
       "official_url": "https://stockholm-events.com/",
@@ -72,6 +52,30 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
+    },
+    {
+      "source_id": "visit-stockholm",
+      "official_url": "https://www.visitstockholm.com/events/",
+      "first_page_url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+      "discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "saved_lead": {
+        "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+        "finding": "Dec 5–13 free light art festival, links to Nobel Prize Museum.",
+        "checked_at": "2026-12-05T17:44:06.662Z"
+      },
+      "saved_checked_at": "2026-12-04T13:45:23+01:00",
+      "unresolved_count": 5,
+      "remaining_urls": [
+        "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+        "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+        "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+        "https://www.visitstockholm.com/events/",
+        "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/"
     }
   ],
   "publication_minimum_met": true,

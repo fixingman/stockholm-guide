@@ -6625,6 +6625,15 @@
           "https://www.evenemangstockholm.se/karta"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/map-2026-12-06T12-48-12-408Z.json"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T12:49:23.325Z",
+        "finding": "Current index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.",
+        "candidate_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/index-2026-12-06T12-49-23-325Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7161,6 +7170,12 @@
         "source_id": "evenemangstockholm",
         "checked_at": "2026-12-06T12:48:12.408Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/index-2026-12-06T12-49-23-325Z.json": {
+        "sha256": "06af2a5c258d0f3b5ee11d9b152f3f82eeb40e70f62eb4ef9c37eac316e475e4",
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T12:49:23.325Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7279,8 +7294,8 @@
         "last_obstacle": "Full city/category window not independently established."
       },
       "tickster-stockholm": {
-        "count": 2,
-        "last_obstacle": "Incomplete rendered scope or original details."
+        "count": 3,
+        "last_obstacle": "Remaining pagination through Dec 19 and original event reconciliation."
       },
       "stockholm-events-cross-index": {
         "count": 2,
@@ -9672,7 +9687,7 @@
       },
       "tickster-stockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-05T17:55:18.041Z",
+        "latest_followup_at": "2026-12-06T12:49:23.325Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -9681,12 +9696,17 @@
         "attempted_urls": [
           "https://www.tickster.com/se/sv/events/in/stockholm"
         ],
-        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.",
         "leads": [
           {
             "url": "https://www.tickster.com/se/sv/events/in/stockholm",
             "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
             "checked_at": "2026-12-05T17:55:18.041Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+            "finding": "Date-sorted first page contains Dec 4 and Dec 6 listings, 793 total, next-page link; organizer details and duplicate sessions not yet reconciled.",
+            "checked_at": "2026-12-06T12:49:23.325Z"
           }
         ],
         "unresolved_relevant_leads": [
