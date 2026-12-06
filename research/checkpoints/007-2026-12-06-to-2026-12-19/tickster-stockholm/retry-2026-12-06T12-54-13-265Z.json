@@ -1,0 +1,36 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "tickster-stockholm",
+  "checked_at": "2026-12-06T12:54:13.265Z",
+  "finding": "790 events; first page through Dec 6. Fresh page 2 through Dec 9: You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara. Page 3 link opened; older crawl not accepted as current inventory.",
+  "listing_pages": [
+    "https://www.tickster.com/se/sv/events/in/stockholm",
+    "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16"
+  ],
+  "leads": [
+    {
+      "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+      "finding": "790 events; first page through Dec 6.",
+      "checked_at": "2026-12-06T12:54:13.265Z"
+    },
+    {
+      "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
+      "finding": "Fresh page 2 through Dec 9: You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara.",
+      "checked_at": "2026-12-06T12:54:13.265Z"
+    },
+    {
+      "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
+      "finding": "Page 3 link opened; older crawl not accepted as current inventory.",
+      "checked_at": "2026-12-06T12:54:13.265Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://www.tickster.com/se/sv/events/in/stockholm",
+    "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
+    "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "More pagination and organizer originals required."
+}
