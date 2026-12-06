@@ -49,19 +49,8 @@ async def crawl(browser,key,urls,scroll=False,paginate=False,expand=False):
 async def main():
     async with async_playwright() as p:
         browser=await p.chromium.launch(headless=True)
-        dates=[(6,8),(9,11),(12,14),(15,17),(18,19)]
-        jobs=[
-          ("nattljud",["https://nattljud.se/en?from=2026-12-%02d&to=2026-12-%02d"%d for d in dates],False,False,False),
-          ("tickster",["https://www.tickster.com/se/sv/events/in/stockholm"],False,True,False),
-          ("luma",["https://luma.com/stockholm","https://luma.com/discover/stockholm/arts","https://luma.com/discover/stockholm/tech","https://luma.com/stockholmdesign","https://luma.com/epicenterglobal?k=c","https://luma.com/worldmodels-stockholm?k=c"],True,False,False),
-          ("thirdplace",["https://luma.com/ThirdPlaceSTHLM","https://luma.com/sxlpk2ip","https://luma.com/y7l1dua3","https://luma.com/qepmb92x"],True,False,False),
-          ("evenemang",["https://www.evenemangstockholm.se/december","https://www.evenemangstockholm.se/kalender"],True,False,True),
-          ("meetup",["https://www.meetup.com/find/se--stockholm/"],True,False,True),
-          ("ra",["https://ra.co/events/se/stockholm"],True,False,True),
-          ("kulturhuset",["https://kulturhusetstadsteatern.se/kalender","https://tix.kulturhusetstadsteatern.se/sv/itix"],True,False,True),
-          ("visit",["https://www.visitstockholm.com/events/"],True,False,True),
-          ("startskott-originals",["https://luma.com/gwp9qyq8","https://luma.com/mf4jhih9","https://luma.com/v3pe9rgn","https://luma.com/s0b04bwk"],False,False,False)]
-        sem=asyncio.Semaphore(3)
+        jobs=[["priority-luma-details",["https://luma.com/v7drxqv3","https://luma.com/ewwmoqfd","https://luma.com/mn4qdvnk","https://luma.com/ral7pspc","https://luma.com/yf0l5b38","https://luma.com/openai-stockholm-ai-showcase","https://luma.com/ty368rln","https://www.graffitisthlm.se/"],False,False,False],["priority-luma-indexes",["https://luma.com/stockholm","https://luma.com/discover/stockholm/arts","https://luma.com/discover/stockholm/tech","https://luma.com/stockholmdesign"],False,False,False],["priority-startskott",["https://startskott.com/vad-hander-i-stockholm","https://startskott.com/event-stockholm-nasta-vecka","https://startskott.com/vecka/2026-v50","https://startskott.com/vecka/2026-v51","https://www.nobelprize.org/events/nobel-week-dialogue/stockholm-2026/"],False,False,False],["priority-frim",["https://frim-stockholm.se/en/events","https://khimaira.se/","https://khimaira.se/kontakt.html","https://makadam.info/home_sv/","https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte","https://frim-stockholm.se/en/events/hjulkonsert","https://frim-stockholm.se/en/events/skogen","https://frim-stockholm.se/en/events/makadam","https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen","https://frim-stockholm.se/en/events/carl-boson"],False,False,False]]
+        sem=asyncio.Semaphore(4)
         async def task(j):
             async with sem:await crawl(browser,*j)
         await asyncio.gather(*(task(j) for j in jobs))
