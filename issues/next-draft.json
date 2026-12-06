@@ -7269,6 +7269,15 @@
           "https://www.meetup.com/find/se--stockholm/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/sections-2026-12-06T15-56-49-681Z.json"
+      },
+      {
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T16:47:45.959Z",
+        "finding": "Current index explicitly shows December (497) and From/To date selectors, category filters and month link. Need use date-specific links to exhaust December 6–19.",
+        "candidate_urls": [
+          "https://nattljud.se/en"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/index-2026-12-06T16-47-45-959Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -8009,6 +8018,12 @@
         "source_id": "meetup-stockholm",
         "checked_at": "2026-12-06T15:56:49.681Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/index-2026-12-06T16-47-45-959Z.json": {
+        "sha256": "55095035e6978b39b6f08c17c6c7b4e225b5e179e89802bac081c1db2b7968ac",
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T16:47:45.959Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -8103,8 +8118,8 @@
         "last_obstacle": ""
       },
       "nattljud": {
-        "count": 4,
-        "last_obstacle": "Remaining date slice and organizer originals pending."
+        "count": 5,
+        "last_obstacle": "Need second-week date slice and individual original verification."
       },
       "resident-advisor": {
         "count": 5,
@@ -9872,7 +9887,7 @@
       },
       "nattljud": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T12:54:13.265Z",
+        "latest_followup_at": "2026-12-06T16:47:45.959Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -9880,7 +9895,7 @@
           "https://nattljud.se/en?from=2026-12-01&to=2026-12-31"
         ],
         "attempted_urls": [],
-        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.\nDecember count 495; date filter available. Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12. Attempted remaining date slice using observed filter parameters, inaccessible.",
+        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.\nDecember count 495; date filter available. Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12. Attempted remaining date slice using observed filter parameters, inaccessible.\nCurrent index explicitly shows December (497) and From/To date selectors, category filters and month link. Need use date-specific links to exhaust December 6–19.",
         "leads": [
           {
             "url": "https://nattljud.se/en",
@@ -9906,6 +9921,11 @@
             "url": "https://nattljud.se/en?from=2026-12-13&to=2026-12-19",
             "finding": "Attempted remaining date slice using observed filter parameters, inaccessible.",
             "checked_at": "2026-12-06T12:54:13.265Z"
+          },
+          {
+            "url": "https://nattljud.se/en",
+            "finding": "December count now 497; month link and From/To selectors visible. Current page is not full-window inventory.",
+            "checked_at": "2026-12-06T16:47:45.959Z"
           }
         ],
         "unresolved_relevant_leads": [

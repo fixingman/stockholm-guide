@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T15:57:06.724455+00:00",
-  "draft_blob_sha": "0c3666ac6cc8468d2face63c1052c96f542424b9",
+  "generated_at": "2026-12-06T16:48:05.967665+00:00",
+  "draft_blob_sha": "9cf9367a3bd7e5a1f9deb690db6b505aa991c62a",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -53,28 +53,6 @@
   ],
   "jobs": [
     {
-      "source_id": "nattljud",
-      "official_url": "https://nattljud.se/en",
-      "first_page_url": "https://nattljud.se/en",
-      "discovery_urls": [
-        "https://nattljud.se/en"
-      ],
-      "saved_lead": {
-        "url": "https://nattljud.se/en",
-        "finding": "December count 495; date filter available.",
-        "checked_at": "2026-12-06T12:54:13.265Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 3,
-      "remaining_urls": [
-        "https://nattljud.se/en",
-        "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
-        "https://nattljud.se/en?from=2026-12-13&to=2026-12-19"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
-    },
-    {
       "source_id": "resident-advisor",
       "official_url": "https://ra.co/events/se/Stockholm",
       "first_page_url": "https://ra.co/events/se/Stockholm",
@@ -116,6 +94,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
+    },
+    {
+      "source_id": "meetup-stockholm",
+      "official_url": "https://www.meetup.com/find/se--stockholm/",
+      "first_page_url": "https://www.meetup.com/find/se--stockholm/",
+      "discovery_urls": [
+        "https://www.meetup.com/find/se--stockholm/"
+      ],
+      "saved_lead": {
+        "url": "https://www.meetup.com/find/se--stockholm/",
+        "finding": "181-line index with dated cards and See all links; Dec 22 ballet outside window; Dec 15 storytelling and Dec 11 painting workshop require host detail.",
+        "checked_at": "2026-12-06T15:56:49.681Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.meetup.com/find/se--stockholm/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/"
     }
   ],
   "publication_minimum_met": true,
