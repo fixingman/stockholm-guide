@@ -2608,6 +2608,25 @@
         "booking_status": "required_unverified",
         "notes": "Original organizer, venue or organizer ticket page examined; no live inventory inferred."
       }
+    },
+    {
+      "source_id": "nattoga",
+      "url": "https://ra.co/events/2595461",
+      "title": "Dahlia Nights — The Grand Illusion",
+      "dates": "12 Dec · 22:00–06:00 (entry before midnight)",
+      "venue": "Gazebo, Upplagsvägen 22, Skogås",
+      "price": "450 SEK listed",
+      "description": "Themed barefoot electronic-music dance night with Ahiram, J.Staaf and Ur:Grund In Lakech; creative costume encouraged. Organizer text says 23+, listing metadata 21+; confirm before booking.",
+      "booking": "RA tickets; confirm age requirement with promoter; stock unverified",
+      "event_start": "2026-12-12T22:00:00+01:00",
+      "event_end": "2026-12-13T06:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:45:15.600Z",
+        "organizer_source_url": "https://ra.co/events/2595461",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original promoter page read; conflicting age fields explicitly disclosed, no ticket-stock claim."
+      }
     }
   ],
   "unavailable": [],
@@ -3972,6 +3991,35 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Actual registered calendar rendered 2693 lines, chronological Dec6–19 slice read and dates after Dec19 visible. Full-text Baile search returned no matches. Named in-window clubs are other themes. Targeted organizer search no current dated results; supplementary Instagram not accessible and no unverified social post inferred."
         }
+      },
+      {
+        "source_id": "nattoga",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-06T09:45:15.600Z",
+        "checked_urls": [
+          "https://ra.co/promoters/131068",
+          "https://ra.co/events/2595461",
+          "https://ra.co/events/2563160",
+          "https://www.nattoga.com/",
+          "https://www.nattoga.com/dahlia-nights",
+          "https://werz.at/c/nattoga"
+        ],
+        "finding": "Official promoter RA search-rendered listing (indexed three days ago) shows chronological upcoming Dec12, Dec31 and Feb27; Dec12 is the only issue-window listing. Direct promoter text view lacks cards; indexed official listing plus direct event and linked Nattöga website independently establish the candidate. Official Dec12 event names NATTÖGA and confirms 22:00–06:00, Gazebo Skogås, 450 SEK, entry until midnight, themed outfit. Organizer body says 23+, RA metadata 21+; disclose conflict, confirm requirement before booking. No ticket inventory claim.",
+        "reviewer": "ChatGPT manual editorial researcher",
+        "review_method": "public_organizer_calendar",
+        "candidate_urls": [
+          "https://ra.co/events/2595461"
+        ],
+        "window_review": {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://ra.co/promoters/131068"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Public indexed official promoter listing in chronological order contains December 12, then December 31, then February 27; next entries beyond window. Direct current event page and promoter website read, direct promoter view missing cards recorded. Event identity and timing resolved; age conflict and inventory limitations explicit."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -4801,6 +4849,12 @@
         "source_id": "slakthusguiden",
         "title": "Self Deception + Ankor + Lauren Babic",
         "url": "https://slakthusen.se/self-deception-ankor-lauren-babic-slaktkyrkan/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "nattoga",
+        "title": "Dahlia Nights — The Grand Illusion",
+        "url": "https://ra.co/events/2595461",
         "verification_status": "verified_eligible"
       }
     ],
@@ -6261,6 +6315,18 @@
           "https://www.instagram.com/sthlmbaile/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/sthlm-baile/manual-full-20261206094607910.json"
+      },
+      {
+        "source_id": "nattoga",
+        "checked_at": "2026-12-06T09:45:15.600Z",
+        "finding": "Official promoter RA search-rendered listing (indexed three days ago) shows chronological upcoming Dec12, Dec31 and Feb27; Dec12 is the only issue-window listing. Direct promoter text view lacks cards; indexed official listing plus direct event and linked Nattöga website independently establish the candidate. Official Dec12 event names NATTÖGA and confirms 22:00–06:00, Gazebo Skogås, 450 SEK, entry until midnight, themed outfit. Organizer body says 23+, RA metadata 21+; disclose conflict, confirm requirement before booking. No ticket inventory claim.",
+        "candidate_urls": [
+          "https://ra.co/promoters/131068",
+          "https://ra.co/events/2595461",
+          "https://ra.co/events/2563160",
+          "https://www.nattoga.com/dahlia-nights"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattoga/manual-full-corrected-20261206094658594.json"
       }
     ],
     "checkpoint_receipts": {
@@ -6767,6 +6833,12 @@
         "source_id": "sthlm-baile",
         "checked_at": "2026-12-06T09:46:07.910Z",
         "full_review_submitted": true
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattoga/manual-full-corrected-20261206094658594.json": {
+        "sha256": "10a9dbcb76d1ec3eb36a957b365d10905d3bf0976b9034ef089c9be554fad243",
+        "source_id": "nattoga",
+        "checked_at": "2026-12-06T09:45:15.600Z",
+        "full_review_submitted": true
       }
     }
   },
@@ -6913,8 +6985,8 @@
         "last_obstacle": "Embedded calendar preview disabled; no dated inventory."
       },
       "nattoga": {
-        "count": 3,
-        "last_obstacle": "Promoter calendar not rendered; age requirements conflict for Dec12."
+        "count": 4,
+        "last_obstacle": ""
       },
       "the-well-zone": {
         "count": 2,
@@ -9683,7 +9755,7 @@
       },
       "nattoga": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T09:04:14.867Z",
+        "latest_followup_at": "2026-12-06T09:45:15.600Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -9692,7 +9764,7 @@
         "attempted_urls": [
           "https://ra.co/promoters/131068"
         ],
-        "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.\nOfficial RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.\nFound two original promoter events via targeted indexed RA search. One in window with age conflict, another outside. No exhaustive promoter schedule.",
+        "finding": "Resident Advisor promoter page identifies NATTÖGA but exposed no dated event list in public read.\nOfficial RA promoter profile shows title and follow button, no rendered event schedule; alternate promoter evidence needed.\nFound two original promoter events via targeted indexed RA search. One in window with age conflict, another outside. No exhaustive promoter schedule.\nOfficial promoter RA search-rendered listing (indexed three days ago) shows chronological upcoming Dec12, Dec31 and Feb27; Dec12 is the only issue-window listing. Direct promoter text view lacks cards; indexed official listing plus direct event and linked Nattöga website independently establish the candidate. Official Dec12 event names NATTÖGA and confirms 22:00–06:00, Gazebo Skogås, 450 SEK, entry until midnight, themed outfit. Organizer body says 23+, RA metadata 21+; disclose conflict, confirm requirement before booking. No ticket inventory claim.",
         "leads": [
           {
             "url": "https://ra.co/promoters/131068",
@@ -9713,12 +9785,29 @@
             "url": "https://ra.co/events/2563160",
             "finding": "Organizer event dated 31 Dec, outside edition.",
             "checked_at": "2026-12-06T09:04:14.867Z"
+          },
+          {
+            "url": "https://ra.co/promoters/131068",
+            "finding": "Official indexed promoter calendar lists Dec12, Dec31, Feb27 in ascending order. Direct page renders no cards.",
+            "checked_at": "2026-12-06T09:45:15.600Z"
+          },
+          {
+            "url": "https://ra.co/events/2595461",
+            "finding": "Actual organizer-posted RA detail read: Dec12 22:00–06:00, 450 SEK, doors until midnight; body 23+, metadata 21+; ticket link visible, stock unknown.",
+            "checked_at": "2026-12-06T09:45:15.600Z"
+          },
+          {
+            "url": "https://ra.co/events/2563160",
+            "finding": "Next scheduled event December 31, outside window.",
+            "checked_at": "2026-12-06T09:45:15.600Z"
+          },
+          {
+            "url": "https://www.nattoga.com/dahlia-nights",
+            "finding": "Official concept page confirms barefoot themed dancing and 22–06 hours, midnight entry deadline.",
+            "checked_at": "2026-12-06T09:45:15.600Z"
           }
         ],
-        "unresolved_relevant_leads": [
-          "https://ra.co/promoters/131068",
-          "https://ra.co/events/2595461"
-        ]
+        "unresolved_relevant_leads": []
       },
       "the-well-zone": {
         "checked_at": "2026-12-04T13:50:07+01:00",
