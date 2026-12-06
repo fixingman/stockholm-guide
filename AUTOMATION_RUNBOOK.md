@@ -46,6 +46,40 @@ judgment; insufficient detail is a reason for targeted clarification rather
 than guessing. Do not equate popularity, ease of finding images, venue size or
 familiarity with quality.
 
+### Editorial selection beyond the Top 3
+
+Use the same weighted editorial merit dimensions and seasonal distinctiveness
+bonus for the entire newsletter, not just the three featured events. Rank
+the full verified pool before assigning sections. The Top 3 are the strongest
+diverse combination of distinctive experiences; New discoveries contains
+other strong, genuinely new recommendations, not lower-quality filler.
+Balance the newsletter as a whole across experience types, dates, organizers,
+price/accessibility and opportunities for active participation or exploration.
+Avoid rigid category or seasonal quotas, and do not fill a list to an arbitrary
+length with ordinary events. A strong non-featured event need not have an
+independently reviewed featured photograph; image availability must not affect
+its editorial merit.
+
+Compare against actual prior published newsletter entries and relevant
+owner-only featured history; retain the existing strict no-repeat Top 3 rule.
+Do not present a previously listed event as a New discovery merely because
+its date or title changed slightly. Worth reconsidering is a selective return
+to a genuinely worthwhile previously listed or ongoing experience, especially
+a real last chance, a meaningful new programme/session or renewed relevance.
+Do not repeat an ongoing event automatically every fortnight. State why it
+deserves attention now; use the existing last-chance cue only when the actual
+closing date or final eligible session supports it. A holiday closure is not
+the exhibition's final day. Use the same quality bar and seasonal bonus here.
+
+Choose the newsletter for editorial value, not exhaustive coverage; preserve
+all remaining eligible verified events in calendar_only_events under the
+existing exact-once event-pool contract. Keep near-duplicate experiences out
+of multiple newsletter sections and reconcile distinct sessions without
+discarding verified calendar opportunities. Preserve existing date/booking,
+source, image, history, visual, privacy and delivery requirements. Record
+brief section-assignment reasons and meaningful tradeoffs from saved evidence.
+No new discovery search is needed to make these editorial decisions.
+
 Only after shortlist selection, revisit the original pages for missing facts,
 required final event freshness, booking status and exact-event photo identity.
 Use saved review evidence when it is still within the applicable gate; never
