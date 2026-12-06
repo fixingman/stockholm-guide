@@ -7642,6 +7642,42 @@
           "https://en.stockholmbusinessregion.se/business-events-stockholm/nobel-week-dialogue-2026/next/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/rendered-originals-2026-12-06T17-02-11-550Z.json"
+      },
+      {
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T17:02:30.174Z",
+        "finding": "Five disjoint public date filters cover Dec 6–19, each below 200-card cap; counts 68, 80, 126, 58, 62. Total 394 listing occurrences, not unique events. All visible listing text and anchors inspected. Organizer-level disposition remains required.",
+        "candidate_urls": [
+          "https://nattljud.se/en?from=2026-12-06&to=2026-12-08",
+          "https://nattljud.se/en?from=2026-12-09&to=2026-12-11",
+          "https://nattljud.se/en?from=2026-12-12&to=2026-12-14",
+          "https://nattljud.se/en?from=2026-12-15&to=2026-12-17",
+          "https://nattljud.se/en?from=2026-12-18&to=2026-12-19"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/full-window-browser-index-2026-12-06T17-02-30-174Z.json"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T17:02:33.669Z",
+        "finding": "Followed 15 consecutive chronological public pages from start through Dec 20 boundary. Counts of dated detail links per page 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16; final page dates 2026-12-19, 2026-12-20. Full listing evidence captured; organizer-level disposition and deduplication remain required.",
+        "candidate_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=48&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=64&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=80&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=96&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=112&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=128&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=144&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=160&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=176&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=192&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=208&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=224&take=16&sort=eventstart"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/full-window-browser-index-2026-12-06T17-02-33-669Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -8412,6 +8448,18 @@
         "source_id": "startskott-stockholm",
         "checked_at": "2026-12-06T17:02:11.550Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/full-window-browser-index-2026-12-06T17-02-30-174Z.json": {
+        "sha256": "c336f7ef842d599861a7852b0fe02e95e78dfc4f0f99cb8878e5752252493e96",
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T17:02:30.174Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/full-window-browser-index-2026-12-06T17-02-33-669Z.json": {
+        "sha256": "dfe6289a5def595fbe6f45a04e7c4732c75b12f2023c9dc3981484c988882bd6",
+        "source_id": "tickster-stockholm",
+        "checked_at": "2026-12-06T17:02:33.669Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -8506,8 +8554,8 @@
         "last_obstacle": ""
       },
       "nattljud": {
-        "count": 5,
-        "last_obstacle": "Need second-week date slice and individual original verification."
+        "count": 6,
+        "last_obstacle": "Full window listing captured; individual organizer confirmation and disposition remain."
       },
       "resident-advisor": {
         "count": 5,
@@ -8530,8 +8578,8 @@
         "last_obstacle": "Curated sections not exhaustive."
       },
       "tickster-stockholm": {
-        "count": 5,
-        "last_obstacle": "More pagination and organizer originals required."
+        "count": 6,
+        "last_obstacle": "Full window listing captured; individual organizer confirmation and disposition remain."
       },
       "stockholm-events-cross-index": {
         "count": 3,
@@ -10275,15 +10323,20 @@
       },
       "nattljud": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T16:47:45.959Z",
+        "latest_followup_at": "2026-12-06T17:02:30.174Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://nattljud.se/en",
-          "https://nattljud.se/en?from=2026-12-01&to=2026-12-31"
+          "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+          "https://nattljud.se/en?from=2026-12-06&to=2026-12-08",
+          "https://nattljud.se/en?from=2026-12-09&to=2026-12-11",
+          "https://nattljud.se/en?from=2026-12-12&to=2026-12-14",
+          "https://nattljud.se/en?from=2026-12-15&to=2026-12-17",
+          "https://nattljud.se/en?from=2026-12-18&to=2026-12-19"
         ],
         "attempted_urls": [],
-        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.\nDecember count 495; date filter available. Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12. Attempted remaining date slice using observed filter parameters, inaccessible.\nCurrent index explicitly shows December (497) and From/To date selectors, category filters and month link. Need use date-specific links to exhaust December 6–19.",
+        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.\nDecember count 495; date filter available. Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12. Attempted remaining date slice using observed filter parameters, inaccessible.\nCurrent index explicitly shows December (497) and From/To date selectors, category filters and month link. Need use date-specific links to exhaust December 6–19.\nFive disjoint public date filters cover Dec 6–19, each below 200-card cap; counts 68, 80, 126, 58, 62. Total 394 listing occurrences, not unique events. All visible listing text and anchors inspected. Organizer-level disposition remains required.",
         "leads": [
           {
             "url": "https://nattljud.se/en",
@@ -10314,6 +10367,31 @@
             "url": "https://nattljud.se/en",
             "finding": "December count now 497; month link and From/To selectors visible. Current page is not full-window inventory.",
             "checked_at": "2026-12-06T16:47:45.959Z"
+          },
+          {
+            "url": "https://nattljud.se/en?from=2026-12-06&to=2026-12-08",
+            "finding": "Browser captured listing page 1/5; 68 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+            "checked_at": "2026-12-06T16:56:12.007792+00:00"
+          },
+          {
+            "url": "https://nattljud.se/en?from=2026-12-09&to=2026-12-11",
+            "finding": "Browser captured listing page 2/5; 80 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+            "checked_at": "2026-12-06T16:56:14.542145+00:00"
+          },
+          {
+            "url": "https://nattljud.se/en?from=2026-12-12&to=2026-12-14",
+            "finding": "Browser captured listing page 3/5; 126 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+            "checked_at": "2026-12-06T16:56:17.166588+00:00"
+          },
+          {
+            "url": "https://nattljud.se/en?from=2026-12-15&to=2026-12-17",
+            "finding": "Browser captured listing page 4/5; 58 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+            "checked_at": "2026-12-06T16:56:19.711895+00:00"
+          },
+          {
+            "url": "https://nattljud.se/en?from=2026-12-18&to=2026-12-19",
+            "finding": "Browser captured listing page 5/5; 62 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+            "checked_at": "2026-12-06T16:56:22.147566+00:00"
           }
         ],
         "unresolved_relevant_leads": [
@@ -11381,18 +11459,32 @@
       },
       "tickster-stockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T12:54:13.265Z",
+        "latest_followup_at": "2026-12-06T17:02:33.669Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://www.tickster.com/se/sv/events/in/stockholm",
           "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16",
-          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16"
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=48&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=64&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=80&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=96&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=112&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=128&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=144&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=160&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=176&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=192&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=208&take=16&sort=eventstart",
+          "https://www.tickster.com/se/sv/events/in/stockholm?skip=224&take=16&sort=eventstart"
         ],
         "attempted_urls": [
           "https://www.tickster.com/se/sv/events/in/stockholm"
         ],
-        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.\nCurrent count 790; first 16 entries through Dec 6. Fresh page 2 through Dec 9. New leads You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara; other tickets and recurring admissions. Page 3 link opened, returned older crawl; not accepted as current window inventory.\n790 events; first page through Dec 6. Fresh page 2 through Dec 9: You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara. Page 3 link opened; older crawl not accepted as current inventory.",
+        "finding": "Date-sorted Stockholm ticket listing shows December 4 wine events, julbord and Lonely Christmas Tree outside issue dates. First page insufficient.\nTicket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.\nCurrent index reports 793 Stockholm events (previous 871). First page includes Dec 4 Lonely Christmas Tree outside scope and Dec 6 listings: two Snögubben sessions at Orionteatern, En skrift i snön at Mötesplats Mariatorget, Lisa Nilsson at Ersta kyrka 16:00, Advent med LUX at Oscarskyrkan, Högalids kammarorkester 50-year concert and two Vocation concerts at Hjorthagens Kulturhus. Also family, museum admission and Christmas dinner listings. Next-page link exists; not full window.\nCurrent count 790; first 16 entries through Dec 6. Fresh page 2 through Dec 9. New leads You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara; other tickets and recurring admissions. Page 3 link opened, returned older crawl; not accepted as current window inventory.\n790 events; first page through Dec 6. Fresh page 2 through Dec 9: You Can See Everything Dec 7 Bio Skandia, Reading The Awake Dec 8 Playhouse, Kris kaos & katastrof Dec 8/9 Unga Klara. Page 3 link opened; older crawl not accepted as current inventory.\nFollowed 15 consecutive chronological public pages from start through Dec 20 boundary. Counts of dated detail links per page 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16; final page dates 2026-12-19, 2026-12-20. Full listing evidence captured; organizer-level disposition and deduplication remain required.",
         "leads": [
           {
             "url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -11433,6 +11525,81 @@
             "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
             "finding": "Page 3 link opened; older crawl not accepted as current inventory.",
             "checked_at": "2026-12-06T12:54:13.265Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+            "finding": "Browser captured listing page 1/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:11.486002+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 2/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:12.518296+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 3/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:14.828638+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=48&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 4/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:16.278109+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=64&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 5/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:17.687446+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=80&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 6/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:19.749113+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=96&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 7/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:21.629820+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=112&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 8/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:23.921893+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=128&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 9/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:25.469652+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=144&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 10/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:27.572423+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=160&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 11/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:29.454676+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=176&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 12/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:31.421742+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=192&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 13/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:32.744481+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=208&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 14/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:34.239695+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/in/stockholm?skip=224&take=16&sort=eventstart",
+            "finding": "Browser captured listing page 15/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
+            "checked_at": "2026-12-06T16:56:35.657748+00:00"
           }
         ],
         "unresolved_relevant_leads": [
