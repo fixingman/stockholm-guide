@@ -50,6 +50,16 @@ def archive(root, draft_path, draft):
             f.write(original)
     return dest
 
+def completed_owner_windows(root):
+    """Only recorded, independently verified deliveries release a protected draft."""
+    path = Path(root) / "issues" / "owner-rehearsal-history.json"
+    records = read(path).get("records", []) if path.exists() else []
+    return COMPLETED_OWNER_WINDOWS | {
+        (str(r["issue_number"]), r["window_start"], r["window_end"])
+        for r in records if r.get("delivery_verified") is True
+        and r.get("source_commit_sha") and r.get("html_sha256")
+    }
+
 def prepare(root, now):
     root = Path(root)
     draft_path = root/"issues"/"next-draft.json"
@@ -73,7 +83,7 @@ def prepare(root, now):
             raise RuntimeError("Unexpected future or mismatched draft window")
         owner_key=(str(draft.get("issue_number")), *scope(draft))
         if (draft.get("release_mode")=="owner_only"
-            and owner_key not in COMPLETED_OWNER_WINDOWS
+            and owner_key not in completed_owner_windows(root)
             and now.astimezone(ZONE).date() < start):
             return dict(result, action="PROTECTED_OWNER_DRAFT")
         saved=archive(root,draft_path,draft)
