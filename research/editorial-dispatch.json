@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T09:47:13.068389+00:00",
-  "draft_blob_sha": "7c80508a8b3c3612f29d6d20d57eeb8128efaadb",
+  "generated_at": "2026-12-06T09:53:11.013312+00:00",
+  "draft_blob_sha": "2936f8559e7fff0a5e2af4d334e38559eb688e0d",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -34,26 +34,6 @@
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
     },
     {
-      "source_id": "resident-advisor",
-      "official_url": "https://ra.co/events/se/Stockholm",
-      "first_page_url": "https://ra.co/events/se/Stockholm",
-      "discovery_urls": [
-        "https://ra.co/events/se/Stockholm"
-      ],
-      "saved_lead": {
-        "url": "https://ra.co/events/se/Stockholm",
-        "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
-        "checked_at": "2026-12-05T17:55:18.041Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://ra.co/events/se/Stockholm"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
-    },
-    {
       "source_id": "evenemangstockholm",
       "official_url": "https://www.evenemangstockholm.se/karta",
       "first_page_url": "https://www.evenemangstockholm.se/karta",
@@ -72,6 +52,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/"
+    },
+    {
+      "source_id": "tickster-stockholm",
+      "official_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+      "first_page_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+      "discovery_urls": [
+        "https://www.tickster.com/se/sv/events/in/stockholm"
+      ],
+      "saved_lead": {
+        "url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "finding": "Ticket index reports 871 events, initial page Dec 4 outside issue; date sorting and next pages required.",
+        "checked_at": "2026-12-05T17:55:18.041Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.tickster.com/se/sv/events/in/stockholm"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/"
     }
   ],
   "publication_minimum_met": true,
