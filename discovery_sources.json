@@ -153,8 +153,13 @@
         "film",
         "participatory performances"
       ],
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "research_tier": "core"
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
+      "research_tier": "core",
+      "alternate_public_research_urls": [
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
+      ]
     },
     {
       "id": "accelerator",
@@ -359,12 +364,9 @@
         "cross-venue discovery",
         "undercovered event leads"
       ],
-      "editorial_instructions": "Discovery only: find lesser-known candidate events and organizer calendars, then click through and independently verify on the ORIGINAL organizer's official event page or ticket seller for times, venue, price, booking and photographs. Never treat aggregator listings as definitive live availability or image identity proof; deduplicate against other discovery sources. Public anonymous Python index sweep can return HTTP 403; retry, then use public browser/search index and specific dated RA event pages, or promoter/venue primary listings. Record original 403 honestly; do not automatically mark blocked RA as editorial no-events. Do not hard-code past example query dates when searching the next issue.",
-      "alternate_public_research_urls": [
-        "https://ra.co/events/se/stockholm?startDate=2026-11-27",
-        "https://ra.co/events/se/stockholm/club"
-      ],
-      "research_tier": "core"
+      "editorial_instructions": "Retired by owner on 2026-12-06; preserve historical evidence and verified events, do not assign recurring research jobs.",
+      "research_tier": "retired",
+      "research_policy_reason": "Retired by owner on 2026-12-06; preserve historical evidence and verified events, do not assign recurring research jobs."
     },
     {
       "id": "evenemangstockholm",
@@ -430,8 +432,9 @@
         "movement experiences",
         "unexpected classes"
       ],
-      "editorial_instructions": "Browse public Stockholm activities and niche community groups for genuinely participatory discoveries. Individual group/host posts and legitimate registration pages require separate checking. Do not assume login-only details, private capacity or RSVP approval are verified. Exclude ordinary networking and generic pub-crawl filler.",
-      "research_tier": "core"
+      "editorial_instructions": "Retired by owner on 2026-12-06; preserve historical evidence and verified events, do not assign recurring research jobs.",
+      "research_tier": "retired",
+      "research_policy_reason": "Retired by owner on 2026-12-06; preserve historical evidence and verified events, do not assign recurring research jobs."
     },
     {
       "id": "tickster-stockholm",
@@ -461,9 +464,9 @@
         "community events",
         "smaller niche listings"
       ],
-      "editorial_instructions": "Redundant cross-platform index retired; use Luma and Meetup directly. Preserve historical source IDs and event evidence; do not assign recurring editorial jobs.",
+      "editorial_instructions": "Redundant cross-platform index retired; use Luma and original organizers directly. Preserve historical source IDs and event evidence; do not assign recurring editorial jobs.",
       "research_tier": "retired",
-      "research_policy_reason": "Redundant cross-platform index retired; use Luma and Meetup directly."
+      "research_policy_reason": "Redundant cross-platform index retired; use Luma and original organizers directly."
     },
     {
       "id": "kollektivet-livet",
