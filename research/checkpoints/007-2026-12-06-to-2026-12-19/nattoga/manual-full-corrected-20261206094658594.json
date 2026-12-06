@@ -1,0 +1,91 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "nattoga",
+  "checked_at": "2026-12-06T09:45:15.600Z",
+  "finding": "Official promoter RA search-rendered listing (indexed three days ago) shows chronological upcoming Dec12, Dec31 and Feb27; Dec12 is the only issue-window listing. Direct promoter text view lacks cards; indexed official listing plus direct event and linked Nattöga website independently establish the candidate. Official Dec12 event names NATTÖGA and confirms 22:00–06:00, Gazebo Skogås, 450 SEK, entry until midnight, themed outfit. Organizer body says 23+, RA metadata 21+; disclose conflict, confirm requirement before booking. No ticket inventory claim.",
+  "listing_pages": [
+    "https://ra.co/promoters/131068"
+  ],
+  "leads": [
+    {
+      "url": "https://ra.co/promoters/131068",
+      "finding": "Official indexed promoter calendar lists Dec12, Dec31, Feb27 in ascending order. Direct page renders no cards.",
+      "checked_at": "2026-12-06T09:45:15.600Z"
+    },
+    {
+      "url": "https://ra.co/events/2595461",
+      "finding": "Actual organizer-posted RA detail read: Dec12 22:00–06:00, 450 SEK, doors until midnight; body 23+, metadata 21+; ticket link visible, stock unknown.",
+      "checked_at": "2026-12-06T09:45:15.600Z"
+    },
+    {
+      "url": "https://ra.co/events/2563160",
+      "finding": "Next scheduled event December 31, outside window.",
+      "checked_at": "2026-12-06T09:45:15.600Z"
+    },
+    {
+      "url": "https://www.nattoga.com/dahlia-nights",
+      "finding": "Official concept page confirms barefoot themed dancing and 22–06 hours, midnight entry deadline.",
+      "checked_at": "2026-12-06T09:45:15.600Z"
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://ra.co/promoters/131068",
+    "https://ra.co/events/2595461",
+    "https://ra.co/events/2563160",
+    "https://www.nattoga.com/dahlia-nights"
+  ],
+  "last_obstacle": "Age fields conflict; clearly disclose. Ticket availability not verified.",
+  "events": [
+    {
+      "source_id": "nattoga",
+      "url": "https://ra.co/events/2595461",
+      "title": "Dahlia Nights — The Grand Illusion",
+      "dates": "12 Dec · 22:00–06:00 (entry before midnight)",
+      "venue": "Gazebo, Upplagsvägen 22, Skogås",
+      "price": "450 SEK listed",
+      "description": "Themed barefoot electronic-music dance night with Ahiram, J.Staaf and Ur:Grund In Lakech; creative costume encouraged. Organizer text says 23+, listing metadata 21+; confirm before booking.",
+      "booking": "RA tickets; confirm age requirement with promoter; stock unverified",
+      "event_start": "2026-12-12T22:00:00+01:00",
+      "event_end": "2026-12-13T06:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:45:15.600Z",
+        "organizer_source_url": "https://ra.co/events/2595461",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original promoter page read; conflicting age fields explicitly disclosed, no ticket-stock claim."
+      }
+    }
+  ],
+  "source_scan": {
+    "source_id": "nattoga",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-06T09:45:15.600Z",
+    "checked_urls": [
+      "https://ra.co/promoters/131068",
+      "https://ra.co/events/2595461",
+      "https://ra.co/events/2563160",
+      "https://www.nattoga.com/",
+      "https://www.nattoga.com/dahlia-nights",
+      "https://werz.at/c/nattoga"
+    ],
+    "finding": "Official promoter RA search-rendered listing (indexed three days ago) shows chronological upcoming Dec12, Dec31 and Feb27; Dec12 is the only issue-window listing. Direct promoter text view lacks cards; indexed official listing plus direct event and linked Nattöga website independently establish the candidate. Official Dec12 event names NATTÖGA and confirms 22:00–06:00, Gazebo Skogås, 450 SEK, entry until midnight, themed outfit. Organizer body says 23+, RA metadata 21+; disclose conflict, confirm requirement before booking. No ticket inventory claim.",
+    "reviewer": "ChatGPT manual editorial researcher",
+    "review_method": "public_organizer_calendar",
+    "candidate_urls": [
+      "https://ra.co/events/2595461"
+    ],
+    "window_review": {
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-19",
+      "listing_pages": [
+        "https://ra.co/promoters/131068"
+      ],
+      "pagination_status": "window_exhausted",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Public indexed official promoter listing in chronological order contains December 12, then December 31, then February 27; next entries beyond window. Direct current event page and promoter website read, direct promoter view missing cards recorded. Event identity and timing resolved; age conflict and inventory limitations explicit."
+    }
+  }
+}
