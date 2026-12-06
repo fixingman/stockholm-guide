@@ -4346,6 +4346,26 @@
           "https://larzkristerz.com/spelplan/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stadsgardsterminalen/manual-full-20261206005144353.json"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-06T00:52:30.416Z",
+        "finding": "Reopened all six unresolved FRIM detail pages through actual index links after direct opens failed. Dates and booking instructions confirmed on FRIM association pages; venue or artist original dates still unconfirmed. Current Khimaira contact form provides booking route, not session confirmation. Alternative searches found no direct December programme; no false closure.",
+        "candidate_urls": [
+          "https://frim-stockholm.se/en/events",
+          "https://frim-stockholm.se/en/events/carl-boson",
+          "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+          "https://frim-stockholm.se/en/events/hjulkonsert",
+          "https://frim-stockholm.se/en/events/skogen",
+          "https://frim-stockholm.se/en/events/makadam",
+          "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+          "https://khimaira.se/",
+          "https://khimaira.se/kontakt.html",
+          "https://makadam.info/home_sv/",
+          "https://somo.social/e/another-karl-boson-larrys-corner-december-art-show-2026-12-06",
+          "https://www.spelning.se/konsert/karl-bosson-larrys-corner-5-december"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261206005230416.json"
       }
     ],
     "checkpoint_receipts": {
@@ -4732,6 +4752,12 @@
         "source_id": "stadsgardsterminalen",
         "checked_at": "2026-12-06T00:51:44.353Z",
         "full_review_submitted": true
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261206005230416.json": {
+        "sha256": "10a076811bd35b4a187c7f98bd233f531a9536d2d1de2db16187525092ec9f6a",
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-06T00:52:30.416Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -4902,8 +4928,8 @@
         "last_obstacle": ""
       },
       "frim-stockholm": {
-        "count": 3,
-        "last_obstacle": "Six venue-original event confirmations still outstanding; no full review. Verified candidates retained in leads until source reconciliation."
+        "count": 4,
+        "last_obstacle": "FRIM calendar is a shared concert-tip index, and six partner organizer original pages remain unconfirmed."
       },
       "thirdplace-stockholm": {
         "count": 5,
@@ -7255,7 +7281,7 @@
         "listing_pages": [
           "https://frim-stockholm.se/en/events"
         ],
-        "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.\nExhausted entire FRIM calendar date slice, checked all in-window individual details, resolved duplicates with Rönnells/Fylkingen, excluded Norrköping and Uppsala tour dates. Confirmed venue originals for several concerts and FRIM's own jam. Six remaining partner events lack current original venue evidence (Khimaira site stale, Larry's Corner direct organizer event pages not found). Full source review is not claimed.",
+        "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.\nExhausted entire FRIM calendar date slice, checked all in-window individual details, resolved duplicates with Rönnells/Fylkingen, excluded Norrköping and Uppsala tour dates. Confirmed venue originals for several concerts and FRIM's own jam. Six remaining partner events lack current original venue evidence (Khimaira site stale, Larry's Corner direct organizer event pages not found). Full source review is not claimed.\nReopened all six unresolved FRIM detail pages through actual index links after direct opens failed. Dates and booking instructions confirmed on FRIM association pages; venue or artist original dates still unconfirmed. Current Khimaira contact form provides booking route, not session confirmation. Alternative searches found no direct December programme; no false closure.",
         "leads": [
           {
             "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
@@ -7406,6 +7432,66 @@
             "url": "https://kmh.confetti.events/slagverkskonsert",
             "finding": "Attempted direct booking alias; inaccessible; actual linked original found at alternate Confetti URL.",
             "checked_at": "2026-12-06T00:35:51.732Z"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events",
+            "finding": "Full calendar again read, all in-window dated rows plus Remnants; next event after 19 December is 17 Jan.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/carl-boson",
+            "finding": "Direct open inaccessible; clicking actual calendar link succeeded. 6 Dec 2026 13:00, Larry's Corner; vernissage with Carl Boson and Erik Blennow Calälv, exhibition remains during December. Direct venue confirmation absent.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+            "finding": "Direct open inaccessible; calendar link succeeds. 7 Dec 19:00, Hans Otte solo violin work, one hour, Khimaira Sofiagatan 1, doors 18:45–19; pre-registration mandatory.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/hjulkonsert",
+            "finding": "Calendar link succeeds: 10 Dec 19:00, Mikael Augustsson, Eva and Anna Lindal, guests, Khimaira, doors 18:45–19, compulsory preregistration.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/skogen",
+            "finding": "11 Dec 19:00, Khimaira, record release, doors 18:45–19, compulsory preregistration; accessed via calendar link.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/makadam",
+            "finding": "12 Dec 16:00, Khimaira, doors 15:45–16, record included in 150 SEK, compulsory preregistration; accessed via calendar link.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+            "finding": "19 Dec Larry's Corner, doors 19:30, concert 20:00, 150 SEK, limited seating and organizer advance-payment instructions; accessed via calendar link.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://khimaira.se/",
+            "finding": "Venue original still shows Spring 2026 programme only, not current December dates.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://khimaira.se/kontakt.html",
+            "finding": "Official pre-registration link resolves to contact form and venue address Sofiagatan 1, no dated session inventory.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://makadam.info/home_sv/",
+            "finding": "Linked artist website renders five lines, no dated programme.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://somo.social/e/another-karl-boson-larrys-corner-december-art-show-2026-12-06",
+            "finding": "Secondary index corroborates Dec 6 13:00, not original organizer confirmation.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
+          },
+          {
+            "url": "https://www.spelning.se/konsert/karl-bosson-larrys-corner-5-december",
+            "finding": "Secondary index gives Dec 5 midnight; possible conflicting event, not original organizer confirmation.",
+            "checked_at": "2026-12-06T00:52:30.416Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -7416,7 +7502,7 @@
           "https://frim-stockholm.se/en/events/makadam",
           "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
         ],
-        "latest_followup_at": "2026-12-06T00:35:51.732Z"
+        "latest_followup_at": "2026-12-06T00:52:30.416Z"
       },
       "thirdplace-stockholm": {
         "checked_at": "2026-12-05T17:44:47.813Z",
