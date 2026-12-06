@@ -2333,6 +2333,63 @@
         "booking_status": "not_required",
         "notes": "Recovered earlier saved same-window original organizer detail evidence; timestamp retained. Refresh before publication; no live inventory claim."
       }
+    },
+    {
+      "source_id": "luma-stockholm",
+      "url": "https://luma.com/dlv0184g",
+      "title": "INTER ALIA",
+      "dates": "10 Dec · 18:00–00:30",
+      "venue": "The Node, Sergels torg, Stockholm",
+      "price": "100 SEK",
+      "description": "An evening of photography, painting, live performance and music, including Sofia Pilesjö's performance and Ayoub Medhoun's photo exhibition.",
+      "booking": "RSVP via Luma; Swish payment at door, inventory unverified",
+      "event_start": "2026-12-10T18:00:00+01:00",
+      "event_end": "2026-12-11T00:30:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:36:14.411Z",
+        "organizer_source_url": "https://luma.com/dlv0184g",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original host page opened this morning and exact date/time verified. Approval and inventory uncertainty explicitly retained."
+      }
+    },
+    {
+      "source_id": "luma-stockholm",
+      "url": "https://luma.com/p9gg88ly",
+      "title": "Julpyssel at Sorora Club",
+      "dates": "13 Dec · 14:00–16:00",
+      "venue": "Sorora Club, Kungsholms kyrkoplan 4",
+      "price": "295 SEK",
+      "description": "Paint ornaments, candles and a bring-your-own bottle; materials and fika included.",
+      "booking": "Host approval required; attendance not guaranteed",
+      "event_start": "2026-12-13T14:00:00+01:00",
+      "event_end": "2026-12-13T16:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:36:14.411Z",
+        "organizer_source_url": "https://luma.com/p9gg88ly",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original host page opened this morning and exact date/time verified. Approval and inventory uncertainty explicitly retained."
+      }
+    },
+    {
+      "source_id": "luma-stockholm",
+      "url": "https://luma.com/74k5fpqn",
+      "title": "Rules — The Release Party",
+      "dates": "19 Dec · 22:00–03:00 (20 Dec)",
+      "venue": "Slakthuset, Slakthusgatan 6",
+      "price": "Price not displayed",
+      "description": "Record-release DJ night with RD1, Henrik Flink, Adler for Real and TRIARA.",
+      "booking": "Register for guest list; admission/inventory unverified",
+      "event_start": "2026-12-19T22:00:00+01:00",
+      "event_end": "2026-12-20T03:00:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T09:36:14.411Z",
+        "organizer_source_url": "https://luma.com/74k5fpqn",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Original host page opened this morning and exact date/time verified. Approval and inventory uncertainty explicitly retained."
+      }
     }
   ],
   "unavailable": [],
@@ -4174,6 +4231,24 @@
         "title": "FRIM Jam #10",
         "url": "https://frim-stockholm.se/en/events/frim-jam-10",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "title": "INTER ALIA",
+        "url": "https://luma.com/dlv0184g",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "title": "Julpyssel at Sorora Club",
+        "url": "https://luma.com/p9gg88ly",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "title": "Rules — The Release Party",
+        "url": "https://luma.com/74k5fpqn",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -5569,6 +5644,17 @@
           "https://frim-stockholm.se/en/events/frim-jam-10"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/reconcile-events-20261206093513339.json"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-06T09:36:14.411Z",
+        "finding": "Resolved three previously outstanding exact original Luma event leads, independently of remaining city/category coverage.",
+        "candidate_urls": [
+          "https://luma.com/dlv0184g",
+          "https://luma.com/p9gg88ly",
+          "https://luma.com/74k5fpqn"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/reconcile-events-20261206093614411.json"
       }
     ],
     "checkpoint_receipts": {
@@ -6051,6 +6137,12 @@
         "source_id": "frim-stockholm",
         "checked_at": "2026-12-06T09:35:13.339Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/reconcile-events-20261206093614411.json": {
+        "sha256": "a1fd5c261ce6ad239b0d77c1b9fe0c2116a73afaca10457e431b2d2b9162f2c4",
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-06T09:36:14.411Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -6161,8 +6253,8 @@
         "last_obstacle": "Incomplete rendered scope or original details."
       },
       "luma-stockholm": {
-        "count": 6,
-        "last_obstacle": "Public originals do not expose all dates."
+        "count": 7,
+        "last_obstacle": "Remaining city/category cards and date omissions still pending."
       },
       "meetup-stockholm": {
         "count": 2,
@@ -7888,7 +7980,7 @@
       },
       "luma-stockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T09:04:14.867Z",
+        "latest_followup_at": "2026-12-06T09:36:14.411Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -7898,7 +7990,7 @@
           "https://luma.com/stockholmdesign"
         ],
         "attempted_urls": [],
-        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.\nAll four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.\nCity index now exposes House of Hive & ThirdPlace Party (120 SEK), Rules-The Release Party at Slakthuset, and THE WEATHER IS NOT NICE at Hökens gata 4. Dates absent in rendered index; original details required. Curious Becoming marked near capacity, End of Year Town Hall waitlist.\nAll four configured indexes inspected; arts index all 15 visible event cards followed to originals including earlier ThirdPlace checks. Multiple host pages omit dates in rendered text. Three promising original date-confirmed new candidates require pool reconciliation; do not treat as complete source or add until eligibility/dedup done. City, tech and design remaining distinct cards not fully reviewed.\nTech category full visible card-link traversal and alternate-snapshot leads; some originals omit exact date or are gated. No source completion claim; no event removals. Further dispositions and full date scope unresolved.\nFollowed remaining nine visible tech card original details; seven out-of-window/out-of-area/low-fit/gated dispositions. Two potentially experiential candidates still require dates. City/arts/design coverage and earlier unresolved leads remain open.",
+        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.\nAll four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.\nCity index now exposes House of Hive & ThirdPlace Party (120 SEK), Rules-The Release Party at Slakthuset, and THE WEATHER IS NOT NICE at Hökens gata 4. Dates absent in rendered index; original details required. Curious Becoming marked near capacity, End of Year Town Hall waitlist.\nAll four configured indexes inspected; arts index all 15 visible event cards followed to originals including earlier ThirdPlace checks. Multiple host pages omit dates in rendered text. Three promising original date-confirmed new candidates require pool reconciliation; do not treat as complete source or add until eligibility/dedup done. City, tech and design remaining distinct cards not fully reviewed.\nTech category full visible card-link traversal and alternate-snapshot leads; some originals omit exact date or are gated. No source completion claim; no event removals. Further dispositions and full date scope unresolved.\nFollowed remaining nine visible tech card original details; seven out-of-window/out-of-area/low-fit/gated dispositions. Two potentially experiential candidates still require dates. City/arts/design coverage and earlier unresolved leads remain open.\nResolved three previously outstanding exact original Luma event leads, independently of remaining city/category coverage.",
         "leads": [
           {
             "url": "https://luma.com/stockholm",
@@ -8219,6 +8311,21 @@
             "url": "https://luma.com/wq6ym0th",
             "finding": "VIP executive dinner, approval and hidden venue, no public agenda; exclude targeted networking",
             "checked_at": "2026-12-06T09:04:14.867Z"
+          },
+          {
+            "url": "https://luma.com/dlv0184g",
+            "finding": "Host confirms INTER ALIA; 10 Dec · 18:00–00:30; The Node, Sergels torg, Stockholm; 100 SEK; RSVP via Luma; Swish payment at door, inventory unverified.",
+            "checked_at": "2026-12-06T09:36:14.411Z"
+          },
+          {
+            "url": "https://luma.com/p9gg88ly",
+            "finding": "Host confirms Julpyssel at Sorora Club; 13 Dec · 14:00–16:00; Sorora Club, Kungsholms kyrkoplan 4; 295 SEK; Host approval required; attendance not guaranteed.",
+            "checked_at": "2026-12-06T09:36:14.411Z"
+          },
+          {
+            "url": "https://luma.com/74k5fpqn",
+            "finding": "Host confirms Rules — The Release Party; 19 Dec · 22:00–03:00 (20 Dec); Slakthuset, Slakthusgatan 6; Price not displayed; Register for guest list; admission/inventory unverified.",
+            "checked_at": "2026-12-06T09:36:14.411Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -8229,12 +8336,9 @@
           "https://luma.com/v7drxqv3",
           "https://luma.com/87fqx3o6",
           "https://luma.com/iqud1iq5",
-          "https://luma.com/dlv0184g",
           "https://luma.com/ewwmoqfd",
           "https://luma.com/y1bu8zwd",
-          "https://luma.com/p9gg88ly",
           "https://luma.com/cduso8wi",
-          "https://luma.com/74k5fpqn",
           "https://luma.com/mn4qdvnk",
           "https://luma.com/ral7pspc",
           "https://luma.com/yf0l5b38",
