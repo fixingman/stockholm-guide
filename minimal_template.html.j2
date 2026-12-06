@@ -105,7 +105,8 @@
 <tr><td class="row-pad" style="padding:17px 0;border-bottom:1px solid #d7d2cb;">{{ event_body(item,true) }}</td></tr>
 {% endfor %}
 </table></td></tr>
-<tr><td class="inset section-pad" style="padding:43px 35px 0;">
+<tr><td class="inset" style="padding:{{ '43px' if guide.unavailable else '0' }} 35px 0;">
+{% if guide.unavailable %}
 {{ section_header('Unavailable / sold out') }}
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
 {% for item in guide.unavailable %}
@@ -113,10 +114,9 @@
 <a class="event-name" href="{{ item.url }}" style="font:bold 17px/23px Arial,Helvetica,sans-serif;letter-spacing:-.45px;text-decoration:none;color:#121212;">{{ item.title }}</a>
 <div class="unavailable-meta" style="font:12px/19px 'Courier New',Courier,monospace;color:#555;padding-top:5px;">{{ item.dates }} · {{ item.booking }}</div>
 </td></tr>
-{% else %}
-<tr><td class="row-pad unavailable-meta" style="padding:13px 0;font:13px/19px Arial,Helvetica,sans-serif;color:#555;">No unavailable events confirmed for this edition.</td></tr>
 {% endfor %}
 </table>
+{% endif %}
 <p style="font:12px/19px Arial,Helvetica,sans-serif;color:#716b64;margin:22px 0 24px;">{{ guide.disclaimer }}</p>
 </td></tr>
 <tr><td class="inset" style="padding:24px 35px 19px;">
