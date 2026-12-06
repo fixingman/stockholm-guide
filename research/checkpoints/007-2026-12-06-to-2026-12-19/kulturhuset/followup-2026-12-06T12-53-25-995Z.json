@@ -1,0 +1,36 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "kulturhuset",
+  "checked_at": "2026-12-06T12:53:25.995Z",
+  "finding": "Calendar has no dated listings; embeds tix system. Actual linked iframe inaccessible. Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
+  "listing_pages": [
+    "https://kulturhusetstadsteatern.se/kalender"
+  ],
+  "leads": [
+    {
+      "url": "https://kulturhusetstadsteatern.se/kalender",
+      "finding": "Calendar has no dated listings; embeds tix system.",
+      "checked_at": "2026-12-06T12:53:25.995Z"
+    },
+    {
+      "url": "https://tix.kulturhusetstadsteatern.se/sv/itix",
+      "finding": "Actual linked iframe inaccessible.",
+      "checked_at": "2026-12-06T12:53:25.995Z"
+    },
+    {
+      "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
+      "finding": "Original workshop explicitly restricted to ages 14–25, three places per session, no date rendered; exclude from general-audience selection, not evidence of full calendar.",
+      "checked_at": "2026-12-06T12:53:25.995Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://kulturhusetstadsteatern.se/kalender",
+    "https://kulturhusetstadsteatern.se/"
+  ],
+  "resolved_urls": [
+    "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop"
+  ],
+  "last_obstacle": "Ticket iframe inaccessible; full dated programme absent."
+}
