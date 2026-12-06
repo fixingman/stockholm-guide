@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T14:32:45.983636+00:00",
-  "draft_blob_sha": "83fe24420eec3ab2700f5e0c60bec6888c324f21",
+  "generated_at": "2026-12-06T15:57:06.724455+00:00",
+  "draft_blob_sha": "0c3666ac6cc8468d2face63c1052c96f542424b9",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -53,26 +53,6 @@
   ],
   "jobs": [
     {
-      "source_id": "meetup-stockholm",
-      "official_url": "https://www.meetup.com/find/se--stockholm/",
-      "first_page_url": "https://www.meetup.com/find/se--stockholm/",
-      "discovery_urls": [
-        "https://www.meetup.com/find/se--stockholm/"
-      ],
-      "saved_lead": {
-        "url": "https://www.meetup.com/find/se--stockholm/",
-        "finding": "Popular index displays eight selected cards, see-all link; not complete inventory.",
-        "checked_at": "2026-12-06T12:53:25.995Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.meetup.com/find/se--stockholm/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/"
-    },
-    {
       "source_id": "nattljud",
       "official_url": "https://nattljud.se/en",
       "first_page_url": "https://nattljud.se/en",
@@ -115,6 +95,27 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
+    },
+    {
+      "source_id": "kulturhuset",
+      "official_url": "https://kulturhusetstadsteatern.se/",
+      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
+      "discovery_urls": [
+        "https://kulturhusetstadsteatern.se/"
+      ],
+      "saved_lead": {
+        "url": "https://kulturhusetstadsteatern.se/kalender",
+        "finding": "Calendar has no dated listings; embeds tix system.",
+        "checked_at": "2026-12-06T12:53:25.995Z"
+      },
+      "saved_checked_at": "2026-12-04T13:42:58+01:00",
+      "unresolved_count": 2,
+      "remaining_urls": [
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
     }
   ],
   "publication_minimum_met": true,
