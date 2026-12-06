@@ -1,0 +1,59 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "mdt",
+  "checked_at": "2026-12-06T09:36:35.744Z",
+  "finding": "Verified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.",
+  "listing_pages": [],
+  "leads": [
+    {
+      "url": "https://mdtsthlm.se/kalender",
+      "finding": "Direct calendar open unavailable; indexed result shows December 2026 and Dec2 First Run.",
+      "checked_at": "2026-12-06T09:36:35.744Z"
+    },
+    {
+      "url": "https://mdtsthlm.se/kommande",
+      "finding": "Direct upcoming page unavailable; indexed results indicate Dec9 Cultural Policy Gathering III.",
+      "checked_at": "2026-12-06T09:36:35.744Z"
+    },
+    {
+      "url": "https://mdtsthlm.se/en/calendar",
+      "finding": "English calendar inaccessible.",
+      "checked_at": "2026-12-06T09:36:35.744Z"
+    },
+    {
+      "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+      "finding": "Original coorganizer page explicitly confirms Dec9 2026 at Höjden Studios in Älvsjö, open dance class 9:15–10:45 free and open to all; symposium 11–16, registration requested, lunch/fika included; MDT, Höjden and Danscentrum named.",
+      "checked_at": "2026-12-06T09:36:35.744Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://mdtsthlm.se/kalender",
+    "https://mdtsthlm.se/kommande",
+    "https://mdtsthlm.se/en/calendar"
+  ],
+  "resolved_urls": [
+    "https://hojden.house/en/events/cultural-policy-gathering-iii"
+  ],
+  "last_obstacle": "Registered official calendar inaccessible in both languages.",
+  "events": [
+    {
+      "source_id": "mdt",
+      "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+      "title": "Cultural Policy Gathering III — open dance class and symposium",
+      "dates": "9 Dec · open dance class 09:15–10:45; symposium 11:00–16:00",
+      "venue": "Höjden Studios, Älvsjö",
+      "price": "Open dance class free; symposium price not stated",
+      "description": "Open dance class followed by a gathering on dance, arts and cultural policy, with discussions and shared lunch.",
+      "booking": "Registration link for gathering; class open to all; capacity unverified",
+      "final_review": {
+        "checked_at": "2026-12-06T09:36:35.744Z",
+        "organizer_source_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Coorganizer original establishes exact date and both parts; no price or inventory inference."
+      }
+    }
+  ]
+}
