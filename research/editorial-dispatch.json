@@ -5,34 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T12:51:09.606684+00:00",
-  "draft_blob_sha": "683ba14b3546a4c24e6926f2f0c51f1aac2ca932",
+  "generated_at": "2026-12-06T12:51:19.646775+00:00",
+  "draft_blob_sha": "d23208c74c9c58637689123eabe5294f55d74d87",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
   "registered_count": 49,
   "pending_count": 18,
   "jobs": [
-    {
-      "source_id": "resident-advisor",
-      "official_url": "https://ra.co/events/se/Stockholm",
-      "first_page_url": "https://ra.co/events/se/Stockholm",
-      "discovery_urls": [
-        "https://ra.co/events/se/Stockholm"
-      ],
-      "saved_lead": {
-        "url": "https://ra.co/events/se/Stockholm",
-        "finding": "Joshua Idehen waitlist confirmed in accepted Slakthusguiden research; exclude.",
-        "checked_at": "2026-12-06T09:52:52.434Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://ra.co/events/se/Stockholm"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
-    },
     {
       "source_id": "kulturhuset",
       "official_url": "https://kulturhusetstadsteatern.se/",
@@ -73,6 +53,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/"
+    },
+    {
+      "source_id": "nattljud",
+      "official_url": "https://nattljud.se/en",
+      "first_page_url": "https://nattljud.se/en",
+      "discovery_urls": [
+        "https://nattljud.se/en"
+      ],
+      "saved_lead": {
+        "url": "https://nattljud.se/en",
+        "finding": "Date-grouped index provides the above candidates and date/genre/venue controls; displayed list is capped at 200.",
+        "checked_at": "2026-12-06T11:57:05.881Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://nattljud.se/en"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
     }
   ],
   "publication_minimum_met": true,
