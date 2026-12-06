@@ -1130,6 +1130,68 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
+        "discovery_urls": [
+          "https://konsthallc.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://konsthallc.se/",
+            "https://www.konsthallc.se/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://konsthallc.se/",
+            "https://www.konsthallc.se/"
+          ],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.\nFresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.",
+          "leads": [
+            {
+              "url": "https://konsthallc.se/",
+              "finding": "Official homepage redirects to www and renders Loading... only.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
+              "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://konsthallc.se/",
+              "finding": "Redirect to www; one-line Loading... response.",
+              "checked_at": "2026-12-06T08:05:07.240Z"
+            },
+            {
+              "url": "https://www.konsthallc.se/",
+              "finding": "Rendered text contains only Loading...; no dates or events.",
+              "checked_at": "2026-12-06T08:05:07.240Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ],
+          "latest_followup_at": "2026-12-06T08:05:07.240Z"
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 3,
+        "last_obstacle": "JS-rendered calendar unavailable; domain-restricted alternative search returned no results.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "kulturhuset",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
         "discovery_urls": [
@@ -1183,56 +1245,6 @@
         "source_packet": "research/source-packets/kulturhuset.json",
         "attempts": 3,
         "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://konsthallc.se/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://konsthallc.se/"
-          ],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-          "leads": [
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Official homepage redirects to www and renders Loading... only.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
-              "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "latest_followup_at": "2026-12-05T17:54:38.799Z"
-        },
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 2,
-        "last_obstacle": "Original program inaccessible or incomplete.",
         "priority_lane": "completion"
       },
       {
@@ -3860,6 +3872,68 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "konstrhall-c",
+          "official_calendar_url": "https://konsthallc.se/",
+          "discovery_urls": [
+            "https://konsthallc.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "examined_listing_pages": [
+              "https://konsthallc.se/",
+              "https://www.konsthallc.se/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://konsthallc.se/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:45:23+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://konsthallc.se/",
+              "https://www.konsthallc.se/"
+            ],
+            "attempted_urls": [
+              "https://konsthallc.se/"
+            ],
+            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.\nFresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.",
+            "leads": [
+              {
+                "url": "https://konsthallc.se/",
+                "finding": "Official homepage redirects to www and renders Loading... only.",
+                "checked_at": "2026-12-05T17:54:38.799Z"
+              },
+              {
+                "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
+                "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
+                "checked_at": "2026-12-05T17:54:38.799Z"
+              },
+              {
+                "url": "https://konsthallc.se/",
+                "finding": "Redirect to www; one-line Loading... response.",
+                "checked_at": "2026-12-06T08:05:07.240Z"
+              },
+              {
+                "url": "https://www.konsthallc.se/",
+                "finding": "Rendered text contains only Loading...; no dates or events.",
+                "checked_at": "2026-12-06T08:05:07.240Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://konsthallc.se/"
+            ],
+            "latest_followup_at": "2026-12-06T08:05:07.240Z"
+          },
+          "source_packet": "research/source-packets/konstrhall-c.json",
+          "attempts": 3,
+          "last_obstacle": "JS-rendered calendar unavailable; domain-restricted alternative search returned no results.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "kulturhuset",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
           "discovery_urls": [
@@ -3913,56 +3987,6 @@
           "source_packet": "research/source-packets/kulturhuset.json",
           "attempts": 3,
           "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "konstrhall-c",
-          "official_calendar_url": "https://konsthallc.se/",
-          "discovery_urls": [
-            "https://konsthallc.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "examined_listing_pages": [
-              "https://konsthallc.se/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://konsthallc.se/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://konsthallc.se/"
-            ],
-            "attempted_urls": [
-              "https://konsthallc.se/"
-            ],
-            "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-            "leads": [
-              {
-                "url": "https://konsthallc.se/",
-                "finding": "Official homepage redirects to www and renders Loading... only.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
-                "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://konsthallc.se/"
-            ],
-            "latest_followup_at": "2026-12-05T17:54:38.799Z"
-          },
-          "source_packet": "research/source-packets/konstrhall-c.json",
-          "attempts": 2,
-          "last_obstacle": "Original program inaccessible or incomplete.",
           "priority_lane": "completion"
         },
         {
@@ -5714,6 +5738,68 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "konstrhall-c",
+        "official_calendar_url": "https://konsthallc.se/",
+        "discovery_urls": [
+          "https://konsthallc.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://konsthallc.se/",
+            "https://www.konsthallc.se/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://konsthallc.se/",
+            "https://www.konsthallc.se/"
+          ],
+          "attempted_urls": [
+            "https://konsthallc.se/"
+          ],
+          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.\nFresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.",
+          "leads": [
+            {
+              "url": "https://konsthallc.se/",
+              "finding": "Official homepage redirects to www and renders Loading... only.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
+              "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://konsthallc.se/",
+              "finding": "Redirect to www; one-line Loading... response.",
+              "checked_at": "2026-12-06T08:05:07.240Z"
+            },
+            {
+              "url": "https://www.konsthallc.se/",
+              "finding": "Rendered text contains only Loading...; no dates or events.",
+              "checked_at": "2026-12-06T08:05:07.240Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://konsthallc.se/"
+          ],
+          "latest_followup_at": "2026-12-06T08:05:07.240Z"
+        },
+        "source_packet": "research/source-packets/konstrhall-c.json",
+        "attempts": 3,
+        "last_obstacle": "JS-rendered calendar unavailable; domain-restricted alternative search returned no results.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "kulturhuset",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
         "discovery_urls": [
@@ -5767,56 +5853,6 @@
         "source_packet": "research/source-packets/kulturhuset.json",
         "attempts": 3,
         "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "konstrhall-c",
-        "official_calendar_url": "https://konsthallc.se/",
-        "discovery_urls": [
-          "https://konsthallc.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://konsthallc.se/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://konsthallc.se/"
-          ],
-          "attempted_urls": [
-            "https://konsthallc.se/"
-          ],
-          "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-          "leads": [
-            {
-              "url": "https://konsthallc.se/",
-              "finding": "Official homepage redirects to www and renders Loading... only.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
-              "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://konsthallc.se/"
-          ],
-          "latest_followup_at": "2026-12-05T17:54:38.799Z"
-        },
-        "source_packet": "research/source-packets/konstrhall-c.json",
-        "attempts": 2,
-        "last_obstacle": "Original program inaccessible or incomplete.",
         "priority_lane": "completion"
       },
       {
@@ -6450,11 +6486,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "f2d8a56d08db3567fff20e03bb96f6394fef480149798319a61020f8979f6179",
+  "draft_sha256": "5e627ec1697e586700e30b2eec747799516882b9f2d19d64b55c5a2675ca560c",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T02:21:48.582036+00:00",
+  "generated_at": "2026-12-06T08:05:28.862282+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/konstrhall-c/retry-20261206080507240.json"
+    ],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",

@@ -5,34 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T02:21:48.582036+00:00",
-  "draft_blob_sha": "ce96e7b42de264499fd4ad4ed0a303c8214562af",
+  "generated_at": "2026-12-06T08:05:28.862282+00:00",
+  "draft_blob_sha": "15d7faa9e3e403fc8673c6aeed8deb1edda43571",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 25,
   "registered_count": 49,
   "pending_count": 24,
   "jobs": [
-    {
-      "source_id": "konstrhall-c",
-      "official_url": "https://konsthallc.se/",
-      "first_page_url": "https://konsthallc.se/",
-      "discovery_urls": [
-        "https://konsthallc.se/"
-      ],
-      "saved_lead": {
-        "url": "https://konsthallc.se/",
-        "finding": "Official homepage redirects to www and renders Loading... only.",
-        "checked_at": "2026-12-05T17:54:38.799Z"
-      },
-      "saved_checked_at": "2026-12-04T13:45:23+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://konsthallc.se/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/konstrhall-c/"
-    },
     {
       "source_id": "richter-holtermann",
       "official_url": "https://www.richterholtermann.com/",
@@ -72,6 +52,23 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/opi-lab/"
+    },
+    {
+      "source_id": "startskott-stockholm",
+      "official_url": "https://startskott.com/vad-hander-i-stockholm",
+      "first_page_url": "https://startskott.com/event-stockholm-nasta-vecka",
+      "discovery_urls": [
+        "https://startskott.com/vad-hander-i-stockholm"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": "2026-12-05T17:53:58.317Z",
+      "unresolved_count": 2,
+      "remaining_urls": [
+        "https://startskott.com/vad-hander-i-stockholm",
+        "https://startskott.com/event-stockholm-nasta-vecka"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/"
     }
   ],
   "publication_minimum_met": true,

@@ -4419,6 +4419,16 @@
           "https://luma.com/kvqgze0r"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/manual-20261206005526915.json"
+      },
+      {
+        "source_id": "konstrhall-c",
+        "checked_at": "2026-12-06T08:05:07.240Z",
+        "finding": "Fresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.",
+        "candidate_urls": [
+          "https://konsthallc.se/",
+          "https://www.konsthallc.se/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/konstrhall-c/retry-20261206080507240.json"
       }
     ],
     "checkpoint_receipts": {
@@ -4829,6 +4839,12 @@
         "source_id": "luma-stockholm",
         "checked_at": "2026-12-06T00:55:26.915Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/konstrhall-c/retry-20261206080507240.json": {
+        "sha256": "ad3cbc749ba67b233d32896dd41b5ac8a19ef04e7faf05467f59e0d28396433d",
+        "source_id": "konstrhall-c",
+        "checked_at": "2026-12-06T08:05:07.240Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -4907,8 +4923,8 @@
         "last_obstacle": "Remaining scope or original event reconciliation needed."
       },
       "konstrhall-c": {
-        "count": 2,
-        "last_obstacle": "Original program inaccessible or incomplete."
+        "count": 3,
+        "last_obstacle": "JS-rendered calendar unavailable; domain-restricted alternative search returned no results."
       },
       "fallan": {
         "count": 4,
@@ -6350,12 +6366,13 @@
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
-          "https://konsthallc.se/"
+          "https://konsthallc.se/",
+          "https://www.konsthallc.se/"
         ],
         "attempted_urls": [
           "https://konsthallc.se/"
         ],
-        "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
+        "finding": "Registered URL redirects to www.konsthallc.se and returns a one-line Loading... shell. Alternate site-restricted December programme search returned no results. Need another real direct attempt and alternative public current programme before considering blocked; no date evidence.\nOfficial homepage redirects to www and renders Loading... only. Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.\nFresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.",
         "leads": [
           {
             "url": "https://konsthallc.se/",
@@ -6366,12 +6383,22 @@
             "url": "https://www.visitstockholm.com/see-do/activities/whats-on-in-stockholm/",
             "finding": "Visit Stockholm seasonal index identifies Who stole the Lovely Garden from the Goose? ending December 6; original exhibition and remaining window unavailable.",
             "checked_at": "2026-12-05T17:54:38.799Z"
+          },
+          {
+            "url": "https://konsthallc.se/",
+            "finding": "Redirect to www; one-line Loading... response.",
+            "checked_at": "2026-12-06T08:05:07.240Z"
+          },
+          {
+            "url": "https://www.konsthallc.se/",
+            "finding": "Rendered text contains only Loading...; no dates or events.",
+            "checked_at": "2026-12-06T08:05:07.240Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://konsthallc.se/"
         ],
-        "latest_followup_at": "2026-12-05T17:54:38.799Z"
+        "latest_followup_at": "2026-12-06T08:05:07.240Z"
       },
       "fallan": {
         "checked_at": "2026-12-04T13:45:23+01:00",
