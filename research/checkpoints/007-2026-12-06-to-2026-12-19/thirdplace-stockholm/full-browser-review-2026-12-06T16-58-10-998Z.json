@@ -1,0 +1,139 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "thirdplace-stockholm",
+  "checked_at": "2026-12-06T16:58:10.998Z",
+  "finding": "Current venue organizer's full public Luma Upcoming calendar and original browser-rendered event headers reconciled with previous venue archive, host profile, cross-listed event details and prior unresolved originals. Two old ambiguous event pages explicitly marked past; current Short Film Night header confirms Dec 17 despite stale descriptive copy. Five other venue events already canonical. No outstanding leads from the reviewed public inventory.",
+  "listing_pages": [
+    "https://luma.com/ThirdPlaceSTHLM",
+    "https://www.third-place.se/events",
+    "https://luma.com/user/ThirdPlaceSTHLM"
+  ],
+  "leads": [
+    {
+      "url": "https://luma.com/ThirdPlaceSTHLM",
+      "finding": "Complete current Upcoming view shows one event Dec 17 18:30 and no further cards or pagination after scrolling; organizer metadata matches event header.",
+      "checked_at": "2026-12-06T16:56:26.827724+00:00"
+    },
+    {
+      "url": "https://www.third-place.se/events",
+      "finding": "Venue's separately checked website archive displays September 24 as the latest listed date, not the current December inventory.",
+      "checked_at": "2026-12-06T16:58:10.998Z"
+    },
+    {
+      "url": "https://luma.com/user/ThirdPlaceSTHLM",
+      "finding": "Previously reviewed public host profile has no event listing; no further current cards there.",
+      "checked_at": "2026-12-06T14:11:33.560Z"
+    },
+    {
+      "url": "https://luma.com/sxlpk2ip",
+      "finding": "Public organizer event detail rendered in Chromium: Thursday December 17, 18:30–21:00 GMT+1, current Get Ticket control, pay what you want suggested SEK 50. Body retains old September 24 copy; current calendar and structured event header agree on December 17, so use date/time from current header and do not claim specific films.",
+      "checked_at": "2026-12-06T16:56:30.556604+00:00"
+    },
+    {
+      "url": "https://luma.com/y7l1dua3",
+      "finding": "Public event header Thursday Dec 11 2025, Past Event ended 360 days ago; exclude.",
+      "checked_at": "2026-12-06T16:56:34.308372+00:00"
+    },
+    {
+      "url": "https://luma.com/qepmb92x",
+      "finding": "Public event header Sep 15, 18–20, Past Event ended 82 days ago; exclude.",
+      "checked_at": "2026-12-06T16:56:38.193409+00:00"
+    },
+    {
+      "url": "https://luma.com/5u4ul1o8",
+      "finding": "Previously verified organizer vernissage Dec 11 18:00; already canonical under Luma.",
+      "checked_at": "2026-12-06T14:11:33.560Z"
+    },
+    {
+      "url": "https://luma.com/kvqgze0r",
+      "finding": "Previously verified organizer santur concert Dec 12 17:00, SEK 200; already canonical under Luma.",
+      "checked_at": "2026-12-06T14:11:33.560Z"
+    },
+    {
+      "url": "https://luma.com/0b8o2vq2",
+      "finding": "Organizer explicitly confirms Dec 18, 06:30–09:00, free registration, already canonical.",
+      "checked_at": "2026-12-06T16:58:10.998Z"
+    },
+    {
+      "url": "https://luma.com/zuvtt6em",
+      "finding": "Organizer explicitly confirms Dec 19, 19:00–01:00, already canonical.",
+      "checked_at": "2026-12-06T16:58:10.998Z"
+    },
+    {
+      "url": "https://www.meetup.com/juninatt-bookclub/events/317582899/",
+      "finding": "Already verified and canonical Dec 10 17:30–19:00 reading at venue; cross-list, no duplicate.",
+      "checked_at": "2026-12-06T09:53:07.839Z"
+    }
+  ],
+  "resolved_urls": [
+    "https://luma.com/ThirdPlaceSTHLM",
+    "https://luma.com/y7l1dua3",
+    "https://luma.com/qepmb92x",
+    "https://luma.com/sxlpk2ip"
+  ],
+  "unresolved_relevant_leads": [],
+  "last_obstacle": "",
+  "events": [
+    {
+      "source_id": "thirdplace-stockholm",
+      "url": "https://luma.com/sxlpk2ip",
+      "title": "ThirdPlace Thursday Salon — Short Film Night",
+      "dates": "17 Dec · 18:30–21:00",
+      "venue": "ThirdPlace ArtCafe & SoberBar, Rödabergsgatan 11, Stockholm",
+      "price": "Pay what you want; suggested 50 SEK",
+      "description": "A salon evening centred on short films and conversation; specific screening programme not confirmed.",
+      "booking": "Get Ticket listed; capacity unverified",
+      "event_start": "2026-12-17T18:30:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T16:56:30.556604+00:00",
+        "organizer_source_url": "https://luma.com/sxlpk2ip",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Current structured event header and calendar agree on Dec 17; description retains September copy. Do not rely on old description for programme or date."
+      }
+    }
+  ],
+  "source_scan": {
+    "source_id": "thirdplace-stockholm",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-06T16:58:10.998Z",
+    "checked_urls": [
+      "https://luma.com/ThirdPlaceSTHLM",
+      "https://www.third-place.se/events",
+      "https://luma.com/user/ThirdPlaceSTHLM",
+      "https://luma.com/sxlpk2ip",
+      "https://luma.com/y7l1dua3",
+      "https://luma.com/qepmb92x",
+      "https://luma.com/5u4ul1o8",
+      "https://luma.com/kvqgze0r",
+      "https://luma.com/0b8o2vq2",
+      "https://luma.com/zuvtt6em",
+      "https://www.meetup.com/juninatt-bookclub/events/317582899/"
+    ],
+    "finding": "Current venue organizer's full public Luma Upcoming calendar and original browser-rendered event headers reconciled with previous venue archive, host profile, cross-listed event details and prior unresolved originals. Two old ambiguous event pages explicitly marked past; current Short Film Night header confirms Dec 17 despite stale descriptive copy. Five other venue events already canonical. No outstanding leads from the reviewed public inventory.",
+    "reviewer": "ChatGPT editorial researcher",
+    "review_method": "public_browser",
+    "candidate_urls": [
+      "https://luma.com/sxlpk2ip",
+      "https://luma.com/5u4ul1o8",
+      "https://luma.com/kvqgze0r",
+      "https://luma.com/0b8o2vq2",
+      "https://luma.com/zuvtt6em",
+      "https://www.meetup.com/juninatt-bookclub/events/317582899/"
+    ],
+    "window_review": {
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-19",
+      "listing_pages": [
+        "https://luma.com/ThirdPlaceSTHLM",
+        "https://www.third-place.se/events",
+        "https://luma.com/user/ThirdPlaceSTHLM"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Browser capture in issue007-browser-evidence: research/browser-evidence-007/thirdplace.json; entire one-card Upcoming list ends at Dec 17 with no pagination. Direct current event header confirms Dec 17; two previously undated event pages explicitly Past Event (2025-12-11 and 2026-09-15). Venue archive and host profile examined; cross-listed in-window leads independently reviewed and deduplicated against canonical pool."
+    }
+  }
+}
