@@ -16,6 +16,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
     progress = draft.get("review_progress", {}).get("index_checks", {})
     receipts = draft.get("research_coverage", {}).get("checkpoint_receipts", {})
     pending = q["pending_sources"]
+    by_id = {src["id"]: src for src in registry["sources"]}
     # Prefer the completion lane but rotate after durable partial receipts.
     # An unresolved source remains in the queue; it never becomes complete
     # merely because it was attempted.
@@ -36,11 +37,16 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
         unresolved = hints.get("unresolved_relevant_leads") or []
         known = {x.get("url"): x for x in old.get("leads", []) if isinstance(x, dict)}
         candidate = next((u for u in unresolved if u not in known), None)
+        examined = set(hints.get("examined_listing_pages") or [])
+        unexamined = [url for url in entry.get("discovery_urls", []) if url not in examined]
         if candidate is None:
-            candidate = next(iter(unresolved), entry["official_calendar_url"])
+            candidate = next(iter(unexamined), next(iter(unresolved), entry["official_calendar_url"]))
         jobs.append({"source_id":sid, "official_url":entry["official_calendar_url"],
                      "first_page_url":candidate, "discovery_urls":entry.get("discovery_urls", []),
                      "saved_lead":known.get(candidate), "saved_checked_at":old.get("checked_at"),
+                     "unexamined_discovery_urls":unexamined,
+                     "last_obstacle":entry.get("last_obstacle"),
+                     "editorial_instructions":by_id[sid].get("editorial_instructions",""),
                      "unresolved_count":len(unresolved), "remaining_urls":unresolved,
                      "next_action":"Open first_page_url and persist actual new evidence before more research.",
                      "packet_directory":f"research/checkpoints/{q['issue_number']}-{q['window_start']}-to-{q['window_end']}/{sid}/"})
