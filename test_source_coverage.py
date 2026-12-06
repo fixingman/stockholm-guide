@@ -212,11 +212,12 @@ class CoverageTests(unittest.TestCase):
             row["window_review"].update(window_start=issue["window_start"], window_end=issue["window_end"])
         result = audit(issue, reg, strict=True)
         self.assertTrue(result["ready_for_source_coverage"], result["errors"])
-        self.assertEqual(result["registered_count"], 46)
+        self.assertEqual(result["registered_count"], 44)
         self.assertEqual(result["historical_registry_count"], 49)
-        self.assertEqual(result["reviewed_count"], 46)
+        self.assertEqual(result["reviewed_count"], 44)
         self.assertEqual(set(result["policy_excluded_ids"]),
-                         {"eken-marknad", "stockholm-events-cross-index", "stockholm-filmfestival"})
+                         {"eken-marknad", "stockholm-events-cross-index", "stockholm-filmfestival",
+                          "meetup-stockholm", "resident-advisor"})
         self.assertEqual(result["minimum_reviewed_count"], 18)
         # Inactive provenance does not relax duplicate or unknown-ID checks.
         issue["research_coverage"]["source_scans"].append(dict(issue["research_coverage"]["source_scans"][-1]))
