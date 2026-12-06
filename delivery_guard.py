@@ -118,7 +118,9 @@ def assess(data, html, *, network=False, checker=image_delivery_check, require_f
     if PLACEHOLDER_MARKER in html:
         errors.append("Remote generic placeholder image found")
     for section in SECTIONS:
-        if not data.get(section):
+        if not isinstance(data.get(section), list):
+            errors.append("Missing or invalid section: " + section)
+        elif section != "unavailable" and not data[section]:
             errors.append("Empty section: " + section)
         for item in data.get(section, []):
             url = item.get("url", "")
