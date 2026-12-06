@@ -60,6 +60,35 @@ length with ordinary events. A strong non-featured event need not have an
 independently reviewed featured photograph; image availability must not affect
 its editorial merit.
 
+### Reader relevance and newsletter breadth
+
+This is a guide to interesting ways of spending time in Stockholm, not an
+industry or professional-development bulletin. Prioritize distinctive
+experiences accessible to curious general readers: unusual arts and culture,
+participatory activities, playful social gatherings, unexpected venues,
+seasonal reinterpretations and genuinely compelling public conversations.
+Specialist professional or technical panels, industry networking and
+institutional workshops generally belong in the calendar unless their
+broader public appeal or unusual experiential format is evident. The
+Design Bar panel on hospitals, prisons and secure youth homes in Issue 007
+is a concrete calendar-only example. A standard recurring Drink & Draw
+session is less compelling than a distinctive seasonal or participatory
+alternative when the pool offers one; do not categorically exclude drawing,
+talks or other genres.
+
+A rich verified pool should yield a generous newsletter selection, not an
+artificially tiny list. Consider a working range of roughly 15–22 total
+recommended events (including the Top 3) when the pool supports it, with
+no hard minimum or maximum beyond existing technical constraints. Expand
+when strong candidates remain; do not stop at an arbitrary seven
+discoveries, and do not use filler to reach a number. Rank by genuine merit
+and balance, ensuring a mix of seasonal and nonseasonal, daytime and evening,
+different experience types and access/price levels. Preserve calendar-only
+events and the no-repeat/history rules. Show Unavailable / sold out only
+when there are actual confirmed entries; omit the empty section and its
+heading entirely while keeping the disclaimer and feedback/calendar links.
+Do not invent sold-out events or display an empty-state message.
+
 Compare against actual prior published newsletter entries and relevant
 owner-only featured history; retain the existing strict no-repeat Top 3 rule.
 Do not present a previously listed event as a New discovery merely because
