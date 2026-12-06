@@ -7,6 +7,7 @@ import os
 import zipfile
 from pathlib import Path
 from editorial_quality import audit as editorial_audit
+from editorial_ranking import audit as ranking_audit
 from final_freshness import audit_freshness
 from release_authorization import artifact_errors, verify_release
 
@@ -19,6 +20,8 @@ def readiness(draft, queue, preflight, history, *, now=None):
     editorial = editorial_audit(draft, history=history, strict=True, as_of=now)
     freshness = audit_freshness(draft, now=now)
     pool_ok = preflight["event_pool"]["ok"]
+    ranking = ranking_audit(draft)
+    ranking_required = str(draft.get("issue_number", "")).isdigit() and int(draft["issue_number"]) >= 8
     minimum = queue["publication_minimum_met"]
     top = draft.get("top3", [])
     images = (len(top) == 3 and all(e.get("image_verified") is True
@@ -27,6 +30,8 @@ def readiness(draft, queue, preflight, history, *, now=None):
     errors = list(dict.fromkeys(preflight["errors"] + editorial["errors"] + freshness["errors"]))
     if not minimum or not pool_ok:
         stage = "RESEARCH"
+    elif ranking_required and not ranking["ok"]:
+        stage = "RANK"
     elif len(top) != 3 or not images:
         stage = "CURATE"
     elif errors or draft.get("draft_status") != "editorially_complete":
@@ -39,7 +44,8 @@ def readiness(draft, queue, preflight, history, *, now=None):
             "ready_for_validation": stage == "VALIDATE",
             "source_reviewed": queue["reviewed_count"], "source_target": queue["registry_count"],
             "remaining_source_ids": [e["source_id"] for e in queue["pending_sources"]],
-            "repair_errors": errors, "private_send_authorized": False}
+            "repair_errors": errors, "ranking": ranking,
+            "ranking_required": ranking_required, "private_send_authorized": False}
 
 
 def early_images(issue, checker=None):
