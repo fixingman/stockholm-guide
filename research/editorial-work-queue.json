@@ -43,6 +43,203 @@
     "blocked_ids": [],
     "next_sources": [
       {
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "examined_listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events/carl-boson",
+            "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+            "https://frim-stockholm.se/en/events/hjulkonsert",
+            "https://frim-stockholm.se/en/events/skogen",
+            "https://frim-stockholm.se/en/events/makadam",
+            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.\nExhausted entire FRIM calendar date slice, checked all in-window individual details, resolved duplicates with Rönnells/Fylkingen, excluded Norrköping and Uppsala tour dates. Confirmed venue originals for several concerts and FRIM's own jam. Six remaining partner events lack current original venue evidence (Khimaira site stale, Larry's Corner direct organizer event pages not found). Full source review is not claimed.",
+          "leads": [
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+              "checked_at": "2026-12-05T01:16:23+00:00"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events",
+              "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events",
+              "finding": "Full calendar traversed: 19 in-window/overlapping entries plus two outside-region tour dates; next listing 17 Jan. All relevant FRIM detail pages opened.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/remnants",
+              "finding": "FRIM index says 18 Sep–10 Jan; original Tensta exhibition corrects start to 11 Sep 2026.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://tenstakonsthall.se/en/hander-pa-konsthallen/remnants",
+              "finding": "Original confirms 11 Sep 2026–10 Jan 2027, Wed–Fri 11–17, Sat–Sun 12–17; jazz, archives and diaspora exhibition.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/carl-boson",
+              "finding": "6 Dec 13:00, Larry's Corner, vernissage and music with Carl Boson and Erik Blennow Calälv; venue-original listing not found; alternative third-party listings disagree on date.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/slagverkskonsert",
+              "finding": "7 Dec 18:00, KMH percussion ensemble; original linked KMH programme opened.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://dodgerblue-light-944013.confetti.events/",
+              "finding": "Official KMH registration/event page opened through its concert programme; listed 7 Dec 18:00–20:00 Kungasalen.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+              "finding": "7 Dec 19:00, Khimaira, solo violin; compulsory preregistration. Venue website has stale spring programme.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/oasen-43",
+              "finding": "8 Dec 18:00, Timmermansgården; venue calendar confirms details.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://www.timmermansgarden.se/?page_id=7432",
+              "finding": "Oasen 8 Dec 18:00–21:00, Timmermansgatan 46, free improvisation concert; free entry.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/elektroakustiskt-i-klangkupolen",
+              "finding": "10 Dec 17:00, KMH; original confirmed.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/elektroakustiskt-i-klangkupolen",
+              "finding": "10 Dec 17:00–18:00, Lilla salen, Valhallavägen 105, spatial electroacoustic works; booking link.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/uppsnarjd-i-det-bla-den-mangfaldige-bob-dylan",
+              "finding": "10 Dec 18:00, Rönnells; exact duplicate of existing Rönnells record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/hjulkonsert",
+              "finding": "10 Dec 19:00, Khimaira; preregistration mandatory, venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/lars-brondum-x-4",
+              "finding": "10 Dec 19:30 Kindred Spirits; exact duplicate of existing Fylkingen record; use venue original for price.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/js-bach-6-sviter-for-solocello",
+              "finding": "11 Dec 15:00, Sollentuna; free, reserve ticket.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/js-bach-6-sviter-for-solocello",
+              "finding": "11 Dec 15:00–18:00, Stallbacken kultur Edsvik, Landsnoravägen 42, six solo cello suites; ticket link.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "11 Dec Rönnells; exact duplicate of already existing original record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/skogen",
+              "finding": "11 Dec 19:00, Khimaira, release concert, preregistration mandatory; venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/makadam",
+              "finding": "12 Dec 16:00, Khimaira, 150 SEK including record, preregistration; venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://khimaira.se/",
+              "finding": "Venue original shows spring 2026 programme and address Sofiagatan 1, but no current dated December listings for four FRIM leads.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/emma-augustsson-m-fl-luciakonsert",
+              "finding": "12 Dec 19:00 Hökarängen; venue original confirms.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://hokarangensantikvariat.com/kommande-evenemang/",
+              "finding": "12 Dec doors 19:00, stage approx 19:30, 120 SEK; reserve by email, limited seats. Local musicians reinterpret Christmas songs, then poetry-based quartet set.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/jul-med-franska-trion-Vee",
+              "finding": "12 Dec 19:00 Debaser; venue original confirms doors and stage time.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://admin.debaser.se/events/jul-med-franska-trion",
+              "finding": "12 Dec doors 19:00, stage 20:30, Debaser Strand, 495 SEK, age 20 or 18 with advance ticket; organizer shows few tickets.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-jam-10",
+              "finding": "FRIM organizer own original: 16 Dec 20:00, Krematoriet Tussemötevägen 191 Enskede; free, all welcome; randomly selected ensembles improvise, listening also welcome.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
+              "finding": "17 Dec Fylkingen; exact duplicate of existing Fylkingen record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+              "finding": "19 Dec Larry's Corner doors 19:30, music 20:00, 150 SEK, limited seating; reserve via organizer instructions. Venue-original dated event not located.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/slagverkskonsert",
+              "finding": "Attempted direct booking alias; inaccessible; actual linked original found at alternate Confetti URL.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events/carl-boson",
+            "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+            "https://frim-stockholm.se/en/events/hjulkonsert",
+            "https://frim-stockholm.se/en/events/skogen",
+            "https://frim-stockholm.se/en/events/makadam",
+            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+          ],
+          "latest_followup_at": "2026-12-06T00:35:51.732Z"
+        },
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Six venue-original event confirmations still outstanding; no full review. Verified candidates retained in leads until source reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "thirdplace-stockholm",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
@@ -261,6 +458,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
@@ -345,51 +587,6 @@
         "attempts": 3,
         "last_obstacle": "Remaining scope or original event reconciliation needed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fallan",
@@ -868,53 +1065,6 @@
         "source_packet": "research/source-packets/eken-marknad.json",
         "attempts": 2,
         "last_obstacle": "Conflicting official times; readable organizer evidence absent.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "examined_listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
-          "leads": [
-            {
-              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
-              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
-              "checked_at": "2026-12-05T01:16:23+00:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events",
-              "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "latest_followup_at": "2026-12-05T17:56:23.676Z"
-        },
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 2,
-        "last_obstacle": "Remaining scope or original event reconciliation needed.",
         "priority_lane": "completion"
       },
       {
@@ -1492,6 +1642,203 @@
     ],
     "research_batch": [
       {
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "examined_listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events/carl-boson",
+            "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+            "https://frim-stockholm.se/en/events/hjulkonsert",
+            "https://frim-stockholm.se/en/events/skogen",
+            "https://frim-stockholm.se/en/events/makadam",
+            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.\nExhausted entire FRIM calendar date slice, checked all in-window individual details, resolved duplicates with Rönnells/Fylkingen, excluded Norrköping and Uppsala tour dates. Confirmed venue originals for several concerts and FRIM's own jam. Six remaining partner events lack current original venue evidence (Khimaira site stale, Larry's Corner direct organizer event pages not found). Full source review is not claimed.",
+          "leads": [
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+              "checked_at": "2026-12-05T01:16:23+00:00"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events",
+              "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events",
+              "finding": "Full calendar traversed: 19 in-window/overlapping entries plus two outside-region tour dates; next listing 17 Jan. All relevant FRIM detail pages opened.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/remnants",
+              "finding": "FRIM index says 18 Sep–10 Jan; original Tensta exhibition corrects start to 11 Sep 2026.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://tenstakonsthall.se/en/hander-pa-konsthallen/remnants",
+              "finding": "Original confirms 11 Sep 2026–10 Jan 2027, Wed–Fri 11–17, Sat–Sun 12–17; jazz, archives and diaspora exhibition.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/carl-boson",
+              "finding": "6 Dec 13:00, Larry's Corner, vernissage and music with Carl Boson and Erik Blennow Calälv; venue-original listing not found; alternative third-party listings disagree on date.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/slagverkskonsert",
+              "finding": "7 Dec 18:00, KMH percussion ensemble; original linked KMH programme opened.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://dodgerblue-light-944013.confetti.events/",
+              "finding": "Official KMH registration/event page opened through its concert programme; listed 7 Dec 18:00–20:00 Kungasalen.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+              "finding": "7 Dec 19:00, Khimaira, solo violin; compulsory preregistration. Venue website has stale spring programme.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/oasen-43",
+              "finding": "8 Dec 18:00, Timmermansgården; venue calendar confirms details.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://www.timmermansgarden.se/?page_id=7432",
+              "finding": "Oasen 8 Dec 18:00–21:00, Timmermansgatan 46, free improvisation concert; free entry.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/elektroakustiskt-i-klangkupolen",
+              "finding": "10 Dec 17:00, KMH; original confirmed.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/elektroakustiskt-i-klangkupolen",
+              "finding": "10 Dec 17:00–18:00, Lilla salen, Valhallavägen 105, spatial electroacoustic works; booking link.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/uppsnarjd-i-det-bla-den-mangfaldige-bob-dylan",
+              "finding": "10 Dec 18:00, Rönnells; exact duplicate of existing Rönnells record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/hjulkonsert",
+              "finding": "10 Dec 19:00, Khimaira; preregistration mandatory, venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/lars-brondum-x-4",
+              "finding": "10 Dec 19:30 Kindred Spirits; exact duplicate of existing Fylkingen record; use venue original for price.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/js-bach-6-sviter-for-solocello",
+              "finding": "11 Dec 15:00, Sollentuna; free, reserve ticket.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/js-bach-6-sviter-for-solocello",
+              "finding": "11 Dec 15:00–18:00, Stallbacken kultur Edsvik, Landsnoravägen 42, six solo cello suites; ticket link.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "11 Dec Rönnells; exact duplicate of already existing original record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/skogen",
+              "finding": "11 Dec 19:00, Khimaira, release concert, preregistration mandatory; venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/makadam",
+              "finding": "12 Dec 16:00, Khimaira, 150 SEK including record, preregistration; venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://khimaira.se/",
+              "finding": "Venue original shows spring 2026 programme and address Sofiagatan 1, but no current dated December listings for four FRIM leads.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/emma-augustsson-m-fl-luciakonsert",
+              "finding": "12 Dec 19:00 Hökarängen; venue original confirms.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://hokarangensantikvariat.com/kommande-evenemang/",
+              "finding": "12 Dec doors 19:00, stage approx 19:30, 120 SEK; reserve by email, limited seats. Local musicians reinterpret Christmas songs, then poetry-based quartet set.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/jul-med-franska-trion-Vee",
+              "finding": "12 Dec 19:00 Debaser; venue original confirms doors and stage time.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://admin.debaser.se/events/jul-med-franska-trion",
+              "finding": "12 Dec doors 19:00, stage 20:30, Debaser Strand, 495 SEK, age 20 or 18 with advance ticket; organizer shows few tickets.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-jam-10",
+              "finding": "FRIM organizer own original: 16 Dec 20:00, Krematoriet Tussemötevägen 191 Enskede; free, all welcome; randomly selected ensembles improvise, listening also welcome.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
+              "finding": "17 Dec Fylkingen; exact duplicate of existing Fylkingen record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+              "finding": "19 Dec Larry's Corner doors 19:30, music 20:00, 150 SEK, limited seating; reserve via organizer instructions. Venue-original dated event not located.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/slagverkskonsert",
+              "finding": "Attempted direct booking alias; inaccessible; actual linked original found at alternate Confetti URL.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events/carl-boson",
+            "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+            "https://frim-stockholm.se/en/events/hjulkonsert",
+            "https://frim-stockholm.se/en/events/skogen",
+            "https://frim-stockholm.se/en/events/makadam",
+            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+          ],
+          "latest_followup_at": "2026-12-06T00:35:51.732Z"
+        },
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Six venue-original event confirmations still outstanding; no full review. Verified candidates retained in leads until source reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "thirdplace-stockholm",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
@@ -1710,6 +2057,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
@@ -1794,51 +2186,6 @@
         "attempts": 3,
         "last_obstacle": "Remaining scope or original event reconciliation needed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fallan",
@@ -1931,82 +2278,207 @@
         "attempts": 3,
         "last_obstacle": "Market hours conflict; ticket and pool reconciliation outstanding.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "stockholm-filmfestival",
-        "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
-        "discovery_urls": [
-          "https://www.stockholmfilmfestival.se/en/festival"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.stockholmfilmfestival.se/en/festival"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.stockholmfilmfestival.se/en/festival"
-          ],
-          "attempted_urls": [
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
-          ],
-          "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.\nOfficial festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
-          "leads": [
-            {
-              "url": "https://www.stockholmfilmfestival.se/faq",
-              "finding": "Festival Nov 11–22; year-round member screenings."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-              "finding": "Indexed archive; direct read JS-only."
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "JavaScript disabled shell; member previews described without dates.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://www.stockholmfilmfestival.se/en/festival",
-              "finding": "Official festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.stockholmfilmfestival.se/faq",
-            "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
-            "https://www.stockholmfilmfestival.se/en/festival",
-            "https://www.stockholmfilmfestival.se/festival",
-            "https://www.stockholmfilmfestival.se/en/",
-            "https://www.stockholmfilmfestival.se/"
-          ],
-          "latest_followup_at": "2026-12-05T17:56:23.676Z"
-        },
-        "source_packet": "research/source-packets/stockholm-filmfestival.json",
-        "attempts": 3,
-        "last_obstacle": "Remaining scope or original event reconciliation needed.",
-        "priority_lane": "completion"
       }
     ],
     "research_waves": [
       [
+        {
+          "source_id": "frim-stockholm",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "discovery_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T01:16:23+00:00",
+            "examined_listing_pages": [
+              "https://frim-stockholm.se/en/events"
+            ],
+            "unresolved_relevant_leads": [
+              "https://frim-stockholm.se/en/events/carl-boson",
+              "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+              "https://frim-stockholm.se/en/events/hjulkonsert",
+              "https://frim-stockholm.se/en/events/skogen",
+              "https://frim-stockholm.se/en/events/makadam",
+              "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T01:16:23+00:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://frim-stockholm.se/en/events"
+            ],
+            "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.\nExhausted entire FRIM calendar date slice, checked all in-window individual details, resolved duplicates with Rönnells/Fylkingen, excluded Norrköping and Uppsala tour dates. Confirmed venue originals for several concerts and FRIM's own jam. Six remaining partner events lack current original venue evidence (Khimaira site stale, Larry's Corner direct organizer event pages not found). Full source review is not claimed.",
+            "leads": [
+              {
+                "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+                "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+                "checked_at": "2026-12-05T01:16:23+00:00"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events",
+                "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
+                "checked_at": "2026-12-05T17:56:23.676Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events",
+                "finding": "Full calendar traversed: 19 in-window/overlapping entries plus two outside-region tour dates; next listing 17 Jan. All relevant FRIM detail pages opened.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/remnants",
+                "finding": "FRIM index says 18 Sep–10 Jan; original Tensta exhibition corrects start to 11 Sep 2026.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://tenstakonsthall.se/en/hander-pa-konsthallen/remnants",
+                "finding": "Original confirms 11 Sep 2026–10 Jan 2027, Wed–Fri 11–17, Sat–Sun 12–17; jazz, archives and diaspora exhibition.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/carl-boson",
+                "finding": "6 Dec 13:00, Larry's Corner, vernissage and music with Carl Boson and Erik Blennow Calälv; venue-original listing not found; alternative third-party listings disagree on date.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/slagverkskonsert",
+                "finding": "7 Dec 18:00, KMH percussion ensemble; original linked KMH programme opened.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://dodgerblue-light-944013.confetti.events/",
+                "finding": "Official KMH registration/event page opened through its concert programme; listed 7 Dec 18:00–20:00 Kungasalen.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+                "finding": "7 Dec 19:00, Khimaira, solo violin; compulsory preregistration. Venue website has stale spring programme.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/oasen-43",
+                "finding": "8 Dec 18:00, Timmermansgården; venue calendar confirms details.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://www.timmermansgarden.se/?page_id=7432",
+                "finding": "Oasen 8 Dec 18:00–21:00, Timmermansgatan 46, free improvisation concert; free entry.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/elektroakustiskt-i-klangkupolen",
+                "finding": "10 Dec 17:00, KMH; original confirmed.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://kmh.confetti.events/elektroakustiskt-i-klangkupolen",
+                "finding": "10 Dec 17:00–18:00, Lilla salen, Valhallavägen 105, spatial electroacoustic works; booking link.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/uppsnarjd-i-det-bla-den-mangfaldige-bob-dylan",
+                "finding": "10 Dec 18:00, Rönnells; exact duplicate of existing Rönnells record.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/hjulkonsert",
+                "finding": "10 Dec 19:00, Khimaira; preregistration mandatory, venue website stale.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/lars-brondum-x-4",
+                "finding": "10 Dec 19:30 Kindred Spirits; exact duplicate of existing Fylkingen record; use venue original for price.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/js-bach-6-sviter-for-solocello",
+                "finding": "11 Dec 15:00, Sollentuna; free, reserve ticket.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://kmh.confetti.events/js-bach-6-sviter-for-solocello",
+                "finding": "11 Dec 15:00–18:00, Stallbacken kultur Edsvik, Landsnoravägen 42, six solo cello suites; ticket link.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+                "finding": "11 Dec Rönnells; exact duplicate of already existing original record.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/skogen",
+                "finding": "11 Dec 19:00, Khimaira, release concert, preregistration mandatory; venue website stale.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/makadam",
+                "finding": "12 Dec 16:00, Khimaira, 150 SEK including record, preregistration; venue website stale.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://khimaira.se/",
+                "finding": "Venue original shows spring 2026 programme and address Sofiagatan 1, but no current dated December listings for four FRIM leads.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/emma-augustsson-m-fl-luciakonsert",
+                "finding": "12 Dec 19:00 Hökarängen; venue original confirms.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://hokarangensantikvariat.com/kommande-evenemang/",
+                "finding": "12 Dec doors 19:00, stage approx 19:30, 120 SEK; reserve by email, limited seats. Local musicians reinterpret Christmas songs, then poetry-based quartet set.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/jul-med-franska-trion-Vee",
+                "finding": "12 Dec 19:00 Debaser; venue original confirms doors and stage time.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://admin.debaser.se/events/jul-med-franska-trion",
+                "finding": "12 Dec doors 19:00, stage 20:30, Debaser Strand, 495 SEK, age 20 or 18 with advance ticket; organizer shows few tickets.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/frim-jam-10",
+                "finding": "FRIM organizer own original: 16 Dec 20:00, Krematoriet Tussemötevägen 191 Enskede; free, all welcome; randomly selected ensembles improvise, listening also welcome.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
+                "finding": "17 Dec Fylkingen; exact duplicate of existing Fylkingen record.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+                "finding": "19 Dec Larry's Corner doors 19:30, music 20:00, 150 SEK, limited seating; reserve via organizer instructions. Venue-original dated event not located.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              },
+              {
+                "url": "https://kmh.confetti.events/slagverkskonsert",
+                "finding": "Attempted direct booking alias; inaccessible; actual linked original found at alternate Confetti URL.",
+                "checked_at": "2026-12-06T00:35:51.732Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://frim-stockholm.se/en/events/carl-boson",
+              "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+              "https://frim-stockholm.se/en/events/hjulkonsert",
+              "https://frim-stockholm.se/en/events/skogen",
+              "https://frim-stockholm.se/en/events/makadam",
+              "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+            ],
+            "latest_followup_at": "2026-12-06T00:35:51.732Z"
+          },
+          "source_packet": "research/source-packets/frim-stockholm.json",
+          "attempts": 3,
+          "last_obstacle": "Six venue-original event confirmations still outstanding; no full review. Verified candidates retained in leads until source reconciliation.",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "thirdplace-stockholm",
           "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
@@ -2226,6 +2698,51 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "mdt",
+          "official_calendar_url": "https://mdtsthlm.se/kalender",
+          "discovery_urls": [
+            "https://mdtsthlm.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://mdtsthlm.se/cultural-policy-gathering-iii"
+            ],
+            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+            "leads": [
+              {
+                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+              },
+              {
+                "url": "https://mdtsthlm.se/kalender",
+                "finding": "Actual direct retry: URL not accessible via web tool.",
+                "checked_at": "2026-12-05T17:49:30.225Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://hojden.house/en/events/cultural-policy-gathering-iii"
+            ],
+            "latest_followup_at": "2026-12-05T17:49:30.225Z"
+          },
+          "source_packet": "research/source-packets/mdt.json",
+          "attempts": 2,
+          "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "visit-stockholm",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
           "discovery_urls": [
@@ -2310,51 +2827,6 @@
           "attempts": 3,
           "last_obstacle": "Remaining scope or original event reconciliation needed.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "mdt",
-          "official_calendar_url": "https://mdtsthlm.se/kalender",
-          "discovery_urls": [
-            "https://mdtsthlm.se/kalender"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://mdtsthlm.se/cultural-policy-gathering-iii"
-            ],
-            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-            "leads": [
-              {
-                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-              },
-              {
-                "url": "https://mdtsthlm.se/kalender",
-                "finding": "Actual direct retry: URL not accessible via web tool.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://hojden.house/en/events/cultural-policy-gathering-iii"
-            ],
-            "latest_followup_at": "2026-12-05T17:49:30.225Z"
-          },
-          "source_packet": "research/source-packets/mdt.json",
-          "attempts": 2,
-          "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-          "priority_lane": "discovery"
         },
         {
           "source_id": "fallan",
@@ -2447,7 +2919,9 @@
           "attempts": 3,
           "last_obstacle": "Market hours conflict; ticket and pool reconciliation outstanding.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "stockholm-filmfestival",
           "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
@@ -2519,9 +2993,7 @@
           "attempts": 3,
           "last_obstacle": "Remaining scope or original event reconciliation needed.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "kollektivet-livet",
           "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -2782,7 +3254,9 @@
           "attempts": 2,
           "last_obstacle": "Original program inaccessible or incomplete.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "eken-marknad",
           "official_calendar_url": "https://www.ekenmarknad.se/",
@@ -2835,55 +3309,6 @@
           "source_packet": "research/source-packets/eken-marknad.json",
           "attempts": 2,
           "last_obstacle": "Conflicting official times; readable organizer evidence absent.",
-          "priority_lane": "completion"
-        }
-      ],
-      [
-        {
-          "source_id": "frim-stockholm",
-          "official_calendar_url": "https://frim-stockholm.se/en/events",
-          "discovery_urls": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-05T01:16:23+00:00",
-            "examined_listing_pages": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "unresolved_relevant_leads": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-05T01:16:23+00:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
-            "leads": [
-              {
-                "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
-                "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
-                "checked_at": "2026-12-05T01:16:23+00:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events",
-                "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
-                "checked_at": "2026-12-05T17:56:23.676Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "latest_followup_at": "2026-12-05T17:56:23.676Z"
-          },
-          "source_packet": "research/source-packets/frim-stockholm.json",
-          "attempts": 2,
-          "last_obstacle": "Remaining scope or original event reconciliation needed.",
           "priority_lane": "completion"
         },
         {
@@ -3497,6 +3922,203 @@
     "batch_note": "Execute all remaining waves, not just wave one. After each source commit, reload the canonical draft, exclude run-local attempted IDs, and continue. Partial/blocked sources remain outstanding; no source or candidate completion quota.",
     "pending_sources": [
       {
+        "source_id": "frim-stockholm",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "examined_listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events/carl-boson",
+            "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+            "https://frim-stockholm.se/en/events/hjulkonsert",
+            "https://frim-stockholm.se/en/events/skogen",
+            "https://frim-stockholm.se/en/events/makadam",
+            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T01:16:23+00:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.\nExhausted entire FRIM calendar date slice, checked all in-window individual details, resolved duplicates with Rönnells/Fylkingen, excluded Norrköping and Uppsala tour dates. Confirmed venue originals for several concerts and FRIM's own jam. Six remaining partner events lack current original venue evidence (Khimaira site stale, Larry's Corner direct organizer event pages not found). Full source review is not claimed.",
+          "leads": [
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
+              "checked_at": "2026-12-05T01:16:23+00:00"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events",
+              "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events",
+              "finding": "Full calendar traversed: 19 in-window/overlapping entries plus two outside-region tour dates; next listing 17 Jan. All relevant FRIM detail pages opened.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/remnants",
+              "finding": "FRIM index says 18 Sep–10 Jan; original Tensta exhibition corrects start to 11 Sep 2026.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://tenstakonsthall.se/en/hander-pa-konsthallen/remnants",
+              "finding": "Original confirms 11 Sep 2026–10 Jan 2027, Wed–Fri 11–17, Sat–Sun 12–17; jazz, archives and diaspora exhibition.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/carl-boson",
+              "finding": "6 Dec 13:00, Larry's Corner, vernissage and music with Carl Boson and Erik Blennow Calälv; venue-original listing not found; alternative third-party listings disagree on date.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/slagverkskonsert",
+              "finding": "7 Dec 18:00, KMH percussion ensemble; original linked KMH programme opened.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://dodgerblue-light-944013.confetti.events/",
+              "finding": "Official KMH registration/event page opened through its concert programme; listed 7 Dec 18:00–20:00 Kungasalen.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+              "finding": "7 Dec 19:00, Khimaira, solo violin; compulsory preregistration. Venue website has stale spring programme.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/oasen-43",
+              "finding": "8 Dec 18:00, Timmermansgården; venue calendar confirms details.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://www.timmermansgarden.se/?page_id=7432",
+              "finding": "Oasen 8 Dec 18:00–21:00, Timmermansgatan 46, free improvisation concert; free entry.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/elektroakustiskt-i-klangkupolen",
+              "finding": "10 Dec 17:00, KMH; original confirmed.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/elektroakustiskt-i-klangkupolen",
+              "finding": "10 Dec 17:00–18:00, Lilla salen, Valhallavägen 105, spatial electroacoustic works; booking link.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/uppsnarjd-i-det-bla-den-mangfaldige-bob-dylan",
+              "finding": "10 Dec 18:00, Rönnells; exact duplicate of existing Rönnells record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/hjulkonsert",
+              "finding": "10 Dec 19:00, Khimaira; preregistration mandatory, venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/lars-brondum-x-4",
+              "finding": "10 Dec 19:30 Kindred Spirits; exact duplicate of existing Fylkingen record; use venue original for price.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/js-bach-6-sviter-for-solocello",
+              "finding": "11 Dec 15:00, Sollentuna; free, reserve ticket.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/js-bach-6-sviter-for-solocello",
+              "finding": "11 Dec 15:00–18:00, Stallbacken kultur Edsvik, Landsnoravägen 42, six solo cello suites; ticket link.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
+              "finding": "11 Dec Rönnells; exact duplicate of already existing original record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/skogen",
+              "finding": "11 Dec 19:00, Khimaira, release concert, preregistration mandatory; venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/makadam",
+              "finding": "12 Dec 16:00, Khimaira, 150 SEK including record, preregistration; venue website stale.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://khimaira.se/",
+              "finding": "Venue original shows spring 2026 programme and address Sofiagatan 1, but no current dated December listings for four FRIM leads.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/emma-augustsson-m-fl-luciakonsert",
+              "finding": "12 Dec 19:00 Hökarängen; venue original confirms.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://hokarangensantikvariat.com/kommande-evenemang/",
+              "finding": "12 Dec doors 19:00, stage approx 19:30, 120 SEK; reserve by email, limited seats. Local musicians reinterpret Christmas songs, then poetry-based quartet set.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/jul-med-franska-trion-Vee",
+              "finding": "12 Dec 19:00 Debaser; venue original confirms doors and stage time.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://admin.debaser.se/events/jul-med-franska-trion",
+              "finding": "12 Dec doors 19:00, stage 20:30, Debaser Strand, 495 SEK, age 20 or 18 with advance ticket; organizer shows few tickets.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/frim-jam-10",
+              "finding": "FRIM organizer own original: 16 Dec 20:00, Krematoriet Tussemötevägen 191 Enskede; free, all welcome; randomly selected ensembles improvise, listening also welcome.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
+              "finding": "17 Dec Fylkingen; exact duplicate of existing Fylkingen record.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+              "finding": "19 Dec Larry's Corner doors 19:30, music 20:00, 150 SEK, limited seating; reserve via organizer instructions. Venue-original dated event not located.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            },
+            {
+              "url": "https://kmh.confetti.events/slagverkskonsert",
+              "finding": "Attempted direct booking alias; inaccessible; actual linked original found at alternate Confetti URL.",
+              "checked_at": "2026-12-06T00:35:51.732Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://frim-stockholm.se/en/events/carl-boson",
+            "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+            "https://frim-stockholm.se/en/events/hjulkonsert",
+            "https://frim-stockholm.se/en/events/skogen",
+            "https://frim-stockholm.se/en/events/makadam",
+            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+          ],
+          "latest_followup_at": "2026-12-06T00:35:51.732Z"
+        },
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Six venue-original event confirmations still outstanding; no full review. Verified candidates retained in leads until source reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "thirdplace-stockholm",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
@@ -3715,6 +4337,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
         "discovery_urls": [
@@ -3799,51 +4466,6 @@
         "attempts": 3,
         "last_obstacle": "Remaining scope or original event reconciliation needed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fallan",
@@ -4322,53 +4944,6 @@
         "source_packet": "research/source-packets/eken-marknad.json",
         "attempts": 2,
         "last_obstacle": "Conflicting official times; readable organizer evidence absent.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "examined_listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T01:16:23+00:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "finding": "Actual rendered chronological calendar read from overlapping Remnants exhibition through May 2027. Many Dec 6–19 Stockholm concert leads plus two Franska Trion listings outside Stockholm (Norrköping, Uppsala). Read original FRIM #73 organizer detail: Dec 11 doors 18:30/onstage 19, Rönnells Birger Jarlsgatan 32B, 200 SEK regular/150 members, tickets at door. Page title #73 versus body #72 numbering mismatch; identity performers/date clear. Remaining calendar details and cross-source dedup unresolved; no complete source claim.\nEntire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
-          "leads": [
-            {
-              "url": "https://frim-stockholm.se/en/events/frim-73-mepmepeye-make-the-hoizon",
-              "finding": "Friday Dec 11 2026 at Rönnells, Birger Jarlsgatan 32B. Doors 18:30, stage 19:00, MepMep and Eye Make the Horizon. Regular 200 SEK/member150; tickets at door, no capacity guarantee. Title #73 and body #72 conflict in numbering.",
-              "checked_at": "2026-12-05T01:16:23+00:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events",
-              "finding": "Entire chronological calendar slice visible from Dec6–19: Carl Boson, percussion concert, Anna Lindal, Oasen, electroacoustic Klangkupolen, Dylan at Rönnells, Hjulkonsert, Kindred Spirits, Bach in Sollentuna, FRIM #73, Skogen, Makadam, Lucia concert, Franska Trion, FRIM Jam #10, Den Provisionella Ansambeln, Pelle Westlin & Tvärvägen; out-of-region dates excluded, next listing Jan17. Original detail/dedup pending.",
-              "checked_at": "2026-12-05T17:56:23.676Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "latest_followup_at": "2026-12-05T17:56:23.676Z"
-        },
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 2,
-        "last_obstacle": "Remaining scope or original event reconciliation needed.",
         "priority_lane": "completion"
       },
       {
@@ -4947,12 +5522,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "66545459b818be9267fe53da841b4b24f01e9018ff91962c519bb3628905c1e0",
+  "draft_sha256": "8d51cf1226d0fd5607ff8763f73aacf34fa1db8816f801c28821c75670823980",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T00:34:33.535619+00:00",
+  "generated_at": "2026-12-06T00:36:08.094869+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/moderna-museet-stockholm/manual-full-20261206T003416036.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261206T003551732.json"
     ],
     "rejected": [
       {
