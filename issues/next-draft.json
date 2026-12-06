@@ -3815,6 +3815,37 @@
           "https://kmh.confetti.events/slagverkskonsert"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261206T003551732.json"
+      },
+      {
+        "source_id": "eken-marknad",
+        "checked_at": "2026-12-06T00:37:59.098Z",
+        "finding": "Market dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.",
+        "candidate_urls": [
+          "https://www.ekenmarknad.se/",
+          "https://www.fallan.nu/whats-on",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/eken-marknad/manual-20261206T003759098.json"
+      },
+      {
+        "source_id": "fallan",
+        "checked_at": "2026-12-06T00:37:49.078Z",
+        "finding": "Exhausted entire date slice and all six original details. Jonas and Cory showtimes and ticket prices established from linked ticket pages. Slakta event verified, price unknown. Market dates established, contradictory Sunday hours remain unresolved; no full review claimed. Candidate records retained in leads pending reconciliation.",
+        "candidate_urls": [
+          "https://www.fallan.nu/whats-on",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+          "https://www.fallan.nu/whats-on/jonas-lundqvist",
+          "https://www.ticketmaster.se/event/440586814",
+          "https://www.fallan.nu/whats-on/cory-wong",
+          "https://www.ticketmaster.se/event/1556817079",
+          "https://www.fallan.nu/whats-on/slakta-comedy",
+          "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/fallan/manual-20261206T003749078.json"
       }
     ],
     "checkpoint_receipts": {
@@ -4165,6 +4196,18 @@
         "source_id": "frim-stockholm",
         "checked_at": "2026-12-06T00:35:51.732Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/eken-marknad/manual-20261206T003759098.json": {
+        "sha256": "2b11799005b41e7eb46eaa9af67041d6cd3c81a759cbd0b7f93b9b9b8dd311cc",
+        "source_id": "eken-marknad",
+        "checked_at": "2026-12-06T00:37:59.098Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/fallan/manual-20261206T003749078.json": {
+        "sha256": "f7880717ffc0fb13385b28be9524a2937c8b018ee3e55c47952effde89fe8762",
+        "source_id": "fallan",
+        "checked_at": "2026-12-06T00:37:49.078Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -4247,8 +4290,8 @@
         "last_obstacle": "Original program inaccessible or incomplete."
       },
       "fallan": {
-        "count": 3,
-        "last_obstacle": "Market hours conflict; ticket and pool reconciliation outstanding."
+        "count": 4,
+        "last_obstacle": "Market hours conflict in venue pages; organizer site unreadable. Slakta ticket checkout inaccessible; price unknown."
       },
       "varmeverket": {
         "count": 1,
@@ -4319,8 +4362,8 @@
         "last_obstacle": ""
       },
       "eken-marknad": {
-        "count": 2,
-        "last_obstacle": "Conflicting official times; readable organizer evidence absent."
+        "count": 3,
+        "last_obstacle": "Need current organizer confirmation of Sunday hours and full market programme."
       },
       "klubb-kaprifol": {
         "count": 2,
@@ -5696,7 +5739,7 @@
           "https://www.fallan.nu/whats-on"
         ],
         "attempted_urls": [],
-        "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.\nOfficial Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.\nReopened full chronological calendar and three original concert/comedy details. Jonas page now readable (12 Dec doors 19, 18+, Ticketmaster); Cory Wong 17 Dec doors 19, 18+, Ticketmaster; Slakta Comedy 17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6, 18+, Tickster. Market time conflict unresolved. No ticket prices/inventory established.",
+        "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.\nOfficial Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.\nReopened full chronological calendar and three original concert/comedy details. Jonas page now readable (12 Dec doors 19, 18+, Ticketmaster); Cory Wong 17 Dec doors 19, 18+, Ticketmaster; Slakta Comedy 17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6, 18+, Tickster. Market time conflict unresolved. No ticket prices/inventory established.\nExhausted entire date slice and all six original details. Jonas and Cory showtimes and ticket prices established from linked ticket pages. Slakta event verified, price unknown. Market dates established, contradictory Sunday hours remain unresolved; no full review claimed. Candidate records retained in leads pending reconciliation.",
         "leads": [
           {
             "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
@@ -5741,17 +5784,65 @@
             "url": "https://www.fallan.nu/whats-on/slakta-comedy",
             "finding": "17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6; 18+; art opening Namm, music PEWE, Tickster link.",
             "checked_at": "2026-12-05T17:49:30.225Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on",
+            "finding": "Complete chronological list in window: Dec 6, 12, 13 Eken market; Dec 12 Jonas; Dec 17 Cory Wong and Slakta Comedy. Next event Dec 31.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "finding": "Dec 6 date header, 11–16; body says Sunday Dec 5, 12–16. Inconsistent dates/hours.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "finding": "Dec 12 header 11–17; body Saturday Dec 12 11–17.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "finding": "Dec 13 header 11–17; body Sunday Dec 13 12–16; conflicting hours.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
+            "finding": "Dec 12 doors 19, Fållan, age 18, organizer links Ticketmaster.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.ticketmaster.se/event/440586814",
+            "finding": "Dec 12 show 20:00; 500 SEK including service fee; ticket-selection interface, remaining inventory not established.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/cory-wong",
+            "finding": "Dec 17 doors 19, Fretboard Odyssey with guest musicians, age 18.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.ticketmaster.se/event/1556817079",
+            "finding": "Dec 17 show 20:00; 650 SEK standing including service fee; ticket-selection interface, no inventory guarantee.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+            "finding": "Dec 17 18:30–22:30, BAR15 Stora Skorstensgatan 6, age 18; stand-up, art and music.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
+          },
+          {
+            "url": "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
+            "finding": "Organizer-linked checkout inaccessible to web tool; exact ticket price and remaining inventory unverified.",
+            "checked_at": "2026-12-06T00:37:49.078Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-          "https://www.fallan.nu/whats-on/jonas-lundqvist",
           "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
           "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-          "https://www.fallan.nu/whats-on/cory-wong",
           "https://www.fallan.nu/whats-on/slakta-comedy"
         ],
-        "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        "latest_followup_at": "2026-12-06T00:37:49.078Z"
       },
       "varmeverket": {
         "checked_at": "2026-12-04T13:50:07+01:00",
@@ -6172,16 +6263,17 @@
       },
       "eken-marknad": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-05T17:49:30.225Z",
+        "latest_followup_at": "2026-12-06T00:37:59.098Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
-          "https://www.fallan.nu/whats-on"
+          "https://www.fallan.nu/whats-on",
+          "https://www.ekenmarknad.se/"
         ],
         "attempted_urls": [
           "https://www.ekenmarknad.se/"
         ],
-        "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.",
+        "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.",
         "leads": [
           {
             "url": "https://www.ekenmarknad.se/",
@@ -6192,6 +6284,26 @@
             "url": "https://www.fallan.nu/whats-on",
             "finding": "Fållan venue calendar lists three in-window market days but times conflict with saved details.",
             "checked_at": "2026-12-05T17:49:30.225Z"
+          },
+          {
+            "url": "https://www.ekenmarknad.se/",
+            "finding": "Organizer website opened again; no readable content returned.",
+            "checked_at": "2026-12-06T00:37:59.098Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "finding": "Venue date header Dec 6 11–16; body Sunday Dec 5 12–16. Conflict.",
+            "checked_at": "2026-12-06T00:37:59.098Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "finding": "Venue date header and body Dec 12 11–17 agree.",
+            "checked_at": "2026-12-06T00:37:59.098Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "finding": "Venue date header Dec 13 11–17; body Sunday Dec 13 12–16. Conflict.",
+            "checked_at": "2026-12-06T00:37:59.098Z"
           }
         ],
         "unresolved_relevant_leads": [
