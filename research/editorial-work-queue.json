@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 49,
-    "reviewed_count": 23,
+    "reviewed_count": 22,
     "blocked_count": 0,
-    "pending_count": 26,
+    "pending_count": 27,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -37,11 +37,136 @@
       "cyklopen",
       "ronnells-antikvariat",
       "filmform",
-      "arkdes-events",
-      "thirdplace-stockholm"
+      "arkdes-events"
     ],
     "blocked_ids": [],
     "next_sources": [
+      {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:44:47.813Z",
+          "examined_listing_pages": [
+            "https://luma.com/ThirdPlaceSTHLM",
+            "https://www.third-place.se/events",
+            "https://luma.com/user/ThirdPlaceSTHLM"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:44:47.813Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://luma.com/ThirdPlaceSTHLM",
+            "https://www.third-place.se/events",
+            "https://luma.com/user/ThirdPlaceSTHLM"
+          ],
+          "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.",
+          "leads": [
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
+              "checked_at": "2026-12-05T17:44:47.813Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
+              "checked_at": "2026-12-05T17:44:47.813Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Show & Tell now explicitly marked Past Event; exclude.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/5u4ul1o8",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/kvqgze0r",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://www.third-place.se/events",
+              "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/user/ThirdPlaceSTHLM",
+              "finding": "Host profile opened; no additional dated list established.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Original ticket page explicitly Past Event, excluded.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/5u4ul1o8",
+              "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/kvqgze0r",
+              "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/0b8o2vq2",
+              "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/zuvtt6em",
+              "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "latest_followup_at": "2026-12-06T00:28:09.953Z"
+        },
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 4,
+        "last_obstacle": "Host calendars omit actual December events; completeness not established. Correct prior no-fit scan and existing Luma provenance, retain partial status until full scope established.",
+        "priority_lane": "completion"
+      },
       {
         "source_id": "luma-stockholm",
         "official_calendar_url": "https://luma.com/stockholm",
@@ -221,6 +346,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fallan",
         "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
@@ -311,51 +481,6 @@
         "attempts": 3,
         "last_obstacle": "Market hours conflict; ticket and pool reconciliation outstanding.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "stockholm-filmfestival",
@@ -1408,6 +1533,132 @@
     ],
     "research_batch": [
       {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:44:47.813Z",
+          "examined_listing_pages": [
+            "https://luma.com/ThirdPlaceSTHLM",
+            "https://www.third-place.se/events",
+            "https://luma.com/user/ThirdPlaceSTHLM"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:44:47.813Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://luma.com/ThirdPlaceSTHLM",
+            "https://www.third-place.se/events",
+            "https://luma.com/user/ThirdPlaceSTHLM"
+          ],
+          "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.",
+          "leads": [
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
+              "checked_at": "2026-12-05T17:44:47.813Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
+              "checked_at": "2026-12-05T17:44:47.813Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Show & Tell now explicitly marked Past Event; exclude.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/5u4ul1o8",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/kvqgze0r",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://www.third-place.se/events",
+              "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/user/ThirdPlaceSTHLM",
+              "finding": "Host profile opened; no additional dated list established.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Original ticket page explicitly Past Event, excluded.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/5u4ul1o8",
+              "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/kvqgze0r",
+              "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/0b8o2vq2",
+              "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/zuvtt6em",
+              "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "latest_followup_at": "2026-12-06T00:28:09.953Z"
+        },
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 4,
+        "last_obstacle": "Host calendars omit actual December events; completeness not established. Correct prior no-fit scan and existing Luma provenance, retain partial status until full scope established.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "luma-stockholm",
         "official_calendar_url": "https://luma.com/stockholm",
         "discovery_urls": [
@@ -1586,6 +1837,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fallan",
         "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
@@ -1678,51 +1974,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "stockholm-filmfestival",
         "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
         "discovery_urls": [
@@ -1793,65 +2044,136 @@
         "attempts": 3,
         "last_obstacle": "Remaining scope or original event reconciliation needed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "attempted_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/"
-          ],
-          "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-          "leads": [
-            {
-              "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-              "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ]
-        },
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
       }
     ],
     "research_waves": [
       [
+        {
+          "source_id": "thirdplace-stockholm",
+          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+          "discovery_urls": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-05T17:44:47.813Z",
+            "examined_listing_pages": [
+              "https://luma.com/ThirdPlaceSTHLM",
+              "https://www.third-place.se/events",
+              "https://luma.com/user/ThirdPlaceSTHLM"
+            ],
+            "unresolved_relevant_leads": [
+              "https://luma.com/ThirdPlaceSTHLM"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-05T17:44:47.813Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://luma.com/ThirdPlaceSTHLM",
+              "https://www.third-place.se/events",
+              "https://luma.com/user/ThirdPlaceSTHLM"
+            ],
+            "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.",
+            "leads": [
+              {
+                "url": "https://luma.com/h8yk8xjp",
+                "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
+                "checked_at": "2026-12-05T17:44:47.813Z"
+              },
+              {
+                "url": "https://luma.com/sxlpk2ip",
+                "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
+                "checked_at": "2026-12-05T17:44:47.813Z"
+              },
+              {
+                "url": "https://luma.com/ThirdPlaceSTHLM",
+                "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
+                "checked_at": "2026-12-05T17:54:38.799Z"
+              },
+              {
+                "url": "https://luma.com/h8yk8xjp",
+                "finding": "Show & Tell now explicitly marked Past Event; exclude.",
+                "checked_at": "2026-12-05T17:54:38.799Z"
+              },
+              {
+                "url": "https://luma.com/sxlpk2ip",
+                "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
+                "checked_at": "2026-12-05T17:54:38.799Z"
+              },
+              {
+                "url": "https://luma.com/ThirdPlaceSTHLM",
+                "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+                "checked_at": "2026-12-05T17:56:53.495Z"
+              },
+              {
+                "url": "https://luma.com/5u4ul1o8",
+                "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+                "checked_at": "2026-12-05T17:56:53.495Z"
+              },
+              {
+                "url": "https://luma.com/kvqgze0r",
+                "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+                "checked_at": "2026-12-05T17:56:53.495Z"
+              },
+              {
+                "url": "https://luma.com/ThirdPlaceSTHLM",
+                "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://www.third-place.se/events",
+                "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://luma.com/user/ThirdPlaceSTHLM",
+                "finding": "Host profile opened; no additional dated list established.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://luma.com/h8yk8xjp",
+                "finding": "Original ticket page explicitly Past Event, excluded.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://luma.com/sxlpk2ip",
+                "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://luma.com/5u4ul1o8",
+                "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://luma.com/kvqgze0r",
+                "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://luma.com/0b8o2vq2",
+                "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              },
+              {
+                "url": "https://luma.com/zuvtt6em",
+                "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
+                "checked_at": "2026-12-06T00:28:09.953Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://luma.com/ThirdPlaceSTHLM"
+            ],
+            "latest_followup_at": "2026-12-06T00:28:09.953Z"
+          },
+          "source_packet": "research/source-packets/thirdplace-stockholm.json",
+          "attempts": 4,
+          "last_obstacle": "Host calendars omit actual December events; completeness not established. Correct prior no-fit scan and existing Luma provenance, retain partial status until full scope established.",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "luma-stockholm",
           "official_calendar_url": "https://luma.com/stockholm",
@@ -2031,6 +2353,51 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "mdt",
+          "official_calendar_url": "https://mdtsthlm.se/kalender",
+          "discovery_urls": [
+            "https://mdtsthlm.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://mdtsthlm.se/cultural-policy-gathering-iii"
+            ],
+            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+            "leads": [
+              {
+                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+              },
+              {
+                "url": "https://mdtsthlm.se/kalender",
+                "finding": "Actual direct retry: URL not accessible via web tool.",
+                "checked_at": "2026-12-05T17:49:30.225Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://hojden.house/en/events/cultural-policy-gathering-iii"
+            ],
+            "latest_followup_at": "2026-12-05T17:49:30.225Z"
+          },
+          "source_packet": "research/source-packets/mdt.json",
+          "attempts": 2,
+          "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "fallan",
           "official_calendar_url": "https://www.fallan.nu/whats-on",
           "discovery_urls": [
@@ -2123,51 +2490,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "mdt",
-          "official_calendar_url": "https://mdtsthlm.se/kalender",
-          "discovery_urls": [
-            "https://mdtsthlm.se/kalender"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://mdtsthlm.se/cultural-policy-gathering-iii"
-            ],
-            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-            "leads": [
-              {
-                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-              },
-              {
-                "url": "https://mdtsthlm.se/kalender",
-                "finding": "Actual direct retry: URL not accessible via web tool.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://hojden.house/en/events/cultural-policy-gathering-iii"
-            ],
-            "latest_followup_at": "2026-12-05T17:49:30.225Z"
-          },
-          "source_packet": "research/source-packets/mdt.json",
-          "attempts": 2,
-          "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "stockholm-filmfestival",
           "official_calendar_url": "https://www.stockholmfilmfestival.se/en/festival",
           "discovery_urls": [
@@ -2238,7 +2560,9 @@
           "attempts": 3,
           "last_obstacle": "Remaining scope or original event reconciliation needed.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kollektivet-livet",
           "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -2293,9 +2617,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "kulturhuset",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -2555,7 +2877,9 @@
           "attempts": 2,
           "last_obstacle": "Conflicting official times; readable organizer evidence absent.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "frim-stockholm",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -2602,9 +2926,7 @@
           "attempts": 2,
           "last_obstacle": "Remaining scope or original event reconciliation needed.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "startskott-stockholm",
           "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -2819,7 +3141,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "resident-advisor",
           "official_calendar_url": "https://ra.co/events/se/Stockholm",
@@ -2862,9 +3186,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "evenemangstockholm",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
@@ -3085,7 +3407,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "stadsgardsterminalen",
           "official_calendar_url": "https://stadsgardsterminalen.com/program/",
@@ -3130,9 +3454,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "bio-fagel-bla",
           "official_calendar_url": "https://biofagelbla.se/program/",
@@ -3225,7 +3547,7 @@
         }
       ]
     ],
-    "actionable_count": 26,
+    "actionable_count": 27,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -3253,10 +3575,137 @@
       "frim-stockholm",
       "moderna-museet-stockholm",
       "cinemateket-stockholm",
+      "thirdplace-stockholm",
       "startskott-stockholm"
     ],
     "batch_note": "Execute all remaining waves, not just wave one. After each source commit, reload the canonical draft, exclude run-local attempted IDs, and continue. Partial/blocked sources remain outstanding; no source or candidate completion quota.",
     "pending_sources": [
+      {
+        "source_id": "thirdplace-stockholm",
+        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
+        "discovery_urls": [
+          "https://luma.com/ThirdPlaceSTHLM"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-05T17:44:47.813Z",
+          "examined_listing_pages": [
+            "https://luma.com/ThirdPlaceSTHLM",
+            "https://www.third-place.se/events",
+            "https://luma.com/user/ThirdPlaceSTHLM"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-05T17:44:47.813Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://luma.com/ThirdPlaceSTHLM",
+            "https://www.third-place.se/events",
+            "https://luma.com/user/ThirdPlaceSTHLM"
+          ],
+          "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.",
+          "leads": [
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
+              "checked_at": "2026-12-05T17:44:47.813Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
+              "checked_at": "2026-12-05T17:44:47.813Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Show & Tell now explicitly marked Past Event; exclude.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
+              "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/5u4ul1o8",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/kvqgze0r",
+              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
+              "checked_at": "2026-12-05T17:56:53.495Z"
+            },
+            {
+              "url": "https://luma.com/ThirdPlaceSTHLM",
+              "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://www.third-place.se/events",
+              "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/user/ThirdPlaceSTHLM",
+              "finding": "Host profile opened; no additional dated list established.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/h8yk8xjp",
+              "finding": "Original ticket page explicitly Past Event, excluded.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/sxlpk2ip",
+              "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/5u4ul1o8",
+              "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/kvqgze0r",
+              "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/0b8o2vq2",
+              "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            },
+            {
+              "url": "https://luma.com/zuvtt6em",
+              "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
+              "checked_at": "2026-12-06T00:28:09.953Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/ThirdPlaceSTHLM"
+          ],
+          "latest_followup_at": "2026-12-06T00:28:09.953Z"
+        },
+        "source_packet": "research/source-packets/thirdplace-stockholm.json",
+        "attempts": 4,
+        "last_obstacle": "Host calendars omit actual December events; completeness not established. Correct prior no-fit scan and existing Luma provenance, retain partial status until full scope established.",
+        "priority_lane": "completion"
+      },
       {
         "source_id": "luma-stockholm",
         "official_calendar_url": "https://luma.com/stockholm",
@@ -3436,6 +3885,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fallan",
         "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
@@ -3526,51 +4020,6 @@
         "attempts": 3,
         "last_obstacle": "Market hours conflict; ticket and pool reconciliation outstanding.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
       },
       {
         "source_id": "stockholm-filmfestival",
@@ -4624,13 +5073,11 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "0d5ee95ff8f0ad1ad4cb5c7962db2dc4d5384790f7243429d01758d3758da153",
+  "draft_sha256": "363d914bbe366a68168b3fa2f7ff262d672ec911b42401813611d40c728b1646",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T00:32:30.097163+00:00",
+  "generated_at": "2026-12-06T00:33:30.215359+00:00",
   "checkpoint_inbox": {
-    "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/arkdes-events/manual-full-20261206T003215151.json"
-    ],
+    "accepted": [],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",
