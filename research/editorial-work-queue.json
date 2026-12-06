@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 49,
-    "reviewed_count": 29,
+    "reviewed_count": 30,
     "blocked_count": 7,
-    "pending_count": 20,
+    "pending_count": 19,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -36,6 +36,7 @@
       "stadsgardsterminalen",
       "bio-fagel-bla",
       "the-well-zone",
+      "sthlm-baile",
       "varmeverket",
       "klubb-kaprifol",
       "selam-music",
@@ -1192,48 +1193,6 @@
         "source_packet": "research/source-packets/kulturhuset.json",
         "attempts": 3,
         "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "sthlm-baile",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "examined_listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
-          "leads": [
-            {
-              "url": "https://debaser.se/kalender",
-              "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 1,
-        "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
         "priority_lane": "completion"
       },
       {
@@ -4169,48 +4128,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "sthlm-baile",
-          "official_calendar_url": "https://debaser.se/kalender",
-          "discovery_urls": [
-            "https://debaser.se/kalender"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-05T17:49:30.225Z",
-            "examined_listing_pages": [
-              "https://debaser.se/kalender"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.instagram.com/sthlmbaile/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-05T17:49:30.225Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://debaser.se/kalender"
-            ],
-            "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
-            "leads": [
-              {
-                "url": "https://debaser.se/kalender",
-                "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.instagram.com/sthlmbaile/"
-            ],
-            "latest_followup_at": "2026-12-05T17:49:30.225Z"
-          },
-          "source_packet": "research/source-packets/sthlm-baile.json",
-          "attempts": 1,
-          "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "nattljud",
           "official_calendar_url": "https://nattljud.se/en",
           "discovery_urls": [
@@ -4383,9 +4300,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "tickster-stockholm",
           "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
@@ -4430,7 +4345,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "mdt",
           "reason": "retry documented blocked source via official alternatives",
@@ -4750,9 +4667,7 @@
           },
           "attempts": 3,
           "last_obstacle": "Official current programme inaccessible; secondary closing date insufficient for full review."
-        }
-      ],
-      [
+        },
         {
           "source_id": "opi-lab",
           "reason": "retry documented blocked source via official alternatives",
@@ -4813,7 +4728,9 @@
           },
           "attempts": 3,
           "last_obstacle": "Embedded calendar preview disabled; no dated inventory."
-        },
+        }
+      ],
+      [
         {
           "source_id": "eken-marknad",
           "reason": "retry documented blocked source via official alternatives",
@@ -4921,7 +4838,7 @@
         }
       ]
     ],
-    "actionable_count": 20,
+    "actionable_count": 19,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -4940,7 +4857,6 @@
       "opi-lab",
       "nattoga",
       "eken-marknad",
-      "sthlm-baile",
       "frim-stockholm",
       "thirdplace-stockholm",
       "startskott-stockholm"
@@ -6086,48 +6002,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "sthlm-baile",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "examined_listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:49:30.225Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://debaser.se/kalender"
-          ],
-          "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
-          "leads": [
-            {
-              "url": "https://debaser.se/kalender",
-              "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.instagram.com/sthlmbaile/"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 1,
-        "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "nattljud",
         "official_calendar_url": "https://nattljud.se/en",
         "discovery_urls": [
@@ -6836,11 +6710,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "26267f1bd6b5daf2af003aa19cd4ef68cfc466572a9a32a5c4c2fa9e46031ec8",
+  "draft_sha256": "e16dcbc3430e07a86919f9e272d9788755a61cb25c03f58a7af52663391b1a67",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T09:45:32.274145+00:00",
+  "generated_at": "2026-12-06T09:46:22.107334+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/sthlm-baile/manual-full-20261206094607910.json"
+    ],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",
@@ -6853,6 +6729,6 @@
     ]
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-06T09:39:46.869897+00:00",
+  "closure_since": "2026-12-06T09:46:22.107334+00:00",
   "stalled": false
 }

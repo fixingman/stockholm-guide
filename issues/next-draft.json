@@ -3949,6 +3949,29 @@
         ],
         "alternate_search": "Current site-restricted search exposes December 7–13 count of 148 plus partial week 51 and other weeks. Indexed times disagree with event titles; original organizer links required; no exhaustive date scope.",
         "reviewer": "ChatGPT editorial researcher"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-06T09:46:07.910Z",
+        "checked_urls": [
+          "https://debaser.se/kalender",
+          "https://www.instagram.com/sthlmbaile/"
+        ],
+        "finding": "Registered Debaser venue calendar reviewed across December 6–19, with later dates beyond window. No occurrence of Baile in full 2693-line calendar search. In-window club listings Pop Divas Night, International Farewell Party and Old School Vibes have different named organizers/themes. Targeted current-date STHLM Baile searches surfaced no organizer-specific December event; Instagram direct access unavailable. No candidate from the registered calendar and public indexed search; not claiming inspection of private/unrenderable social posts.",
+        "reviewer": "ChatGPT manual editorial researcher",
+        "review_method": "public_organizer_calendar",
+        "candidate_urls": [],
+        "window_review": {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://debaser.se/kalender"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Actual registered calendar rendered 2693 lines, chronological Dec6–19 slice read and dates after Dec19 visible. Full-text Baile search returned no matches. Named in-window clubs are other themes. Targeted organizer search no current dated results; supplementary Instagram not accessible and no unverified social post inferred."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -6228,6 +6251,16 @@
           "https://slakthusen.se/self-deception-ankor-lauren-babic-slaktkyrkan/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/slakthusguiden/manual-full-20261206093929179.json"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "checked_at": "2026-12-06T09:46:07.910Z",
+        "finding": "Registered Debaser venue calendar reviewed across December 6–19, with later dates beyond window. No occurrence of Baile in full 2693-line calendar search. In-window club listings Pop Divas Night, International Farewell Party and Old School Vibes have different named organizers/themes. Targeted current-date STHLM Baile searches surfaced no organizer-specific December event; Instagram direct access unavailable. No candidate from the registered calendar and public indexed search; not claiming inspection of private/unrenderable social posts.",
+        "candidate_urls": [
+          "https://debaser.se/kalender",
+          "https://www.instagram.com/sthlmbaile/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/sthlm-baile/manual-full-20261206094607910.json"
       }
     ],
     "checkpoint_receipts": {
@@ -6728,6 +6761,12 @@
         "source_id": "slakthusguiden",
         "checked_at": "2026-12-06T09:39:29.179Z",
         "full_review_submitted": true
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/sthlm-baile/manual-full-20261206094607910.json": {
+        "sha256": "d0245c471acaa8d685682776cd9a968da7fa00c0015b7ee643c06f6e6b41494b",
+        "source_id": "sthlm-baile",
+        "checked_at": "2026-12-06T09:46:07.910Z",
+        "full_review_submitted": true
       }
     }
   },
@@ -6910,8 +6949,8 @@
         "last_obstacle": ""
       },
       "sthlm-baile": {
-        "count": 1,
-        "last_obstacle": "Organizer-specific Instagram and alternative venue verification not yet established."
+        "count": 2,
+        "last_obstacle": ""
       },
       "arkdes-events": {
         "count": 2,
@@ -10350,18 +10389,26 @@
         "listing_pages": [
           "https://debaser.se/kalender"
         ],
-        "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.",
+        "finding": "Read Debaser chronological December calendar from 5 through 25 Dec and searched entire rendered calendar for Baile; no match. In-window club titles include Pop Divas Night, ESN/NightLink farewell and Old School Vibes. Search for current STHLM Baile-specific December listings produced no direct organizer event. Other promoter channels still need review.\nRegistered Debaser venue calendar reviewed across December 6–19, with later dates beyond window. No occurrence of Baile in full 2693-line calendar search. In-window club listings Pop Divas Night, International Farewell Party and Old School Vibes have different named organizers/themes. Targeted current-date STHLM Baile searches surfaced no organizer-specific December event; Instagram direct access unavailable. No candidate from the registered calendar and public indexed search; not claiming inspection of private/unrenderable social posts.",
         "leads": [
           {
             "url": "https://debaser.se/kalender",
             "finding": "Full date slice spans 5–25 Dec; no Baile string anywhere in rendered calendar.",
             "checked_at": "2026-12-05T17:49:30.225Z"
+          },
+          {
+            "url": "https://debaser.se/kalender",
+            "finding": "Current chronological calendar covers entire issue through Dec19 then further dates. Exact full-page Baile search no match.",
+            "checked_at": "2026-12-06T09:46:07.910Z"
+          },
+          {
+            "url": "https://www.instagram.com/sthlmbaile/",
+            "finding": "Direct Instagram retry inaccessible; exact-name December 2026 targeted web search no current organizer event. No specific dated lead to resolve.",
+            "checked_at": "2026-12-06T09:46:07.910Z"
           }
         ],
-        "unresolved_relevant_leads": [
-          "https://www.instagram.com/sthlmbaile/"
-        ],
-        "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-06T09:46:07.910Z"
       },
       "arkdes-events": {
         "checked_at": "2026-12-05T17:53:58.317Z",

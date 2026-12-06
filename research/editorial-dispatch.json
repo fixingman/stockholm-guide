@@ -5,30 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T09:45:32.274145+00:00",
-  "draft_blob_sha": "8d2eb24a24b38ee623392eb3db09c2928adfe937",
+  "generated_at": "2026-12-06T09:46:22.107334+00:00",
+  "draft_blob_sha": "3d220c470450316ed14cd6dcc91a1d0c088e17a4",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
-  "reviewed_count": 29,
+  "reviewed_count": 30,
   "registered_count": 49,
-  "pending_count": 20,
+  "pending_count": 19,
   "jobs": [
-    {
-      "source_id": "sthlm-baile",
-      "official_url": "https://debaser.se/kalender",
-      "first_page_url": "https://www.instagram.com/sthlmbaile/",
-      "discovery_urls": [
-        "https://debaser.se/kalender"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-05T17:49:30.225Z",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.instagram.com/sthlmbaile/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/sthlm-baile/"
-    },
     {
       "source_id": "nattljud",
       "official_url": "https://nattljud.se/en",
@@ -68,6 +52,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
+    },
+    {
+      "source_id": "evenemangstockholm",
+      "official_url": "https://www.evenemangstockholm.se/karta",
+      "first_page_url": "https://www.evenemangstockholm.se/karta",
+      "discovery_urls": [
+        "https://www.evenemangstockholm.se/karta"
+      ],
+      "saved_lead": {
+        "url": "https://www.evenemangstockholm.se/karta",
+        "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+        "checked_at": "2026-12-05T17:55:18.041Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.evenemangstockholm.se/karta"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/"
     }
   ],
   "publication_minimum_met": true,
