@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 46,
-    "reviewed_count": 31,
+    "reviewed_count": 32,
     "blocked_count": 4,
-    "pending_count": 15,
+    "pending_count": 14,
     "historical_registry_count": 49,
     "policy_deferred_count": 7,
     "policy_deferred_sources": [
@@ -85,7 +85,8 @@
       "filmform",
       "moderna-museet-stockholm",
       "arkdes-events",
-      "cinemateket-stockholm"
+      "cinemateket-stockholm",
+      "thirdplace-stockholm"
     ],
     "blocked_ids": [
       "mdt",
@@ -1538,252 +1539,6 @@
         "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 8,
         "last_obstacle": "FRIM detail pages accessible via index, independent venue originals absent.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:44:47.813Z",
-          "examined_listing_pages": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://www.third-place.se/events",
-            "https://luma.com/user/ThirdPlaceSTHLM"
-          ],
-          "unresolved_relevant_leads": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://luma.com/y7l1dua3",
-            "https://luma.com/qepmb92x"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:44:47.813Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://www.third-place.se/events",
-            "https://luma.com/user/ThirdPlaceSTHLM"
-          ],
-          "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.\nDirect current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.\nUpcoming view exposes one Short Film Night card. Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.\nCurrent December calendar displays only September Short Film Night. Venue archive begins 24 Sep 2026; no current December inventory. Host profile says 189 hosted events but displays no public event inventory. Tech Thursday page was crawled last year; recurring format but exact date absent. Postlude Party explicitly Past Event, closed event; exclude. Life drawing explicitly Past Event; exclude. 1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation. Dec 11 from 18:00; already canonical. Dec 12 17:00, 200 SEK; already canonical.",
-          "leads": [
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Show & Tell now explicitly marked Past Event; exclude.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/user/ThirdPlaceSTHLM",
-              "finding": "Host profile opened; no additional dated list established.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Original ticket page explicitly Past Event, excluded.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming tab still contains only September Short Film Night; December calendar omits verified host events.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue Upcoming starts with 24 Sep 2026 Short Film Night; historical archive, not reliable December inventory.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "11 Dec 2026 from 18:00, Mina Dastanian vernissage, registration requested, price not stated, Rödabergsgatan 11A.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "12 Dec 2026 17:00, Babak Moshiri santur recital, 200 SEK, ticket button displayed.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "18 Dec Friday 06:30–09:00, dance 07–09, free required registration, limited spots; no capacity guarantee.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "19 Dec Saturday 19:00–01:00, 120 SEK, get ticket displayed; remaining capacity unverified.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming public calendar displays only September Short Film Night, despite December host events.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Official venue events listing starts with 24 September 2026 Short Film Night, stale for December.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Pooyeh Mobini host, Friday Dec 11 2026 from 18:00; registration displayed, price unspecified.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Pooyeh Mobini host, Saturday Dec 12 2026 17:00, santur performance, 200 SEK ticket option.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "Mobini and Carlos Delima hosts, Friday Dec 18, opening 06:30, free registration required.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "Mobini and Ron Saha hosts, Saturday Dec 19 19:00–01:00, 120 SEK ticket option.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming view exposes one Short Film Night card.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Current December calendar displays only September Short Film Night.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue archive begins 24 Sep 2026; no current December inventory.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/user/ThirdPlaceSTHLM",
-              "finding": "Host profile says 189 hosted events but displays no public event inventory.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/y7l1dua3",
-              "finding": "Tech Thursday page was crawled last year; recurring format but exact date absent.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/1rdxa7jk",
-              "finding": "Postlude Party explicitly Past Event, closed event; exclude.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/8dkbje6w",
-              "finding": "Life drawing explicitly Past Event; exclude.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/qepmb92x",
-              "finding": "1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Dec 11 from 18:00; already canonical.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Dec 12 17:00, 200 SEK; already canonical.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://luma.com/y7l1dua3",
-            "https://luma.com/qepmb92x"
-          ],
-          "latest_followup_at": "2026-12-06T14:11:33.560Z"
-        },
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 8,
-        "last_obstacle": "Host profile has no listing; recurring formats lack current dates.",
         "priority_lane": "completion"
       },
       {
@@ -3761,252 +3516,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "thirdplace-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:44:47.813Z",
-          "examined_listing_pages": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://www.third-place.se/events",
-            "https://luma.com/user/ThirdPlaceSTHLM"
-          ],
-          "unresolved_relevant_leads": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://luma.com/y7l1dua3",
-            "https://luma.com/qepmb92x"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:44:47.813Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://www.third-place.se/events",
-            "https://luma.com/user/ThirdPlaceSTHLM"
-          ],
-          "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.\nDirect current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.\nUpcoming view exposes one Short Film Night card. Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.\nCurrent December calendar displays only September Short Film Night. Venue archive begins 24 Sep 2026; no current December inventory. Host profile says 189 hosted events but displays no public event inventory. Tech Thursday page was crawled last year; recurring format but exact date absent. Postlude Party explicitly Past Event, closed event; exclude. Life drawing explicitly Past Event; exclude. 1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation. Dec 11 from 18:00; already canonical. Dec 12 17:00, 200 SEK; already canonical.",
-          "leads": [
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Show & Tell now explicitly marked Past Event; exclude.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/user/ThirdPlaceSTHLM",
-              "finding": "Host profile opened; no additional dated list established.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Original ticket page explicitly Past Event, excluded.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming tab still contains only September Short Film Night; December calendar omits verified host events.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue Upcoming starts with 24 Sep 2026 Short Film Night; historical archive, not reliable December inventory.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "11 Dec 2026 from 18:00, Mina Dastanian vernissage, registration requested, price not stated, Rödabergsgatan 11A.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "12 Dec 2026 17:00, Babak Moshiri santur recital, 200 SEK, ticket button displayed.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "18 Dec Friday 06:30–09:00, dance 07–09, free required registration, limited spots; no capacity guarantee.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "19 Dec Saturday 19:00–01:00, 120 SEK, get ticket displayed; remaining capacity unverified.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming public calendar displays only September Short Film Night, despite December host events.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Official venue events listing starts with 24 September 2026 Short Film Night, stale for December.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Pooyeh Mobini host, Friday Dec 11 2026 from 18:00; registration displayed, price unspecified.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Pooyeh Mobini host, Saturday Dec 12 2026 17:00, santur performance, 200 SEK ticket option.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "Mobini and Carlos Delima hosts, Friday Dec 18, opening 06:30, free registration required.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "Mobini and Ron Saha hosts, Saturday Dec 19 19:00–01:00, 120 SEK ticket option.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming view exposes one Short Film Night card.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Current December calendar displays only September Short Film Night.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue archive begins 24 Sep 2026; no current December inventory.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/user/ThirdPlaceSTHLM",
-              "finding": "Host profile says 189 hosted events but displays no public event inventory.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/y7l1dua3",
-              "finding": "Tech Thursday page was crawled last year; recurring format but exact date absent.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/1rdxa7jk",
-              "finding": "Postlude Party explicitly Past Event, closed event; exclude.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/8dkbje6w",
-              "finding": "Life drawing explicitly Past Event; exclude.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/qepmb92x",
-              "finding": "1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Dec 11 from 18:00; already canonical.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Dec 12 17:00, 200 SEK; already canonical.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://luma.com/y7l1dua3",
-            "https://luma.com/qepmb92x"
-          ],
-          "latest_followup_at": "2026-12-06T14:11:33.560Z"
-        },
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 8,
-        "last_obstacle": "Host profile has no listing; recurring formats lack current dates.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -4121,6 +3630,98 @@
         "source_packet": "research/source-packets/visit-stockholm.json",
         "attempts": 6,
         "last_obstacle": "Exact date filter inaccessible.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T14:12:33.343Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.\nMap links to day-by-day calendar. Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.\nNew monthly index updated Dec 6, 311 lines; date, type, price filters and linked daily calendar. First displayed section Dec 6, further dates need traversal; not full review.\nMonthly index: 80 of 407 dated listings visible through Dec 11; 12 of 192 ongoing. Candidate details individually followed; full later date slice remains. Nalen confirms free vernissage Dec 10 17–19, RSVP linked, Nalen Restaurang Regeringsgatan 74; experimental photography exhibition continues December–January. Playhouse confirms Dec 8 19:00, duration approx 100 min, English staged reading of Jenna Fincken's work in progress, ticket link, price not stated. ABF coorganizer confirms Dec 11 and 12 18:00 at Teater Reflex, Italian with Swedish/English phone subtitles, 220 SEK plus fee, reduced 180 plus fee, ticket link.",
+          "leads": [
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
+              "checked_at": "2026-12-06T12:48:12.408Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map links to day-by-day calendar.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/kalender",
+              "finding": "Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/december",
+              "finding": "New monthly index updated Dec 6, 311 lines; date, type, price filters and linked daily calendar. First displayed section Dec 6, further dates need traversal; not full review.",
+              "checked_at": "2026-12-06T14:11:33.560Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/december",
+              "finding": "Monthly index: 80 of 407 dated listings visible through Dec 11; 12 of 192 ongoing. Candidate details individually followed; full later date slice remains.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://nalen.com/sv/konsert/vernissage-vanessa-wall",
+              "finding": "Nalen confirms free vernissage Dec 10 17–19, RSVP linked, Nalen Restaurang Regeringsgatan 74; experimental photography exhibition continues December–January.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://playhouseteater.se/reading/reading-the-awake/",
+              "finding": "Playhouse confirms Dec 8 19:00, duration approx 100 min, English staged reading of Jenna Fincken's work in progress, ticket link, price not stated.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://abfstockholm.se/evenemang/non-ci-resta-che-piangere-nothing-left-to-do-but-cry/",
+              "finding": "ABF coorganizer confirms Dec 11 and 12 18:00 at Teater Reflex, Italian with Swedish/English phone subtitles, 220 SEK plus fee, reduced 180 plus fee, ticket link.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 6,
+        "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
         "priority_lane": "completion"
       }
     ],
@@ -5573,252 +5174,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "thirdplace-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-          "discovery_urls": [
-            "https://luma.com/ThirdPlaceSTHLM"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-05T17:44:47.813Z",
-            "examined_listing_pages": [
-              "https://luma.com/ThirdPlaceSTHLM",
-              "https://www.third-place.se/events",
-              "https://luma.com/user/ThirdPlaceSTHLM"
-            ],
-            "unresolved_relevant_leads": [
-              "https://luma.com/ThirdPlaceSTHLM",
-              "https://luma.com/y7l1dua3",
-              "https://luma.com/qepmb92x"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-05T17:44:47.813Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://luma.com/ThirdPlaceSTHLM",
-              "https://www.third-place.se/events",
-              "https://luma.com/user/ThirdPlaceSTHLM"
-            ],
-            "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.\nDirect current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.\nUpcoming view exposes one Short Film Night card. Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.\nCurrent December calendar displays only September Short Film Night. Venue archive begins 24 Sep 2026; no current December inventory. Host profile says 189 hosted events but displays no public event inventory. Tech Thursday page was crawled last year; recurring format but exact date absent. Postlude Party explicitly Past Event, closed event; exclude. Life drawing explicitly Past Event; exclude. 1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation. Dec 11 from 18:00; already canonical. Dec 12 17:00, 200 SEK; already canonical.",
-            "leads": [
-              {
-                "url": "https://luma.com/h8yk8xjp",
-                "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
-                "checked_at": "2026-12-05T17:44:47.813Z"
-              },
-              {
-                "url": "https://luma.com/sxlpk2ip",
-                "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
-                "checked_at": "2026-12-05T17:44:47.813Z"
-              },
-              {
-                "url": "https://luma.com/ThirdPlaceSTHLM",
-                "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://luma.com/h8yk8xjp",
-                "finding": "Show & Tell now explicitly marked Past Event; exclude.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://luma.com/sxlpk2ip",
-                "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
-                "checked_at": "2026-12-05T17:54:38.799Z"
-              },
-              {
-                "url": "https://luma.com/ThirdPlaceSTHLM",
-                "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-                "checked_at": "2026-12-05T17:56:53.495Z"
-              },
-              {
-                "url": "https://luma.com/5u4ul1o8",
-                "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-                "checked_at": "2026-12-05T17:56:53.495Z"
-              },
-              {
-                "url": "https://luma.com/kvqgze0r",
-                "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-                "checked_at": "2026-12-05T17:56:53.495Z"
-              },
-              {
-                "url": "https://luma.com/ThirdPlaceSTHLM",
-                "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://www.third-place.se/events",
-                "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/user/ThirdPlaceSTHLM",
-                "finding": "Host profile opened; no additional dated list established.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/h8yk8xjp",
-                "finding": "Original ticket page explicitly Past Event, excluded.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/sxlpk2ip",
-                "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/5u4ul1o8",
-                "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/kvqgze0r",
-                "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/0b8o2vq2",
-                "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/zuvtt6em",
-                "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
-                "checked_at": "2026-12-06T00:28:09.953Z"
-              },
-              {
-                "url": "https://luma.com/ThirdPlaceSTHLM",
-                "finding": "Upcoming tab still contains only September Short Film Night; December calendar omits verified host events.",
-                "checked_at": "2026-12-06T00:49:09.310Z"
-              },
-              {
-                "url": "https://www.third-place.se/events",
-                "finding": "Venue Upcoming starts with 24 Sep 2026 Short Film Night; historical archive, not reliable December inventory.",
-                "checked_at": "2026-12-06T00:49:09.310Z"
-              },
-              {
-                "url": "https://luma.com/5u4ul1o8",
-                "finding": "11 Dec 2026 from 18:00, Mina Dastanian vernissage, registration requested, price not stated, Rödabergsgatan 11A.",
-                "checked_at": "2026-12-06T00:49:09.310Z"
-              },
-              {
-                "url": "https://luma.com/kvqgze0r",
-                "finding": "12 Dec 2026 17:00, Babak Moshiri santur recital, 200 SEK, ticket button displayed.",
-                "checked_at": "2026-12-06T00:49:09.310Z"
-              },
-              {
-                "url": "https://luma.com/0b8o2vq2",
-                "finding": "18 Dec Friday 06:30–09:00, dance 07–09, free required registration, limited spots; no capacity guarantee.",
-                "checked_at": "2026-12-06T00:49:09.310Z"
-              },
-              {
-                "url": "https://luma.com/zuvtt6em",
-                "finding": "19 Dec Saturday 19:00–01:00, 120 SEK, get ticket displayed; remaining capacity unverified.",
-                "checked_at": "2026-12-06T00:49:09.310Z"
-              },
-              {
-                "url": "https://luma.com/ThirdPlaceSTHLM",
-                "finding": "Upcoming public calendar displays only September Short Film Night, despite December host events.",
-                "checked_at": "2026-12-06T08:56:02.197Z"
-              },
-              {
-                "url": "https://www.third-place.se/events",
-                "finding": "Official venue events listing starts with 24 September 2026 Short Film Night, stale for December.",
-                "checked_at": "2026-12-06T08:56:02.197Z"
-              },
-              {
-                "url": "https://luma.com/5u4ul1o8",
-                "finding": "Pooyeh Mobini host, Friday Dec 11 2026 from 18:00; registration displayed, price unspecified.",
-                "checked_at": "2026-12-06T08:56:02.197Z"
-              },
-              {
-                "url": "https://luma.com/kvqgze0r",
-                "finding": "Pooyeh Mobini host, Saturday Dec 12 2026 17:00, santur performance, 200 SEK ticket option.",
-                "checked_at": "2026-12-06T08:56:02.197Z"
-              },
-              {
-                "url": "https://luma.com/0b8o2vq2",
-                "finding": "Mobini and Carlos Delima hosts, Friday Dec 18, opening 06:30, free registration required.",
-                "checked_at": "2026-12-06T08:56:02.197Z"
-              },
-              {
-                "url": "https://luma.com/zuvtt6em",
-                "finding": "Mobini and Ron Saha hosts, Saturday Dec 19 19:00–01:00, 120 SEK ticket option.",
-                "checked_at": "2026-12-06T08:56:02.197Z"
-              },
-              {
-                "url": "https://luma.com/ThirdPlaceSTHLM",
-                "finding": "Upcoming view exposes one Short Film Night card.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              },
-              {
-                "url": "https://luma.com/sxlpk2ip",
-                "finding": "Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              },
-              {
-                "url": "https://luma.com/ThirdPlaceSTHLM",
-                "finding": "Current December calendar displays only September Short Film Night.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://www.third-place.se/events",
-                "finding": "Venue archive begins 24 Sep 2026; no current December inventory.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://luma.com/user/ThirdPlaceSTHLM",
-                "finding": "Host profile says 189 hosted events but displays no public event inventory.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://luma.com/y7l1dua3",
-                "finding": "Tech Thursday page was crawled last year; recurring format but exact date absent.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://luma.com/1rdxa7jk",
-                "finding": "Postlude Party explicitly Past Event, closed event; exclude.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://luma.com/8dkbje6w",
-                "finding": "Life drawing explicitly Past Event; exclude.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://luma.com/qepmb92x",
-                "finding": "1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://luma.com/5u4ul1o8",
-                "finding": "Dec 11 from 18:00; already canonical.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              },
-              {
-                "url": "https://luma.com/kvqgze0r",
-                "finding": "Dec 12 17:00, 200 SEK; already canonical.",
-                "checked_at": "2026-12-06T14:11:33.560Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://luma.com/ThirdPlaceSTHLM",
-              "https://luma.com/y7l1dua3",
-              "https://luma.com/qepmb92x"
-            ],
-            "latest_followup_at": "2026-12-06T14:11:33.560Z"
-          },
-          "source_packet": "research/source-packets/thirdplace-stockholm.json",
-          "attempts": 8,
-          "last_obstacle": "Host profile has no listing; recurring formats lack current dates.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "visit-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -5934,9 +5289,7 @@
           "attempts": 6,
           "last_obstacle": "Exact date filter inaccessible.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
@@ -6028,7 +5381,9 @@
           "attempts": 6,
           "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -6348,7 +5703,7 @@
         }
       ]
     ],
-    "actionable_count": 11,
+    "actionable_count": 10,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -6364,7 +5719,6 @@
       "richter-holtermann",
       "opi-lab",
       "frim-stockholm",
-      "thirdplace-stockholm",
       "startskott-stockholm"
     ],
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
@@ -7816,252 +7170,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "thirdplace-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:44:47.813Z",
-          "examined_listing_pages": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://www.third-place.se/events",
-            "https://luma.com/user/ThirdPlaceSTHLM"
-          ],
-          "unresolved_relevant_leads": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://luma.com/y7l1dua3",
-            "https://luma.com/qepmb92x"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:44:47.813Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://www.third-place.se/events",
-            "https://luma.com/user/ThirdPlaceSTHLM"
-          ],
-          "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.\nDirect current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.\nUpcoming view exposes one Short Film Night card. Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.\nCurrent December calendar displays only September Short Film Night. Venue archive begins 24 Sep 2026; no current December inventory. Host profile says 189 hosted events but displays no public event inventory. Tech Thursday page was crawled last year; recurring format but exact date absent. Postlude Party explicitly Past Event, closed event; exclude. Life drawing explicitly Past Event; exclude. 1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation. Dec 11 from 18:00; already canonical. Dec 12 17:00, 200 SEK; already canonical.",
-          "leads": [
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Show & Tell, 18:30–21:00, suggested donation 50 SEK, ThirdPlace ArtCafe & SoberBar; no readable dated header.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Short Film Night explicitly Sep 24 18:30–21:00, outside window.",
-              "checked_at": "2026-12-05T17:44:47.813Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Current organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Show & Tell now explicitly marked Past Event; exclude.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.",
-              "checked_at": "2026-12-05T17:54:38.799Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Cross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.",
-              "checked_at": "2026-12-05T17:56:53.495Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Only upcoming card is September Short Film Night; current public calendar demonstrably omits four separately hosted December events.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue own event archive latest September 24 2026; no December listing there. Children's course ends November 15, excluded.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/user/ThirdPlaceSTHLM",
-              "finding": "Host profile opened; no additional dated list established.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/h8yk8xjp",
-              "finding": "Original ticket page explicitly Past Event, excluded.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Original body explicitly September 24, 18:30–21:00; official venue calendar corroborates, outside window.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Host Pooyeh Mobini, Dec 11 2026 from 18:00; Persian art vernissage Mina Dastanian, registration displayed, price unstated.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Host Pooyeh Mobini, Dec 12 2026 17:00, solo santur Babak Moshiri, 200 SEK ticket displayed.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "Host Mobini and Carlos Delima, Friday Dec 18 06:30–09:00, dance 07–09, free advance registration, limited spots, actual remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "Mobini and Ron Saha, Saturday Dec 19 19:00–01:00 next day, 120 SEK ticket displayed; remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:28:09.953Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming tab still contains only September Short Film Night; December calendar omits verified host events.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue Upcoming starts with 24 Sep 2026 Short Film Night; historical archive, not reliable December inventory.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "11 Dec 2026 from 18:00, Mina Dastanian vernissage, registration requested, price not stated, Rödabergsgatan 11A.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "12 Dec 2026 17:00, Babak Moshiri santur recital, 200 SEK, ticket button displayed.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "18 Dec Friday 06:30–09:00, dance 07–09, free required registration, limited spots; no capacity guarantee.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "19 Dec Saturday 19:00–01:00, 120 SEK, get ticket displayed; remaining capacity unverified.",
-              "checked_at": "2026-12-06T00:49:09.310Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming public calendar displays only September Short Film Night, despite December host events.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Official venue events listing starts with 24 September 2026 Short Film Night, stale for December.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Pooyeh Mobini host, Friday Dec 11 2026 from 18:00; registration displayed, price unspecified.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Pooyeh Mobini host, Saturday Dec 12 2026 17:00, santur performance, 200 SEK ticket option.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/0b8o2vq2",
-              "finding": "Mobini and Carlos Delima hosts, Friday Dec 18, opening 06:30, free registration required.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/zuvtt6em",
-              "finding": "Mobini and Ron Saha hosts, Saturday Dec 19 19:00–01:00, 120 SEK ticket option.",
-              "checked_at": "2026-12-06T08:56:02.197Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Upcoming view exposes one Short Film Night card.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://luma.com/sxlpk2ip",
-              "finding": "Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://luma.com/ThirdPlaceSTHLM",
-              "finding": "Current December calendar displays only September Short Film Night.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://www.third-place.se/events",
-              "finding": "Venue archive begins 24 Sep 2026; no current December inventory.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/user/ThirdPlaceSTHLM",
-              "finding": "Host profile says 189 hosted events but displays no public event inventory.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/y7l1dua3",
-              "finding": "Tech Thursday page was crawled last year; recurring format but exact date absent.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/1rdxa7jk",
-              "finding": "Postlude Party explicitly Past Event, closed event; exclude.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/8dkbje6w",
-              "finding": "Life drawing explicitly Past Event; exclude.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/qepmb92x",
-              "finding": "1920s Gangster life drawing, 250 SEK, 18–20, exact date absent; no current window confirmation.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/5u4ul1o8",
-              "finding": "Dec 11 from 18:00; already canonical.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            },
-            {
-              "url": "https://luma.com/kvqgze0r",
-              "finding": "Dec 12 17:00, 200 SEK; already canonical.",
-              "checked_at": "2026-12-06T14:11:33.560Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://luma.com/ThirdPlaceSTHLM",
-            "https://luma.com/y7l1dua3",
-            "https://luma.com/qepmb92x"
-          ],
-          "latest_followup_at": "2026-12-06T14:11:33.560Z"
-        },
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 8,
-        "last_obstacle": "Host profile has no listing; recurring formats lack current dates.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -8591,12 +7699,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "073d7fcdd2931026274c47f140e04e23c31666961633e40ac0f90a583637912e",
+  "draft_sha256": "1e9347fde7e6e61adb114f919fad8c292774a0e3814accf34bf09dd3a9b4c65c",
   "registry_sha256": "d59051bfbef832742d909e4bade3736c823ed8aaabf7b6ae1219a717c7ab979a",
-  "generated_at": "2026-12-06T16:52:06.933375+00:00",
+  "generated_at": "2026-12-06T16:58:27.552515+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/browser-date-reconcile-2026-12-06T16-51-43-981Z.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/full-browser-review-2026-12-06T16-58-10-998Z.json"
     ],
     "rejected": [
       {
