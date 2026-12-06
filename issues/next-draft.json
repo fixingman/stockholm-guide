@@ -4366,6 +4366,32 @@
           "https://www.spelning.se/konsert/karl-bosson-larrys-corner-5-december"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/manual-20261206005230416.json"
+      },
+      {
+        "source_id": "eken-marknad",
+        "checked_at": "2026-12-06T00:53:05.512Z",
+        "finding": "Actual direct retry: zero readable lines. Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch. Dec 12 header/body agree 11–17; door tickets. Dec 13 header 11–17; body 12–16. Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours. Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
+        "candidate_urls": [
+          "https://www.ekenmarknad.se/",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+          "https://www.visitstockholm.com/events/eken-julmarknad/next/",
+          "https://www.mitti.se/nyheter/tva-helger-med-julmarknad-i-slaktis-6.3.395641.8b6ae2eb4b"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/eken-marknad/manual-20261206005305512.json"
+      },
+      {
+        "source_id": "stockholm-filmfestival",
+        "checked_at": "2026-12-06T00:53:05.512Z",
+        "finding": "Actual direct read: JS-disabled shell only. Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates. Actual direct read: JS-disabled shell, no dates. Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
+        "candidate_urls": [
+          "https://www.stockholmfilmfestival.se/en/festival",
+          "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+          "https://www.stockholmfilmfestival.se/forhandsvisningar",
+          "https://www.stockholmfilmfestival.se/faq"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/manual-20261206005305512.json"
       }
     ],
     "checkpoint_receipts": {
@@ -4758,6 +4784,18 @@
         "source_id": "frim-stockholm",
         "checked_at": "2026-12-06T00:52:30.416Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/eken-marknad/manual-20261206005305512.json": {
+        "sha256": "65e2b8551826e9f99803f074b286a8468d47da9cdb43a2ae10419f647eee9312",
+        "source_id": "eken-marknad",
+        "checked_at": "2026-12-06T00:53:05.512Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/manual-20261206005305512.json": {
+        "sha256": "9f953d23e46939833893673206f5d86206733ea8dd03607ebdbd9fafb1e90e4c",
+        "source_id": "stockholm-filmfestival",
+        "checked_at": "2026-12-06T00:53:05.512Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -4824,8 +4862,8 @@
         "last_obstacle": "Final freshness/availability remains to recheck."
       },
       "stockholm-filmfestival": {
-        "count": 3,
-        "last_obstacle": "Remaining scope or original event reconciliation needed."
+        "count": 4,
+        "last_obstacle": "Rendered dated programme unavailable; official indexed search helps but cannot establish full current window."
       },
       "andētāg": {
         "count": 3,
@@ -4912,8 +4950,8 @@
         "last_obstacle": ""
       },
       "eken-marknad": {
-        "count": 3,
-        "last_obstacle": "Need current organizer confirmation of Sunday hours and full market programme."
+        "count": 4,
+        "last_obstacle": "Original organizer page unreadable and venue remains internally inconsistent."
       },
       "klubb-kaprifol": {
         "count": 2,
@@ -6038,7 +6076,7 @@
           "https://www.stockholmfilmfestival.se/",
           "https://www.stockholmfilmfestival.se/en/forhandsvisningar"
         ],
-        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.\nOfficial festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
+        "finding": "English festival and Swedish festival, home and preview pages all return a JavaScript-disabled shell in direct public text reads. Alternate indexed official FAQ and festival page state Nov 11–22, 2026 main festival, outside window; indexed preview page lists past screenings but FAQ says member screenings occur year-round. No current Dec date established; cannot prove no relevant member screening without actual rendered current listing.\nOriginal English festival page read: describes year-round member previews and youth/summer programming, but returns JavaScript disabled shell without dated upcoming programme. No full-window claim.\nOfficial festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.\nActual direct read: JS-disabled shell only. Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates. Actual direct read: JS-disabled shell, no dates. Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
         "leads": [
           {
             "url": "https://www.stockholmfilmfestival.se/faq",
@@ -6057,6 +6095,26 @@
             "url": "https://www.stockholmfilmfestival.se/en/festival",
             "finding": "Official festival page describes year-round member screenings but explicitly requires JavaScript to display functionality; no December listing readable.",
             "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://www.stockholmfilmfestival.se/en/festival",
+            "finding": "Actual direct read: JS-disabled shell only.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.stockholmfilmfestival.se/en/forhandsvisningar",
+            "finding": "Actual direct read: JS-disabled shell; alternate search-indexed version of exact official page contains previous screenings and pre-November festival preview, no December current dates.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.stockholmfilmfestival.se/forhandsvisningar",
+            "finding": "Actual direct read: JS-disabled shell, no dates.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.stockholmfilmfestival.se/faq",
+            "finding": "Indexed official FAQ confirms membership-only previews around ten/year, announced by newsletter and social media.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -6065,9 +6123,10 @@
           "https://www.stockholmfilmfestival.se/en/festival",
           "https://www.stockholmfilmfestival.se/festival",
           "https://www.stockholmfilmfestival.se/en/",
-          "https://www.stockholmfilmfestival.se/"
+          "https://www.stockholmfilmfestival.se/",
+          "https://www.stockholmfilmfestival.se/forhandsvisningar"
         ],
-        "latest_followup_at": "2026-12-05T17:56:23.676Z"
+        "latest_followup_at": "2026-12-06T00:53:05.512Z"
       },
       "andētāg": {
         "checked_at": "2026-12-04T13:45:23+01:00",
@@ -7112,7 +7171,7 @@
       },
       "eken-marknad": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T00:37:59.098Z",
+        "latest_followup_at": "2026-12-06T00:53:05.512Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -7122,7 +7181,7 @@
         "attempted_urls": [
           "https://www.ekenmarknad.se/"
         ],
-        "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.",
+        "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.\nActual direct retry: zero readable lines. Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch. Dec 12 header/body agree 11–17; door tickets. Dec 13 header 11–17; body 12–16. Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours. Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
         "leads": [
           {
             "url": "https://www.ekenmarknad.se/",
@@ -7153,6 +7212,36 @@
             "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
             "finding": "Venue date header Dec 13 11–17; body Sunday Dec 13 12–16. Conflict.",
             "checked_at": "2026-12-06T00:37:59.098Z"
+          },
+          {
+            "url": "https://www.ekenmarknad.se/",
+            "finding": "Actual direct retry: zero readable lines.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "finding": "Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+            "finding": "Dec 12 header/body agree 11–17; door tickets.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "finding": "Dec 13 header 11–17; body 12–16.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/eken-julmarknad/next/",
+            "finding": "Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.mitti.se/nyheter/tva-helger-med-julmarknad-i-slaktis-6.3.395641.8b6ae2eb4b",
+            "finding": "Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
+            "checked_at": "2026-12-06T00:53:05.512Z"
           }
         ],
         "unresolved_relevant_leads": [
