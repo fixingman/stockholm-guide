@@ -1,0 +1,50 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "nattljud",
+  "checked_at": "2026-12-06T17:02:30.174Z",
+  "finding": "Five disjoint public date filters cover Dec 6–19, each below 200-card cap; counts 68, 80, 126, 58, 62. Total 394 listing occurrences, not unique events. All visible listing text and anchors inspected. Organizer-level disposition remains required.",
+  "listing_pages": [
+    "https://nattljud.se/en?from=2026-12-06&to=2026-12-08",
+    "https://nattljud.se/en?from=2026-12-09&to=2026-12-11",
+    "https://nattljud.se/en?from=2026-12-12&to=2026-12-14",
+    "https://nattljud.se/en?from=2026-12-15&to=2026-12-17",
+    "https://nattljud.se/en?from=2026-12-18&to=2026-12-19"
+  ],
+  "leads": [
+    {
+      "url": "https://nattljud.se/en?from=2026-12-06&to=2026-12-08",
+      "finding": "Browser captured listing page 1/5; 68 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+      "checked_at": "2026-12-06T16:56:12.007792+00:00"
+    },
+    {
+      "url": "https://nattljud.se/en?from=2026-12-09&to=2026-12-11",
+      "finding": "Browser captured listing page 2/5; 80 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+      "checked_at": "2026-12-06T16:56:14.542145+00:00"
+    },
+    {
+      "url": "https://nattljud.se/en?from=2026-12-12&to=2026-12-14",
+      "finding": "Browser captured listing page 3/5; 126 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+      "checked_at": "2026-12-06T16:56:17.166588+00:00"
+    },
+    {
+      "url": "https://nattljud.se/en?from=2026-12-15&to=2026-12-17",
+      "finding": "Browser captured listing page 4/5; 58 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+      "checked_at": "2026-12-06T16:56:19.711895+00:00"
+    },
+    {
+      "url": "https://nattljud.se/en?from=2026-12-18&to=2026-12-19",
+      "finding": "Browser captured listing page 5/5; 62 reported event occurrences. See isolated evidence branch research/browser-evidence-007/nattljud.json.",
+      "checked_at": "2026-12-06T16:56:22.147566+00:00"
+    }
+  ],
+  "resolved_urls": [],
+  "unresolved_relevant_leads": [
+    "https://nattljud.se/en",
+    "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+    "https://nattljud.se/en?from=2026-12-13&to=2026-12-19"
+  ],
+  "last_obstacle": "Full window listing captured; individual organizer confirmation and disposition remain.",
+  "events": []
+}
