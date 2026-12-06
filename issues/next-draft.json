@@ -6616,6 +6616,15 @@
           "https://nattljud.se/en"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/index-2026-12-06T11-57-05-881Z.json"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "checked_at": "2026-12-06T12:48:12.408Z",
+        "finding": "Map rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.",
+        "candidate_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/map-2026-12-06T12-48-12-408Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7146,6 +7155,12 @@
         "source_id": "nattljud",
         "checked_at": "2026-12-06T11:57:05.881Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/map-2026-12-06T12-48-12-408Z.json": {
+        "sha256": "87e3adf8a0270ac97ebba0eeddc9dc2c6b47bd8f1b3935138e8dbbbac00918b9",
+        "source_id": "evenemangstockholm",
+        "checked_at": "2026-12-06T12:48:12.408Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7248,8 +7263,8 @@
         "last_obstacle": "Direct full calendar rendering incomplete, so indexed results alone do not establish exhaustive live coverage."
       },
       "evenemangstockholm": {
-        "count": 2,
-        "last_obstacle": "Incomplete rendered scope or original details."
+        "count": 3,
+        "last_obstacle": "Map pagination and organizer originals not yet checked."
       },
       "slakthusguiden": {
         "count": 3,
@@ -9092,19 +9107,24 @@
       },
       "evenemangstockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-05T17:55:18.041Z",
+        "latest_followup_at": "2026-12-06T12:48:12.408Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://www.evenemangstockholm.se/karta"
         ],
         "attempted_urls": [],
-        "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+        "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.",
         "leads": [
           {
             "url": "https://www.evenemangstockholm.se/karta",
             "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
             "checked_at": "2026-12-05T17:55:18.041Z"
+          },
+          {
+            "url": "https://www.evenemangstockholm.se/karta",
+            "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
+            "checked_at": "2026-12-06T12:48:12.408Z"
           }
         ],
         "unresolved_relevant_leads": [

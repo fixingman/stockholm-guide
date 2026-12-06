@@ -1357,49 +1357,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "evenemangstockholm",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "attempted_urls": [],
-          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
-          "leads": [
-            {
-              "url": "https://www.evenemangstockholm.se/karta",
-              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ]
-        },
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "tickster-stockholm",
         "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
         "discovery_urls": [
@@ -1490,6 +1447,54 @@
         "source_packet": "research/source-packets/nattljud.json",
         "attempts": 3,
         "last_obstacle": "Need remaining date slice and organizer originals.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T12:48:12.408Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.",
+          "leads": [
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
+              "checked_at": "2026-12-06T12:48:12.408Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Map pagination and organizer originals not yet checked.",
         "priority_lane": "completion"
       },
       {
@@ -4476,49 +4481,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "evenemangstockholm",
-          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-          "discovery_urls": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-05T17:55:18.041Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.evenemangstockholm.se/karta"
-            ],
-            "attempted_urls": [],
-            "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
-            "leads": [
-              {
-                "url": "https://www.evenemangstockholm.se/karta",
-                "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.evenemangstockholm.se/karta"
-            ]
-          },
-          "source_packet": "research/source-packets/evenemangstockholm.json",
-          "attempts": 2,
-          "last_obstacle": "Incomplete rendered scope or original details.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "tickster-stockholm",
           "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
           "discovery_urls": [
@@ -4609,6 +4571,54 @@
           "source_packet": "research/source-packets/nattljud.json",
           "attempts": 3,
           "last_obstacle": "Need remaining date slice and organizer originals.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "evenemangstockholm",
+          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+          "discovery_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-06T12:48:12.408Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://www.evenemangstockholm.se/karta"
+            ],
+            "attempted_urls": [],
+            "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.",
+            "leads": [
+              {
+                "url": "https://www.evenemangstockholm.se/karta",
+                "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              },
+              {
+                "url": "https://www.evenemangstockholm.se/karta",
+                "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
+                "checked_at": "2026-12-06T12:48:12.408Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.evenemangstockholm.se/karta"
+            ]
+          },
+          "source_packet": "research/source-packets/evenemangstockholm.json",
+          "attempts": 3,
+          "last_obstacle": "Map pagination and organizer originals not yet checked.",
           "priority_lane": "completion"
         },
         {
@@ -6424,49 +6434,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "evenemangstockholm",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "attempted_urls": [],
-          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
-          "leads": [
-            {
-              "url": "https://www.evenemangstockholm.se/karta",
-              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.evenemangstockholm.se/karta"
-          ]
-        },
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "tickster-stockholm",
         "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
         "discovery_urls": [
@@ -6557,6 +6524,54 @@
         "source_packet": "research/source-packets/nattljud.json",
         "attempts": 3,
         "last_obstacle": "Need remaining date slice and organizer originals.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T12:48:12.408Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.",
+          "leads": [
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
+              "checked_at": "2026-12-06T12:48:12.408Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Map pagination and organizer originals not yet checked.",
         "priority_lane": "completion"
       },
       {
@@ -7049,12 +7064,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "b9fee6691ba2788275208a0acf2f2b2e2762f8331ecbae1bfe1b531c323162d5",
+  "draft_sha256": "67f56b09f8d6c80ae30c37c5ac08c181cb6e06562832f20deb12015fb85ff660",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T11:57:22.345858+00:00",
+  "generated_at": "2026-12-06T12:48:28.891533+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/index-2026-12-06T11-57-05-881Z.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/evenemangstockholm/map-2026-12-06T12-48-12-408Z.json"
     ],
     "rejected": [
       {
@@ -7067,7 +7082,7 @@
       }
     ]
   },
-  "closure_stalled": false,
+  "closure_stalled": true,
   "closure_since": "2026-12-06T09:47:13.068389+00:00",
   "stalled": false
 }
