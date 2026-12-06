@@ -4392,6 +4392,33 @@
           "https://www.stockholmfilmfestival.se/faq"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-filmfestival/manual-20261206005305512.json"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-06T00:55:26.915Z",
+        "finding": "All four configured indexes inspected; arts index all 15 visible event cards followed to originals including earlier ThirdPlace checks. Multiple host pages omit dates in rendered text. Three promising original date-confirmed new candidates require pool reconciliation; do not treat as complete source or add until eligibility/dedup done. City, tech and design remaining distinct cards not fully reviewed.",
+        "candidate_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign",
+          "https://luma.com/v7drxqv3",
+          "https://luma.com/87fqx3o6",
+          "https://luma.com/iqud1iq5",
+          "https://luma.com/dlv0184g",
+          "https://luma.com/ewwmoqfd",
+          "https://luma.com/y1bu8zwd",
+          "https://luma.com/p9gg88ly",
+          "https://luma.com/cduso8wi",
+          "https://luma.com/74k5fpqn",
+          "https://luma.com/mn4qdvnk",
+          "https://luma.com/enterprise-5.0",
+          "https://luma.com/ktqluxue",
+          "https://luma.com/eru12a5h",
+          "https://luma.com/5u4ul1o8",
+          "https://luma.com/kvqgze0r"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/manual-20261206005526915.json"
       }
     ],
     "checkpoint_receipts": {
@@ -4796,6 +4823,12 @@
         "source_id": "stockholm-filmfestival",
         "checked_at": "2026-12-06T00:53:05.512Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/manual-20261206005526915.json": {
+        "sha256": "b31212629208807ef8e0bcbebd6958c346edb3b5f7b9546ab2a76c97e0f53c85",
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-06T00:55:26.915Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -4906,8 +4939,8 @@
         "last_obstacle": "Incomplete rendered scope or original details."
       },
       "luma-stockholm": {
-        "count": 3,
-        "last_obstacle": "City index omits dates; original detail links need examination."
+        "count": 4,
+        "last_obstacle": "Missing dates in public rendered originals and remaining city/tech/design detail review; full inventory not established."
       },
       "meetup-stockholm": {
         "count": 2,
@@ -6562,7 +6595,7 @@
       },
       "luma-stockholm": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-05T18:04:14.998Z",
+        "latest_followup_at": "2026-12-06T00:55:26.915Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -6572,7 +6605,7 @@
           "https://luma.com/stockholmdesign"
         ],
         "attempted_urls": [],
-        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.\nAll four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.\nCity index now exposes House of Hive & ThirdPlace Party (120 SEK), Rules-The Release Party at Slakthuset, and THE WEATHER IS NOT NICE at Hökens gata 4. Dates absent in rendered index; original details required. Curious Becoming marked near capacity, End of Year Town Hall waitlist.",
+        "finding": "All four configured discovery pages opened. Arts listing includes December 6 ATTVARA Talks at Kvarteret Juno, LILLIUM MORPHIK wearable art and WELL THAT'S A STORY at Bar Kaja; latter near capacity. Tech includes Founders Live and Women at Lovable; design includes IXDF Christmas Lights Quest and Julverket Art Market. Need event detail date, venue, ticket status and full category coverage before approval.\nAll four configured indexes opened. Arts index exposes two ThirdPlace events absent from its own public calendar: original pages confirm Mina Dastanian vernissage Dec11 from 18:00 Rödabergsgatan 11A, registration requested, price unspecified; Passing and Departing santur concert Dec12 17:00 same venue, 200 SEK ticket. Other event details and date scope pending.\nCity index now exposes House of Hive & ThirdPlace Party (120 SEK), Rules-The Release Party at Slakthuset, and THE WEATHER IS NOT NICE at Hökens gata 4. Dates absent in rendered index; original details required. Curious Becoming marked near capacity, End of Year Town Hall waitlist.\nAll four configured indexes inspected; arts index all 15 visible event cards followed to originals including earlier ThirdPlace checks. Multiple host pages omit dates in rendered text. Three promising original date-confirmed new candidates require pool reconciliation; do not treat as complete source or add until eligibility/dedup done. City, tech and design remaining distinct cards not fully reviewed.",
         "leads": [
           {
             "url": "https://luma.com/stockholm",
@@ -6608,6 +6641,101 @@
             "url": "https://luma.com/stockholm",
             "finding": "City index now exposes House of Hive & ThirdPlace Party (120 SEK), Rules-The Release Party at Slakthuset, and THE WEATHER IS NOT NICE at Hökens gata 4. Dates absent in rendered index; original details required. Curious Becoming marked near capacity, End of Year Town Hall waitlist.",
             "checked_at": "2026-12-05T18:04:14.998Z"
+          },
+          {
+            "url": "https://luma.com/stockholm",
+            "finding": "Opened current discovery index; date/time not exposed on city/category cards.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/arts",
+            "finding": "Opened current discovery index; date/time not exposed on city/category cards.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/tech",
+            "finding": "Opened current discovery index; date/time not exposed on city/category cards.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/stockholmdesign",
+            "finding": "Opened current discovery index; date/time not exposed on city/category cards.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/v7drxqv3",
+            "finding": "ATTVARA Talks Dec 6, register, Deckarbokhandeln Prästgatan 9 conflicts with discovery card Kvarteret Juno; exact time missing.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/87fqx3o6",
+            "finding": "Wearable art diplomatic reception, register, Östermalmsgatan 46; exact date/time absent.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/iqud1iq5",
+            "finding": "Storytelling and painting at Bar Kaja, Thursday 17:30, free RSVP; exact date absent.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/dlv0184g",
+            "finding": "INTER ALIA exhibition/performance/music, Thursday Dec 10 2026 18:00–00:30, The Node Sergels torg, 100 SEK Swish at door, RSVP.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/ewwmoqfd",
+            "finding": "Photography, painting, chess and pizza mini exhibition Hökens gata 4; date/time absent.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/y1bu8zwd",
+            "finding": "IXDF field trip Dec 12 2026 14–17, Slakteriet Hallvägen 5, registration; overlaps Julverket market; organizer market and duplicate fit check needed.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/p9gg88ly",
+            "finding": "Christmas crafts Sunday Dec 13 14–16, Sorora Club Kungsholms kyrkoplan 4, 295 SEK; host approval required.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/cduso8wi",
+            "finding": "Crochet workshop Kista, approval required; exact date/time/address absent.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/74k5fpqn",
+            "finding": "Rules release party Dec 19 2026 22–03, Slakthuset; register for guest list, ticket price not shown.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/mn4qdvnk",
+            "finding": "Sounds and Selah music/storytelling Adolf Fredriks kyrkogata 10; date/time/price absent.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/enterprise-5.0",
+            "finding": "Book launch January 18, outside issue.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/ktqluxue",
+            "finding": "University industry/student networking lunch, date absent, not a cultural outing as described.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/eru12a5h",
+            "finding": "Rezident March 6 2027, outside issue.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/5u4ul1o8",
+            "finding": "Existing Mina exhibition rechecked, Dec 11, no new duplicate.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
+          },
+          {
+            "url": "https://luma.com/kvqgze0r",
+            "finding": "Existing Passing and Departing rechecked, Dec 12, no new duplicate.",
+            "checked_at": "2026-12-06T00:55:26.915Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -6615,8 +6743,16 @@
           "https://luma.com/discover/stockholm/arts",
           "https://luma.com/discover/stockholm/tech",
           "https://luma.com/stockholmdesign",
-          "https://luma.com/5u4ul1o8",
-          "https://luma.com/kvqgze0r"
+          "https://luma.com/v7drxqv3",
+          "https://luma.com/87fqx3o6",
+          "https://luma.com/iqud1iq5",
+          "https://luma.com/dlv0184g",
+          "https://luma.com/ewwmoqfd",
+          "https://luma.com/y1bu8zwd",
+          "https://luma.com/p9gg88ly",
+          "https://luma.com/cduso8wi",
+          "https://luma.com/74k5fpqn",
+          "https://luma.com/mn4qdvnk"
         ]
       },
       "meetup-stockholm": {
