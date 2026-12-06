@@ -1,0 +1,35 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "resident-advisor",
+  "checked_at": "2026-12-06T14:03:33.091Z",
+  "finding": "Direct index still returns 50 upcoming events without cards; today's search-indexed copy exposes 58 upcoming and dated Dec 11–12 cards including Magda + Art Alfie, Peggy Gou, Spice 99, Dirty Hands and Dahlia Nights. Date-filtered indexed view and page=2 indexed excerpt expose further listings through Dec 19. Counts disagree; not full review.",
+  "listing_pages": [
+    "https://ra.co/events/se/Stockholm"
+  ],
+  "leads": [
+    {
+      "url": "https://ra.co/events/se/Stockholm",
+      "finding": "Direct page: 50 upcoming events, no dated cards; today's indexed copy shows 58 and dated Dec 11–12 cards.",
+      "checked_at": "2026-12-06T14:03:33.091Z"
+    },
+    {
+      "url": "https://ra.co/events/se/stockholm?startDate=2026-12-11",
+      "finding": "Today's indexed date-filtered view shows Dec 11–12 events including KIOSK, Younger Than Me, Dahlia Nights and Spice 99.",
+      "checked_at": "2026-12-06T14:03:33.091Z"
+    },
+    {
+      "url": "https://ra.co/events/se/Stockholm?page=2",
+      "finding": "Today's indexed page 2 references Dec 18 and 19; full inventory not yet inspected.",
+      "checked_at": "2026-12-06T14:03:33.091Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://ra.co/events/se/Stockholm",
+    "https://ra.co/events/se/stockholm?startDate=2026-12-11",
+    "https://ra.co/events/se/Stockholm?page=2"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Direct index missing cards; indexed inventory and organizer details not exhaustive."
+}
