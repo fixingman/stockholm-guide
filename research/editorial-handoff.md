@@ -1,7 +1,7 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 007: 2026-12-06–2026-12-19**
-Public source probe: 2026-12-05T15:38:19.508643+00:00
-**49/49 sources in 7 batches; 1936 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-06T13:05:28.217871+00:00
+**49/49 sources in 7 batches; 1908 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
@@ -15,8 +15,8 @@ Do not release or describe these links as verified. Work from original organizer
 - dansens-hus — 8 links (7 not in last issue); index_reachable
 
 ## Batch 2
-- kulturhuset — 19 links (19 not in last issue); index_reachable
-- accelerator — 9 links (5 not in last issue); index_reachable
+- kulturhuset — 18 links (18 not in last issue); index_reachable
+- accelerator — 9 links (6 not in last issue); index_reachable
 - bonniers-konsthall — 18 links (14 not in last issue); index_reachable
 - fargfabriken — 2 links (2 not in last issue); index_reachable
 - stockholm-filmfestival — 18 links (18 not in last issue); index_reachable
@@ -29,42 +29,42 @@ Do not release or describe these links as verified. Work from original organizer
 - index — 9 links (8 not in last issue); index_reachable
 - mint — 60 links (58 not in last issue); index_reachable
 - lumen-project — 34 links (34 not in last issue); index_reachable
-- fallan — 52 links (49 not in last issue); index_reachable
+- fallan — 50 links (48 not in last issue); index_reachable
 - nattljud — 214 links (214 not in last issue); index_reachable
 
 ## Batch 4
 - resident-advisor — 0 links (0 not in last issue); index_unavailable
-- evenemangstockholm — 130 links (130 not in last issue); index_reachable
-- slakthusguiden — 20 links (20 not in last issue); index_reachable
+- evenemangstockholm — 132 links (132 not in last issue); index_reachable
+- slakthusguiden — 19 links (19 not in last issue); index_reachable
 - luma-stockholm — 6 links (6 not in last issue); index_reachable
-- meetup-stockholm — 45 links (45 not in last issue); index_reachable
+- meetup-stockholm — 46 links (46 not in last issue); index_reachable
 - tickster-stockholm — 68 links (68 not in last issue); index_reachable
-- stockholm-events-cross-index — 349 links (349 not in last issue); index_reachable
+- stockholm-events-cross-index — 339 links (339 not in last issue); index_reachable
 
 ## Batch 5
-- kollektivet-livet — 32 links (26 not in last issue); index_reachable
+- kollektivet-livet — 33 links (28 not in last issue); index_reachable
 - richter-holtermann — 0 links (0 not in last issue); index_unavailable
 - stadsgardsterminalen — 26 links (26 not in last issue); index_reachable
-- bio-fagel-bla — 94 links (90 not in last issue); index_reachable
+- bio-fagel-bla — 89 links (86 not in last issue); index_reachable
 - opi-lab — 1 links (1 not in last issue); index_reachable
 - nattoga — 0 links (0 not in last issue); index_unavailable
 - the-well-zone — 4 links (4 not in last issue); index_reachable
 
 ## Batch 6
 - eken-marknad — 0 links (0 not in last issue); index_reachable
-- sthlm-baile — 86 links (86 not in last issue); index_reachable
+- sthlm-baile — 82 links (82 not in last issue); index_reachable
 - varmeverket — 14 links (14 not in last issue); index_reachable
 - klubb-kaprifol — 0 links (0 not in last issue); index_reachable
 - selam-music — 5 links (5 not in last issue); index_reachable
-- cyklopen — 6 links (4 not in last issue); index_reachable
+- cyklopen — 5 links (3 not in last issue); index_reachable
 - ronnells-antikvariat — 209 links (209 not in last issue); index_reachable
 
 ## Batch 7
 - filmform — 7 links (7 not in last issue); index_reachable
-- frim-stockholm — 31 links (31 not in last issue); index_reachable
-- moderna-museet-stockholm — 40 links (40 not in last issue); index_reachable
+- frim-stockholm — 30 links (30 not in last issue); index_reachable
+- moderna-museet-stockholm — 39 links (39 not in last issue); index_reachable
 - arkdes-events — 12 links (11 not in last issue); index_reachable
 - cinemateket-stockholm — 105 links (105 not in last issue); index_reachable
 - thirdplace-stockholm — 2 links (2 not in last issue); index_reachable
-- startskott-stockholm — 44 links (44 not in last issue); index_reachable
+- startskott-stockholm — 38 links (38 not in last issue); index_reachable
 
