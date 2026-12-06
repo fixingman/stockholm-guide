@@ -6,22 +6,32 @@
   "queue": {
     "publication_minimum_met": true,
     "minimum_reviewed_count": 18,
-    "target_reviewed_count": 46,
+    "target_reviewed_count": 44,
     "issue_number": "007",
     "window_start": "2026-12-06",
     "window_end": "2026-12-19",
     "stage": "CURATE",
-    "registry_count": 46,
+    "registry_count": 44,
     "reviewed_count": 33,
     "blocked_count": 4,
-    "pending_count": 13,
+    "pending_count": 11,
     "historical_registry_count": 49,
-    "policy_deferred_count": 7,
+    "policy_deferred_count": 9,
     "policy_deferred_sources": [
       {
         "source_id": "stockholm-filmfestival",
         "research_tier": "seasonal",
         "reason": "outside configured season"
+      },
+      {
+        "source_id": "resident-advisor",
+        "research_tier": "retired",
+        "reason": "retired"
+      },
+      {
+        "source_id": "meetup-stockholm",
+        "research_tier": "retired",
+        "reason": "retired"
       },
       {
         "source_id": "stockholm-events-cross-index",
@@ -433,203 +443,6 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 8,
         "last_obstacle": "Workshop venue conflict: identical contradictory addresses in organizer Eventbrite and Meetup.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "resident-advisor",
-        "research_tier": "core",
-        "official_calendar_url": "https://ra.co/events/se/Stockholm",
-        "discovery_urls": [
-          "https://ra.co/events/se/Stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/Stockholm?page=2",
-            "https://ra.co/events/se/Stockholm?page=3"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-            "https://ra.co/events/se/Stockholm?page=2"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T14:03:33.091Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/Stockholm?page=2",
-            "https://ra.co/events/se/Stockholm?page=3"
-          ],
-          "attempted_urls": [],
-          "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.\nReviewed current search-indexed official chronological pages 1–3 and publisher detail pages for visible dated candidates. Direct calendar rendering incomplete; full live window not independently established. Nine eligible event records; duplicate and access-restricted listings dispositioned.\nLive rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.\nDirect index still returns 50 upcoming events without cards; today's search-indexed copy exposes 58 upcoming and dated Dec 11–12 cards including Magda + Art Alfie, Peggy Gou, Spice 99, Dirty Hands and Dahlia Nights. Date-filtered indexed view and page=2 indexed excerpt expose further listings through Dec 19. Counts disagree; not full review.",
-          "leads": [
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.hotelgrandstade.com/",
-              "finding": "Peggy Gou at Banan-Kompaniet | 11 Dec · 21:00–02:00 | Banan-Kompaniet, Frihamnsgatan 14 | See organizer ticket link. International electronic music headliner; 18+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595487",
-              "finding": "Spice99 opening — Friday | 11 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Organizer-posted opening night. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595489",
-              "finding": "Spice99 opening — Saturday | 12 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Second opening night with a different lineup. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2596769",
-              "finding": "Sauna Radio × Aqualumen | 12–13 Dec · 16:00–22:00 each day | Kulturpontonen, under Liljeholmsbron | Free music and projection; sauna separately paid. Music and water projection installation with optional sauna. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582078",
-              "finding": "Townhouse | 18 Dec · 22:00–03:00 | Södra Teatern, Mosebacke Torg 1 | 199–249 SEK listed. Four dance floors; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://es.ra.co/events/2557775",
-              "finding": "PLANKA | 18 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Annual vinyl-only event. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2585555",
-              "finding": "The Magician | 18 Dec · 22:00–03:00 | Slakthuset, Slakthusgatan 6 | 295 SEK listed. Rikky Disco presents international guest The Magician; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2580636",
-              "finding": "Vivrant | 19 Dec · 22:00–03:00 | Färgfabriken, Lövholmsbrinken 1 | 445 SEK listed. Jeremy Olander performs three back-to-back sets; age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584799",
-              "finding": "Anthony Linell | 19 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Electronic music event presented by Under Bron; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Direct public rendering exposes popular cards only; current search-indexed official page has dated chronological entries for 11–12 Dec.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=2",
-              "finding": "Current indexed official page exposes remaining 12–19 Dec entries, followed by 25 Dec; direct rendering incomplete.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=3",
-              "finding": "Indexed page begins after issue window.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2580354",
-              "finding": "Peggy Gou date, venue and times cross-checked with original Hotel Grand Stade promoter site.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://spice99.world/club/",
-              "finding": "Club generic hours and street address differ from two event-specific publisher pages. Exact entrance remains unverified; no conflicting street number asserted.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584795",
-              "finding": "Routine club lineup; excluded editorially.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584803",
-              "finding": "Routine club lineup; excluded editorially.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582109",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582111",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582115",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2589213",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582172",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://nl.ra.co/events/2562730",
-              "finding": "Membership required; excluded.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://www.rushent.se/events/2026/untitled-presents-major-league-djz-jamiie-lews",
-              "finding": "Already accepted under Slakthusguiden; deduplicated.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595461",
-              "finding": "Already accepted under Nattoga; deduplicated.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Joshua Idehen waitlist confirmed in accepted Slakthusguiden research; exclude.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Live rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Direct page: 50 upcoming events, no dated cards; today's indexed copy shows 58 and dated Dec 11–12 cards.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            },
-            {
-              "url": "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-              "finding": "Today's indexed date-filtered view shows Dec 11–12 events including KIOSK, Younger Than Me, Dahlia Nights and Spice 99.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=2",
-              "finding": "Today's indexed page 2 references Dec 18 and 19; full inventory not yet inspected.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-            "https://ra.co/events/se/Stockholm?page=2"
-          ]
-        },
-        "source_packet": "research/source-packets/resident-advisor.json",
-        "attempts": 5,
-        "last_obstacle": "Direct index missing cards; indexed inventory and organizer details not exhaustive.",
         "priority_lane": "completion"
       },
       {
@@ -1608,82 +1421,6 @@
         "attempts": 5,
         "last_obstacle": "Individual original verified; complete official calendar still outstanding.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "meetup-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
-        "discovery_urls": [
-          "https://www.meetup.com/find/se--stockholm/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T15:56:49.681Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "attempted_urls": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.\nCity page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.\nVerified one public organizer event; full Meetup listing remains incomplete.\nPopular index displays eight selected cards, see-all link; not complete inventory. Organizer confirms Dec 15 2026 17:30–19:00 CET, Källarbyn Stora Nygatan 31, free open storytelling and listening. Organizer confirms Dec 9 18:00–20:00 CET, Sally Voltaire & Systrar Åhléns City second floor, discussion about rejection; price not stated in retrieved detail. Organizer confirms Dec 19 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity and technology discussion, RSVP requested; fika purchased separately.\nRendered index includes separate today, weekend, social, outdoor, sports and music sections beyond popular cards. New leads: Dec 15 storytelling Källarbyn, Dec 11 painting workshop, Dec 9 korfball and roller skating; full search still outstanding.",
-          "leads": [
-            {
-              "url": "https://www.meetup.com/find/se--stockholm/",
-              "finding": "City page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.meetup.com/juninatt-bookclub/events/317582899/",
-              "finding": "Organizer Juninatt Bookclub lists December 10, 17:30–19:00, ThirdPlace, Rödabergsgatan 11; festive reading, fika, optional book exchange. Price not published.",
-              "checked_at": "2026-12-06T09:53:07.839Z"
-            },
-            {
-              "url": "https://www.meetup.com/find/se--stockholm/",
-              "finding": "Popular index displays eight selected cards, see-all link; not complete inventory.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/stockholm-storytelling-meetup-group/events/317658413/?eventOrigin=city_most_popular_event",
-              "finding": "Organizer confirms Dec 15 2026 17:30–19:00 CET, Källarbyn Stora Nygatan 31, free open storytelling and listening.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/psychology-discussion-fika/events/317678220/?eventOrigin=city_most_popular_event",
-              "finding": "Organizer confirms Dec 9 18:00–20:00 CET, Sally Voltaire & Systrar Åhléns City second floor, discussion about rejection; price not stated in retrieved detail.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317702442/",
-              "finding": "Organizer confirms Dec 19 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity and technology discussion, RSVP requested; fika purchased separately.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/find/se--stockholm/",
-              "finding": "181-line index with dated cards and See all links; Dec 22 ballet outside window; Dec 15 storytelling and Dec 11 painting workshop require host detail.",
-              "checked_at": "2026-12-06T15:56:49.681Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ]
-        },
-        "source_packet": "research/source-packets/meetup-stockholm.json",
-        "attempts": 5,
-        "last_obstacle": "Curated sections not exhaustive.",
-        "priority_lane": "completion"
       }
     ],
     "research_batch": [
@@ -2024,203 +1761,6 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 8,
         "last_obstacle": "Workshop venue conflict: identical contradictory addresses in organizer Eventbrite and Meetup.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "resident-advisor",
-        "research_tier": "core",
-        "official_calendar_url": "https://ra.co/events/se/Stockholm",
-        "discovery_urls": [
-          "https://ra.co/events/se/Stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/Stockholm?page=2",
-            "https://ra.co/events/se/Stockholm?page=3"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-            "https://ra.co/events/se/Stockholm?page=2"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T14:03:33.091Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/Stockholm?page=2",
-            "https://ra.co/events/se/Stockholm?page=3"
-          ],
-          "attempted_urls": [],
-          "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.\nReviewed current search-indexed official chronological pages 1–3 and publisher detail pages for visible dated candidates. Direct calendar rendering incomplete; full live window not independently established. Nine eligible event records; duplicate and access-restricted listings dispositioned.\nLive rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.\nDirect index still returns 50 upcoming events without cards; today's search-indexed copy exposes 58 upcoming and dated Dec 11–12 cards including Magda + Art Alfie, Peggy Gou, Spice 99, Dirty Hands and Dahlia Nights. Date-filtered indexed view and page=2 indexed excerpt expose further listings through Dec 19. Counts disagree; not full review.",
-          "leads": [
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.hotelgrandstade.com/",
-              "finding": "Peggy Gou at Banan-Kompaniet | 11 Dec · 21:00–02:00 | Banan-Kompaniet, Frihamnsgatan 14 | See organizer ticket link. International electronic music headliner; 18+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595487",
-              "finding": "Spice99 opening — Friday | 11 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Organizer-posted opening night. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595489",
-              "finding": "Spice99 opening — Saturday | 12 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Second opening night with a different lineup. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2596769",
-              "finding": "Sauna Radio × Aqualumen | 12–13 Dec · 16:00–22:00 each day | Kulturpontonen, under Liljeholmsbron | Free music and projection; sauna separately paid. Music and water projection installation with optional sauna. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582078",
-              "finding": "Townhouse | 18 Dec · 22:00–03:00 | Södra Teatern, Mosebacke Torg 1 | 199–249 SEK listed. Four dance floors; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://es.ra.co/events/2557775",
-              "finding": "PLANKA | 18 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Annual vinyl-only event. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2585555",
-              "finding": "The Magician | 18 Dec · 22:00–03:00 | Slakthuset, Slakthusgatan 6 | 295 SEK listed. Rikky Disco presents international guest The Magician; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2580636",
-              "finding": "Vivrant | 19 Dec · 22:00–03:00 | Färgfabriken, Lövholmsbrinken 1 | 445 SEK listed. Jeremy Olander performs three back-to-back sets; age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584799",
-              "finding": "Anthony Linell | 19 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Electronic music event presented by Under Bron; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Direct public rendering exposes popular cards only; current search-indexed official page has dated chronological entries for 11–12 Dec.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=2",
-              "finding": "Current indexed official page exposes remaining 12–19 Dec entries, followed by 25 Dec; direct rendering incomplete.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=3",
-              "finding": "Indexed page begins after issue window.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2580354",
-              "finding": "Peggy Gou date, venue and times cross-checked with original Hotel Grand Stade promoter site.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://spice99.world/club/",
-              "finding": "Club generic hours and street address differ from two event-specific publisher pages. Exact entrance remains unverified; no conflicting street number asserted.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584795",
-              "finding": "Routine club lineup; excluded editorially.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584803",
-              "finding": "Routine club lineup; excluded editorially.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582109",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582111",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582115",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2589213",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582172",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://nl.ra.co/events/2562730",
-              "finding": "Membership required; excluded.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://www.rushent.se/events/2026/untitled-presents-major-league-djz-jamiie-lews",
-              "finding": "Already accepted under Slakthusguiden; deduplicated.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595461",
-              "finding": "Already accepted under Nattoga; deduplicated.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Joshua Idehen waitlist confirmed in accepted Slakthusguiden research; exclude.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Live rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Direct page: 50 upcoming events, no dated cards; today's indexed copy shows 58 and dated Dec 11–12 cards.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            },
-            {
-              "url": "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-              "finding": "Today's indexed date-filtered view shows Dec 11–12 events including KIOSK, Younger Than Me, Dahlia Nights and Spice 99.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=2",
-              "finding": "Today's indexed page 2 references Dec 18 and 19; full inventory not yet inspected.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-            "https://ra.co/events/se/Stockholm?page=2"
-          ]
-        },
-        "source_packet": "research/source-packets/resident-advisor.json",
-        "attempts": 5,
-        "last_obstacle": "Direct index missing cards; indexed inventory and organizer details not exhaustive.",
         "priority_lane": "completion"
       },
       {
@@ -3030,6 +2570,98 @@
         "attempts": 6,
         "last_obstacle": "Exact date filter inaccessible.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T14:12:33.343Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ],
+          "attempted_urls": [],
+          "finding": "Map index exposes monthly/calendar/category and district navigation and December guides, including Christmas markets and Lucia. Need full December calendar and original organizer confirmation; map landing alone is not full-window coverage.\nMap defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.\nMap rendered 40 visible rows, dated December 6 and ongoing. New discovery candidates include Rörelse mellan raderna at Scen Studio Fyra 16:00, 17:30, 19:00; The Jury Experience at Bio Skandia 16:00; Merit Hemmingson at Nalen 20:00; ongoing Aqualumen and Between Light and Form. Organizer verification and dedup pending. Map requires JavaScript for further results; calendar fallback linked.\nMap links to day-by-day calendar. Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.\nNew monthly index updated Dec 6, 311 lines; date, type, price filters and linked daily calendar. First displayed section Dec 6, further dates need traversal; not full review.\nMonthly index: 80 of 407 dated listings visible through Dec 11; 12 of 192 ongoing. Candidate details individually followed; full later date slice remains. Nalen confirms free vernissage Dec 10 17–19, RSVP linked, Nalen Restaurang Regeringsgatan 74; experimental photography exhibition continues December–January. Playhouse confirms Dec 8 19:00, duration approx 100 min, English staged reading of Jenna Fincken's work in progress, ticket link, price not stated. ABF coorganizer confirms Dec 11 and 12 18:00 at Teater Reflex, Italian with Swedish/English phone subtitles, 220 SEK plus fee, reduced 180 plus fee, ticket link.",
+          "leads": [
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map defaults to seven-day results and exposes date/category controls. December and next-week views plus original organizer verification remain.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "40 visible rows; date controls and calendar fallback available; no full-window inventory.",
+              "checked_at": "2026-12-06T12:48:12.408Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/karta",
+              "finding": "Map links to day-by-day calendar.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/kalender",
+              "finding": "Alternative calendar renders 2452 lines, includes daily Dec 6 events and long-running exhibits. Dec 6 Jury Experience has 16:00 and 18:30 sessions; ongoing PASSAGE 01 through Jan 10 and Sempre Mia Dec 8–Jan 10. Organizer originals not yet verified.",
+              "checked_at": "2026-12-06T12:53:25.995Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/december",
+              "finding": "New monthly index updated Dec 6, 311 lines; date, type, price filters and linked daily calendar. First displayed section Dec 6, further dates need traversal; not full review.",
+              "checked_at": "2026-12-06T14:11:33.560Z"
+            },
+            {
+              "url": "https://www.evenemangstockholm.se/december",
+              "finding": "Monthly index: 80 of 407 dated listings visible through Dec 11; 12 of 192 ongoing. Candidate details individually followed; full later date slice remains.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://nalen.com/sv/konsert/vernissage-vanessa-wall",
+              "finding": "Nalen confirms free vernissage Dec 10 17–19, RSVP linked, Nalen Restaurang Regeringsgatan 74; experimental photography exhibition continues December–January.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://playhouseteater.se/reading/reading-the-awake/",
+              "finding": "Playhouse confirms Dec 8 19:00, duration approx 100 min, English staged reading of Jenna Fincken's work in progress, ticket link, price not stated.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            },
+            {
+              "url": "https://abfstockholm.se/evenemang/non-ci-resta-che-piangere-nothing-left-to-do-but-cry/",
+              "finding": "ABF coorganizer confirms Dec 11 and 12 18:00 at Teater Reflex, Italian with Swedish/English phone subtitles, 220 SEK plus fee, reduced 180 plus fee, ticket link.",
+              "checked_at": "2026-12-06T14:12:33.343Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.evenemangstockholm.se/karta",
+            "https://www.evenemangstockholm.se/kalender",
+            "https://www.evenemangstockholm.se/december"
+          ]
+        },
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 6,
+        "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
+        "priority_lane": "completion"
       }
     ],
     "research_waves": [
@@ -3371,203 +3003,6 @@
           "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 8,
           "last_obstacle": "Workshop venue conflict: identical contradictory addresses in organizer Eventbrite and Meetup.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "resident-advisor",
-          "research_tier": "core",
-          "official_calendar_url": "https://ra.co/events/se/Stockholm",
-          "discovery_urls": [
-            "https://ra.co/events/se/Stockholm"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://ra.co/events/se/Stockholm",
-              "https://ra.co/events/se/Stockholm?page=2",
-              "https://ra.co/events/se/Stockholm?page=3"
-            ],
-            "unresolved_relevant_leads": [
-              "https://ra.co/events/se/Stockholm",
-              "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-              "https://ra.co/events/se/Stockholm?page=2"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-06T14:03:33.091Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://ra.co/events/se/Stockholm",
-              "https://ra.co/events/se/Stockholm?page=2",
-              "https://ra.co/events/se/Stockholm?page=3"
-            ],
-            "attempted_urls": [],
-            "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.\nReviewed current search-indexed official chronological pages 1–3 and publisher detail pages for visible dated candidates. Direct calendar rendering incomplete; full live window not independently established. Nine eligible event records; duplicate and access-restricted listings dispositioned.\nLive rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.\nDirect index still returns 50 upcoming events without cards; today's search-indexed copy exposes 58 upcoming and dated Dec 11–12 cards including Magda + Art Alfie, Peggy Gou, Spice 99, Dirty Hands and Dahlia Nights. Date-filtered indexed view and page=2 indexed excerpt expose further listings through Dec 19. Counts disagree; not full review.",
-            "leads": [
-              {
-                "url": "https://ra.co/events/se/Stockholm",
-                "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              },
-              {
-                "url": "https://www.hotelgrandstade.com/",
-                "finding": "Peggy Gou at Banan-Kompaniet | 11 Dec · 21:00–02:00 | Banan-Kompaniet, Frihamnsgatan 14 | See organizer ticket link. International electronic music headliner; 18+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2595487",
-                "finding": "Spice99 opening — Friday | 11 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Organizer-posted opening night. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2595489",
-                "finding": "Spice99 opening — Saturday | 12 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Second opening night with a different lineup. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2596769",
-                "finding": "Sauna Radio × Aqualumen | 12–13 Dec · 16:00–22:00 each day | Kulturpontonen, under Liljeholmsbron | Free music and projection; sauna separately paid. Music and water projection installation with optional sauna. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2582078",
-                "finding": "Townhouse | 18 Dec · 22:00–03:00 | Södra Teatern, Mosebacke Torg 1 | 199–249 SEK listed. Four dance floors; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://es.ra.co/events/2557775",
-                "finding": "PLANKA | 18 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Annual vinyl-only event. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2585555",
-                "finding": "The Magician | 18 Dec · 22:00–03:00 | Slakthuset, Slakthusgatan 6 | 295 SEK listed. Rikky Disco presents international guest The Magician; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2580636",
-                "finding": "Vivrant | 19 Dec · 22:00–03:00 | Färgfabriken, Lövholmsbrinken 1 | 445 SEK listed. Jeremy Olander performs three back-to-back sets; age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2584799",
-                "finding": "Anthony Linell | 19 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Electronic music event presented by Under Bron; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/se/Stockholm",
-                "finding": "Direct public rendering exposes popular cards only; current search-indexed official page has dated chronological entries for 11–12 Dec.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/se/Stockholm?page=2",
-                "finding": "Current indexed official page exposes remaining 12–19 Dec entries, followed by 25 Dec; direct rendering incomplete.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/se/Stockholm?page=3",
-                "finding": "Indexed page begins after issue window.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2580354",
-                "finding": "Peggy Gou date, venue and times cross-checked with original Hotel Grand Stade promoter site.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://spice99.world/club/",
-                "finding": "Club generic hours and street address differ from two event-specific publisher pages. Exact entrance remains unverified; no conflicting street number asserted.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2584795",
-                "finding": "Routine club lineup; excluded editorially.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2584803",
-                "finding": "Routine club lineup; excluded editorially.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2582109",
-                "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2582111",
-                "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2582115",
-                "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2589213",
-                "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2582172",
-                "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://nl.ra.co/events/2562730",
-                "finding": "Membership required; excluded.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://www.rushent.se/events/2026/untitled-presents-major-league-djz-jamiie-lews",
-                "finding": "Already accepted under Slakthusguiden; deduplicated.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/2595461",
-                "finding": "Already accepted under Nattoga; deduplicated.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/se/Stockholm",
-                "finding": "Joshua Idehen waitlist confirmed in accepted Slakthusguiden research; exclude.",
-                "checked_at": "2026-12-06T09:52:52.434Z"
-              },
-              {
-                "url": "https://ra.co/events/se/Stockholm",
-                "finding": "Live rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
-                "checked_at": "2026-12-06T12:50:52.170Z"
-              },
-              {
-                "url": "https://ra.co/events/se/Stockholm",
-                "finding": "Direct page: 50 upcoming events, no dated cards; today's indexed copy shows 58 and dated Dec 11–12 cards.",
-                "checked_at": "2026-12-06T14:03:33.091Z"
-              },
-              {
-                "url": "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-                "finding": "Today's indexed date-filtered view shows Dec 11–12 events including KIOSK, Younger Than Me, Dahlia Nights and Spice 99.",
-                "checked_at": "2026-12-06T14:03:33.091Z"
-              },
-              {
-                "url": "https://ra.co/events/se/Stockholm?page=2",
-                "finding": "Today's indexed page 2 references Dec 18 and 19; full inventory not yet inspected.",
-                "checked_at": "2026-12-06T14:03:33.091Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://ra.co/events/se/Stockholm",
-              "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-              "https://ra.co/events/se/Stockholm?page=2"
-            ]
-          },
-          "source_packet": "research/source-packets/resident-advisor.json",
-          "attempts": 5,
-          "last_obstacle": "Direct index missing cards; indexed inventory and organizer details not exhaustive.",
           "priority_lane": "completion"
         },
         {
@@ -4377,9 +3812,7 @@
           "attempts": 6,
           "last_obstacle": "Exact date filter inaccessible.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
@@ -4471,7 +3904,9 @@
           "attempts": 6,
           "last_obstacle": "Monthly listing truncated; remaining calendar dates and original details pending.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -4548,86 +3983,10 @@
           "attempts": 5,
           "last_obstacle": "Individual original verified; complete official calendar still outstanding.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "meetup-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
-          "discovery_urls": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-06T15:56:49.681Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "attempted_urls": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ],
-            "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.\nCity page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.\nVerified one public organizer event; full Meetup listing remains incomplete.\nPopular index displays eight selected cards, see-all link; not complete inventory. Organizer confirms Dec 15 2026 17:30–19:00 CET, Källarbyn Stora Nygatan 31, free open storytelling and listening. Organizer confirms Dec 9 18:00–20:00 CET, Sally Voltaire & Systrar Åhléns City second floor, discussion about rejection; price not stated in retrieved detail. Organizer confirms Dec 19 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity and technology discussion, RSVP requested; fika purchased separately.\nRendered index includes separate today, weekend, social, outdoor, sports and music sections beyond popular cards. New leads: Dec 15 storytelling Källarbyn, Dec 11 painting workshop, Dec 9 korfball and roller skating; full search still outstanding.",
-            "leads": [
-              {
-                "url": "https://www.meetup.com/find/se--stockholm/",
-                "finding": "City page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              },
-              {
-                "url": "https://www.meetup.com/juninatt-bookclub/events/317582899/",
-                "finding": "Organizer Juninatt Bookclub lists December 10, 17:30–19:00, ThirdPlace, Rödabergsgatan 11; festive reading, fika, optional book exchange. Price not published.",
-                "checked_at": "2026-12-06T09:53:07.839Z"
-              },
-              {
-                "url": "https://www.meetup.com/find/se--stockholm/",
-                "finding": "Popular index displays eight selected cards, see-all link; not complete inventory.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.meetup.com/stockholm-storytelling-meetup-group/events/317658413/?eventOrigin=city_most_popular_event",
-                "finding": "Organizer confirms Dec 15 2026 17:30–19:00 CET, Källarbyn Stora Nygatan 31, free open storytelling and listening.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.meetup.com/psychology-discussion-fika/events/317678220/?eventOrigin=city_most_popular_event",
-                "finding": "Organizer confirms Dec 9 18:00–20:00 CET, Sally Voltaire & Systrar Åhléns City second floor, discussion about rejection; price not stated in retrieved detail.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317702442/",
-                "finding": "Organizer confirms Dec 19 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity and technology discussion, RSVP requested; fika purchased separately.",
-                "checked_at": "2026-12-06T12:53:25.995Z"
-              },
-              {
-                "url": "https://www.meetup.com/find/se--stockholm/",
-                "finding": "181-line index with dated cards and See all links; Dec 22 ballet outside window; Dec 15 storytelling and Dec 11 painting workshop require host detail.",
-                "checked_at": "2026-12-06T15:56:49.681Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.meetup.com/find/se--stockholm/"
-            ]
-          },
-          "source_packet": "research/source-packets/meetup-stockholm.json",
-          "attempts": 5,
-          "last_obstacle": "Curated sections not exhaustive.",
-          "priority_lane": "completion"
         }
       ]
     ],
-    "actionable_count": 9,
+    "actionable_count": 7,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -4635,9 +3994,7 @@
       "visit-stockholm",
       "konstrhall-c",
       "nattljud",
-      "resident-advisor",
       "evenemangstockholm",
-      "meetup-stockholm",
       "tickster-stockholm",
       "richter-holtermann",
       "opi-lab",
@@ -4983,203 +4340,6 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 8,
         "last_obstacle": "Workshop venue conflict: identical contradictory addresses in organizer Eventbrite and Meetup.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "resident-advisor",
-        "research_tier": "core",
-        "official_calendar_url": "https://ra.co/events/se/Stockholm",
-        "discovery_urls": [
-          "https://ra.co/events/se/Stockholm"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/Stockholm?page=2",
-            "https://ra.co/events/se/Stockholm?page=3"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-            "https://ra.co/events/se/Stockholm?page=2"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T14:03:33.091Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/Stockholm?page=2",
-            "https://ra.co/events/se/Stockholm?page=3"
-          ],
-          "attempted_urls": [],
-          "finding": "Current Stockholm listing has 61 upcoming events and date/genre/distance/type filters. Initial popular listings include December 4–5 outside issue window. Full December 6–19 results and event-level organizer details not yet established.\nRA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.\nReviewed current search-indexed official chronological pages 1–3 and publisher detail pages for visible dated candidates. Direct calendar rendering incomplete; full live window not independently established. Nine eligible event records; duplicate and access-restricted listings dispositioned.\nLive rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.\nDirect index still returns 50 upcoming events without cards; today's search-indexed copy exposes 58 upcoming and dated Dec 11–12 cards including Magda + Art Alfie, Peggy Gou, Spice 99, Dirty Hands and Dahlia Nights. Date-filtered indexed view and page=2 indexed excerpt expose further listings through Dec 19. Counts disagree; not full review.",
-          "leads": [
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.hotelgrandstade.com/",
-              "finding": "Peggy Gou at Banan-Kompaniet | 11 Dec · 21:00–02:00 | Banan-Kompaniet, Frihamnsgatan 14 | See organizer ticket link. International electronic music headliner; 18+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595487",
-              "finding": "Spice99 opening — Friday | 11 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Organizer-posted opening night. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595489",
-              "finding": "Spice99 opening — Saturday | 12 Dec · 20:00–03:00 | Spice99, Stockholm (confirm entrance) | 99 SEK listed. Second opening night with a different lineup. Event listing and club website differ on street address; confirm entrance before travel. Age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2596769",
-              "finding": "Sauna Radio × Aqualumen | 12–13 Dec · 16:00–22:00 each day | Kulturpontonen, under Liljeholmsbron | Free music and projection; sauna separately paid. Music and water projection installation with optional sauna. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582078",
-              "finding": "Townhouse | 18 Dec · 22:00–03:00 | Södra Teatern, Mosebacke Torg 1 | 199–249 SEK listed. Four dance floors; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://es.ra.co/events/2557775",
-              "finding": "PLANKA | 18 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Annual vinyl-only event. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2585555",
-              "finding": "The Magician | 18 Dec · 22:00–03:00 | Slakthuset, Slakthusgatan 6 | 295 SEK listed. Rikky Disco presents international guest The Magician; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2580636",
-              "finding": "Vivrant | 19 Dec · 22:00–03:00 | Färgfabriken, Lövholmsbrinken 1 | 445 SEK listed. Jeremy Olander performs three back-to-back sets; age 20+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584799",
-              "finding": "Anthony Linell | 19 Dec · 22:00–05:00 | Under Bron, Hammarby Slussväg 2 | Price not published on reviewed event page. Electronic music event presented by Under Bron; age 21+. Original organizer/event-publisher evidence reviewed; live ticket inventory not verified.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Direct public rendering exposes popular cards only; current search-indexed official page has dated chronological entries for 11–12 Dec.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=2",
-              "finding": "Current indexed official page exposes remaining 12–19 Dec entries, followed by 25 Dec; direct rendering incomplete.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=3",
-              "finding": "Indexed page begins after issue window.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2580354",
-              "finding": "Peggy Gou date, venue and times cross-checked with original Hotel Grand Stade promoter site.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://spice99.world/club/",
-              "finding": "Club generic hours and street address differ from two event-specific publisher pages. Exact entrance remains unverified; no conflicting street number asserted.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584795",
-              "finding": "Routine club lineup; excluded editorially.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2584803",
-              "finding": "Routine club lineup; excluded editorially.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582109",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582111",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582115",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2589213",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2582172",
-              "finding": "Guest-list/membership access limitation; exclude from public recommendations.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://nl.ra.co/events/2562730",
-              "finding": "Membership required; excluded.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://www.rushent.se/events/2026/untitled-presents-major-league-djz-jamiie-lews",
-              "finding": "Already accepted under Slakthusguiden; deduplicated.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/2595461",
-              "finding": "Already accepted under Nattoga; deduplicated.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Joshua Idehen waitlist confirmed in accepted Slakthusguiden research; exclude.",
-              "checked_at": "2026-12-06T09:52:52.434Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Live rendered page says 50 upcoming events, but no dated event cards; filters Date, Genre, Event type visible.",
-              "checked_at": "2026-12-06T12:50:52.170Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm",
-              "finding": "Direct page: 50 upcoming events, no dated cards; today's indexed copy shows 58 and dated Dec 11–12 cards.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            },
-            {
-              "url": "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-              "finding": "Today's indexed date-filtered view shows Dec 11–12 events including KIOSK, Younger Than Me, Dahlia Nights and Spice 99.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            },
-            {
-              "url": "https://ra.co/events/se/Stockholm?page=2",
-              "finding": "Today's indexed page 2 references Dec 18 and 19; full inventory not yet inspected.",
-              "checked_at": "2026-12-06T14:03:33.091Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://ra.co/events/se/Stockholm",
-            "https://ra.co/events/se/stockholm?startDate=2026-12-11",
-            "https://ra.co/events/se/Stockholm?page=2"
-          ]
-        },
-        "source_packet": "research/source-packets/resident-advisor.json",
-        "attempts": 5,
-        "last_obstacle": "Direct index missing cards; indexed inventory and organizer details not exhaustive.",
         "priority_lane": "completion"
       },
       {
@@ -6158,94 +5318,16 @@
         "attempts": 5,
         "last_obstacle": "Individual original verified; complete official calendar still outstanding.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "meetup-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
-        "discovery_urls": [
-          "https://www.meetup.com/find/se--stockholm/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-06T15:56:49.681Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "attempted_urls": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ],
-          "finding": "Initial listing loaded but follow-up public open returned URL not accessible via this tool. Older discovery packet contains prospective December 8–15 events, not verified evidence.\nCity page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.\nVerified one public organizer event; full Meetup listing remains incomplete.\nPopular index displays eight selected cards, see-all link; not complete inventory. Organizer confirms Dec 15 2026 17:30–19:00 CET, Källarbyn Stora Nygatan 31, free open storytelling and listening. Organizer confirms Dec 9 18:00–20:00 CET, Sally Voltaire & Systrar Åhléns City second floor, discussion about rejection; price not stated in retrieved detail. Organizer confirms Dec 19 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity and technology discussion, RSVP requested; fika purchased separately.\nRendered index includes separate today, weekend, social, outdoor, sports and music sections beyond popular cards. New leads: Dec 15 storytelling Källarbyn, Dec 11 painting workshop, Dec 9 korfball and roller skating; full search still outstanding.",
-          "leads": [
-            {
-              "url": "https://www.meetup.com/find/se--stockholm/",
-              "finding": "City page shows Storytelling Dec 15 17:30, Nobel light walk Dec 11 16, Polyglot Dec 8 19, Psychology Discussion Dec 9 18. Full filtered list and original details pending.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            },
-            {
-              "url": "https://www.meetup.com/juninatt-bookclub/events/317582899/",
-              "finding": "Organizer Juninatt Bookclub lists December 10, 17:30–19:00, ThirdPlace, Rödabergsgatan 11; festive reading, fika, optional book exchange. Price not published.",
-              "checked_at": "2026-12-06T09:53:07.839Z"
-            },
-            {
-              "url": "https://www.meetup.com/find/se--stockholm/",
-              "finding": "Popular index displays eight selected cards, see-all link; not complete inventory.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/stockholm-storytelling-meetup-group/events/317658413/?eventOrigin=city_most_popular_event",
-              "finding": "Organizer confirms Dec 15 2026 17:30–19:00 CET, Källarbyn Stora Nygatan 31, free open storytelling and listening.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/psychology-discussion-fika/events/317678220/?eventOrigin=city_most_popular_event",
-              "finding": "Organizer confirms Dec 9 18:00–20:00 CET, Sally Voltaire & Systrar Åhléns City second floor, discussion about rejection; price not stated in retrieved detail.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317702442/",
-              "finding": "Organizer confirms Dec 19 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity and technology discussion, RSVP requested; fika purchased separately.",
-              "checked_at": "2026-12-06T12:53:25.995Z"
-            },
-            {
-              "url": "https://www.meetup.com/find/se--stockholm/",
-              "finding": "181-line index with dated cards and See all links; Dec 22 ballet outside window; Dec 15 storytelling and Dec 11 painting workshop require host detail.",
-              "checked_at": "2026-12-06T15:56:49.681Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.meetup.com/find/se--stockholm/"
-          ]
-        },
-        "source_packet": "research/source-packets/meetup-stockholm.json",
-        "attempts": 5,
-        "last_obstacle": "Curated sections not exhaustive.",
-        "priority_lane": "completion"
       }
     ],
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "ac17ece01db875759a1bb5924b32d6c6312a6d158103b482e5bd6e66edd23865",
-  "registry_sha256": "d59051bfbef832742d909e4bade3736c823ed8aaabf7b6ae1219a717c7ab979a",
-  "generated_at": "2026-12-06T17:19:07.298082+00:00",
+  "draft_sha256": "40c778598ed511ff5fc2d078b63ec3ba3ea03921fb222f39439786ce1bfb4308",
+  "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
+  "generated_at": "2026-12-06T17:37:58.594938+00:00",
   "checkpoint_inbox": {
-    "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/frim-stockholm/venue-originals-2026-12-06T17-18-50-735Z.json"
-    ],
+    "accepted": [],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",
