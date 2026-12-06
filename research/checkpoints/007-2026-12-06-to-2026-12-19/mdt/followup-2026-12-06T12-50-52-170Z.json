@@ -1,0 +1,27 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "mdt",
+  "checked_at": "2026-12-06T12:50:52.170Z",
+  "finding": "Direct open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window. Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
+  "listing_pages": [],
+  "leads": [
+    {
+      "url": "https://mdtsthlm.se/kalender",
+      "finding": "Direct open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window.",
+      "checked_at": "2026-12-06T12:50:52.170Z"
+    },
+    {
+      "url": "https://mdtsthlm.se/kommande",
+      "finding": "Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
+      "checked_at": "2026-12-06T12:50:52.170Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://mdtsthlm.se/kalender",
+    "https://mdtsthlm.se/kommande"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Calendar and upcoming page unavailable directly."
+}
