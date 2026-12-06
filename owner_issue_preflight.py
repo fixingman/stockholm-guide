@@ -15,13 +15,18 @@ from editorial_pool_audit import audit as pool_audit
 REQUIRED_IMAGE_REVIEW = ("event_match", "source_page", "reviewer", "checked_at")
 
 
-def assess(issue, registry, *, previously_sent=None):
+def assess(issue, registry, *, previously_sent=None, owner_history=()):
     coverage = coverage_audit(issue, registry, strict=True)
     pool = pool_audit(issue)
     target = str(issue.get("issue_number", ""))
     errors = []
     try:
-        expected = int((previously_sent or {}).get("issue_number", "005")) + 1
+        prior_number = int((previously_sent or {}).get("issue_number", "005"))
+        prior_owner = [int(r["issue_number"]) for r in owner_history
+                       if r.get("delivery_verified") is True
+                       and r.get("source_commit_sha") and r.get("html_sha256")
+                       and r.get("window_start", "") < issue.get("window_start", "")]
+        expected = max([prior_number] + prior_owner) + 1
         if int(target) != expected or expected < 6:
             errors.append(f"Expected Issue {expected:03}, not another publication or a previous issue")
     except (ValueError, TypeError):
@@ -82,10 +87,13 @@ def main():
     parser.add_argument("--issue", default="issues/next-draft.json")
     parser.add_argument("--registry", default="discovery_sources.json")
     parser.add_argument("--previous", default="issues/current.json")
+    parser.add_argument("--owner-history", default="issues/owner-rehearsal-history.json")
     parser.add_argument("--output", default="release/owner-issue-preflight.json")
     args = parser.parse_args()
     load = lambda path: json.loads(Path(path).read_text(encoding="utf-8"))
-    report = assess(load(args.issue), load(args.registry), previously_sent=load(args.previous))
+    history_path = Path(args.owner_history)
+    history = load(history_path).get("records", []) if history_path.exists() else []
+    report = assess(load(args.issue), load(args.registry), previously_sent=load(args.previous), owner_history=history)
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
