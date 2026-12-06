@@ -1,7 +1,7 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 007: 2026-12-06–2026-12-19**
-Public source probe: 2026-12-06T14:20:45.263246+00:00
-**49/49 sources in 7 batches; 1909 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-06T17:37:51.140402+00:00
+**49/49 sources in 7 batches; 1906 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
@@ -37,9 +37,9 @@ Do not release or describe these links as verified. Work from original organizer
 - evenemangstockholm — 133 links (133 not in last issue); index_reachable
 - slakthusguiden — 19 links (19 not in last issue); index_reachable
 - luma-stockholm — 6 links (6 not in last issue); index_reachable
-- meetup-stockholm — 47 links (47 not in last issue); index_reachable
+- meetup-stockholm — 46 links (46 not in last issue); index_reachable
 - tickster-stockholm — 68 links (68 not in last issue); index_reachable
-- stockholm-events-cross-index — 338 links (338 not in last issue); index_reachable
+- stockholm-events-cross-index — 336 links (336 not in last issue); index_reachable
 
 ## Batch 5
 - kollektivet-livet — 33 links (28 not in last issue); index_reachable
