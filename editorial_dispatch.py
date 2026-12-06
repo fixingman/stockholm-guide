@@ -23,6 +23,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
     for r in receipts.values():
         touched[r["source_id"]] += 1
     ranked = sorted(enumerate(pending), key=lambda x: (
+        x[1].get("research_tier") == "fallback",
         touched.get(x[1]["source_id"], 0),
         0 if x[1].get("priority_lane") == "completion" else 1, x[0]))
     jobs = []
@@ -51,7 +52,9 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
             "draft_blob_sha":hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest(),
             "current_window_start":current.get("window_start"),"current_window_end":current.get("window_end"),
             "reviewed_count":planning["reviewed_count"],"registered_count":planning["registered_count"],
-            "pending_count":q["pending_count"],"jobs":jobs,
+            "pending_count":q["pending_count"],"actionable_count":q["actionable_count"],
+            "historical_registry_count":q.get("historical_registry_count", q["registry_count"]),
+            "policy_deferred_sources":q.get("policy_deferred_sources", []),"jobs":jobs,
             "publication_minimum_met":planning["ready_for_source_coverage"],
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}

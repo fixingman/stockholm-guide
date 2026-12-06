@@ -203,6 +203,26 @@ class CoverageTests(unittest.TestCase):
         self.assertEqual(audit(old, reg, strict=True)["policy"], "historical-exemption")
 
 
+    def test_active_scope_preserves_known_inactive_evidence_without_counting_it(self):
+        reg = registry()
+        issue = checked_issue(reg)
+        issue["issue_number"] = "007"
+        issue.update(window_start="2026-12-06", window_end="2026-12-19")
+        for row in issue["research_coverage"]["source_scans"]:
+            row["window_review"].update(window_start=issue["window_start"], window_end=issue["window_end"])
+        result = audit(issue, reg, strict=True)
+        self.assertTrue(result["ready_for_source_coverage"], result["errors"])
+        self.assertEqual(result["registered_count"], 46)
+        self.assertEqual(result["historical_registry_count"], 49)
+        self.assertEqual(result["reviewed_count"], 46)
+        self.assertEqual(set(result["policy_excluded_ids"]),
+                         {"eken-marknad", "stockholm-events-cross-index", "stockholm-filmfestival"})
+        self.assertEqual(result["minimum_reviewed_count"], 18)
+        # Inactive provenance does not relax duplicate or unknown-ID checks.
+        issue["research_coverage"]["source_scans"].append(dict(issue["research_coverage"]["source_scans"][-1]))
+        self.assertFalse(audit(issue, reg, strict=True)["ready_for_source_coverage"])
+
+
 class SourceProbeTests(unittest.TestCase):
     def test_html_extracts_research_leads_without_confirming_them(self):
         parser = LinkExtractor()

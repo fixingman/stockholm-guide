@@ -10,7 +10,7 @@ import argparse
 import json
 import re
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -45,10 +45,37 @@ def issue_index(issue):
     return int(match.group()) if match else None
 
 
+def research_tier(source, issue):
+    """Policy is prospective from Issue 007; preserve earlier edition audits."""
+    if (issue_index(issue) or 0) < 7:
+        return "core"
+    return source.get("research_tier", "core")
+
+
+def active_source(source, issue):
+    tier = research_tier(source, issue)
+    if tier == "retired":
+        return False
+    if tier != "seasonal":
+        return True
+    try:
+        start, end = (date.fromisoformat(issue[k]) for k in ("window_start", "window_end"))
+        if end < start or (end - start).days > 366:
+            return True  # Invalid scope must not silently exclude a source.
+    except (KeyError, ValueError, TypeError):
+        return True
+    months = source.get("active_months") or []
+    return not months or any((start + timedelta(days=i)).month in months
+                             for i in range((end - start).days + 1))
+
+
 def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
     now = as_of or datetime.now(timezone.utc)
     required = MINIMUM_REVIEWED_SOURCES if minimum_reviews is None else minimum_reviews
-    ids = {s["id"] for s in registry.get("sources", [])}
+    all_sources = registry.get("sources", [])
+    known_ids = {s["id"] for s in all_sources}
+    ids = {s["id"] for s in all_sources if active_source(s, issue)}
+    excluded_ids = known_ids - ids
     records = (issue.get("research_coverage") or {}).get("source_scans") or []
     errors, warnings, seen = [], [], set()
     if issue_index(issue) is None:
@@ -66,7 +93,7 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
             "errors": [], "warnings": ["Full-registry audit enforced from Issue 006, no retroactive changes to previously sent issues."],
         }
 
-    if not ids or len(ids) != len(registry.get("sources", [])):
+    if not ids or len(known_ids) != len(all_sources):
         errors.append("Invalid or duplicated source registry IDs")
     if not isinstance(records, list):
         records = []
@@ -91,6 +118,8 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
             errors.append("Duplicate source ID: " + source_id)
             continue
         seen.add(source_id)
+        if source_id in excluded_ids:
+            continue  # Retain historical evidence; do not count inactive rows.
         row_error_start = len(errors)
         status = row.get("status")
         if status not in ALLOWED:
@@ -190,8 +219,11 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
         errors.append(f"Too many inaccessible sources ({blocked}/{len(ids)}); maximum {max_blocked} with evidence")
     if blocked:
         warnings.append(f"{blocked} sources inaccessible after retries; not counted as editorial reviews")
-    if len(records) != len(ids):
-        warnings.append(f"Source coverage {len(records)}/{len(ids)} records; target every registered source")
+    active_accounted = len(seen & ids)
+    if excluded_ids:
+        warnings.append("Policy-excluded from this edition's active target: " + ", ".join(sorted(excluded_ids)))
+    if active_accounted != len(ids):
+        warnings.append(f"Source coverage {active_accounted}/{len(ids)} active records; target every active source")
     if reviewed < required:
         errors.append(f"Full-window reviewed sources {reviewed}/{len(ids)}; require minimum {required}")
     return {
@@ -207,7 +239,9 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
         "remaining_review_count": len(ids) - reviewed,
         "coverage_complete": reviewed == len(ids),
         "registered_count": len(ids),
-        "accounted_for_count": len(seen),
+        "accounted_for_count": active_accounted,
+        "historical_registry_count": len(known_ids),
+        "policy_excluded_ids": sorted(excluded_ids),
         "reviewed_count": reviewed,
         "blocked_count": blocked,
         "not_checked_count": len(missing),

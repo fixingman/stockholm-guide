@@ -62,7 +62,7 @@ def build(registry, probe):
         "editorially_reviewed_count": 0,
         "rows": rows,
         "instructions": [
-            "Read every registered source's original public calendar or fallback; verify actual future event dates and venue information.",
+            "Use the canonical queue's active source policy; raw checklist retains every known ID. Read each active source's original public calendar or fallback; verify actual future event dates and venue information.",
             "For verified public pages, set reviewed_leads with original public candidate URLs or reviewed_no_fit with source-specific finding.",
             "For inaccessible pages, document at least two attempts and an alternate public search, then blocked_after_retry.",
             "Set timezone-aware checked_at and actual reviewer and method. Include original registered index in checked_urls, all Luma categories for Luma.",

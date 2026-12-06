@@ -128,7 +128,7 @@ def observe(root, result, now):
     gained = reviewed - baseline
     closure_since = (prior.get("closure_since", now.isoformat()) if same_window_day
                      and "closure_baseline_ids" in prior and not gained else now.isoformat())
-    closure_stalled = (9 <= local.hour <= 22 and queue["pending_count"] > 0
+    closure_stalled = (9 <= local.hour <= 22 and queue["actionable_count"] > 0
                        and now-max(datetime.fromisoformat(closure_since), morning)>=timedelta(hours=3))
     result["closure_stalled"] = closure_stalled
     result["closure_since"] = closure_since

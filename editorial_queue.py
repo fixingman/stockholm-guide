@@ -9,7 +9,7 @@ import argparse
 import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from source_coverage import audit, BLOCKED, issue_index, MINIMUM_REVIEWED_SOURCES, timestamp
+from source_coverage import audit, BLOCKED, issue_index, MINIMUM_REVIEWED_SOURCES, timestamp, active_source, research_tier
 
 
 def discovery_urls(src):
@@ -41,9 +41,11 @@ def resume_hint(check, draft, now):
 def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
     now = now or datetime.now(timezone.utc)
     attempted_this_run = set(attempted_this_run)
-    sources = registry["sources"]
+    all_sources = registry["sources"]
+    all_ids = [s["id"] for s in all_sources]
+    sources = [s for s in all_sources if active_source(s, draft)]
     ids = [s["id"] for s in sources]
-    if not ids or len(set(ids)) != len(ids):
+    if not ids or len(set(all_ids)) != len(all_ids):
         raise ValueError("Invalid or duplicate source registry")
     coverage = draft.get("research_coverage") or {}
     scans = coverage.get("source_scans") or []
@@ -51,6 +53,10 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
     attempts = progress.get("attempts") or {}
     index_checks = progress.get("index_checks") or {}
     reviewed, blocked, pending = [], [], []
+    deferred = [{"source_id": s["id"], "research_tier": research_tier(s, draft),
+                 "reason": "retired" if research_tier(s, draft) == "retired" else "outside configured season"}
+                for s in all_sources if not active_source(s, draft)]
+    by_id = {s["id"]: s for s in sources}
     for src in sources:
         key = src["id"]
         rows = [s for s in scans if isinstance(s, dict) and s.get("source_id") == key]
@@ -65,6 +71,7 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
         attempt = attempts.get(key) or {}
         pending.append({
             "source_id": key,
+            "research_tier": research_tier(src, draft),
             "official_calendar_url": src["official_calendar_url"],
             "discovery_urls": discovery_urls(src),
             "reason": "partial review" if key in index_checks else ("unreviewed" if not rows else "incomplete, invalid or stale full-window review"),
@@ -101,8 +108,15 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
     allowed_blocked = max(2, len(ids)//5)
     # Blocked sources are never reviewed. Retry them after ordinary pending
     # work, or earlier on a later pass if the worker has attempted the rest.
+    # A validated fallback block is a terminal scheduling state for this issue,
+    # not a successful review. Core blocked sources still retry normally.
+    fallback_blocked = {key for key in blocked if research_tier(by_id[key], draft) == "fallback"}
+    deferred.extend({"source_id": key, "research_tier": "fallback",
+                     "reason": "documented blocked_after_retry; retry next issue"}
+                    for key in blocked if key in fallback_blocked)
     pending.extend({
         "source_id": key,
+        "research_tier": research_tier(by_id[key], draft),
         "reason": "blocked-source budget exceeded" if len(blocked) > allowed_blocked else "retry documented blocked source via official alternatives",
         "official_calendar_url": sources[ids.index(key)]["official_calendar_url"],
         "discovery_urls": discovery_urls(sources[ids.index(key)]),
@@ -111,7 +125,9 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
         "resume_hint": resume_hint(index_checks.get(key), draft, now),
         "attempts": int((attempts.get(key) or {}).get("count", 0)),
         "last_obstacle": (attempts.get(key) or {}).get("last_obstacle"),
-    } for key in blocked)
+    } for key in blocked if key not in fallback_blocked)
+    # Mandatory core and in-season work precedes technically difficult fallbacks.
+    pending.sort(key=lambda item: item.get("research_tier") == "fallback")
     complete = not pending and len(reviewed) == len(ids)
     # The first wave is a convenience, never a run boundary. A worker can
     # supply its run-local attempted IDs to get the next distinct work without
@@ -130,7 +146,10 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
         "registry_count": len(ids),
         "reviewed_count": len(reviewed),
         "blocked_count": len(blocked),
-        "pending_count": len(pending),
+        "pending_count": len(ids) - len(reviewed),
+        "historical_registry_count": len(all_ids),
+        "policy_deferred_count": len(deferred),
+        "policy_deferred_sources": deferred,
         "reviewed_ids": reviewed,
         "blocked_ids": blocked,
         "next_sources": pending[:limit],
@@ -139,7 +158,7 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
         "actionable_count": len(actionable),
         "attempted_this_run_ids": [key for key in ids if key in attempted_this_run],
         "remaining_review_ids": [key for key in ids if key not in reviewed],
-        "batch_note": "Execute all remaining waves, not just wave one. After each source commit, reload the canonical draft, exclude run-local attempted IDs, and continue. Partial/blocked sources remain outstanding; no source or candidate completion quota.",
+        "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
         "pending_sources": pending,
         "coverage_complete": complete,
         "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation.",

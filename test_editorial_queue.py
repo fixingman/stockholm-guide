@@ -141,6 +141,34 @@ class QueueTests(unittest.TestCase):
         self.assertEqual([x["source_id"] for wave in p["research_waves"] for x in wave],["b","c","d","a"])
         self.assertIn("a", p["remaining_review_ids"])
 
+    def test_tier_policy_defers_retired_seasonal_and_documented_fallback(self):
+        self.draft.update(issue_number="007", window_start="2026-12-06", window_end="2026-12-19")
+        self.registry["sources"][0]["research_tier"] = "retired"
+        self.registry["sources"][1].update(research_tier="seasonal", active_months=[10, 11])
+        self.registry["sources"][2]["research_tier"] = "fallback"
+        row = self.row("c")
+        row.update(status="blocked_after_retry",
+                   attempts=[{"url":"https://c.example/events","outcome":"Access denied"},
+                             {"url":"https://c.example/events","outcome":"Access denied again"}],
+                   alternate_search="Searched official organizer alternatives")
+        self.draft["research_coverage"]["source_scans"] = [row]
+        p = plan(self.draft, self.registry, now=self.now)
+        self.assertEqual(p["registry_count"], 2)
+        self.assertEqual(p["historical_registry_count"], 4)
+        self.assertEqual(p["reviewed_count"], 0)
+        self.assertEqual(p["pending_count"], 2)
+        self.assertEqual(p["actionable_count"], 1)
+        self.assertEqual(p["blocked_ids"], ["c"])
+        self.assertEqual([x["source_id"] for x in p["next_sources"]], ["d"])
+        self.assertEqual({x["source_id"] for x in p["policy_deferred_sources"]}, {"a", "b", "c"})
+        self.assertFalse(p["coverage_complete"])
+        # A new issue has no inherited blocked review; season becomes active.
+        self.draft.update(issue_number="008", window_start="2027-10-25", window_end="2027-11-07")
+        self.draft["research_coverage"]["source_scans"] = []
+        p = plan(self.draft, self.registry, now=self.now)
+        self.assertEqual(p["registry_count"], 3)
+        self.assertEqual([x["source_id"] for x in p["next_sources"]], ["b", "d", "c"])
+
 
 if __name__ == "__main__":
     unittest.main()
