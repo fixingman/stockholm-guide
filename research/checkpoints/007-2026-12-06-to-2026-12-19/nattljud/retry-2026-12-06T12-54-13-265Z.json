@@ -1,0 +1,36 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "nattljud",
+  "checked_at": "2026-12-06T12:54:13.265Z",
+  "finding": "December count 495; date filter available. Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12. Attempted remaining date slice using observed filter parameters, inaccessible.",
+  "listing_pages": [
+    "https://nattljud.se/en",
+    "https://nattljud.se/en?from=2026-12-01&to=2026-12-31"
+  ],
+  "leads": [
+    {
+      "url": "https://nattljud.se/en",
+      "finding": "December count 495; date filter available.",
+      "checked_at": "2026-12-06T12:54:13.265Z"
+    },
+    {
+      "url": "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+      "finding": "Actual December link lists 200 of 497, cutoff during Dec 12; Folkoperan Sondheim and Lina Lövstrand at Fasching Dec 8, Vinterland release party Dec 12.",
+      "checked_at": "2026-12-06T12:54:13.265Z"
+    },
+    {
+      "url": "https://nattljud.se/en?from=2026-12-13&to=2026-12-19",
+      "finding": "Attempted remaining date slice using observed filter parameters, inaccessible.",
+      "checked_at": "2026-12-06T12:54:13.265Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://nattljud.se/en",
+    "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
+    "https://nattljud.se/en?from=2026-12-13&to=2026-12-19"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Remaining date slice and organizer originals pending."
+}
