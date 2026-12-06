@@ -5,34 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T11:56:25.506527+00:00",
-  "draft_blob_sha": "2936f8559e7fff0a5e2af4d334e38559eb688e0d",
+  "generated_at": "2026-12-06T11:57:22.345858+00:00",
+  "draft_blob_sha": "016bff46205cc68de501019e5e70d7dc86ea42a3",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
   "registered_count": 49,
   "pending_count": 18,
   "jobs": [
-    {
-      "source_id": "nattljud",
-      "official_url": "https://nattljud.se/en",
-      "first_page_url": "https://nattljud.se/en",
-      "discovery_urls": [
-        "https://nattljud.se/en"
-      ],
-      "saved_lead": {
-        "url": "https://nattljud.se/en",
-        "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
-        "checked_at": "2026-12-05T17:55:18.041Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://nattljud.se/en"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
-    },
     {
       "source_id": "evenemangstockholm",
       "official_url": "https://www.evenemangstockholm.se/karta",
@@ -72,6 +52,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/"
+    },
+    {
+      "source_id": "stockholm-events-cross-index",
+      "official_url": "https://stockholm-events.com/",
+      "first_page_url": "https://stockholm-events.com/",
+      "discovery_urls": [
+        "https://stockholm-events.com/"
+      ],
+      "saved_lead": {
+        "url": "https://stockholm-events.com/",
+        "finding": "Direct retry returns no readable lines; no coverage claim.",
+        "checked_at": "2026-12-05T17:55:18.041Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://stockholm-events.com/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/"
     }
   ],
   "publication_minimum_met": true,

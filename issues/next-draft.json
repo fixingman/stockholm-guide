@@ -6607,6 +6607,15 @@
           "https://ra.co/events/2595461"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/manual-partial-20261206095252434.json"
+      },
+      {
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T11:57:05.881Z",
+        "finding": "Current index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.",
+        "candidate_urls": [
+          "https://nattljud.se/en"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/index-2026-12-06T11-57-05-881Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7131,6 +7140,12 @@
         "source_id": "resident-advisor",
         "checked_at": "2026-12-06T09:52:52.434Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/index-2026-12-06T11-57-05-881Z.json": {
+        "sha256": "e0898e95f5d9fc179971ab7f772cd9f47224f9545c84128e229f9e10ba277d8f",
+        "source_id": "nattljud",
+        "checked_at": "2026-12-06T11:57:05.881Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7225,8 +7240,8 @@
         "last_obstacle": ""
       },
       "nattljud": {
-        "count": 2,
-        "last_obstacle": "Incomplete rendered scope or original details."
+        "count": 3,
+        "last_obstacle": "Need remaining date slice and organizer originals."
       },
       "resident-advisor": {
         "count": 3,
@@ -8903,19 +8918,24 @@
       },
       "nattljud": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-05T17:55:18.041Z",
+        "latest_followup_at": "2026-12-06T11:57:05.881Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://nattljud.se/en"
         ],
         "attempted_urls": [],
-        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+        "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.",
         "leads": [
           {
             "url": "https://nattljud.se/en",
             "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
             "checked_at": "2026-12-05T17:55:18.041Z"
+          },
+          {
+            "url": "https://nattljud.se/en",
+            "finding": "Date-grouped index provides the above candidates and date/genre/venue controls; displayed list is capped at 200.",
+            "checked_at": "2026-12-06T11:57:05.881Z"
           }
         ],
         "unresolved_relevant_leads": [

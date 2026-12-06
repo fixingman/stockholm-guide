@@ -1357,49 +1357,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "nattljud",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "attempted_urls": [],
-          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
-          "leads": [
-            {
-              "url": "https://nattljud.se/en",
-              "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ]
-        },
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "evenemangstockholm",
         "official_calendar_url": "https://www.evenemangstockholm.se/karta",
         "discovery_urls": [
@@ -1485,6 +1442,54 @@
         "source_packet": "research/source-packets/tickster-stockholm.json",
         "attempts": 2,
         "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T11:57:05.881Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "attempted_urls": [],
+          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.",
+          "leads": [
+            {
+              "url": "https://nattljud.se/en",
+              "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://nattljud.se/en",
+              "finding": "Date-grouped index provides the above candidates and date/genre/venue controls; displayed list is capped at 200.",
+              "checked_at": "2026-12-06T11:57:05.881Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ]
+        },
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 3,
+        "last_obstacle": "Need remaining date slice and organizer originals.",
         "priority_lane": "completion"
       },
       {
@@ -4471,49 +4476,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "nattljud",
-          "official_calendar_url": "https://nattljud.se/en",
-          "discovery_urls": [
-            "https://nattljud.se/en"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "examined_listing_pages": [
-              "https://nattljud.se/en"
-            ],
-            "unresolved_relevant_leads": [
-              "https://nattljud.se/en"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-05T17:55:18.041Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://nattljud.se/en"
-            ],
-            "attempted_urls": [],
-            "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
-            "leads": [
-              {
-                "url": "https://nattljud.se/en",
-                "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
-                "checked_at": "2026-12-05T17:55:18.041Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://nattljud.se/en"
-            ]
-          },
-          "source_packet": "research/source-packets/nattljud.json",
-          "attempts": 2,
-          "last_obstacle": "Incomplete rendered scope or original details.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "evenemangstockholm",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
           "discovery_urls": [
@@ -4599,6 +4561,54 @@
           "source_packet": "research/source-packets/tickster-stockholm.json",
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "nattljud",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "examined_listing_pages": [
+              "https://nattljud.se/en"
+            ],
+            "unresolved_relevant_leads": [
+              "https://nattljud.se/en"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:50:07+01:00",
+            "latest_followup_at": "2026-12-06T11:57:05.881Z",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [
+              "https://nattljud.se/en"
+            ],
+            "attempted_urls": [],
+            "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.",
+            "leads": [
+              {
+                "url": "https://nattljud.se/en",
+                "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+                "checked_at": "2026-12-05T17:55:18.041Z"
+              },
+              {
+                "url": "https://nattljud.se/en",
+                "finding": "Date-grouped index provides the above candidates and date/genre/venue controls; displayed list is capped at 200.",
+                "checked_at": "2026-12-06T11:57:05.881Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://nattljud.se/en"
+            ]
+          },
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 3,
+          "last_obstacle": "Need remaining date slice and organizer originals.",
           "priority_lane": "completion"
         },
         {
@@ -6414,49 +6424,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "nattljud",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "examined_listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://nattljud.se/en"
-          ],
-          "attempted_urls": [],
-          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
-          "leads": [
-            {
-              "url": "https://nattljud.se/en",
-              "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
-              "checked_at": "2026-12-05T17:55:18.041Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://nattljud.se/en"
-          ]
-        },
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "evenemangstockholm",
         "official_calendar_url": "https://www.evenemangstockholm.se/karta",
         "discovery_urls": [
@@ -6542,6 +6509,54 @@
         "source_packet": "research/source-packets/tickster-stockholm.json",
         "attempts": 2,
         "last_obstacle": "Incomplete rendered scope or original details.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "nattljud",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "examined_listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:50:07+01:00",
+          "latest_followup_at": "2026-12-06T11:57:05.881Z",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://nattljud.se/en"
+          ],
+          "attempted_urls": [],
+          "finding": "Live listing exposes genre, date and venue filtering; 214 candidate links in discovery packet are not proof of window coverage. Public listing has extensive music genre options; date filtering and original organizer details remain outstanding.\nLive music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.\nCurrent index shows 490 December listings, 200 displayed events, chronological dates starting December 6. New candidate leads: December 10 Kalkatraz at Hus 7, Vanessa Wall vernissage at Nalen 17:00; December 11 Joshua Idehen at Slaktkyrkan and Nina Simone & Other Moods 2.0 at Biocafé Tellus. Original verification pending.",
+          "leads": [
+            {
+              "url": "https://nattljud.se/en",
+              "finding": "Live music index shows 576 December listings and date range inputs, genre filters; exact window listing and original venues still to be checked.",
+              "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://nattljud.se/en",
+              "finding": "Date-grouped index provides the above candidates and date/genre/venue controls; displayed list is capped at 200.",
+              "checked_at": "2026-12-06T11:57:05.881Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://nattljud.se/en"
+          ]
+        },
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 3,
+        "last_obstacle": "Need remaining date slice and organizer originals.",
         "priority_lane": "completion"
       },
       {
@@ -7034,11 +7049,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "aaefb0b21cee95161ca7cb5a60298c89ed3ad518174c6c39a6a2ec5e8cce9929",
+  "draft_sha256": "b9fee6691ba2788275208a0acf2f2b2e2762f8331ecbae1bfe1b531c323162d5",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T11:56:25.506527+00:00",
+  "generated_at": "2026-12-06T11:57:22.345858+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/index-2026-12-06T11-57-05-881Z.json"
+    ],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",
