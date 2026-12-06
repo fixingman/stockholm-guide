@@ -2390,6 +2390,23 @@
         "booking_status": "required_unverified",
         "notes": "Original host page opened this morning and exact date/time verified. Approval and inventory uncertainty explicitly retained."
       }
+    },
+    {
+      "source_id": "mdt",
+      "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+      "title": "Cultural Policy Gathering III — open dance class and symposium",
+      "dates": "9 Dec · open dance class 09:15–10:45; symposium 11:00–16:00",
+      "venue": "Höjden Studios, Älvsjö",
+      "price": "Open dance class free; symposium price not stated",
+      "description": "Open dance class followed by a gathering on dance, arts and cultural policy, with discussions and shared lunch.",
+      "booking": "Registration link for gathering; class open to all; capacity unverified",
+      "final_review": {
+        "checked_at": "2026-12-06T09:36:35.744Z",
+        "organizer_source_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Coorganizer original establishes exact date and both parts; no price or inventory inference."
+      }
     }
   ],
   "unavailable": [],
@@ -4249,6 +4266,12 @@
         "title": "Rules — The Release Party",
         "url": "https://luma.com/74k5fpqn",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "mdt",
+        "title": "Cultural Policy Gathering III — open dance class and symposium",
+        "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -5655,6 +5678,18 @@
           "https://luma.com/74k5fpqn"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/luma-stockholm/reconcile-events-20261206093614411.json"
+      },
+      {
+        "source_id": "mdt",
+        "checked_at": "2026-12-06T09:36:35.744Z",
+        "finding": "Verified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.",
+        "candidate_urls": [
+          "https://mdtsthlm.se/kalender",
+          "https://mdtsthlm.se/kommande",
+          "https://mdtsthlm.se/en/calendar",
+          "https://hojden.house/en/events/cultural-policy-gathering-iii"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/mdt/reconcile-events-20261206093635744.json"
       }
     ],
     "checkpoint_receipts": {
@@ -6143,6 +6178,12 @@
         "source_id": "luma-stockholm",
         "checked_at": "2026-12-06T09:36:14.411Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/mdt/reconcile-events-20261206093635744.json": {
+        "sha256": "79736cbbd98a46359a778d37f41ae4633cbd157e2962e912331bd1f181a1849f",
+        "source_id": "mdt",
+        "checked_at": "2026-12-06T09:36:35.744Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -6169,8 +6210,8 @@
         "last_obstacle": ""
       },
       "mdt": {
-        "count": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme."
+        "count": 3,
+        "last_obstacle": "Registered official calendar inaccessible in both languages."
       },
       "dansens-hus": {
         "count": 5,
@@ -6828,7 +6869,7 @@
           "https://mdtsthlm.se/en/calendar",
           "https://mdtsthlm.se/cultural-policy-gathering-iii"
         ],
-        "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+        "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.\nVerified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.",
         "leads": [
           {
             "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
@@ -6839,15 +6880,34 @@
             "url": "https://mdtsthlm.se/kalender",
             "finding": "Actual direct retry: URL not accessible via web tool.",
             "checked_at": "2026-12-05T17:49:30.225Z"
+          },
+          {
+            "url": "https://mdtsthlm.se/kalender",
+            "finding": "Direct calendar open unavailable; indexed result shows December 2026 and Dec2 First Run.",
+            "checked_at": "2026-12-06T09:36:35.744Z"
+          },
+          {
+            "url": "https://mdtsthlm.se/kommande",
+            "finding": "Direct upcoming page unavailable; indexed results indicate Dec9 Cultural Policy Gathering III.",
+            "checked_at": "2026-12-06T09:36:35.744Z"
+          },
+          {
+            "url": "https://mdtsthlm.se/en/calendar",
+            "finding": "English calendar inaccessible.",
+            "checked_at": "2026-12-06T09:36:35.744Z"
+          },
+          {
+            "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+            "finding": "Original coorganizer page explicitly confirms Dec9 2026 at Höjden Studios in Älvsjö, open dance class 9:15–10:45 free and open to all; symposium 11–16, registration requested, lunch/fika included; MDT, Höjden and Danscentrum named.",
+            "checked_at": "2026-12-06T09:36:35.744Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://mdtsthlm.se/kalender",
           "https://mdtsthlm.se/kommande",
-          "https://mdtsthlm.se/en/calendar",
-          "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          "https://mdtsthlm.se/en/calendar"
         ],
-        "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        "latest_followup_at": "2026-12-06T09:36:35.744Z"
       },
       "dansens-hus": {
         "checked_at": "2026-12-04T13:42:58+01:00",
