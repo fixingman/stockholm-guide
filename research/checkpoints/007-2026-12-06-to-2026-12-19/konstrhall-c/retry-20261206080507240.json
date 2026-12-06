@@ -1,0 +1,29 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "konstrhall-c",
+  "checked_at": "2026-12-06T08:05:07.240Z",
+  "finding": "Fresh direct read redirects to www and returns only Loading...; exact-domain December 2026 exhibition search returned no results. No inventory inferred.",
+  "listing_pages": [
+    "https://konsthallc.se/",
+    "https://www.konsthallc.se/"
+  ],
+  "leads": [
+    {
+      "url": "https://konsthallc.se/",
+      "finding": "Redirect to www; one-line Loading... response.",
+      "checked_at": "2026-12-06T08:05:07.240Z"
+    },
+    {
+      "url": "https://www.konsthallc.se/",
+      "finding": "Rendered text contains only Loading...; no dates or events.",
+      "checked_at": "2026-12-06T08:05:07.240Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://konsthallc.se/"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "JS-rendered calendar unavailable; domain-restricted alternative search returned no results."
+}
