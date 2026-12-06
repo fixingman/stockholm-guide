@@ -68,6 +68,22 @@ class LifecycleTests(unittest.TestCase):
         self.assertEqual(self.draft.read_bytes(),before)
         self.assertEqual(prepare(self.root,self.now+timedelta(days=3))["action"],"INITIALIZED")
 
+    def test_delivered_owner_window_does_not_block_thursday_preparation(self):
+        d=json.loads(self.draft.read_text())
+        d.update(issue_number="007",window_start="2026-12-06",window_end="2026-12-19")
+        self.draft.write_text(json.dumps(d))
+        original=self.draft.read_bytes()
+        next_thursday=self.now+timedelta(days=7)
+        self.assertEqual(prepare(self.root,next_thursday)["action"],"PROTECTED_OWNER_DRAFT")
+        (self.root/"issues/owner-rehearsal-history.json").write_text(json.dumps({"records":[{
+            "issue_number":"007","window_start":"2026-12-06","window_end":"2026-12-19",
+            "delivery_verified":True,"source_commit_sha":"a"*40,"html_sha256":"b"*64}]}))
+        result=prepare(self.root,next_thursday)
+        self.assertEqual(result["action"],"INITIALIZED")
+        self.assertEqual(result["queue"]["issue_number"],"008")
+        self.assertEqual((self.root/result["archive"]).read_bytes(),original)
+        self.assertEqual(self.current.read_bytes(),self.current_bytes)
+
     def test_already_published(self):
         c=json.loads(self.current.read_text())
         c.update(window_start="2026-12-06",window_end="2026-12-19",issue_number="007")
