@@ -1,0 +1,43 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "eken-marknad",
+  "checked_at": "2026-12-06T00:37:59.098Z",
+  "finding": "Market dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.",
+  "listing_pages": [
+    "https://www.ekenmarknad.se/",
+    "https://www.fallan.nu/whats-on"
+  ],
+  "leads": [
+    {
+      "url": "https://www.ekenmarknad.se/",
+      "finding": "Organizer website opened again; no readable content returned.",
+      "checked_at": "2026-12-06T00:37:59.098Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+      "finding": "Venue date header Dec 6 11–16; body Sunday Dec 5 12–16. Conflict.",
+      "checked_at": "2026-12-06T00:37:59.098Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
+      "finding": "Venue date header and body Dec 12 11–17 agree.",
+      "checked_at": "2026-12-06T00:37:59.098Z"
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "finding": "Venue date header Dec 13 11–17; body Sunday Dec 13 12–16. Conflict.",
+      "checked_at": "2026-12-06T00:37:59.098Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://www.ekenmarknad.se/",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
+  ],
+  "resolved_urls": [
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2"
+  ],
+  "last_obstacle": "Need current organizer confirmation of Sunday hours and full market programme."
+}
