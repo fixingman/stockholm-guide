@@ -6643,6 +6643,59 @@
           "https://stockholm-events.com/"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/indexed-2026-12-06T12-50-06-406Z.json"
+      },
+      {
+        "source_id": "eken-marknad",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "finding": "Direct organizer site zero readable lines. Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header. Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
+        "candidate_urls": [
+          "https://www.ekenmarknad.se/",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+          "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/eken-marknad/followup-2026-12-06T12-50-52-170Z.json"
+      },
+      {
+        "source_id": "mdt",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "finding": "Direct open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window. Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
+        "candidate_urls": [
+          "https://mdtsthlm.se/kalender",
+          "https://mdtsthlm.se/kommande"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/mdt/followup-2026-12-06T12-50-52-170Z.json"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "finding": "Week 51 shows 27 listings, 25 free, through Dec 19. Includes Dec 14 3D workshop, Dec 16 Designer Games Night, Dec 19 Creativity & Computation; waitlist flags on Town Hall, AI & education and Build Your Best Year. Organizer registration open; Cartographers game at Dotter Voltaire, date absent from rendered original, conflicting index dates need resolution. Organizer confirms Dec 19 2026 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity/technology discussion, fika available to purchase, RSVP requested. Original workshop page opened; session details still to verify.",
+        "candidate_urls": [
+          "https://startskott.com/vecka/2026-v51",
+          "https://luma.com/h8cyycpl",
+          "https://www.meetup.com/creativity-computation-hi-5-cc/events/317702442/",
+          "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/followup-2026-12-06T12-50-52-170Z.json"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "finding": "Upcoming view exposes one Short Film Night card. Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.",
+        "candidate_urls": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://luma.com/sxlpk2ip"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/followup-2026-12-06T12-50-52-170Z.json"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "finding": "Remaining dates Dec 6–13; links to original festival. Organizer confirms Dec 5–13 2026, free, 19 light artworks in city centre and Tensta.",
+        "candidate_urls": [
+          "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+          "https://www.nobelprizemuseum.se/nobel-week-lights/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/followup-2026-12-06T12-50-52-170Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7191,6 +7244,36 @@
         "source_id": "stockholm-events-cross-index",
         "checked_at": "2026-12-06T12:50:06.406Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/eken-marknad/followup-2026-12-06T12-50-52-170Z.json": {
+        "sha256": "888782998d65c761301ea9ccfc536d799180f8f3c6448f2ac79a9d217f53ab43",
+        "source_id": "eken-marknad",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/mdt/followup-2026-12-06T12-50-52-170Z.json": {
+        "sha256": "c402109f254540df7bad526c6809e7c54029c4a4ffe3b914483d466e3b4295a1",
+        "source_id": "mdt",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/followup-2026-12-06T12-50-52-170Z.json": {
+        "sha256": "4964e2f7183296b283534ecfbb6cb6dfbb7a126bbafe30b921745c4b8df24e64",
+        "source_id": "startskott-stockholm",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/followup-2026-12-06T12-50-52-170Z.json": {
+        "sha256": "f0d20eadb0d62368a722cc6cc9200933aa2b167490490ff6ea6629706ffa4e6d",
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/visit-stockholm/followup-2026-12-06T12-50-52-170Z.json": {
+        "sha256": "a40ab425ed54300c571db4ec595f0d9f1de44970ecd63e0583c903d8129de9c1",
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-06T12:50:52.170Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7217,8 +7300,8 @@
         "last_obstacle": ""
       },
       "mdt": {
-        "count": 3,
-        "last_obstacle": "Registered official calendar inaccessible in both languages."
+        "count": 4,
+        "last_obstacle": "Calendar and upcoming page unavailable directly."
       },
       "dansens-hus": {
         "count": 5,
@@ -7265,8 +7348,8 @@
         "last_obstacle": ""
       },
       "visit-stockholm": {
-        "count": 3,
-        "last_obstacle": "Remaining scope or original event reconciliation needed."
+        "count": 4,
+        "last_obstacle": "Remaining date-filtered inventory and originals pending."
       },
       "konstrhall-c": {
         "count": 3,
@@ -7345,8 +7428,8 @@
         "last_obstacle": ""
       },
       "eken-marknad": {
-        "count": 4,
-        "last_obstacle": "Original organizer page unreadable and venue remains internally inconsistent."
+        "count": 5,
+        "last_obstacle": "Conflicting times/dates and inaccessible organizer."
       },
       "klubb-kaprifol": {
         "count": 2,
@@ -7365,8 +7448,8 @@
         "last_obstacle": "Six venue confirmations outstanding."
       },
       "thirdplace-stockholm": {
-        "count": 6,
-        "last_obstacle": "Incomplete organizer calendars, possible additional recurring activities."
+        "count": 7,
+        "last_obstacle": "Calendar shows stale September event; other December events known from category indexes, exhaustive inventory not established."
       },
       "ronnells-antikvariat": {
         "count": 1,
@@ -7389,8 +7472,8 @@
         "last_obstacle": ""
       },
       "startskott-stockholm": {
-        "count": 2,
-        "last_obstacle": "Week51 and remaining distinct cards not reviewed."
+        "count": 3,
+        "last_obstacle": "Remaining individual leads and duplicate reconciliation."
       }
     },
     "index_checks": {
@@ -7876,7 +7959,7 @@
           "https://mdtsthlm.se/en/calendar",
           "https://mdtsthlm.se/cultural-policy-gathering-iii"
         ],
-        "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.\nVerified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.",
+        "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.\nVerified public coorganizer event and resolved its date; registered venue calendar still inaccessible. Do not count as a full review.\nDirect open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window. Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
         "leads": [
           {
             "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
@@ -7907,6 +7990,16 @@
             "url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
             "finding": "Original coorganizer page explicitly confirms Dec9 2026 at Höjden Studios in Älvsjö, open dance class 9:15–10:45 free and open to all; symposium 11–16, registration requested, lunch/fika included; MDT, Höjden and Danscentrum named.",
             "checked_at": "2026-12-06T09:36:35.744Z"
+          },
+          {
+            "url": "https://mdtsthlm.se/kalender",
+            "finding": "Direct open inaccessible; indexed calendar crawled four days ago mentions Dec 2 outside window.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://mdtsthlm.se/kommande",
+            "finding": "Direct open inaccessible; indexed copy mentions Cultural Policy Gathering III part 2 Dec 9 2026; details unverified.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -7914,7 +8007,7 @@
           "https://mdtsthlm.se/kommande",
           "https://mdtsthlm.se/en/calendar"
         ],
-        "latest_followup_at": "2026-12-06T09:36:35.744Z"
+        "latest_followup_at": "2026-12-06T12:50:52.170Z"
       },
       "dansens-hus": {
         "checked_at": "2026-12-04T13:42:58+01:00",
@@ -8673,10 +8766,11 @@
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://www.visitstockholm.com/events/",
-          "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+          "https://www.visitstockholm.com/events/nobel-week-lights-2/next/"
         ],
         "attempted_urls": [],
-        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.\nOfficial current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
+        "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.\nOfficial current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.\nRemaining dates Dec 6–13; links to original festival. Organizer confirms Dec 5–13 2026, free, 19 light artworks in city centre and Tensta.",
         "leads": [
           {
             "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
@@ -8715,16 +8809,25 @@
             "url": "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19",
             "finding": "Official current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
             "checked_at": "2026-12-05T17:56:23.676Z"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "finding": "Remaining dates Dec 6–13; links to original festival.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://www.nobelprizemuseum.se/nobel-week-lights/",
+            "finding": "Organizer confirms Dec 5–13 2026, free, 19 light artworks in city centre and Tensta.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
           "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
           "https://upplev.stockholm/aktuellt/?pl=434&t=event",
           "https://www.visitstockholm.com/events/",
           "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
         ],
-        "latest_followup_at": "2026-12-05T17:56:23.676Z"
+        "latest_followup_at": "2026-12-06T12:50:52.170Z"
       },
       "konstrhall-c": {
         "checked_at": "2026-12-04T13:45:23+01:00",
@@ -10342,7 +10445,7 @@
       },
       "eken-marknad": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-06T00:53:05.512Z",
+        "latest_followup_at": "2026-12-06T12:50:52.170Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -10352,7 +10455,7 @@
         "attempted_urls": [
           "https://www.ekenmarknad.se/"
         ],
-        "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.\nActual direct retry: zero readable lines. Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch. Dec 12 header/body agree 11–17; door tickets. Dec 13 header 11–17; body 12–16. Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours. Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
+        "finding": "Official domain returned no readable lines. Fållan and Slakthusguiden market listings conflict on hours; source identity and individual market dates not yet reconciled.\nOfficial site opens but supplies zero readable lines. Fållan official calendar lists 6 Dec 11–16, 12 and 13 Dec 11–17. Other public guides give Sunday hours 12–16; no organizer confirmation obtained. Do not select one conflicting time as verified.\nMarket dates corroborated by original venue listings, but exact Sunday hours are contradictory and organizer page remains unreadable. Saturday hours corroborated within venue page. Not claiming full source completion or confirmed Sunday times.\nActual direct retry: zero readable lines. Dec 6 2026 header 11–16; body Sunday Dec 5 12–16, mismatch. Dec 12 header/body agree 11–17; door tickets. Dec 13 header 11–17; body 12–16. Indexed city tourism date range 5–13 Dec 2026; no independent original confirmation of hours. Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.\nDirect organizer site zero readable lines. Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header. Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
         "leads": [
           {
             "url": "https://www.ekenmarknad.se/",
@@ -10413,6 +10516,21 @@
             "url": "https://www.mitti.se/nyheter/tva-helger-med-julmarknad-i-slaktis-6.3.395641.8b6ae2eb4b",
             "finding": "Secondary news search result quotes dates 5–6 and 12–13 Dec, 12–17; differs from venue.",
             "checked_at": "2026-12-06T00:53:05.512Z"
+          },
+          {
+            "url": "https://www.ekenmarknad.se/",
+            "finding": "Direct organizer site zero readable lines.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
+            "finding": "Venue listing header Dec 6, 2026, Förbindelsehallen, 11–16; body dates Dec 4/5 conflict with weekday/date and header.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+            "finding": "Header Dec 13, 2026, venue Förbindelsehallen; header 11–17 conflicts with body Sunday Dec 13 12–16. Body confirms Dec 12/13 and tickets at door.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
           }
         ],
         "unresolved_relevant_leads": [
@@ -10773,7 +10891,7 @@
           "https://www.third-place.se/events",
           "https://luma.com/user/ThirdPlaceSTHLM"
         ],
-        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.\nDirect current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.",
+        "finding": "Organizer Luma calendar showed two upcoming cards, both original pages opened. Show & Tell gives 18:30–21:00, suggested 50 SEK, Rödabergsgatan 11/11a, but no readable calendar date; Short Film Night body explicitly says Sep 24, outside December window, despite current card. No confirmed in-window candidate; do not close while missing date.\nCurrent organizer calendar displays only Short Film Night under upcoming; entire rendered event list checked. Show & Tell now explicitly marked Past Event; exclude. Short Film Night body explicitly dated September 24, 18:30–21:00, outside window; exclude despite upcoming index label.\nCross-index correction: ThirdPlace organizer calendar was reviewed but Luma arts index exposes two additional organizer-hosted events not appearing on that calendar. Original pages confirm Mina Dastanian Dec11 from 18:00 and Passing and Departing Dec12 17:00 200 SEK. Previous no-fit review is limited to configured calendar; cross-index findings require reconciliation, not silent overwrite.\nVenue calendar and host profile checked, plus original details for four in-window events identified through cross-index search. Two already in pool under Luma; two new events submitted without duplicates. Previous no-fit record contradicted by actual host-published details. Official lists demonstrably incomplete; canonical review requires explicit correction, not overwrite of accepted packet.\nFour host event pages rechecked directly; all remain listed. Both official indexes still omit those dates. Alternative search did not establish complete scope; recurring salon on Dec 17 remains a lead, not confirmed. No new duplicate events added.\nDirect current recheck of all four original host pages confirms event identity and public registration/ticket offers; no inventory claim. Registered organizer calendar and venue calendar both still omit the four, so full window completeness not established. Search also surfaces Tech Thursday and recurring Salon, requiring date checks.\nUpcoming view exposes one Short Film Night card. Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.",
         "leads": [
           {
             "url": "https://luma.com/h8yk8xjp",
@@ -10919,12 +11037,22 @@
             "url": "https://luma.com/zuvtt6em",
             "finding": "Mobini and Ron Saha hosts, Saturday Dec 19 19:00–01:00, 120 SEK ticket option.",
             "checked_at": "2026-12-06T08:56:02.197Z"
+          },
+          {
+            "url": "https://luma.com/ThirdPlaceSTHLM",
+            "finding": "Upcoming view exposes one Short Film Night card.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://luma.com/sxlpk2ip",
+            "finding": "Host description explicitly dates event Thursday 24 September 18:30–21:00, outside issue; not evidence of December recurring session.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://luma.com/ThirdPlaceSTHLM"
         ],
-        "latest_followup_at": "2026-12-06T08:56:02.197Z"
+        "latest_followup_at": "2026-12-06T12:50:52.170Z"
       },
       "ronnells-antikvariat": {
         "checked_at": "2026-12-05T17:45:29.686Z",
@@ -11304,9 +11432,10 @@
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://startskott.com/vad-hander-i-stockholm",
-          "https://startskott.com/event-stockholm-nasta-vecka"
+          "https://startskott.com/event-stockholm-nasta-vecka",
+          "https://startskott.com/vecka/2026-v51"
         ],
-        "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.\nWeek50 discovery refreshed and two cross-listed original leads inspected; partial only.",
+        "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.\nWeek50 discovery refreshed and two cross-listed original leads inspected; partial only.\nWeek 51 shows 27 listings, 25 free, through Dec 19. Includes Dec 14 3D workshop, Dec 16 Designer Games Night, Dec 19 Creativity & Computation; waitlist flags on Town Hall, AI & education and Build Your Best Year. Organizer registration open; Cartographers game at Dotter Voltaire, date absent from rendered original, conflicting index dates need resolution. Organizer confirms Dec 19 2026 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity/technology discussion, fika available to purchase, RSVP requested. Original workshop page opened; session details still to verify.",
         "leads": [
           {
             "url": "https://startskott.com/vad-hander-i-stockholm",
@@ -11327,14 +11456,36 @@
             "url": "https://luma.com/h8cyycpl",
             "finding": "Original Designer Games Night confirms venue and participatory board game but omits exact date in rendered text.",
             "checked_at": "2026-12-06T09:04:14.867Z"
+          },
+          {
+            "url": "https://startskott.com/vecka/2026-v51",
+            "finding": "Week 51 shows 27 listings, 25 free, through Dec 19. Includes Dec 14 3D workshop, Dec 16 Designer Games Night, Dec 19 Creativity & Computation; waitlist flags on Town Hall, AI & education and Build Your Best Year.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://luma.com/h8cyycpl",
+            "finding": "Organizer registration open; Cartographers game at Dotter Voltaire, date absent from rendered original, conflicting index dates need resolution.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317702442/",
+            "finding": "Organizer confirms Dec 19 2026 12:30–14:30 CET at Teaterbaren Kulturhuset, creativity/technology discussion, fika available to purchase, RSVP requested.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop",
+            "finding": "Original workshop page opened; session details still to verify.",
+            "checked_at": "2026-12-06T12:50:52.170Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://startskott.com/vad-hander-i-stockholm",
           "https://startskott.com/event-stockholm-nasta-vecka",
-          "https://luma.com/h8cyycpl"
+          "https://luma.com/h8cyycpl",
+          "https://startskott.com/vecka/2026-v51",
+          "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop"
         ],
-        "latest_followup_at": "2026-12-06T09:04:14.867Z"
+        "latest_followup_at": "2026-12-06T12:50:52.170Z"
       }
     }
   },
