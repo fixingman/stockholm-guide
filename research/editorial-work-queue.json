@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 49,
-    "reviewed_count": 27,
+    "reviewed_count": 28,
     "blocked_count": 0,
-    "pending_count": 22,
+    "pending_count": 21,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -30,6 +30,7 @@
       "index",
       "mint",
       "lumen-project",
+      "fallan",
       "kollektivet-livet",
       "stadsgardsterminalen",
       "bio-fagel-bla",
@@ -723,189 +724,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fallan",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-            "https://www.fallan.nu/whats-on/slakta-comedy"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "attempted_urls": [],
-          "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.\nOfficial Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.\nReopened full chronological calendar and three original concert/comedy details. Jonas page now readable (12 Dec doors 19, 18+, Ticketmaster); Cory Wong 17 Dec doors 19, 18+, Ticketmaster; Slakta Comedy 17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6, 18+, Tickster. Market time conflict unresolved. No ticket prices/inventory established.\nExhausted entire date slice and all six original details. Jonas and Cory showtimes and ticket prices established from linked ticket pages. Slakta event verified, price unknown. Market dates established, contradictory Sunday hours remain unresolved; no full review claimed. Candidate records retained in leads pending reconciliation.",
-          "leads": [
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "Dec 12 doors 19"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 11–17"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17 vs body 12–16"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "Dec 17 doors 19"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Header Dec 6 2026 11–16; body Sunday Dec 5 12–16; door tickets, no price, Förbindelsehallen; conflict unresolved.",
-              "checked_at": "2026-12-05T09:03:28+01:00"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "12 Dec 2026, doors 19:00, Fållan Hallgränd 19, 18+, Luger, Ticketmaster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "17 Dec 2026, doors 19:00, Fållan, 18+, All Things Live, Ticketmaster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6; 18+; art opening Namm, music PEWE, Tickster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on",
-              "finding": "Complete chronological list in window: Dec 6, 12, 13 Eken market; Dec 12 Jonas; Dec 17 Cory Wong and Slakta Comedy. Next event Dec 31.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 date header, 11–16; body says Sunday Dec 5, 12–16. Inconsistent dates/hours.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 header 11–17; body Saturday Dec 12 11–17.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17; body Sunday Dec 13 12–16; conflicting hours.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "Dec 12 doors 19, Fållan, age 18, organizer links Ticketmaster.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.ticketmaster.se/event/440586814",
-              "finding": "Dec 12 show 20:00; 500 SEK including service fee; ticket-selection interface, remaining inventory not established.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "Dec 17 doors 19, Fretboard Odyssey with guest musicians, age 18.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.ticketmaster.se/event/1556817079",
-              "finding": "Dec 17 show 20:00; 650 SEK standing including service fee; ticket-selection interface, no inventory guarantee.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "Dec 17 18:30–22:30, BAR15 Stora Skorstensgatan 6, age 18; stand-up, art and music.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
-              "finding": "Organizer-linked checkout inaccessible to web tool; exact ticket price and remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-            "https://www.fallan.nu/whats-on/slakta-comedy"
-          ],
-          "latest_followup_at": "2026-12-06T00:37:49.078Z"
-        },
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 4,
-        "last_obstacle": "Market hours conflict in venue pages; organizer site unreadable. Slakta ticket checkout inaccessible; price unknown.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "thirdplace-stockholm",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
@@ -1090,6 +908,51 @@
         "attempts": 6,
         "last_obstacle": "Incomplete organizer calendars, possible additional recurring activities.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
       },
       {
         "source_id": "eken-marknad",
@@ -2770,189 +2633,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fallan",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-            "https://www.fallan.nu/whats-on/slakta-comedy"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "attempted_urls": [],
-          "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.\nOfficial Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.\nReopened full chronological calendar and three original concert/comedy details. Jonas page now readable (12 Dec doors 19, 18+, Ticketmaster); Cory Wong 17 Dec doors 19, 18+, Ticketmaster; Slakta Comedy 17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6, 18+, Tickster. Market time conflict unresolved. No ticket prices/inventory established.\nExhausted entire date slice and all six original details. Jonas and Cory showtimes and ticket prices established from linked ticket pages. Slakta event verified, price unknown. Market dates established, contradictory Sunday hours remain unresolved; no full review claimed. Candidate records retained in leads pending reconciliation.",
-          "leads": [
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "Dec 12 doors 19"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 11–17"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17 vs body 12–16"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "Dec 17 doors 19"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Header Dec 6 2026 11–16; body Sunday Dec 5 12–16; door tickets, no price, Förbindelsehallen; conflict unresolved.",
-              "checked_at": "2026-12-05T09:03:28+01:00"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "12 Dec 2026, doors 19:00, Fållan Hallgränd 19, 18+, Luger, Ticketmaster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "17 Dec 2026, doors 19:00, Fållan, 18+, All Things Live, Ticketmaster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6; 18+; art opening Namm, music PEWE, Tickster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on",
-              "finding": "Complete chronological list in window: Dec 6, 12, 13 Eken market; Dec 12 Jonas; Dec 17 Cory Wong and Slakta Comedy. Next event Dec 31.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 date header, 11–16; body says Sunday Dec 5, 12–16. Inconsistent dates/hours.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 header 11–17; body Saturday Dec 12 11–17.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17; body Sunday Dec 13 12–16; conflicting hours.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "Dec 12 doors 19, Fållan, age 18, organizer links Ticketmaster.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.ticketmaster.se/event/440586814",
-              "finding": "Dec 12 show 20:00; 500 SEK including service fee; ticket-selection interface, remaining inventory not established.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "Dec 17 doors 19, Fretboard Odyssey with guest musicians, age 18.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.ticketmaster.se/event/1556817079",
-              "finding": "Dec 17 show 20:00; 650 SEK standing including service fee; ticket-selection interface, no inventory guarantee.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "Dec 17 18:30–22:30, BAR15 Stora Skorstensgatan 6, age 18; stand-up, art and music.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
-              "finding": "Organizer-linked checkout inaccessible to web tool; exact ticket price and remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-            "https://www.fallan.nu/whats-on/slakta-comedy"
-          ],
-          "latest_followup_at": "2026-12-06T00:37:49.078Z"
-        },
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 4,
-        "last_obstacle": "Market hours conflict in venue pages; organizer site unreadable. Slakta ticket checkout inaccessible; price unknown.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "thirdplace-stockholm",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
@@ -3139,6 +2819,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "eken-marknad",
         "official_calendar_url": "https://www.ekenmarknad.se/",
         "discovery_urls": [
@@ -3242,6 +2967,92 @@
         "source_packet": "research/source-packets/eken-marknad.json",
         "attempts": 4,
         "last_obstacle": "Original organizer page unreadable and venue remains internally inconsistent.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/",
+            "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:45:23+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event"
+          ],
+          "attempted_urls": [],
+          "finding": "Public landing page has date picker and 15 categories plus free/digital filters; initial visible popular/current highlights include Christmas market, Nobel Week Lights, Aqualumen, Lucia on Water and Nobel Lights winter kayak tour, among many other leads. This is not the full filtered Dec 6–19 listing. Need date-filtered category results and original organizers; broad index cannot be marked complete from landing page.\nTwo saved Visit Stockholm leads and linked original organizer pages read. Nobel Prize Museum confirms Nobel Week Lights Dec 5–13 2026, free, 19 installations in central Stockholm and Tensta. City calendar confirms Aqualumen Dec 6 16–22 and adds distinct Aqualumen + Radio Sauna Dec 12 and 13 16–22 at Kulturpontonen. Individual city detail pages and exact pool dedup remain, as does full Visit Stockholm date/category scope.\nOfficial current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Index lead"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+              "finding": "Dec 5–13 free light art festival, links to Nobel Prize Museum.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.nobelprizemuseum.se/nobel-week-lights/",
+              "finding": "Organizer confirms 5–13 Dec 2026, 19 artworks, city centre and Tensta, free entry.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+              "finding": "Dec 5–6 at Kulturpontonen, Liljeholmshamnen 4; video art free, sauna separately booked/paid.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+              "finding": "City calendar: Dec 6 Aqualumen 16–22; Dec 12 and 13 Aqualumen + Radio Sauna 16–22; individual details linked.",
+              "checked_at": "2026-12-05T17:44:06.662Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/",
+              "finding": "Official current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19",
+              "finding": "Official current index highlights Nobel Week Lights Dec5–13, Aqualumen Dec5–6, Nutcracker Dec7–Jan9 and Tensta light run Dec6. Date-filtered URL inaccessible; original organizer and complete scope pending.",
+              "checked_at": "2026-12-05T17:56:23.676Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/nobel-week-lights-2/next/",
+            "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
+            "https://upplev.stockholm/aktuellt/?pl=434&t=event",
+            "https://www.visitstockholm.com/events/",
+            "https://www.visitstockholm.com/events/?date_from=2026-12-06&date_to=2026-12-19"
+          ],
+          "latest_followup_at": "2026-12-05T17:56:23.676Z"
+        },
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 3,
+        "last_obstacle": "Remaining scope or original event reconciliation needed.",
         "priority_lane": "completion"
       }
     ],
@@ -3924,189 +3735,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "fallan",
-          "official_calendar_url": "https://www.fallan.nu/whats-on",
-          "discovery_urls": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "examined_listing_pages": [
-              "https://www.fallan.nu/whats-on"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "https://www.fallan.nu/whats-on/slakta-comedy"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:45:23+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://www.fallan.nu/whats-on"
-            ],
-            "attempted_urls": [],
-            "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.\nOfficial Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.\nReopened full chronological calendar and three original concert/comedy details. Jonas page now readable (12 Dec doors 19, 18+, Ticketmaster); Cory Wong 17 Dec doors 19, 18+, Ticketmaster; Slakta Comedy 17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6, 18+, Tickster. Market time conflict unresolved. No ticket prices/inventory established.\nExhausted entire date slice and all six original details. Jonas and Cory showtimes and ticket prices established from linked ticket pages. Slakta event verified, price unknown. Market dates established, contradictory Sunday hours remain unresolved; no full review claimed. Candidate records retained in leads pending reconciliation.",
-            "leads": [
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-                "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-                "finding": "Dec 12 doors 19"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-                "finding": "Dec 12 11–17"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-                "finding": "Dec 13 header 11–17 vs body 12–16"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/cory-wong",
-                "finding": "Dec 17 doors 19"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-                "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-                "finding": "Header Dec 6 2026 11–16; body Sunday Dec 5 12–16; door tickets, no price, Förbindelsehallen; conflict unresolved.",
-                "checked_at": "2026-12-05T09:03:28+01:00"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-                "finding": "12 Dec 2026, doors 19:00, Fållan Hallgränd 19, 18+, Luger, Ticketmaster link.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/cory-wong",
-                "finding": "17 Dec 2026, doors 19:00, Fållan, 18+, All Things Live, Ticketmaster link.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-                "finding": "17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6; 18+; art opening Namm, music PEWE, Tickster link.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on",
-                "finding": "Complete chronological list in window: Dec 6, 12, 13 Eken market; Dec 12 Jonas; Dec 17 Cory Wong and Slakta Comedy. Next event Dec 31.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-                "finding": "Dec 6 date header, 11–16; body says Sunday Dec 5, 12–16. Inconsistent dates/hours.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-                "finding": "Dec 12 header 11–17; body Saturday Dec 12 11–17.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-                "finding": "Dec 13 header 11–17; body Sunday Dec 13 12–16; conflicting hours.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-                "finding": "Dec 12 doors 19, Fållan, age 18, organizer links Ticketmaster.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.ticketmaster.se/event/440586814",
-                "finding": "Dec 12 show 20:00; 500 SEK including service fee; ticket-selection interface, remaining inventory not established.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/cory-wong",
-                "finding": "Dec 17 doors 19, Fretboard Odyssey with guest musicians, age 18.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.ticketmaster.se/event/1556817079",
-                "finding": "Dec 17 show 20:00; 650 SEK standing including service fee; ticket-selection interface, no inventory guarantee.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-                "finding": "Dec 17 18:30–22:30, BAR15 Stora Skorstensgatan 6, age 18; stand-up, art and music.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              },
-              {
-                "url": "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
-                "finding": "Organizer-linked checkout inaccessible to web tool; exact ticket price and remaining inventory unverified.",
-                "checked_at": "2026-12-06T00:37:49.078Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "https://www.fallan.nu/whats-on/slakta-comedy"
-            ],
-            "latest_followup_at": "2026-12-06T00:37:49.078Z"
-          },
-          "source_packet": "research/source-packets/fallan.json",
-          "attempts": 4,
-          "last_obstacle": "Market hours conflict in venue pages; organizer site unreadable. Slakta ticket checkout inaccessible; price unknown.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "mdt",
-          "official_calendar_url": "https://mdtsthlm.se/kalender",
-          "discovery_urls": [
-            "https://mdtsthlm.se/kalender"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-04T13:35:05+01:00",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [],
-            "attempted_urls": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://mdtsthlm.se/cultural-policy-gathering-iii"
-            ],
-            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-            "leads": [
-              {
-                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-              },
-              {
-                "url": "https://mdtsthlm.se/kalender",
-                "finding": "Actual direct retry: URL not accessible via web tool.",
-                "checked_at": "2026-12-05T17:49:30.225Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://mdtsthlm.se/kalender",
-              "https://mdtsthlm.se/kommande",
-              "https://mdtsthlm.se/en/calendar",
-              "https://hojden.house/en/events/cultural-policy-gathering-iii"
-            ],
-            "latest_followup_at": "2026-12-05T17:49:30.225Z"
-          },
-          "source_packet": "research/source-packets/mdt.json",
-          "attempts": 2,
-          "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "thirdplace-stockholm",
           "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
           "discovery_urls": [
@@ -4293,6 +3921,51 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "mdt",
+          "official_calendar_url": "https://mdtsthlm.se/kalender",
+          "discovery_urls": [
+            "https://mdtsthlm.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-04T13:35:05+01:00",
+            "window_start": "2026-12-06",
+            "window_end": "2026-12-19",
+            "listing_pages": [],
+            "attempted_urls": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://mdtsthlm.se/cultural-policy-gathering-iii"
+            ],
+            "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+            "leads": [
+              {
+                "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+                "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+                "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+              },
+              {
+                "url": "https://mdtsthlm.se/kalender",
+                "finding": "Actual direct retry: URL not accessible via web tool.",
+                "checked_at": "2026-12-05T17:49:30.225Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://mdtsthlm.se/kalender",
+              "https://mdtsthlm.se/kommande",
+              "https://mdtsthlm.se/en/calendar",
+              "https://hojden.house/en/events/cultural-policy-gathering-iii"
+            ],
+            "latest_followup_at": "2026-12-05T17:49:30.225Z"
+          },
+          "source_packet": "research/source-packets/mdt.json",
+          "attempts": 2,
+          "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "eken-marknad",
           "official_calendar_url": "https://www.ekenmarknad.se/",
           "discovery_urls": [
@@ -4397,9 +4070,7 @@
           "attempts": 4,
           "last_obstacle": "Original organizer page unreadable and venue remains internally inconsistent.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "visit-stockholm",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -4485,7 +4156,9 @@
           "attempts": 3,
           "last_obstacle": "Remaining scope or original event reconciliation needed.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "startskott-stockholm",
           "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -4822,9 +4495,7 @@
           "attempts": 3,
           "last_obstacle": "Calendar event inventory absent from rendered text; homepage is not exhaustive.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "richter-holtermann",
           "official_calendar_url": "https://www.richterholtermann.com/",
@@ -4884,7 +4555,9 @@
           "attempts": 3,
           "last_obstacle": "Official current programme inaccessible; secondary closing date insufficient for full review.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "opi-lab",
           "official_calendar_url": "https://www.of-public-interest.com/calendar",
@@ -5117,9 +4790,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "slakthusguiden",
           "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
@@ -5162,7 +4833,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "meetup-stockholm",
           "official_calendar_url": "https://www.meetup.com/find/se--stockholm/",
@@ -5300,7 +4973,7 @@
         }
       ]
     ],
-    "actionable_count": 22,
+    "actionable_count": 21,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -5308,7 +4981,6 @@
       "stockholm-filmfestival",
       "visit-stockholm",
       "konstrhall-c",
-      "fallan",
       "nattljud",
       "resident-advisor",
       "evenemangstockholm",
@@ -6005,189 +5677,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fallan",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "examined_listing_pages": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-            "https://www.fallan.nu/whats-on/slakta-comedy"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:45:23+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "attempted_urls": [],
-          "finding": "Chronological all-events index includes six in-window entries Dec 6, 12 (two), 13, 17 (two), then Dec 31 and 2027. All six organizer detail URLs read. Jonas Lundqvist Dec 12 doors 19, Cory Wong Dec 17 doors 19, Slakta Comedy Dec 17 18:30–22:30 BAR15. Three market detail pages have dated 2026 header consistent with listing but copied body conflicts on Dec 6 and Dec 13 hours, with first weekend wrong weekday/date. Organizer ticket link ekenmarknad.se returns no readable lines. Need reconcile market dates/hours with Eken original and dedup, plus ticket status. Do not mark full review while contradictory facts unresolved.\nOfficial Fållan market detail reopened: header Dec 6 2026, 11–16, Förbindelsehallen, all ages; body instead gives Sunday Dec 5 12–16 and Saturday Dec 4 11–17, then Dec 12/13; door tickets, no price. Date/time conflict remains; organizer confirmation needed. Jonas Lundqvist detail returned inaccessible.\nReopened full chronological calendar and three original concert/comedy details. Jonas page now readable (12 Dec doors 19, 18+, Ticketmaster); Cory Wong 17 Dec doors 19, 18+, Ticketmaster; Slakta Comedy 17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6, 18+, Tickster. Market time conflict unresolved. No ticket prices/inventory established.\nExhausted entire date slice and all six original details. Jonas and Cory showtimes and ticket prices established from linked ticket pages. Slakta event verified, price unknown. Market dates established, contradictory Sunday hours remain unresolved; no full review claimed. Candidate records retained in leads pending reconciliation.",
-          "leads": [
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 header 11–16; copied body says Sunday Dec 5 12–16"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "Dec 12 doors 19"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 11–17"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17 vs body 12–16"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "Dec 17 doors 19"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "Dec 17 18:30–22:30, BAR15 age 18+"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Header Dec 6 2026 11–16; body Sunday Dec 5 12–16; door tickets, no price, Förbindelsehallen; conflict unresolved.",
-              "checked_at": "2026-12-05T09:03:28+01:00"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "12 Dec 2026, doors 19:00, Fållan Hallgränd 19, 18+, Luger, Ticketmaster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "17 Dec 2026, doors 19:00, Fållan, 18+, All Things Live, Ticketmaster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "17 Dec 18:30–22:30, BAR15 Stora Skorstensgatan 6; 18+; art opening Namm, music PEWE, Tickster link.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on",
-              "finding": "Complete chronological list in window: Dec 6, 12, 13 Eken market; Dec 12 Jonas; Dec 17 Cory Wong and Slakta Comedy. Next event Dec 31.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-              "finding": "Dec 6 date header, 11–16; body says Sunday Dec 5, 12–16. Inconsistent dates/hours.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-              "finding": "Dec 12 header 11–17; body Saturday Dec 12 11–17.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-              "finding": "Dec 13 header 11–17; body Sunday Dec 13 12–16; conflicting hours.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/jonas-lundqvist",
-              "finding": "Dec 12 doors 19, Fållan, age 18, organizer links Ticketmaster.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.ticketmaster.se/event/440586814",
-              "finding": "Dec 12 show 20:00; 500 SEK including service fee; ticket-selection interface, remaining inventory not established.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/cory-wong",
-              "finding": "Dec 17 doors 19, Fretboard Odyssey with guest musicians, age 18.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.ticketmaster.se/event/1556817079",
-              "finding": "Dec 17 show 20:00; 650 SEK standing including service fee; ticket-selection interface, no inventory guarantee.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://www.fallan.nu/whats-on/slakta-comedy",
-              "finding": "Dec 17 18:30–22:30, BAR15 Stora Skorstensgatan 6, age 18; stand-up, art and music.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            },
-            {
-              "url": "https://secure.tickster.com/sv/ltwnp4z5rgczxz9/products",
-              "finding": "Organizer-linked checkout inaccessible to web tool; exact ticket price and remaining inventory unverified.",
-              "checked_at": "2026-12-06T00:37:49.078Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-2",
-            "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
-            "https://www.fallan.nu/whats-on/slakta-comedy"
-          ],
-          "latest_followup_at": "2026-12-06T00:37:49.078Z"
-        },
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 4,
-        "last_obstacle": "Market hours conflict in venue pages; organizer site unreadable. Slakta ticket checkout inaccessible; price unknown.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "mdt",
-        "official_calendar_url": "https://mdtsthlm.se/kalender",
-        "discovery_urls": [
-          "https://mdtsthlm.se/kalender"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-04T13:35:05+01:00",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [],
-          "attempted_urls": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://mdtsthlm.se/cultural-policy-gathering-iii"
-          ],
-          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
-          "leads": [
-            {
-              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
-              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
-              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
-            },
-            {
-              "url": "https://mdtsthlm.se/kalender",
-              "finding": "Actual direct retry: URL not accessible via web tool.",
-              "checked_at": "2026-12-05T17:49:30.225Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://mdtsthlm.se/kalender",
-            "https://mdtsthlm.se/kommande",
-            "https://mdtsthlm.se/en/calendar",
-            "https://hojden.house/en/events/cultural-policy-gathering-iii"
-          ],
-          "latest_followup_at": "2026-12-05T17:49:30.225Z"
-        },
-        "source_packet": "research/source-packets/mdt.json",
-        "attempts": 2,
-        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "thirdplace-stockholm",
         "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
         "discovery_urls": [
@@ -6372,6 +5861,51 @@
         "attempts": 6,
         "last_obstacle": "Incomplete organizer calendars, possible additional recurring activities.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "mdt",
+        "official_calendar_url": "https://mdtsthlm.se/kalender",
+        "discovery_urls": [
+          "https://mdtsthlm.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-04T13:35:05+01:00",
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-19",
+          "listing_pages": [],
+          "attempted_urls": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/cultural-policy-gathering-iii"
+          ],
+          "finding": "Primary calendar direct open twice returned URL not accessible; Swedish programme, English calendar and event detail also inaccessible. Alternate public search surfaced indexed calendar with Dec 9 Cultural Policy Gathering III and coorganizer Höjden official event detail, read in full: Dec 9 11–16, Höjden studios Älvsjö, registration link, preceding open dance class 9:15–10:45 free; industry-focused symposium. Cannot establish complete MDT calendar window from index snippet; registration/fit unresolved. Preserve as partial, not completed or definitively blocked.\nRetried registered official calendar; web tool reports URL not accessible. Existing alternate coorganizer detail evidence remains unchanged; no full-window confirmation.",
+          "leads": [
+            {
+              "url": "https://mdtsthlm.se/cultural-policy-gathering-iii",
+              "alternative_url": "https://hojden.house/en/events/cultural-policy-gathering-iii",
+              "finding": "Coorganizer confirms MDT, Danscentrum, Höjden; Dec 9 11–16, open class 9:15–10:45 free; registration form linked. Venue and target audience described."
+            },
+            {
+              "url": "https://mdtsthlm.se/kalender",
+              "finding": "Actual direct retry: URL not accessible via web tool.",
+              "checked_at": "2026-12-05T17:49:30.225Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/calendar",
+            "https://hojden.house/en/events/cultural-policy-gathering-iii"
+          ],
+          "latest_followup_at": "2026-12-05T17:49:30.225Z"
+        },
+        "source_packet": "research/source-packets/mdt.json",
+        "attempts": 2,
+        "last_obstacle": "Official calendar inaccessible; need alternate official programme.",
+        "priority_lane": "discovery"
       },
       {
         "source_id": "eken-marknad",
@@ -7377,11 +6911,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "37104f6c805441c345882242a4397eeb0760f649bf656166493c22baf0fef19f",
+  "draft_sha256": "7e8a3af2579ebcc97e479be50bc2e07a660623cde92115d34de7792004975971",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T09:15:50.071521+00:00",
+  "generated_at": "2026-12-06T09:34:32.707349+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/fallan/manual-full-20261206093417408.json"
+    ],
     "rejected": [
       {
         "path": "research/checkpoints/007-2026-12-06-to-2026-12-19/fotografiska/manual-full-20261205174823649.json",
@@ -7390,6 +6926,6 @@
     ]
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-06T09:03:55.873101+00:00",
+  "closure_since": "2026-12-06T09:34:32.707349+00:00",
   "stalled": false
 }
