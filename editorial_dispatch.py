@@ -9,7 +9,7 @@ from pathlib import Path
 from editorial_pool_audit import audit as pool_audit
 from source_coverage import audit as source_audit, timestamp
 
-def make_dispatch(result, draft, raw, current, registry, now):
+def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
     q = result["queue"]
     release = datetime.fromisoformat(result["planned_publication"])
     end = (release + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
@@ -44,7 +44,7 @@ def make_dispatch(result, draft, raw, current, registry, now):
                      "next_action":"Open first_page_url and persist actual new evidence before more research.",
                      "packet_directory":f"research/checkpoints/{q['issue_number']}-{q['window_start']}-to-{q['window_end']}/{sid}/"})
     planning = source_audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
-    pool = pool_audit(draft)
+    pool = pool_audit(draft, root=root)
     return {"issue_number":q["issue_number"],"window_start":q["window_start"],"window_end":q["window_end"],
             "action":result["action"],"planned_publication":result["planned_publication"],
             "active_until":end.isoformat(),"generated_at":now.isoformat(),
@@ -60,5 +60,5 @@ def write_dispatch(root, result, now):
     root=Path(root)
     raw=(root/"issues/next-draft.json").read_bytes()
     load=lambda path:json.loads((root/path).read_text(encoding="utf-8"))
-    dispatch=make_dispatch(result,json.loads(raw),raw,load("issues/current.json"),load("discovery_sources.json"),now)
+    dispatch=make_dispatch(result,json.loads(raw),raw,load("issues/current.json"),load("discovery_sources.json"),now,root=root)
     (root/"research/editorial-dispatch.json").write_text(json.dumps(dispatch,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

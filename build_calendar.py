@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from editorial_scanning import enhance, has_verified_last_chance
 from calendar_ical import filename as ical_filename, PUBLIC_BASE
+from editorial_pool_audit import has_event_provenance
 
 ROOT = Path(__file__).resolve().parent
 TZ = ZoneInfo("Europe/Stockholm")
@@ -40,7 +41,7 @@ def https_url(value):
         return False
 
 
-def calendar_extra_approved(entry, issue):
+def calendar_extra_approved(entry, issue, *, root=None):
     """Only original, dated editorial evidence may populate calendar-only listings.
 
     The source probe/checklist is not a review. Its unverified candidate links
@@ -64,13 +65,7 @@ def calendar_extra_approved(entry, issue):
         return False
     if entry.get("event_start") and timestamp(entry["event_start"]) is None:
         return False
-    scans = (issue.get("research_coverage") or {}).get("source_scans") or []
-    return any(
-        row.get("source_id") == source_id
-        and row.get("status") == "reviewed_leads"
-        and url in (row.get("candidate_urls") or [])
-        for row in scans if isinstance(row, dict)
-    )
+    return has_event_provenance(issue, entry, root=root if root is not None else ROOT)
 
 
 

@@ -53,6 +53,19 @@ def sample():
 
 
 class CalendarTests(unittest.TestCase):
+    def test_partial_source_calendar_provenance_and_existing_freshness(self):
+        from build_calendar import calendar_extra_approved
+        from test_editorial_pool_audit import checkpoint_fixture
+        with tempfile.TemporaryDirectory() as temp:
+            issue, packet, path = checkpoint_fixture(Path(temp))
+            entry = issue["calendar_only_events"][0]
+            self.assertTrue(calendar_extra_approved(entry, issue, root=Path(temp)))
+            issue["published_at"] = "2026-12-10T09:00:00+01:00"
+            self.assertFalse(calendar_extra_approved(entry, issue, root=Path(temp)))
+            issue["published_at"] = "2026-12-06T09:00:00+01:00"
+            issue["research_coverage"]["checkpoint_receipts"].clear()
+            self.assertFalse(calendar_extra_approved(entry, issue, root=Path(temp)))
+
     def test_closing_dates_use_semantic_contrast_tokens(self):
         root = Path(__file__).resolve().parent
         css = (root / "calendar.css").read_text(encoding="utf-8")

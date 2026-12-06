@@ -28,9 +28,14 @@ jobs:
           python-version: '3.12'
       - name: Verify source-to-verified-pool-to-output regression tests
         run: python -m unittest test_editorial_pool_audit
+      - name: Load immutable original Issue 005 comparison fixture
+        run: |
+          git fetch --no-tags --depth=1 origin 4d49d2c56ee47dfba542ac367f06cce13f33dcfc
+          git show 4d49d2c56ee47dfba542ac367f06cce13f33dcfc:issues/current.json > /tmp/original-issue005.json
+          python -c 'import json; d=json.load(open("/tmp/original-issue005.json")); assert d["issue_number"]=="005" and not d.get("calendar_only_events")'
       - name: Demonstrate that the original published Issue 005 is rejected as an owner full-source rehearsal
         run: |
-          if python editorial_pool_audit.py --issue issues/current.json --comparison issues/current.json --report /tmp/known-bad-report.json; then
+          if python editorial_pool_audit.py --issue /tmp/original-issue005.json --comparison /tmp/original-issue005.json --report /tmp/known-bad-report.json; then
             echo 'ERROR: Original unchanged Issue 005 incorrectly passed'
             exit 1
           fi
@@ -44,7 +49,7 @@ jobs:
           PY
       - name: Require ACTUAL revised owner issue to differ and reconcile events across email and calendar
         run: |
-          python editorial_pool_audit.py --issue issues/owner-rehearsal-2026-11-22.json --comparison issues/current.json --report /tmp/rebuilt-owner-report.json
+          python editorial_pool_audit.py --issue issues/owner-rehearsal-2026-11-22.json --comparison /tmp/original-issue005.json --report /tmp/rebuilt-owner-report.json
           python - <<'PY'
           import json
           r=json.load(open('/tmp/rebuilt-owner-report.json'))
