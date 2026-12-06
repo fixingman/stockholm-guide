@@ -1,0 +1,64 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "frim-stockholm",
+  "checked_at": "2026-12-06T17:18:50.735Z",
+  "finding": "Two Larry's Corner FRIM leads independently matched to original venue pages. Dec 6 vernissage session already elapsed; no separate dated future event on venue page. Dec 19 venue lists different title, time and price; retain current original venue record, flag conflict. Four Khimaira partner listings still lack independent current organizer confirmation.",
+  "listing_pages": [
+    "https://frim-stockholm.se/en/events"
+  ],
+  "leads": [
+    {
+      "url": "https://larryscorner.nu/en/events/karl-bosson-brings-meaning-to-xmas",
+      "checked_at": "2026-12-06T17:18:50.735Z",
+      "finding": "Venue original Sunday Dec 6 Karl Bosson Christmas exhibition event; FRIM specifies 13:00, already elapsed. No future session on original page."
+    },
+    {
+      "url": "https://larryscorner.nu/en/events/pelle-and-henrik-and-who-knows-what-magic",
+      "checked_at": "2026-12-06T17:18:50.735Z",
+      "finding": "Venue original gives 19:31 and 200 SEK; FRIM lists 19:30 doors, 20:00 concert and 150 SEK under Pelle Westlin & Tvärvägen. Use venue title, time and price rather than merging conflicting details; recheck before release."
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/carl-boson",
+      "checked_at": "2026-12-06T17:18:50.735Z",
+      "finding": "Matched venue original Dec 6; exclude elapsed vernissage from remaining issue calendar."
+    },
+    {
+      "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+      "checked_at": "2026-12-06T17:18:50.735Z",
+      "finding": "Matched venue original Dec 19 Christmas special; organizer details take precedence; do not duplicate or claim unconfirmed lineup."
+    }
+  ],
+  "resolved_urls": [
+    "https://frim-stockholm.se/en/events/carl-boson",
+    "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen"
+  ],
+  "unresolved_relevant_leads": [
+    "https://frim-stockholm.se/en/events/anna-lindal-plays-hans-otte",
+    "https://frim-stockholm.se/en/events/hjulkonsert",
+    "https://frim-stockholm.se/en/events/skogen",
+    "https://frim-stockholm.se/en/events/makadam"
+  ],
+  "last_obstacle": "Four Khimaira December sessions lack independent organizer event page; venue's public programme stale.",
+  "events": [
+    {
+      "source_id": "frim-stockholm",
+      "url": "https://larryscorner.nu/en/events/pelle-and-henrik-and-who-knows-what-magic",
+      "title": "Pelle and Henrik — Christmas special at Larry's Corner",
+      "dates": "19 Dec · 19:31 (venue listing)",
+      "venue": "Larry's Corner, Stockholm",
+      "price": "200 SEK",
+      "description": "An intimate Christmas special featuring Pelle and Henrik; venue says programme still being determined.",
+      "booking": "See venue event page; capacity unverified",
+      "event_start": "2026-12-19T19:31:00+01:00",
+      "final_review": {
+        "checked_at": "2026-12-06T17:18:50.735Z",
+        "organizer_source_url": "https://larryscorner.nu/en/events/pelle-and-henrik-and-who-knows-what-magic",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Venue original gives 19:31 and 200 SEK; FRIM lists 19:30 doors, 20:00 concert and 150 SEK under Pelle Westlin & Tvärvägen. Use venue title, time and price rather than merging conflicting details; recheck before release."
+      }
+    }
+  ]
+}
