@@ -36,9 +36,23 @@ class DeliveryGuardTests(unittest.TestCase):
                              "https://fixingman.github.io/stockholm-guide/assets")
         report = assess(data, html)
         self.assertTrue(report["ready_for_delivery"], report["errors"])
-        self.assertIn("No unavailable events confirmed for this edition.", html)
+        self.assertNotIn("No unavailable events confirmed for this edition.", html)
+        self.assertNotIn("Unavailable / sold out", html)
         self.assertEqual(report["total_event_rows"], 22)
-        self.assertIn("Unavailable / sold out", report["section_titles"])
+        self.assertEqual(report["section_titles"], ["Top 3 picks", "New discoveries", "Worth reconsidering"])
+        self.assertIn(data["disclaimer"], html)
+        from email_client_qa import inspect_static
+        self.assertTrue(inspect_static(html)["ok"])
+        self.assertFalse(inspect_static(html.replace("New discoveries", "Wrong heading", 1))["ok"])
+        self.assertFalse(assess(self.data, html)["ready_for_delivery"])
+
+    def test_nonempty_unavailable_section_remains_visible(self):
+        from email_client_qa import inspect_static
+        report = assess(self.data, self.html)
+        self.assertTrue(report["ready_for_delivery"], report["errors"])
+        self.assertEqual(report["section_titles"][-1], "Unavailable / sold out")
+        self.assertEqual(len(report["section_titles"]), 4)
+        self.assertTrue(inspect_static(self.html)["ok"])
 
     def test_missing_unavailable_section_still_fails(self):
         data = json.loads(json.dumps(self.data))
