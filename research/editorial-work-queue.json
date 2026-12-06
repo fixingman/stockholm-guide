@@ -12,9 +12,9 @@
     "window_end": "2026-12-19",
     "stage": "CURATE",
     "registry_count": 49,
-    "reviewed_count": 22,
+    "reviewed_count": 23,
     "blocked_count": 0,
-    "pending_count": 27,
+    "pending_count": 26,
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
@@ -37,6 +37,7 @@
       "cyklopen",
       "ronnells-antikvariat",
       "filmform",
+      "arkdes-events",
       "thirdplace-stockholm"
     ],
     "blocked_ids": [],
@@ -788,66 +789,6 @@
         "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 2,
         "last_obstacle": "Remaining scope or original event reconciliation needed.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "examined_listing_pages": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2"
-          ],
-          "unresolved_relevant_leads": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2",
-            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
-            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2"
-          ],
-          "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
-          "leads": [
-            {
-              "url": "https://arkdes.se/en/calendar/",
-              "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
-              "checked_at": "2026-12-05T17:53:58.317Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2",
-            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
-            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
-          ],
-          "latest_followup_at": "2026-12-05T17:53:58.317Z"
-        },
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 1,
-        "last_obstacle": "Further original details and full-window coverage needed.",
         "priority_lane": "completion"
       },
       {
@@ -2665,66 +2606,6 @@
       ],
       [
         {
-          "source_id": "arkdes-events",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
-          "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-05T17:53:58.317Z",
-            "examined_listing_pages": [
-              "https://arkdes.se/en/calendar/",
-              "https://arkdes.se/en/calendar/?week_offset=1",
-              "https://arkdes.se/en/calendar/?week_offset=2"
-            ],
-            "unresolved_relevant_leads": [
-              "https://arkdes.se/en/calendar/",
-              "https://arkdes.se/en/calendar/?week_offset=1",
-              "https://arkdes.se/en/calendar/?week_offset=2",
-              "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
-              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
-              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
-              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
-              "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-05T17:53:58.317Z",
-            "window_start": "2026-12-06",
-            "window_end": "2026-12-19",
-            "listing_pages": [
-              "https://arkdes.se/en/calendar/",
-              "https://arkdes.se/en/calendar/?week_offset=1",
-              "https://arkdes.se/en/calendar/?week_offset=2"
-            ],
-            "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
-            "leads": [
-              {
-                "url": "https://arkdes.se/en/calendar/",
-                "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
-                "checked_at": "2026-12-05T17:53:58.317Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://arkdes.se/en/calendar/",
-              "https://arkdes.se/en/calendar/?week_offset=1",
-              "https://arkdes.se/en/calendar/?week_offset=2",
-              "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
-              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
-              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
-              "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
-              "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
-            ],
-            "latest_followup_at": "2026-12-05T17:53:58.317Z"
-          },
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 1,
-          "last_obstacle": "Further original details and full-window coverage needed.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "startskott-stockholm",
           "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
           "discovery_urls": [
@@ -2938,9 +2819,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "resident-advisor",
           "official_calendar_url": "https://ra.co/events/se/Stockholm",
@@ -2983,7 +2862,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "evenemangstockholm",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
@@ -3204,9 +3085,7 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "stadsgardsterminalen",
           "official_calendar_url": "https://stadsgardsterminalen.com/program/",
@@ -3251,7 +3130,9 @@
           "attempts": 2,
           "last_obstacle": "Incomplete rendered scope or original details.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "bio-fagel-bla",
           "official_calendar_url": "https://biofagelbla.se/program/",
@@ -3344,7 +3225,7 @@
         }
       ]
     ],
-    "actionable_count": 27,
+    "actionable_count": 26,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -3371,7 +3252,6 @@
       "sthlm-baile",
       "frim-stockholm",
       "moderna-museet-stockholm",
-      "arkdes-events",
       "cinemateket-stockholm",
       "startskott-stockholm"
     ],
@@ -4127,66 +4007,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "arkdes-events",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "examined_listing_pages": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2"
-          ],
-          "unresolved_relevant_leads": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2",
-            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
-            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-05T17:53:58.317Z",
-          "window_start": "2026-12-06",
-          "window_end": "2026-12-19",
-          "listing_pages": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2"
-          ],
-          "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
-          "leads": [
-            {
-              "url": "https://arkdes.se/en/calendar/",
-              "finding": "Current calendar and week of Dec 7–13 checked. Dec 8 Design Bar panel/workshop 17:30–19 free Swedish registration link; Dec 10–12 Unboxing 13–15 free drop-in, official details explicitly closed Dec 17–19; Dec 12 gingerbread awards 13–13:30. Week offset 2 served stale October snapshot, so second week needs direct dated review.",
-              "checked_at": "2026-12-05T17:53:58.317Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://arkdes.se/en/calendar/",
-            "https://arkdes.se/en/calendar/?week_offset=1",
-            "https://arkdes.se/en/calendar/?week_offset=2",
-            "https://arkdes.se/en/calendar/design-bar-hospitals-prisons-and-secure-youth-homes/",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-10",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-11",
-            "https://arkdes.se/en/calendar/unboxing/?recurring-date=2026-12-12",
-            "https://arkdes.se/en/calendar/gingerbread-house-2026-awards-ceremony/"
-          ],
-          "latest_followup_at": "2026-12-05T17:53:58.317Z"
-        },
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 1,
-        "last_obstacle": "Further original details and full-window coverage needed.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "startskott-stockholm",
         "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
         "discovery_urls": [
@@ -4804,12 +4624,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "b6510a465a20103c3e18328f5bdc841af908559212424b931bf8ac12f92ffd8c",
+  "draft_sha256": "0d5ee95ff8f0ad1ad4cb5c7962db2dc4d5384790f7243429d01758d3758da153",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T00:30:16.334015+00:00",
+  "generated_at": "2026-12-06T00:32:30.097163+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/dansens-hus/manual-full-20261206003000594.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/arkdes-events/manual-full-20261206T003215151.json"
     ],
     "rejected": [
       {
@@ -4819,6 +4639,6 @@
     ]
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-06T00:30:16.334015+00:00",
+  "closure_since": "2026-12-06T00:32:30.097163+00:00",
   "stalled": false
 }
