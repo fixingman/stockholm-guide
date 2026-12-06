@@ -28,6 +28,17 @@ class OwnerIssuePreflightTests(unittest.TestCase):
         self.assertNotIn("Expected Issue", " | ".join(result["errors"]))
         self.assertNotIn("14-day editorial window", " | ".join(result["errors"]))
 
+    def test_verified_owner_window_advances_next_issue_without_public_promotion(self):
+        self.issue.update(issue_number="008", window_start="2026-12-13", window_end="2026-12-26")
+        records = [{"issue_number":"007", "window_start":"2026-12-06",
+                    "window_end":"2026-12-19", "delivery_verified":True,
+                    "source_commit_sha":"a"*40, "html_sha256":"b"*64}]
+        result = assess(self.issue, self.registry, previously_sent=self.previous, owner_history=records)
+        self.assertNotIn("Expected Issue", " | ".join(result["errors"]))
+        records[0]["delivery_verified"] = False
+        result = assess(self.issue, self.registry, previously_sent=self.previous, owner_history=records)
+        self.assertIn("Expected Issue 007", " | ".join(result["errors"]))
+
     def test_prior_sent_issue_cannot_pass_as_new(self):
         result = assess(self.previous, self.registry, previously_sent=self.previous)
         self.assertFalse(result["preflight_ready_for_strict_release_validation"])
