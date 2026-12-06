@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T14:03:50.205884+00:00",
-  "draft_blob_sha": "d13ac492f7e6d5f220e74a78a54ff208f7522b0a",
+  "generated_at": "2026-12-06T14:04:32.330141+00:00",
+  "draft_blob_sha": "e6de9920d5ab66e5f53361f4d9a069c5736d681b",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 31,
@@ -53,30 +53,6 @@
   ],
   "jobs": [
     {
-      "source_id": "startskott-stockholm",
-      "official_url": "https://startskott.com/vad-hander-i-stockholm",
-      "first_page_url": "https://startskott.com/vad-hander-i-stockholm",
-      "discovery_urls": [
-        "https://startskott.com/vad-hander-i-stockholm"
-      ],
-      "saved_lead": {
-        "url": "https://startskott.com/vad-hander-i-stockholm",
-        "finding": "Current index Dec 5 and week 50 listing opened: 54 next-week listings reported, including Designer Games Night Dec 7 17–19:30, Nobel Lectures Dec 8 08:30–15:15, and KTH innovation event Dec 8 17–19. Leads only; original event verification and second week still required.",
-        "checked_at": "2026-12-05T17:53:58.317Z"
-      },
-      "saved_checked_at": "2026-12-05T17:53:58.317Z",
-      "unresolved_count": 5,
-      "remaining_urls": [
-        "https://startskott.com/vad-hander-i-stockholm",
-        "https://startskott.com/event-stockholm-nasta-vecka",
-        "https://luma.com/h8cyycpl",
-        "https://startskott.com/vecka/2026-v51",
-        "https://kulturhusetstadsteatern.se/skapa/3d-design-och-print-workshop"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/"
-    },
-    {
       "source_id": "visit-stockholm",
       "official_url": "https://www.visitstockholm.com/events/",
       "first_page_url": "https://www.visitstockholm.com/events/aqualumen-large-scale-video-art-sauna-winter-bath/next/",
@@ -118,6 +94,27 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/meetup-stockholm/"
+    },
+    {
+      "source_id": "kulturhuset",
+      "official_url": "https://kulturhusetstadsteatern.se/",
+      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
+      "discovery_urls": [
+        "https://kulturhusetstadsteatern.se/"
+      ],
+      "saved_lead": {
+        "url": "https://kulturhusetstadsteatern.se/kalender",
+        "finding": "Calendar has no dated listings; embeds tix system.",
+        "checked_at": "2026-12-06T12:53:25.995Z"
+      },
+      "saved_checked_at": "2026-12-04T13:42:58+01:00",
+      "unresolved_count": 2,
+      "remaining_urls": [
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
     }
   ],
   "publication_minimum_met": true,
