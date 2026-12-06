@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - issues/next-draft.json
+      - issues/owner-rehearsal-history.json
       - source_coverage.py
       - test_source_coverage.py
       - editorial_queue.py
@@ -86,7 +87,7 @@ jobs:
           load=lambda p: json.loads(Path(p).read_text())
           draft=load('issues/next-draft.json')
           q=load('release/editorial-queue.json')
-          p=assess(draft,load('discovery_sources.json'),previously_sent=load('issues/current.json'))
+          p=assess(draft,load('discovery_sources.json'),previously_sent=load('issues/current.json'),owner_history=load('issues/owner-rehearsal-history.json')['records'])
           Path('release/owner-preflight.json').write_text(json.dumps(p,indent=2))
           stage=readiness(draft,q,p,[load('issues/current.json'),load('issues/featured-history.json')])
           raw=Path('issues/next-draft.json').read_bytes()
