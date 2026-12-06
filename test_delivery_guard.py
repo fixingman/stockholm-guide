@@ -26,6 +26,31 @@ class DeliveryGuardTests(unittest.TestCase):
         self.assertEqual(len(result["featured_images"]), 3)
         self.assertEqual(result["inline_fallbacks"], 0)
 
+    def test_explicitly_empty_unavailable_section_passes(self):
+        data = json.loads(json.dumps(self.data))
+        data["unavailable"] = []
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "issue.json"
+            path.write_text(json.dumps(data))
+            _, html = render(path, Path(directory) / "outgoing.html",
+                             "https://fixingman.github.io/stockholm-guide/assets")
+        report = assess(data, html)
+        self.assertTrue(report["ready_for_delivery"], report["errors"])
+        self.assertIn("No unavailable events confirmed for this edition.", html)
+        self.assertEqual(report["total_event_rows"], 22)
+        self.assertIn("Unavailable / sold out", report["section_titles"])
+
+    def test_missing_unavailable_section_still_fails(self):
+        data = json.loads(json.dumps(self.data))
+        del data["unavailable"]
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "issue.json"
+            path.write_text(json.dumps(data))
+            with self.assertRaises(AssertionError):
+                render(path, Path(directory) / "outgoing.html",
+                       "https://fixingman.github.io/stockholm-guide/assets")
+        self.assertFalse(assess(data, self.html)["ready_for_delivery"])
+
     def test_old_placeholder_delivery_is_blocked(self):
         bad = self.html.replace(self.data["top3"][0]["image_url"], "https://example.com/event-placeholder-thumb.jpg")
         report = assess(self.data, bad)
