@@ -28,6 +28,12 @@ class QueueTests(unittest.TestCase):
                 "finding": f"{key} has no event within the dated issue window.",
                 "reviewer": "Test fixture only", "review_method": "public_original_pages"}
 
+    def test_official_alternatives_reach_worker(self):
+        src = self.registry["sources"][0]
+        src["alternate_public_research_urls"] = ["https://a.example/calendar", "https://a.example/stage", src["official_calendar_url"]]
+        row = plan(self.draft, self.registry, now=self.now)["pending_sources"][0]
+        self.assertEqual(row["discovery_urls"], [src["official_calendar_url"], "https://a.example/calendar", "https://a.example/stage"])
+
     def test_resumes_at_next_source_not_first_batch(self):
         self.draft["research_coverage"]["source_scans"] = [self.row("a")]
         p = plan(self.draft, self.registry, now=self.now, limit=2)
