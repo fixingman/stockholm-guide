@@ -1,0 +1,29 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "opi-lab",
+  "checked_at": "2026-12-06T08:49:00Z",
+  "finding": "Official calendar links to actual embedded calendar; iframe returns Preview Disabled for This Session, not event inventory.",
+  "listing_pages": [
+    "https://www.of-public-interest.com/calendar"
+  ],
+  "leads": [
+    {
+      "url": "https://www.of-public-interest.com/calendar",
+      "finding": "Official calendar exposes iframe link and venue address Gröndalsvägen 1.",
+      "checked_at": "2026-12-06T08:49:00Z"
+    },
+    {
+      "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
+      "finding": "Embedded calendar returns Preview Disabled for This Session.",
+      "checked_at": "2026-12-06T08:49:00Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://www.of-public-interest.com/calendar",
+    "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Embedded calendar preview disabled; no dated inventory."
+}
