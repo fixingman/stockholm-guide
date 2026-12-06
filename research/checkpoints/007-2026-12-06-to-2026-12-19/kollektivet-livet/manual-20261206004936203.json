@@ -1,0 +1,50 @@
+{
+  "issue_number": "007",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-19",
+  "source_id": "kollektivet-livet",
+  "checked_at": "2026-12-06T00:49:36.203Z",
+  "finding": "Both registered indexes opened and partner calendar compared; verified metal bill and identified actual missing late-window rows. More original event details and pagination needed.",
+  "listing_pages": [
+    "https://kollektivetlivet.se/evenemang-biljetter/",
+    "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+    "https://stadsgardsterminalen.com/program/"
+  ],
+  "leads": [
+    {
+      "url": "https://kollektivetlivet.se/evenemang-biljetter/",
+      "finding": "Rendered index lists December 8 through 17 and a load-more control; multiple snapshots differ slightly. Full window not yet established from this index.",
+      "checked_at": "2026-12-06T00:49:36.203Z"
+    },
+    {
+      "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+      "finding": "Tickster now displays just The Crown 18 Dec and Taake 5 Feb 2027; only Crown in window.",
+      "checked_at": "2026-12-06T00:49:36.203Z"
+    },
+    {
+      "url": "https://stadsgardsterminalen.com/program/",
+      "finding": "Partner calendar reaches Dec 19 (Julen Enligt Timo), includes hubris Dec 15, Marshall Dec 17, Crown Dec 18; also load-more.",
+      "checked_at": "2026-12-06T00:49:36.203Z"
+    },
+    {
+      "url": "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
+      "finding": "Dec 8 doors 18:30, ends 22:30, 350–400 SEK, large stage; 18+ or 13+ with guardian, organizer ticket link.",
+      "checked_at": "2026-12-06T00:49:36.203Z"
+    },
+    {
+      "url": "https://kollektivetlivet.se/event/powerpoints-langburk/",
+      "finding": "Initial direct click returns one-line request challenge; listing states free entry 8 Dec.",
+      "checked_at": "2026-12-06T00:49:36.203Z"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://kollektivetlivet.se/evenemang-biljetter/",
+    "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+    "https://stadsgardsterminalen.com/program/",
+    "https://kollektivetlivet.se/event/powerpoints-langburk/"
+  ],
+  "resolved_urls": [
+    "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/"
+  ],
+  "last_obstacle": "Load-more and distinct in-window details need reconciliation."
+}
