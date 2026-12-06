@@ -1729,7 +1729,7 @@
         "source_packet": "research/source-packets/stockholm-events-cross-index.json",
         "prior_index_check": {
           "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "latest_followup_at": "2026-12-06T12:50:06.406Z",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
@@ -1738,12 +1738,17 @@
           "attempted_urls": [
             "https://stockholm-events.com/"
           ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.",
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.\nDirect open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
           "leads": [
             {
               "url": "https://stockholm-events.com/",
               "finding": "Direct retry returns no readable lines; no coverage claim.",
               "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://stockholm-events.com/",
+              "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
+              "checked_at": "2026-12-06T12:50:06.406Z"
             }
           ],
           "unresolved_relevant_leads": [
@@ -1760,8 +1765,8 @@
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details."
+        "attempts": 3,
+        "last_obstacle": "Live calendar unreadable; indexed excerpt incomplete and originals pending."
       },
       {
         "source_id": "richter-holtermann",
@@ -4860,7 +4865,7 @@
           "source_packet": "research/source-packets/stockholm-events-cross-index.json",
           "prior_index_check": {
             "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-05T17:55:18.041Z",
+            "latest_followup_at": "2026-12-06T12:50:06.406Z",
             "window_start": "2026-12-06",
             "window_end": "2026-12-19",
             "listing_pages": [
@@ -4869,12 +4874,17 @@
             "attempted_urls": [
               "https://stockholm-events.com/"
             ],
-            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.",
+            "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.\nDirect open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
             "leads": [
               {
                 "url": "https://stockholm-events.com/",
                 "finding": "Direct retry returns no readable lines; no coverage claim.",
                 "checked_at": "2026-12-05T17:55:18.041Z"
+              },
+              {
+                "url": "https://stockholm-events.com/",
+                "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
+                "checked_at": "2026-12-06T12:50:06.406Z"
               }
             ],
             "unresolved_relevant_leads": [
@@ -4891,8 +4901,8 @@
             ],
             "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
           },
-          "attempts": 2,
-          "last_obstacle": "Incomplete rendered scope or original details."
+          "attempts": 3,
+          "last_obstacle": "Live calendar unreadable; indexed excerpt incomplete and originals pending."
         },
         {
           "source_id": "richter-holtermann",
@@ -6816,7 +6826,7 @@
         "source_packet": "research/source-packets/stockholm-events-cross-index.json",
         "prior_index_check": {
           "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:55:18.041Z",
+          "latest_followup_at": "2026-12-06T12:50:06.406Z",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
@@ -6825,12 +6835,17 @@
           "attempted_urls": [
             "https://stockholm-events.com/"
           ],
-          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.",
+          "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.\nDirect open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
           "leads": [
             {
               "url": "https://stockholm-events.com/",
               "finding": "Direct retry returns no readable lines; no coverage claim.",
               "checked_at": "2026-12-05T17:55:18.041Z"
+            },
+            {
+              "url": "https://stockholm-events.com/",
+              "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
+              "checked_at": "2026-12-06T12:50:06.406Z"
             }
           ],
           "unresolved_relevant_leads": [
@@ -6847,8 +6862,8 @@
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
-        "attempts": 2,
-        "last_obstacle": "Incomplete rendered scope or original details."
+        "attempts": 3,
+        "last_obstacle": "Live calendar unreadable; indexed excerpt incomplete and originals pending."
       },
       {
         "source_id": "richter-holtermann",
@@ -7079,12 +7094,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "087f6b25f3b7e59ea9e78e55a5ffb6211226ab178405d5717bf7e02751b52a3b",
+  "draft_sha256": "0b1e107051a3626ab2f3fa4ea48396d3e9bc37a62a25e0189a6d00ef2e33f5fb",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T12:49:39.281786+00:00",
+  "generated_at": "2026-12-06T12:50:22.851828+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/index-2026-12-06T12-49-23-325Z.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/indexed-2026-12-06T12-50-06-406Z.json"
     ],
     "rejected": [
       {

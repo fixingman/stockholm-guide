@@ -6634,6 +6634,15 @@
           "https://www.tickster.com/se/sv/events/in/stockholm"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/index-2026-12-06T12-49-23-325Z.json"
+      },
+      {
+        "source_id": "stockholm-events-cross-index",
+        "checked_at": "2026-12-06T12:50:06.406Z",
+        "finding": "Direct open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
+        "candidate_urls": [
+          "https://stockholm-events.com/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/indexed-2026-12-06T12-50-06-406Z.json"
       }
     ],
     "checkpoint_receipts": {
@@ -7176,6 +7185,12 @@
         "source_id": "tickster-stockholm",
         "checked_at": "2026-12-06T12:49:23.325Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/stockholm-events-cross-index/indexed-2026-12-06T12-50-06-406Z.json": {
+        "sha256": "d22dc038dd1baca4f1f616f0071b5901e51f1a13b307ef874809c5ec0f48f218",
+        "source_id": "stockholm-events-cross-index",
+        "checked_at": "2026-12-06T12:50:06.406Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -7298,8 +7313,8 @@
         "last_obstacle": "Remaining pagination through Dec 19 and original event reconciliation."
       },
       "stockholm-events-cross-index": {
-        "count": 2,
-        "last_obstacle": "Incomplete rendered scope or original details."
+        "count": 3,
+        "last_obstacle": "Live calendar unreadable; indexed excerpt incomplete and originals pending."
       },
       "kollektivet-livet": {
         "count": 4,
@@ -9715,7 +9730,7 @@
       },
       "stockholm-events-cross-index": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-05T17:55:18.041Z",
+        "latest_followup_at": "2026-12-06T12:50:06.406Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
@@ -9724,12 +9739,17 @@
         "attempted_urls": [
           "https://stockholm-events.com/"
         ],
-        "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.",
+        "finding": "Direct public open returned no readable lines. Discovery packet points to other ticket indexes, but not verified coverage.\nDirect retry returns no readable lines; no coverage claim.\nDirect open returned zero readable lines; indexed copy crawled yesterday exposed dated rows for Dec 6 and Dec 19 plus Dec 20 boundary. Leads include ULD at Fasching Dec 6, Räfvens Julfest at Fasching Dec 19, Rules-The Release Party Dec 19 and Morres Spisarbox VS SunYears at Stampen Dec 17. Index appears to label paid meetup events free and may display different time zone; do not rely on prices/times. Full intervening inventory and organizer reconciliation pending.",
         "leads": [
           {
             "url": "https://stockholm-events.com/",
             "finding": "Direct retry returns no readable lines; no coverage claim.",
             "checked_at": "2026-12-05T17:55:18.041Z"
+          },
+          {
+            "url": "https://stockholm-events.com/",
+            "finding": "Direct open zero lines, indexed copy exposes dated event cards and next-day boundary; no individual original URLs surfaced in excerpt.",
+            "checked_at": "2026-12-06T12:50:06.406Z"
           }
         ],
         "unresolved_relevant_leads": [
