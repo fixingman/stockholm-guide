@@ -5,31 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T09:03:55.873101+00:00",
-  "draft_blob_sha": "cee40a18933e484389ef4c79300002684308938c",
+  "generated_at": "2026-12-06T09:04:30.136393+00:00",
+  "draft_blob_sha": "5a384801a9f15e4a36febab169db55b7ec33377b",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 27,
   "registered_count": 49,
   "pending_count": 22,
   "jobs": [
-    {
-      "source_id": "startskott-stockholm",
-      "official_url": "https://startskott.com/vad-hander-i-stockholm",
-      "first_page_url": "https://startskott.com/event-stockholm-nasta-vecka",
-      "discovery_urls": [
-        "https://startskott.com/vad-hander-i-stockholm"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-05T17:53:58.317Z",
-      "unresolved_count": 2,
-      "remaining_urls": [
-        "https://startskott.com/vad-hander-i-stockholm",
-        "https://startskott.com/event-stockholm-nasta-vecka"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/"
-    },
     {
       "source_id": "sthlm-baile",
       "official_url": "https://debaser.se/kalender",
@@ -65,6 +48,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
+    },
+    {
+      "source_id": "resident-advisor",
+      "official_url": "https://ra.co/events/se/Stockholm",
+      "first_page_url": "https://ra.co/events/se/Stockholm",
+      "discovery_urls": [
+        "https://ra.co/events/se/Stockholm"
+      ],
+      "saved_lead": {
+        "url": "https://ra.co/events/se/Stockholm",
+        "finding": "RA city index reports 61 upcoming events but readable Popular section only dates Dec 4–5; full date-filtered Dec 6–19 not obtained.",
+        "checked_at": "2026-12-05T17:55:18.041Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://ra.co/events/se/Stockholm"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/resident-advisor/"
     }
   ],
   "publication_minimum_met": true,
