@@ -3860,6 +3860,19 @@
           "https://luma.com/zuvtt6em"
         ],
         "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/thirdplace-stockholm/manual-20261206004909310.json"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "checked_at": "2026-12-06T00:49:36.203Z",
+        "finding": "Both registered indexes opened and partner calendar compared; verified metal bill and identified actual missing late-window rows. More original event details and pagination needed.",
+        "candidate_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+          "https://stadsgardsterminalen.com/program/",
+          "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
+          "https://kollektivetlivet.se/event/powerpoints-langburk/"
+        ],
+        "checkpoint_id": "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/manual-20261206004936203.json"
       }
     ],
     "checkpoint_receipts": {
@@ -4228,6 +4241,12 @@
         "source_id": "thirdplace-stockholm",
         "checked_at": "2026-12-06T00:49:09.310Z",
         "full_review_submitted": false
+      },
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/manual-20261206004936203.json": {
+        "sha256": "28f19ba3719418afebc8e1829b4d19972334fc0763b72ef8e93ad3e59d6e9df1",
+        "source_id": "kollektivet-livet",
+        "checked_at": "2026-12-06T00:49:36.203Z",
+        "full_review_submitted": false
       }
     }
   },
@@ -4354,8 +4373,8 @@
         "last_obstacle": "Incomplete rendered scope or original details."
       },
       "kollektivet-livet": {
-        "count": 2,
-        "last_obstacle": "Incomplete rendered scope or original details."
+        "count": 3,
+        "last_obstacle": "Load-more and distinct in-window details need reconciliation."
       },
       "stadsgardsterminalen": {
         "count": 2,
@@ -6101,17 +6120,18 @@
       },
       "kollektivet-livet": {
         "checked_at": "2026-12-04T13:50:07+01:00",
-        "latest_followup_at": "2026-12-05T17:55:18.041Z",
+        "latest_followup_at": "2026-12-06T00:49:36.203Z",
         "window_start": "2026-12-06",
         "window_end": "2026-12-19",
         "listing_pages": [
           "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+          "https://stadsgardsterminalen.com/program/"
         ],
         "attempted_urls": [
           "https://kollektivetlivet.se/evenemang-biljetter/"
         ],
-        "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
+        "finding": "Current calendar through Dec 12 shows Dec 8 Mental Cruelty and PowerPoints & Långburk, Dec 10 Året Var extra date (few left), Dec 11 ShitKid, Året Var sold out and free Klubb i Slottet, Dec 12 Korsvägen + theHANDS. Load-more link remains; Dec 13–19 not exhausted.\nBoth configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.\nBoth registered indexes opened and partner calendar compared; verified metal bill and identified actual missing late-window rows. More original event details and pagination needed.",
         "leads": [
           {
             "url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -6122,11 +6142,38 @@
             "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
             "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
             "checked_at": "2026-12-05T17:55:18.041Z"
+          },
+          {
+            "url": "https://kollektivetlivet.se/evenemang-biljetter/",
+            "finding": "Rendered index lists December 8 through 17 and a load-more control; multiple snapshots differ slightly. Full window not yet established from this index.",
+            "checked_at": "2026-12-06T00:49:36.203Z"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+            "finding": "Tickster now displays just The Crown 18 Dec and Taake 5 Feb 2027; only Crown in window.",
+            "checked_at": "2026-12-06T00:49:36.203Z"
+          },
+          {
+            "url": "https://stadsgardsterminalen.com/program/",
+            "finding": "Partner calendar reaches Dec 19 (Julen Enligt Timo), includes hubris Dec 15, Marshall Dec 17, Crown Dec 18; also load-more.",
+            "checked_at": "2026-12-06T00:49:36.203Z"
+          },
+          {
+            "url": "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
+            "finding": "Dec 8 doors 18:30, ends 22:30, 350–400 SEK, large stage; 18+ or 13+ with guardian, organizer ticket link.",
+            "checked_at": "2026-12-06T00:49:36.203Z"
+          },
+          {
+            "url": "https://kollektivetlivet.se/event/powerpoints-langburk/",
+            "finding": "Initial direct click returns one-line request challenge; listing states free entry 8 Dec.",
+            "checked_at": "2026-12-06T00:49:36.203Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+          "https://stadsgardsterminalen.com/program/",
+          "https://kollektivetlivet.se/event/powerpoints-langburk/"
         ]
       },
       "stadsgardsterminalen": {

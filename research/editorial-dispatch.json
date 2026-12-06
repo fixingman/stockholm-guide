@@ -5,36 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T00:49:25.002107+00:00",
-  "draft_blob_sha": "172078f9e3ede8b5ab9c05f63f0bdd5f73aa37ab",
+  "generated_at": "2026-12-06T00:49:51.772380+00:00",
+  "draft_blob_sha": "7454fa4962a5d61d99d35db75ff3c81215d8d504",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 23,
   "registered_count": 49,
   "pending_count": 26,
   "jobs": [
-    {
-      "source_id": "kollektivet-livet",
-      "official_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-      "first_page_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-      "discovery_urls": [
-        "https://kollektivetlivet.se/evenemang-biljetter/",
-        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-      ],
-      "saved_lead": {
-        "url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "finding": "Both configured indexes opened; venue shows PowerPoints & Långburk Dec 8 free, metal bill Dec 8; stale ticket index still includes Nov and The Crown Dec 18. Full venue window and detail checks pending.",
-        "checked_at": "2026-12-05T17:55:18.041Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 2,
-      "remaining_urls": [
-        "https://kollektivetlivet.se/evenemang-biljetter/",
-        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kollektivet-livet/"
-    },
     {
       "source_id": "konstrhall-c",
       "official_url": "https://konsthallc.se/",
@@ -74,6 +52,26 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/richter-holtermann/"
+    },
+    {
+      "source_id": "opi-lab",
+      "official_url": "https://www.of-public-interest.com/calendar",
+      "first_page_url": "https://www.of-public-interest.com/calendar",
+      "discovery_urls": [
+        "https://www.of-public-interest.com/calendar"
+      ],
+      "saved_lead": {
+        "url": "https://www.of-public-interest.com/calendar",
+        "finding": "Official calendar loads iframe rather than text schedule.",
+        "checked_at": "2026-12-05T17:54:38.799Z"
+      },
+      "saved_checked_at": "2026-12-04T13:50:07+01:00",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.of-public-interest.com/calendar"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/opi-lab/"
     }
   ],
   "publication_minimum_met": true,
