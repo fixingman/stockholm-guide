@@ -11,7 +11,7 @@ Each successful `source_scans` row includes `window_review`: `window_start`, `wi
 
 A test which uses the same newsletter events as an already delivered issue and merely attaches 49 `source_scans` rows is **NOT a full-source-to-output rehearsal**. This exact false positive occurred in the 22 Nov Issue 005 owner tests: the email body was identical despite new source leads. Never call that successful editorial integration.
 
-For Issue 006+, after reaching the minimum genuine source coverage, maintain a structured `research_coverage.eligible_verified_events` array containing every individually reviewed suitable event in the fortnight, including items promoted to email and those that fit only the calendar. Each record must have `source_id`, `title`, original event `url`, `verification_status=verified_eligible`; the linked `source_scans` row must be `reviewed_leads` and contain the same exact URL in `candidate_urls`. Include only genuinely organizer-verified eligible events, not raw crawl links or speculative availability. The `editorial_pool_audit.py` executable release check requires every eligible event's original URL to occur in exactly one of newsletter `top3` / `new_discoveries` / `worth_reconsidering` or `calendar_only_events`, and forbids unexplained extra selections, omissions and duplicates. Keep newsletter selective; calendar contains the larger eligible pool. Do not force events from no-fit sources.
+For Issue 006+, after reaching the minimum genuine source coverage, maintain a structured `research_coverage.eligible_verified_events` array containing every individually reviewed suitable event in the fortnight, including items promoted to email and those that fit only the calendar. Each record must have `source_id`, `title`, original event `url`, `verification_status=verified_eligible`; provenance must be either a genuine `reviewed_leads` scan containing the exact URL or an accepted, SHA-256-verified same-issue checkpoint with the exact original event record, supporting detail lead and valid organizer review. For the latter, any unresolved event URL must be resolved by accepted evidence; the source itself remains incomplete and does not count toward the minimum 18 or target 49. A contradictory completed scan requires explicit correction. Include only genuinely organizer-verified eligible events, not raw crawl links or speculative availability. The `editorial_pool_audit.py` executable release check requires every eligible event's original URL to occur in exactly one of newsletter `top3` / `new_discoveries` / `worth_reconsidering` or `calendar_only_events`, and forbids unexplained extra selections, omissions and duplicates. Keep newsletter selective; calendar contains the larger eligible pool. Do not force events from no-fit sources.
 
 The isolated Issue 005 owner rehearsal must additionally compare selections to the actually sent `issues/current.json`, require at least one genuinely new original event URL and at least one verified `calendar_only_events` entry, and fail if it merely re-renders the old issue. This guard is intentionally red for the old owner fixture until real new editorial findings are verified and integrated. Green 49/49 source record coverage is not proof of event breadth or new newsletter content. Do not send a repeated owner test merely because photo/render checks pass.
 
@@ -36,8 +36,11 @@ Each `calendar_only_events` row requires `source_id`, original public HTTPS
 and a truthful booking status. When the organizer confirms exact session time,
 set timezone-aware `event_start` within the issue's 14-day window. Without an
 exact session time, leave `event_start` unset and label it flexible: **never
-invent a pin**. The corresponding registry source must have a
-`reviewed_leads` scan containing this EXACT event URL in `candidate_urls`.
+invent a pin**. The exact event must have independent provenance: a matching genuine
+`reviewed_leads` candidate or an accepted same-window event checkpoint with
+verified content hash and supporting original-page evidence. Partial sources
+never count as completed coverage. The separate 24h event and 72h source
+freshness release gates remain unchanged.
 Do not add sold-out, cancelled, blocked, expired, or unverified links to public
 calendar-only entries. `build_calendar.py` rechecks this provenance and
 freshness independently before rendering. If a verified event was excluded

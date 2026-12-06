@@ -428,3 +428,7 @@ runtime budget. Verify the next unattended run by its packet commit and
 canonical receipt. A fully controlled long-running AI job runner would require
 an independently authorized model execution service/credentials; none are
 assumed or provisioned here.
+
+### Independent event evidence and source coverage
+
+An individually verified event from a partial source can reconcile into the eligible pool and public calendar using the exact event record and specific original-page lead in an accepted same-window checkpoint. The pool audit and calendar renderer verify the packet content SHA-256 against its canonical receipt, source/window/URL, scheduled status, booking state and event timing/location. A raw listing or a receipt alone cannot qualify; a specifically unresolved event URL needs accepted resolution evidence. The 18 genuine full-window minimum, 49 target, 24h final event freshness, 72h source freshness and all other release gates are unchanged. Retain the immutable checkpoint files for future rendering of issues using this evidence path.
