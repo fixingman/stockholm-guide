@@ -5,54 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-06T09:00:00+01:00",
   "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T08:05:28.862282+00:00",
-  "draft_blob_sha": "15d7faa9e3e403fc8673c6aeed8deb1edda43571",
+  "generated_at": "2026-12-06T08:50:10.869496+00:00",
+  "draft_blob_sha": "167a28c71cb9031a126eeb6737c40dc8348cc76d",
   "current_window_start": "2026-11-29",
   "current_window_end": "2026-12-12",
   "reviewed_count": 25,
   "registered_count": 49,
   "pending_count": 24,
   "jobs": [
-    {
-      "source_id": "richter-holtermann",
-      "official_url": "https://www.richterholtermann.com/",
-      "first_page_url": "https://www.richterholtermann.com/",
-      "discovery_urls": [
-        "https://www.richterholtermann.com/"
-      ],
-      "saved_lead": {
-        "url": "https://www.richterholtermann.com/",
-        "finding": "Official homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date.",
-        "checked_at": "2026-12-05T17:54:38.799Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.richterholtermann.com/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/richter-holtermann/"
-    },
-    {
-      "source_id": "opi-lab",
-      "official_url": "https://www.of-public-interest.com/calendar",
-      "first_page_url": "https://www.of-public-interest.com/calendar",
-      "discovery_urls": [
-        "https://www.of-public-interest.com/calendar"
-      ],
-      "saved_lead": {
-        "url": "https://www.of-public-interest.com/calendar",
-        "finding": "Official calendar loads iframe rather than text schedule.",
-        "checked_at": "2026-12-05T17:54:38.799Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.of-public-interest.com/calendar"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/opi-lab/"
-    },
     {
       "source_id": "startskott-stockholm",
       "official_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -69,6 +29,42 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/startskott-stockholm/"
+    },
+    {
+      "source_id": "sthlm-baile",
+      "official_url": "https://debaser.se/kalender",
+      "first_page_url": "https://www.instagram.com/sthlmbaile/",
+      "discovery_urls": [
+        "https://debaser.se/kalender"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": "2026-12-05T17:49:30.225Z",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.instagram.com/sthlmbaile/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/sthlm-baile/"
+    },
+    {
+      "source_id": "cinemateket-stockholm",
+      "official_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+      "first_page_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+      "discovery_urls": [
+        "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+      ],
+      "saved_lead": {
+        "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "finding": "Official program page read; 3290 lines dominated by navigation, exact '6 december' search returned no match. Need extract dated program entries, not infer no events.",
+        "checked_at": "2026-12-05T17:53:58.317Z"
+      },
+      "saved_checked_at": "2026-12-05T17:53:58.317Z",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/cinemateket-stockholm/"
     }
   ],
   "publication_minimum_met": true,

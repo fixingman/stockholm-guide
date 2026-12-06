@@ -1266,7 +1266,7 @@
         },
         "prior_index_check": {
           "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:54:38.799Z",
+          "latest_followup_at": "2026-12-06T08:49:00+00:00",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
@@ -1275,7 +1275,7 @@
           "attempted_urls": [
             "https://www.richterholtermann.com/"
           ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.\nDirect official homepage inaccessible; indexed official text confirms November 12 opening. Secondary Konstindex gives November 13–December 5, outside window; no official closing date or successor confirmed.",
           "leads": [
             {
               "url": "https://www.richterholtermann.com/",
@@ -1286,6 +1286,16 @@
               "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
               "finding": "Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
               "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://www.richterholtermann.com/",
+              "finding": "Direct open failed; indexed official text confirms November 12 opening, no closing date.",
+              "checked_at": "2026-12-06T08:49:00+00:00"
+            },
+            {
+              "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
+              "finding": "Secondary listing explicitly dates exhibition November 13–December 5 2026.",
+              "checked_at": "2026-12-06T08:49:00+00:00"
             }
           ],
           "unresolved_relevant_leads": [
@@ -1293,8 +1303,8 @@
           ]
         },
         "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 2,
-        "last_obstacle": "Original program inaccessible or incomplete.",
+        "attempts": 3,
+        "last_obstacle": "Official current programme inaccessible; secondary closing date insufficient for full review.",
         "priority_lane": "completion"
       },
       {
@@ -1310,13 +1320,14 @@
             "https://www.of-public-interest.com/calendar"
           ],
           "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar"
+            "https://www.of-public-interest.com/calendar",
+            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
         "prior_index_check": {
           "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:54:38.799Z",
+          "latest_followup_at": "2026-12-06T08:49:00Z",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
@@ -1325,7 +1336,7 @@
           "attempted_urls": [
             "https://www.of-public-interest.com/calendar"
           ],
-          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.",
+          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.\nOfficial calendar links to actual embedded calendar; iframe returns Preview Disabled for This Session, not event inventory.",
           "leads": [
             {
               "url": "https://www.of-public-interest.com/calendar",
@@ -1336,15 +1347,26 @@
               "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
               "finding": "Linked iframe reports Preview Disabled for This Session; current program not readable.",
               "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://www.of-public-interest.com/calendar",
+              "finding": "Official calendar exposes iframe link and venue address Gröndalsvägen 1.",
+              "checked_at": "2026-12-06T08:49:00Z"
+            },
+            {
+              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
+              "finding": "Embedded calendar returns Preview Disabled for This Session.",
+              "checked_at": "2026-12-06T08:49:00Z"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar"
+            "https://www.of-public-interest.com/calendar",
+            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
           ]
         },
         "source_packet": "research/source-packets/opi-lab.json",
-        "attempts": 2,
-        "last_obstacle": "Original program inaccessible or incomplete.",
+        "attempts": 3,
+        "last_obstacle": "Embedded calendar preview disabled; no dated inventory.",
         "priority_lane": "completion"
       },
       {
@@ -4008,7 +4030,7 @@
           },
           "prior_index_check": {
             "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-05T17:54:38.799Z",
+            "latest_followup_at": "2026-12-06T08:49:00+00:00",
             "window_start": "2026-12-06",
             "window_end": "2026-12-19",
             "listing_pages": [
@@ -4017,7 +4039,7 @@
             "attempted_urls": [
               "https://www.richterholtermann.com/"
             ],
-            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
+            "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.\nDirect official homepage inaccessible; indexed official text confirms November 12 opening. Secondary Konstindex gives November 13–December 5, outside window; no official closing date or successor confirmed.",
             "leads": [
               {
                 "url": "https://www.richterholtermann.com/",
@@ -4028,6 +4050,16 @@
                 "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
                 "finding": "Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
                 "checked_at": "2026-12-05T17:54:38.799Z"
+              },
+              {
+                "url": "https://www.richterholtermann.com/",
+                "finding": "Direct open failed; indexed official text confirms November 12 opening, no closing date.",
+                "checked_at": "2026-12-06T08:49:00+00:00"
+              },
+              {
+                "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
+                "finding": "Secondary listing explicitly dates exhibition November 13–December 5 2026.",
+                "checked_at": "2026-12-06T08:49:00+00:00"
               }
             ],
             "unresolved_relevant_leads": [
@@ -4035,8 +4067,8 @@
             ]
           },
           "source_packet": "research/source-packets/richter-holtermann.json",
-          "attempts": 2,
-          "last_obstacle": "Original program inaccessible or incomplete.",
+          "attempts": 3,
+          "last_obstacle": "Official current programme inaccessible; secondary closing date insufficient for full review.",
           "priority_lane": "completion"
         },
         {
@@ -4052,13 +4084,14 @@
               "https://www.of-public-interest.com/calendar"
             ],
             "unresolved_relevant_leads": [
-              "https://www.of-public-interest.com/calendar"
+              "https://www.of-public-interest.com/calendar",
+              "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
             ],
             "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
           },
           "prior_index_check": {
             "checked_at": "2026-12-04T13:50:07+01:00",
-            "latest_followup_at": "2026-12-05T17:54:38.799Z",
+            "latest_followup_at": "2026-12-06T08:49:00Z",
             "window_start": "2026-12-06",
             "window_end": "2026-12-19",
             "listing_pages": [
@@ -4067,7 +4100,7 @@
             "attempted_urls": [
               "https://www.of-public-interest.com/calendar"
             ],
-            "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.",
+            "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.\nOfficial calendar links to actual embedded calendar; iframe returns Preview Disabled for This Session, not event inventory.",
             "leads": [
               {
                 "url": "https://www.of-public-interest.com/calendar",
@@ -4078,15 +4111,26 @@
                 "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
                 "finding": "Linked iframe reports Preview Disabled for This Session; current program not readable.",
                 "checked_at": "2026-12-05T17:54:38.799Z"
+              },
+              {
+                "url": "https://www.of-public-interest.com/calendar",
+                "finding": "Official calendar exposes iframe link and venue address Gröndalsvägen 1.",
+                "checked_at": "2026-12-06T08:49:00Z"
+              },
+              {
+                "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
+                "finding": "Embedded calendar returns Preview Disabled for This Session.",
+                "checked_at": "2026-12-06T08:49:00Z"
               }
             ],
             "unresolved_relevant_leads": [
-              "https://www.of-public-interest.com/calendar"
+              "https://www.of-public-interest.com/calendar",
+              "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
             ]
           },
           "source_packet": "research/source-packets/opi-lab.json",
-          "attempts": 2,
-          "last_obstacle": "Original program inaccessible or incomplete.",
+          "attempts": 3,
+          "last_obstacle": "Embedded calendar preview disabled; no dated inventory.",
           "priority_lane": "completion"
         }
       ],
@@ -5874,7 +5918,7 @@
         },
         "prior_index_check": {
           "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:54:38.799Z",
+          "latest_followup_at": "2026-12-06T08:49:00+00:00",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
@@ -5883,7 +5927,7 @@
           "attempted_urls": [
             "https://www.richterholtermann.com/"
           ],
-          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
+          "finding": "Initial page title Postliminal – Charlie Malmqvist; subsequent direct open inaccessible. No verified date or exhibition window.\nOfficial homepage unavailable on direct open; indexed official text gives Postliminal opening November 12 but not closing date. Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.\nDirect official homepage inaccessible; indexed official text confirms November 12 opening. Secondary Konstindex gives November 13–December 5, outside window; no official closing date or successor confirmed.",
           "leads": [
             {
               "url": "https://www.richterholtermann.com/",
@@ -5894,6 +5938,16 @@
               "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
               "finding": "Secondary exhibition index states Nov 13–Dec 5, outside issue; official December program cannot be confirmed.",
               "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://www.richterholtermann.com/",
+              "finding": "Direct open failed; indexed official text confirms November 12 opening, no closing date.",
+              "checked_at": "2026-12-06T08:49:00+00:00"
+            },
+            {
+              "url": "https://konstindex.se/gallerier-och-museer/richter-holtermann/charlie-malmqvist-postliminal",
+              "finding": "Secondary listing explicitly dates exhibition November 13–December 5 2026.",
+              "checked_at": "2026-12-06T08:49:00+00:00"
             }
           ],
           "unresolved_relevant_leads": [
@@ -5901,8 +5955,8 @@
           ]
         },
         "source_packet": "research/source-packets/richter-holtermann.json",
-        "attempts": 2,
-        "last_obstacle": "Original program inaccessible or incomplete.",
+        "attempts": 3,
+        "last_obstacle": "Official current programme inaccessible; secondary closing date insufficient for full review.",
         "priority_lane": "completion"
       },
       {
@@ -5918,13 +5972,14 @@
             "https://www.of-public-interest.com/calendar"
           ],
           "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar"
+            "https://www.of-public-interest.com/calendar",
+            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
         "prior_index_check": {
           "checked_at": "2026-12-04T13:50:07+01:00",
-          "latest_followup_at": "2026-12-05T17:54:38.799Z",
+          "latest_followup_at": "2026-12-06T08:49:00Z",
           "window_start": "2026-12-06",
           "window_end": "2026-12-19",
           "listing_pages": [
@@ -5933,7 +5988,7 @@
           "attempted_urls": [
             "https://www.of-public-interest.com/calendar"
           ],
-          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.",
+          "finding": "Calendar page uses iframe; direct iframe returns five-line shell, no readable dated event details.\nOfficial calendar loads iframe rather than text schedule. Linked iframe reports Preview Disabled for This Session; current program not readable.\nOfficial calendar links to actual embedded calendar; iframe returns Preview Disabled for This Session, not event inventory.",
           "leads": [
             {
               "url": "https://www.of-public-interest.com/calendar",
@@ -5944,15 +5999,26 @@
               "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
               "finding": "Linked iframe reports Preview Disabled for This Session; current program not readable.",
               "checked_at": "2026-12-05T17:54:38.799Z"
+            },
+            {
+              "url": "https://www.of-public-interest.com/calendar",
+              "finding": "Official calendar exposes iframe link and venue address Gröndalsvägen 1.",
+              "checked_at": "2026-12-06T08:49:00Z"
+            },
+            {
+              "url": "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr",
+              "finding": "Embedded calendar returns Preview Disabled for This Session.",
+              "checked_at": "2026-12-06T08:49:00Z"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://www.of-public-interest.com/calendar"
+            "https://www.of-public-interest.com/calendar",
+            "https://dashboard.eventscalendar.co/webflow.html?id=proj_xiLaTcWbjH2j69kwZAeCr"
           ]
         },
         "source_packet": "research/source-packets/opi-lab.json",
-        "attempts": 2,
-        "last_obstacle": "Original program inaccessible or incomplete.",
+        "attempts": 3,
+        "last_obstacle": "Embedded calendar preview disabled; no dated inventory.",
         "priority_lane": "completion"
       },
       {
@@ -6486,12 +6552,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "5e627ec1697e586700e30b2eec747799516882b9f2d19d64b55c5a2675ca560c",
+  "draft_sha256": "63d9a154d9316a409bdd944ced9488ecf85cbd2f0db9048bdcee62601eaf7d21",
   "registry_sha256": "0cf70d3673839c2c7849bbdeb554484ac02696bc25cbff00fd0aaa2b1d04e883",
-  "generated_at": "2026-12-06T08:05:28.862282+00:00",
+  "generated_at": "2026-12-06T08:50:10.869496+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/007-2026-12-06-to-2026-12-19/konstrhall-c/retry-20261206080507240.json"
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/opi-lab/iframe-20261206-0849.json",
+      "research/checkpoints/007-2026-12-06-to-2026-12-19/richter-holtermann/closing-date-20261206-0849.json"
     ],
     "rejected": [
       {
