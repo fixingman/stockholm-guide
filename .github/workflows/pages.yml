@@ -66,11 +66,13 @@ jobs:
           python email_client_qa.py --html minimal-experiment/index.html --report email-client-qa.json
       - name: Build the live issue calendar (public dates, no subscribers)
         run: |
-          python -m unittest test_calendar test_calendar_ical test_retain_exhibition_closings test_calendar_release_check
+          python -m unittest test_calendar test_calendar_ical test_retain_exhibition_closings test_calendar_release_check test_calendar_source
           node --check calendar.js
-          python retain_exhibition_closings.py --issue issues/current.json --archive issues/retained-exhibition-closings.json
-          python build_calendar.py --data issues/current.json --output calendar.html --feed-file calendar.ics --events-dir calendar-events --archive-file issues/retained-exhibition-closings.json
-          python calendar_ical.py --data issues/current.json --output calendar.ics --events-dir calendar-events
+          CALENDAR_SOURCE=$(python calendar_source.py)
+          echo "Public calendar source: $CALENDAR_SOURCE"
+          python retain_exhibition_closings.py --issue "$CALENDAR_SOURCE" --archive issues/retained-exhibition-closings.json
+          python build_calendar.py --data "$CALENDAR_SOURCE" --output calendar.html --feed-file calendar.ics --events-dir calendar-events --archive-file issues/retained-exhibition-closings.json
+          python calendar_ical.py --data "$CALENDAR_SOURCE" --output calendar.ics --events-dir calendar-events
           python build_calendar.py --data issues/owner-rehearsal-2026-11-22.json --output owner-issue-005-calendar.html --feed-file owner-issue-005-calendar.ics --events-dir owner-issue-005-events
           python calendar_ical.py --data issues/owner-rehearsal-2026-11-22.json --output owner-issue-005-calendar.ics --events-dir owner-issue-005-events
           test -s owner-issue-005-calendar.html
@@ -106,7 +108,7 @@ jobs:
           assert "calendar-data" in html and "calendar.js" in html
           print("Current issue calendar built without private records")
           PY
-          python calendar_release_check.py --issue issues/current.json --html calendar.html --feed calendar.ics
+          python calendar_release_check.py --issue "$CALENDAR_SOURCE" --html calendar.html --feed calendar.ics
       - name: Commit rendered minimal email for delivery
         run: |
           cp minimal-experiment/index.html latest-minimal-email.html
