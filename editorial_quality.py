@@ -95,11 +95,20 @@ def audit(issue, history=(), strict=False, as_of=None):
     # NEW Top Pick just because its photograph has passed a previous E2E.
     # Keep issue 005's previously published artifacts intact; enforce from 006.
     # A revision of the same owner-only edition may retain its own Top Picks.
-    # This never permits reuse from another issue or a production delivery.
-    # Actual revision sending still requires explicit private authorization.
+    # An explicitly approved same-edition owner-to-production promotion is
+    # also allowed; the production workflow independently verifies the pinned
+    # owner artifact and unchanged editorial content. Cross-edition and
+    # production-sent history remain enforced.
     def same_owner_window(x):
-        return (issue.get("release_mode") == "owner_only"
-                and issue.get("rehearsal") is True
+        promotion = issue.get("approved_owner_promotion") or {}
+        promoted = (issue.get("release_mode") == "production" and issue.get("rehearsal") is False
+                    and promotion.get("issue_number") == issue.get("issue_number")
+                    and promotion.get("window_start") == issue.get("window_start")
+                    and promotion.get("window_end") == issue.get("window_end")
+                    and bool(re.fullmatch(r"[a-f0-9]{40}", promotion.get("source_commit_sha", "")))
+                    and bool(re.fullmatch(r"[a-f0-9]{64}", promotion.get("html_sha256", "")))
+                    and any(e.get("title") == x.get("title") and e.get("url") == x.get("url") for e in issue.get("top3", [])))
+        return (((issue.get("release_mode") == "owner_only" and issue.get("rehearsal") is True) or promoted)
                 and x.get("kind") == "owner-only-test"
                 and x.get("issue") == issue.get("issue_number")
                 and bool(issue.get("window_start")) and bool(issue.get("window_end"))
