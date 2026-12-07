@@ -16,7 +16,8 @@ from playwright.sync_api import sync_playwright
 from calendar_release_check import validate_calendar
 
 URL = "https://fixingman.github.io/stockholm-guide/calendar.html"
-EXPECTED = json.loads(Path("issues/current.json").read_text(encoding="utf-8"))
+from calendar_source import selected_source
+EXPECTED = json.loads(selected_source().read_text(encoding="utf-8"))
 REPORT = Path("live-calendar-test-report.json")
 
 
