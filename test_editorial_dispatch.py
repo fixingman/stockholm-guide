@@ -1,6 +1,6 @@
 import json
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from editorial_dispatch import make_dispatch
 from editorial_queue import plan
 
@@ -49,6 +49,40 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(len({j["source_id"] for j in d["jobs"]}),3)
         draft["research_coverage"]["checkpoint_receipts"]["packet2"]={"source_id":"a"}
         self.assertEqual(dispatch()["jobs"][0]["priority_lane"],"discovery")
+
+    def test_deferred_closure_dispatches_saved_packet_not_listing(self):
+        now=datetime.fromisoformat("2026-12-10T12:00:00+01:00")
+        primary="https://a.example/events"
+        path="research/checkpoints/008-2026-12-13-to-2026-12-26/a/packet.json"
+        error="strict source audit failed: missing review method"
+        registry={"sources":[{"id":"a","official_calendar_url":primary}]}
+        draft={"issue_number":"008","window_start":"2026-12-13","window_end":"2026-12-26",
+               "research_coverage":{"source_scans":[],"eligible_verified_events":[],
+                 "checkpoint_receipts":{path:{"source_id":"a","sha256":"a"*64,
+                     "checked_at":now.isoformat(),"closure_error":error}}},
+               "review_progress":{"index_checks":{"a":{"checked_at":now.isoformat(),
+                   "window_start":"2026-12-13","window_end":"2026-12-26",
+                   "listing_pages":[primary],"unresolved_relevant_leads":[]}},
+                   "attempts":{"a":{"count":1,"last_obstacle":"Source closure deferred: "+error}}}}
+        def job():
+            q=plan(draft,registry,now=now)
+            r={"queue":q,"action":"RESUME","planned_publication":"2026-12-13T09:00:00+01:00"}
+            return make_dispatch(r,draft,json.dumps(draft).encode(),{},registry,now)["jobs"][0]
+        self.assertEqual(job()["job_type"],"repair_saved_closure")
+        self.assertEqual(job()["repair_packet"]["path"],path)
+        self.assertEqual(job()["repair_packet"]["error"],error)
+        self.assertIsNone(job()["first_page_url"])
+        check=draft["review_progress"]["index_checks"]["a"]
+        check["unresolved_relevant_leads"]=["https://a.example/event"]
+        self.assertEqual(job()["job_type"],"research")
+        self.assertEqual(job()["first_page_url"],"https://a.example/event")
+        check["unresolved_relevant_leads"]=[]
+        registry["sources"][0]["alternate_public_research_urls"]=["https://a.example/alternate"]
+        self.assertEqual(job()["first_page_url"],"https://a.example/alternate")
+        del registry["sources"][0]["alternate_public_research_urls"]
+        check["checked_at"]=(now-timedelta(hours=73)).isoformat()
+        self.assertEqual(job()["job_type"],"research")
+        self.assertIsNone(job()["repair_packet"])
 
     def test_compact_job_and_rotation(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")

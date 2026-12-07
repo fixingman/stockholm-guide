@@ -53,15 +53,38 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
         unexamined = [url for url in entry.get("discovery_urls", []) if url not in examined]
         if candidate is None:
             candidate = next(iter(unexamined), next(iter(unresolved), entry["official_calendar_url"]))
+        # Closure-only repair should start from the immutable saved evidence,
+        # not repeat a listing read. Only offer this lane while the previous
+        # evidence is fresh and no genuine listing/detail work is outstanding.
+        repair = None
+        obstacle = entry.get("last_obstacle") or ""
+        if hints and not unresolved and not unexamined and obstacle.startswith("Source closure deferred: "):
+            matches = []
+            for path, receipt in receipts.items():
+                observed = timestamp(receipt.get("checked_at"))
+                if (receipt.get("source_id") == sid
+                    and receipt.get("closure_error")
+                    and obstacle == "Source closure deferred: " + receipt["closure_error"]
+                    and receipt.get("sha256") and observed
+                    and timedelta(0) <= now-observed <= timedelta(hours=72)):
+                    matches.append((observed, path, receipt))
+            if matches:
+                _, path, receipt = max(matches, key=lambda x: (x[0], x[1]))
+                repair = {"path": path, "sha256": receipt["sha256"],
+                          "error": receipt["closure_error"],
+                          "checked_at": receipt["checked_at"]}
         jobs.append({"source_id":sid, "official_url":entry["official_calendar_url"],
-                     "first_page_url":candidate, "discovery_urls":entry.get("discovery_urls", []),
+                     "job_type":"repair_saved_closure" if repair else "research",
+                     "repair_packet":repair,
+                     "first_page_url":None if repair else candidate, "discovery_urls":entry.get("discovery_urls", []),
                      "saved_lead":known.get(candidate), "saved_checked_at":old.get("checked_at"),
                      "unexamined_discovery_urls":unexamined,
                      "last_obstacle":entry.get("last_obstacle"),
                      "priority_lane":entry.get("priority_lane", "discovery"),
                      "editorial_instructions":by_id[sid].get("editorial_instructions",""),
                      "unresolved_count":len(unresolved), "remaining_urls":unresolved,
-                     "next_action":"Open first_page_url and persist actual new evidence before more research.",
+                     "next_action":("Read repair_packet first. Correct only the named closure gap using actual saved evidence and original timestamps. Retrieve pages only for missing or stale facts; write a new immutable correction, never edit the original."
+                                    if repair else "Open first_page_url and persist actual new evidence before more research."),
                      "packet_directory":f"research/checkpoints/{q['issue_number']}-{q['window_start']}-to-{q['window_end']}/{sid}/"})
     planning = source_audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
     pool = pool_audit(draft, root=root)
