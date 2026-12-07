@@ -97,8 +97,14 @@ jobs:
             fi
           fi
           if [ "$rc" -eq 2 ]; then
-            echo "::error::Editorial worker stalled (no draft progress or no new full reviews), or checkpoint inbox rejected evidence. Inspect queue fields stalled, closure_stalled, and checkpoint_inbox."
-            exit 1
+            rejected=$(python3 -c 'import json; q=json.load(open("research/editorial-work-queue.json")); print(bool(q.get("checkpoint_inbox", {}).get("rejected")))' )
+            if [ "$rejected" = True ]; then
+              echo "::error::Checkpoint inbox rejected evidence; inspect the saved queue. Invalid evidence is a real failure."
+              exit 1
+            fi
+            echo "::warning::Editorial progress stalled; saved queue requires the next worker action. This is a research status, not a software failure."
+            echo "## Editorial status: BLOCKED — progress stalled; see saved queue" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
           exit 0
           done

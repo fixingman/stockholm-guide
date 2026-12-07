@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "purpose": "Public allowlisted manual production delivery attestations. Never contains private provider identifiers, MIME, or recipient addresses. Not a sealed artifact receipt.",
+  "records": [
+    {
+      "issue_number": "007",
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-19",
+      "visible_date_range": "8–19 December 2026",
+      "delivery_verified": true,
+      "delivery_date": "2026-12-07",
+      "source_commit_sha": "d1fb4747aa5b193741936e4a1d4710f013049640",
+      "approved_owner_source_commit_sha": "c8d105da603888e2519a29051656bc1ce3d31b4c",
+      "delivery_method": "manual-approved-owner-html",
+      "validation_status": "not_ci_sealed",
+      "bcc_count": 7,
+      "cc_count": 0,
+      "prior_recipient_set_match": true,
+      "provider_sent_label_verified": true,
+      "top3": [
+        {
+          "title": "Fanny and Alexander — complete version, Advent breakfast & lunch",
+          "url": "https://biofagelbla.se/movie/fanny-och-alexander/?showtime=60390"
+        },
+        {
+          "title": "Desire Paths",
+          "url": "https://acceleratorsu.art/evenemang/desire-paths-2/"
+        },
+        {
+          "title": "Långtifrån var det en Ö — Anna Pehrsson",
+          "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/"
+        }
+      ],
+      "note": "Actual Gmail Sent receipt re-read and matched prior approved recipient set; HTML adapted from verified owner revision at explicit user request. Not a CI-sealed production artifact. Never resend for bookkeeping."
+    }
+  ]
+}

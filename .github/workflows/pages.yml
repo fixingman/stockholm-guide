@@ -2,22 +2,28 @@ name: Publish Stockholm Guide preview
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - issues/next-draft.json
-      - issues/archive/**
-      - research/**
-      - editorial_queue.py
-      - edition_lifecycle.py
-      - research_workpack.py
-      - editorial_handoff.py
-      - source_browser_sweep.py
-      - source_sweep.py
-      - test_editorial_queue.py
-      - test_edition_lifecycle.py
-      - test_research_workpack.py
-      - AUTOMATION_RUNBOOK.md
-      - .github/workflows/editorial-lifecycle.yml
-      - .github/workflows/source-sweep.yml
+    paths:
+      - issues/current.json
+      - issues/calendar-current.json
+      - issues/retained-exhibition-closings.json
+      - issues/owner-rehearsal-2026-11-22.json
+      - guide_data.json
+      - render.py
+      - render_minimal.py
+      - '**/*.j2'
+      - assets/**
+      - calendar.js
+      - calendar.css
+      - build_calendar.py
+      - calendar_source.py
+      - calendar_ical.py
+      - calendar_release_check.py
+      - retain_exhibition_closings.py
+      - image_pipeline.py
+      - delivery_guard.py
+      - editorial_quality.py
+      - email_client_qa.py
+      - .github/workflows/pages.yml
   workflow_dispatch:
 permissions:
   contents: write
