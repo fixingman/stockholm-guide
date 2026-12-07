@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
-from edition_lifecycle import prepare, observe, window
+from edition_lifecycle import prepare, observe, window, scope_snapshot
 
 class LifecycleTests(unittest.TestCase):
     def setUp(self):
@@ -27,6 +27,25 @@ class LifecycleTests(unittest.TestCase):
         self.assertEqual(prepare(self.root,self.now-timedelta(seconds=1))["action"],"OUTSIDE_WINDOW")
         self.assertEqual(self.draft.read_bytes(),self.old_bytes)
         self.assertFalse((self.root/"issues/archive").exists())
+
+    def test_scope_snapshot_no_guessing_and_no_idle_churn(self):
+        # Prior issue 007 covers 14 days, but release cadence remains weekly.
+        d=json.loads(self.draft.read_text())
+        d.update(issue_number="007",window_start="2026-12-06",window_end="2026-12-19")
+        self.draft.write_text(json.dumps(d))
+        self.current.write_text(json.dumps(dict(d,release_mode="production")))
+        now=datetime.fromisoformat("2026-12-07T21:00:00+01:00")
+        result=prepare(self.root,now)
+        scope=scope_snapshot(self.root,result,now)
+        self.assertEqual(scope["target_issue"],"008")
+        self.assertEqual(scope["window_start"],"2026-12-13")
+        self.assertEqual(scope["window_end"],"2026-12-26")
+        self.assertEqual(scope["preparation_opens_at"],"2026-12-10T09:00:00+01:00")
+        self.assertEqual(scope["action"],"OUTSIDE_WINDOW")
+        self.assertEqual(scope["queue_path"],"research/editorial-work-queue.json")
+        raw=self.draft.read_bytes()
+        self.assertEqual(scope["draft_blob_sha"],hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest())
+        self.assertEqual(scope,scope_snapshot(self.root,prepare(self.root,now+timedelta(hours=1)),now+timedelta(hours=1)))
 
     def test_rollover_preservation_and_idempotence(self):
         result=prepare(self.root,self.now)

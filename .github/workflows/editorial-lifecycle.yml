@@ -72,10 +72,11 @@ jobs:
           python3 edition_lifecycle.py || rc=$?
           if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then exit "$rc"; fi
           action=$(python3 -c 'import json; print(json.load(open("research/editorial-work-queue.json"))["action"])')
+          git add -- research/editorial-scope.json
           if [ "$action" != INITIALIZED ] && [ "$action" != RESUME ]; then
             echo "No editorial mutation: $action"
-            exit 0
-          fi
+            echo "## Editorial scope: $action (see research/editorial-scope.json)" >> "$GITHUB_STEP_SUMMARY"
+          else
           # Read one bulk handoff from the existing discovery branch. Missing or
           # stale packets become explicit live-review requirements, never approvals.
           rm -f /tmp/editorial-handoff.json
@@ -86,10 +87,11 @@ jobs:
           git add -- issues/next-draft.json research/editorial-work-queue.json research/editorial-worker-state.json research/workpacks
           git add -- research/editorial-dispatch.json
           if [ -d issues/archive ]; then git add -- issues/archive; fi
+          fi
           if ! git diff --cached --quiet; then
             git config user.name "stockholm-guide lifecycle"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Prepare or resume editorial edition"
+            git commit -m "Refresh editorial scope or resume edition"
             # Never force-push or overwrite a concurrent editorial worker.
             if ! git push origin HEAD:main; then
               echo "Concurrent checkpoint or push failure; rebuild from latest main ($attempt/5)"

@@ -9,6 +9,17 @@ Every event, image, freshness, privacy and duplicate-delivery gate still applies
 
 ## Stage-based continuation (Issue 008 onward)
 
+Read `research/editorial-scope.json` first, then the actual draft/current.
+This is the lifecycle's compact schedule projection: target issue, weekly Sunday
+publication (14-day coverage), preparation opening, active-until and exact
+repository paths. Do not infer publication cadence from the coverage end date
+or from previous assistant messages. Idle scope updates do not change the draft
+or carry stale research forward. At the preparation opening, if the matching
+draft is not initialized yet, inspect the lifecycle run and report its real state;
+do not claim a missing queue without an actual exact-path fetch. Scope and
+dispatch blobs may lag a concurrent checkpoint: use the actual draft and refresh
+the queue, not another research cycle.
+
 One active preparation worker owns the saved editorial work. The existing
 GitHub draft-progress workflow emits next-issue-progress/continuation.json
 with exact source commit, draft blob, next_action, ranking gaps and named

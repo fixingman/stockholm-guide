@@ -110,6 +110,38 @@ def prepare(root, now):
     result["generated_at"]=now.isoformat()
     return result
 
+def scope_snapshot(root, result, now):
+    """Compact authoritative schedule/scope; no volatile timestamps or private data."""
+    root = Path(root)
+    current = read(root / "issues/current.json")
+    raw = (root / "issues/next-draft.json").read_bytes()
+    draft = json.loads(raw)
+    start, end, release, _ = window(now)
+    target = (start.isoformat(), end.isoformat())
+    def matches(issue):
+        return (issue.get("window_start"), issue.get("window_end")) == target
+    number = (current["issue_number"] if matches(current) else
+              draft["issue_number"] if matches(draft) else
+              f"{max(edition_number(draft), edition_number(current)) + 1:03d}")
+    return {
+        "schema_version": 1,
+        "action": result["action"],
+        "target_issue": number,
+        "window_start": target[0],
+        "window_end": target[1],
+        "preparation_opens_at": (release.astimezone(timezone.utc)-timedelta(hours=72)).astimezone(ZONE).isoformat(),
+        "planned_publication": release.isoformat(),
+        "active_until": datetime.combine(start+timedelta(days=1), time(0), ZONE).isoformat(),
+        "current_issue": current["issue_number"],
+        "draft_issue": draft["issue_number"],
+        "draft_blob_sha": hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest(),
+        "draft_path": "issues/next-draft.json",
+        "queue_path": "research/editorial-work-queue.json",
+        "dispatch_path": "research/editorial-dispatch.json",
+        "note": "Scope only, not release authorization. Read current time and actual draft; stale scope/dispatch cannot authorize a wrong window."
+    }
+
+
 def observe(root, result, now):
     """Report a stall after 3 hours with no canonical draft changes; no fake reviews."""
     if result["action"] not in ("RESUME","INITIALIZED"):
@@ -166,6 +198,7 @@ def main():
     if result["action"] in ("RESUME", "INITIALIZED"):
         write_dispatch(args.root, result, now)
     write(Path(args.root)/"research"/"editorial-work-queue.json",result)
+    write(Path(args.root)/"research"/"editorial-scope.json",scope_snapshot(args.root,result,now))
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 2 if (result["stalled"] or result.get("closure_stalled") or result.get("checkpoint_inbox", {}).get("rejected")) else 0
 
