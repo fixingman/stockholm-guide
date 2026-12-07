@@ -19,6 +19,10 @@ on:
       - minimal_template.html.j2
       - email_client_qa.py
       - owner_delivery_handoff.py
+      - delivery_history.py
+      - test_delivery_history.py
+      - test_owner_delivery_handoff.py
+      - test_editorial_operations.py
       - release_authorization.py
       - payload_integrity.py
       - final_freshness.py
@@ -43,6 +47,10 @@ on:
       - minimal_template.html.j2
       - email_client_qa.py
       - owner_delivery_handoff.py
+      - delivery_history.py
+      - test_delivery_history.py
+      - test_owner_delivery_handoff.py
+      - test_editorial_operations.py
       - release_authorization.py
       - payload_integrity.py
       - final_freshness.py
@@ -75,7 +83,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Test queue continuation and existing strict gates
-        run: python -m unittest test_editorial_queue test_owner_issue_preflight test_editorial_pool_audit test_source_coverage test_release_stage
+        run: python -m unittest test_editorial_queue test_owner_issue_preflight test_editorial_pool_audit test_source_coverage test_release_stage test_owner_delivery_handoff test_delivery_history test_editorial_operations
       - name: Determine the next action from the committed draft
         id: status
         run: |
