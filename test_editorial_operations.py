@@ -81,6 +81,22 @@ class EditorialTests(unittest.TestCase):
         g["release_mode"]="owner_only";old["top3"][0]["kind"]="production-sent"
         self.assertTrue(audit(g,history=[old],strict=True)["repeated_top3"])
 
+    def test_exact_same_edition_approved_production_promotion_only(self):
+        g=make_strict_issue()
+        g.update(issue_number="007",release_mode="production",rehearsal=False,
+                 window_start="2026-12-06",window_end="2026-12-19")
+        old={"top3":[{"title":g["top3"][0]["title"],"url":g["top3"][0]["url"],
+                     "issue":"007","kind":"owner-only-test",
+                     "window_start":"2026-12-06","window_end":"2026-12-19"}]}
+        self.assertTrue(audit(g,history=[old],strict=True)["repeated_top3"])
+        g["approved_owner_promotion"]={"issue_number":"007","window_start":"2026-12-06",
+            "window_end":"2026-12-19","source_commit_sha":"a"*40,"html_sha256":"b"*64}
+        self.assertFalse(audit(g,history=[old],strict=True)["repeated_top3"])
+        old["top3"][0]["kind"]="production-sent"
+        self.assertTrue(audit(g,history=[old],strict=True)["repeated_top3"])
+        old["top3"][0]["kind"]="owner-only-test";g["issue_number"]="008"
+        self.assertTrue(audit(g,history=[old],strict=True)["repeated_top3"])
+
     def test_issue_005_legacy_repeat_reports_but_does_not_retroactively_block(self):
         g=make_strict_issue()
         g["issue_number"]="005"
