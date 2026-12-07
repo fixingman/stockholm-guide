@@ -94,7 +94,19 @@ def audit(issue, history=(), strict=False, as_of=None):
     # A fresh issue must not promote an already featured recommendation as a
     # NEW Top Pick just because its photograph has passed a previous E2E.
     # Keep issue 005's previously published artifacts intact; enforce from 006.
-    previously_featured={event_key(x) for old in history for x in old.get("top3",[])}
+    # A revision of the same owner-only edition may retain its own Top Picks.
+    # This never permits reuse from another issue or a production delivery.
+    # Actual revision sending still requires explicit private authorization.
+    def same_owner_window(x):
+        return (issue.get("release_mode") == "owner_only"
+                and issue.get("rehearsal") is True
+                and x.get("kind") == "owner-only-test"
+                and x.get("issue") == issue.get("issue_number")
+                and bool(issue.get("window_start")) and bool(issue.get("window_end"))
+                and x.get("window_start") == issue.get("window_start")
+                and x.get("window_end") == issue.get("window_end"))
+    prior_features = [x for old in history for x in old.get("top3",[]) if not same_owner_window(x)]
+    previously_featured={event_key(x) for x in prior_features}
     def exact_event_url(item):
         u=urlparse(item.get("url",""))
         path=u.path.lower().rstrip("/")
@@ -102,7 +114,7 @@ def audit(issue, history=(), strict=False, as_of=None):
         if not u.hostname or path in ("","/events","/kalender","/en/events","/sv/evenemang"):
             return None
         return (u.hostname.lower().removeprefix("www."),path)
-    previously_featured_urls={exact_event_url(x) for old in history for x in old.get("top3",[])}
+    previously_featured_urls={exact_event_url(x) for x in prior_features}
     previously_featured_urls.discard(None)
     repeated_top3=sorted({event_key(x) for x in issue.get("top3",[])
         if event_key(x) in previously_featured or
