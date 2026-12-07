@@ -1,5 +1,40 @@
 # Stockholm Guide
 
+A weekly Stockholm cultural-events newsletter covering a rolling fourteen-day window, plus a broader public calendar. GitHub stores public editorial evidence and deterministic validation/rendering; scheduled ChatGPT performs editorial research. Private delivery and recipient authorization remain separate.
+
+- [Live event calendar](https://fixingman.github.io/stockholm-guide/calendar.html) · [Subscribe to calendar (ICS)](https://fixingman.github.io/stockholm-guide/calendar.ics)
+- [Live editorial scope](research/editorial-scope.json) · [Worker skill](skills/stockholm-guide-worker/SKILL.md) · [Reliability register](ISSUE_008_RELIABILITY.md)
+
+## Start here
+
+| Task | Authoritative entry point |
+| --- | --- |
+| Understand current edition and preparation dates | `research/editorial-scope.json`; weekly Sunday publication, rolling 14-day coverage |
+| Resume editorial research | `skills/stockholm-guide-worker/SKILL.md`, `research/editorial-dispatch.json`, `research/editorial-work-queue.json` |
+| Editorial rules and checkpoint contract | [AUTOMATION_RUNBOOK.md](AUTOMATION_RUNBOOK.md), [EDITORIAL_OPERATIONS.md](EDITORIAL_OPERATIONS.md), executable validators |
+| Release and private delivery policy | [SUNDAY_RELEASE.md](SUNDAY_RELEASE.md), [DELIVERY_GUARD.md](DELIVERY_GUARD.md) |
+| Track reliability and historical decisions | [ISSUE_008_RELIABILITY.md](ISSUE_008_RELIABILITY.md), [REPAIR_LOG.md](REPAIR_LOG.md) |
+| Alternate assistant evaluation only | [CLAUDE.md](CLAUDE.md); isolated, not a production cutover |
+
+### Repository map
+
+- `issues/next-draft.json`: canonical editorial draft. `issues/current.json`: published edition. `issues/calendar-current.json`: explicit approved calendar snapshot; `calendar_source.py` selects the newer window, favoring published production for the same window.
+- `discovery_sources.json`: complete historical source registry, including policy-deferred sources. `research/checkpoints/`: immutable per-source research evidence; `editorial_checkpoint.py` accepts valid packets, normalizes known equivalent schema values and retains valid partial work. `research/workpacks/` and dispatch/queue are generated planning aids, not editorial approval.
+- `edition_lifecycle.py`, `editorial_queue.py`, `editorial_dispatch.py`: scope and continuation. `source_coverage.py`, `editorial_pool_audit.py`, `editorial_ranking.py`, `final_freshness.py`: strict evidence gates.
+- `render_minimal.py`, `release_stage.py`, `release_authorization.py`, `owner_delivery_handoff.py`, `verify_published_candidate.py`: validated artifact and guarded release handoff. CI never authorizes or sends subscriber mail.
+- `build_calendar.py`, `calendar_ical.py`, `calendar.js`, `calendar.css`: public calendar and iCalendar feeds. `test_*.py` and `tests/fixtures/`: regression coverage; retain fixtures.
+- `.github/workflows/`: orchestration, validation and public publishing. Historical one-time rehearsal workflows are manual-only. Preserve their paths and referenced fixtures.
+
+### Maintenance boundaries
+
+`main` is the canonical code and public editorial state. `source-audit` holds generated discovery handoff; `validated-sunday`, `validated-sunday-smoke`, and the prospective `validated-sunday-candidate` are release artifact channels. Do not delete, merge or repurpose these branches as housekeeping. Diagnostic, design and historical branches may contain unmerged evidence or referenced commits; inspect PRs, ancestry, workflow/script references and release receipts before considering deletion. Keep immutable checkpoints, archives and public delivery records. Do not manually edit generated queue/dispatch/workpacks or remove generated preview files without checking their consumers.
+
+Prefer documentation-only cleanup ahead of an active release window. Defer file moves, workflow consolidation, dependency upgrades, branch deletions and generated-file removal until after a successful release and targeted regression tests. No private subscriber records or mail payloads belong in the repository.
+
+## Historical renderer and design reference
+
+The following sections describe the original renderer and sample edition, retained for design and regression context. They are not current release instructions. Use the entry points above for active operations.
+
 A reusable HTML email renderer based on the supplied **The Stockholm Guide: Top Picks & Discoveries** milestone image. The original reference is now included as `milestone-reference.png`; its visual composition is recorded in `layout-spec.json`.
 
 The layout uses the black masthead and brush, a single continuous photographic hero with live text, two supporting cards, compact discovery rows with thumbnail / text / date / venue columns, separate image-free reconsideration rows, rules beside the section headings, and the skyline footer. Mobile and stylesheet-free views stack the row columns. All 3 picks, 7 discoveries, 17 reconsiderations and 6 unavailable sample entries remain; the real edition is consequently taller than the illustrative reference.
@@ -8,11 +43,11 @@ The mockup is a design reference, not event evidence: its saxophone photograph, 
 
 ## Public calendar — maintained FullCalendar integration
 
-The current issue's public [event calendar](https://fixingman.github.io/stockholm-guide/calendar.html) is an **additional view**, not another event database. The GitHub Pages workflow builds `calendar.html` from the same public `issues/current.json` on each publish via `build_calendar.py`. Its UI uses **FullCalendar Standard 6.1.22**, pinned by CDN (MIT license), with built-in month/list navigation. `calendar.js` is only an editorial adapter for section filters, source links and flexible-date details; do not reintroduce a custom month-grid implementation.
+The public [event calendar](https://fixingman.github.io/stockholm-guide/calendar.html) is an **additional view**, not another event database. The GitHub Pages workflow uses `calendar_source.py` to select the approved public issue or newer approved calendar snapshot and builds `calendar.html` via `build_calendar.py`. Its UI uses **FullCalendar Standard 6.1.22**, pinned by CDN (MIT license), with built-in month/list navigation. `calendar.js` is only an editorial adapter for section filters, source links and flexible-date details; do not reintroduce a custom month-grid implementation.
 
 Only official organizer HTTPS links and publicly reviewed event information are exported. An event gets a dated calendar pin only when `event_start` is timezone-aware, or a `last_chance` closing date has an official organizer review. Long-running exhibitions without verified individual session times appear under **Ongoing & flexible dates** rather than misleading fake daily times. Sold-out/unavailable entries are excluded from the bookable calendar. All local times use **Europe/Stockholm**. Calendar content is the latest website issue, so historical newsletter readers may see newer editions; the email CTA says **View the latest event calendar**. The calendar requires no subscription account, attendee database or extra subscriber tracking.
 
-Test locally with `python -m unittest test_calendar test_minimal && python build_calendar.py --data issues/current.json --output calendar.html && node --check calendar.js`. The no-email E2E job additionally opens the actual calendar in Chromium, checks month/list/filter navigation and checks mobile overflow. GitHub Pages publish failure does not authorize a bad subscriber email; subscriber release retains its independent gate. The calendar is browsing only, **not** a booking service or subscribed calendar feed.
+Test locally with `python -m unittest test_calendar test_minimal && python build_calendar.py --data issues/current.json --output calendar.html && node --check calendar.js`. The no-email E2E job additionally opens the actual calendar in Chromium, checks month/list/filter navigation and checks mobile overflow. GitHub Pages publish failure does not authorize a bad subscriber email; subscriber release retains its independent gate. The calendar is not a booking service. The current implementation also provides a public subscription feed and individual event iCalendar downloads (see the live calendar above).
 
 ## One-command build
 
@@ -30,7 +65,7 @@ Use `CHROME_PATH=/path/to/browser` to select an installed Chromium browser. The 
 4. Verifies actual production image URLs over HTTP, image decoding, and the checked photo hashes.
 5. Writes `build/build-report.json` with `ready_for_delivery: true` only when every step succeeds. Any missing/changed image, layout failure or missing reference leaves a nonzero exit and a false result.
 
-The command has **no sending step** and contains no recipient list. The existing scheduler has not been changed or connected to this command. A scheduled runner must execute this build successfully and use its generated `email.html` as the HTML body, rather than reconstructing the email from a prompt. This repository alone does not establish that the weekly automation is configured correctly.
+The command has **no sending step** and contains no recipient list. This command is a local renderer/design test; the live scheduled release uses the current candidate-first workflow documented above. A scheduled runner must execute this build successfully and use its generated `email.html` as the HTML body, rather than reconstructing the email from a prompt. This repository alone does not establish that the weekly automation is configured correctly.
 
 ## Files
 

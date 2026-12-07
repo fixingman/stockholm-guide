@@ -4,6 +4,8 @@ Opened 2026-12-07. Target release under the existing weekly Sunday cadence: 2026
 
 Baseline: 218 failed workflow runs, 269 cancellations, 4 startup failures in available history; 120 preparation failures, 196 Pages cancellations. Last 25 scheduled task runs: 24 completed, 1 failed, roughly 4–42 seconds; completion does not prove progress.
 
+The table below is the original issue-opening baseline; chronological verified checkpoints later in this file supersede its provisional statuses. Do not treat an old "pending" or "open" row as the latest result.
+
 | ID | Evidence / root cause | Change | Acceptance / status |
 |---|---|---|---|
 | R01 | Issue 007 manually sent, verified Gmail Sent and seven matching prior BCC recipients; featured history lacked production entry | Public manual receipt + actual production Top Picks history, distinct from CI-sealed delivery | Read-back verified at 7ba29a0a; no fabricated sealed digest |
