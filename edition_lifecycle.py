@@ -153,7 +153,8 @@ def observe(root, result, now):
     local=now.astimezone(ZONE)
     same=(prior.get("draft_sha256")==digest and prior.get("observation_date")==local.date().isoformat())
     since=prior["unchanged_since"] if same else now.isoformat()
-    # The existing editorial task runs at 09, 11, ..., 21 local time.
+    # The editorial task runs at 09:45, 11:45, ..., 21:45 local time,
+    # after the hourly lifecycle preparation at minute 17.
     # Overnight inactivity is not a failed research run.
     morning=datetime.combine(local.date(),time(9),ZONE)
     effective_since=max(datetime.fromisoformat(since),morning)

@@ -61,6 +61,32 @@ class ReleaseWatchdogTests(unittest.TestCase):
         draft.pop('window_end')
         self.assertEqual(assess(self.old_issue,None,now=self.now,draft=draft)['status'],'alert')
 
+    def test_exact_window_allows_candidate_prepared_before_sunday_and_late_release(self):
+        for published_at in ("2026-11-28T15:00:00+01:00", "2026-11-30T15:00:00+01:00"):
+            issue=dict(self.new_issue, window_start="2026-11-29", window_end="2026-12-12",
+                       published_at=published_at)
+            r=assess(issue,self.manifest,now=datetime(2026,11,30,17,tzinfo=timezone.utc))
+            self.assertEqual(r["status"],"technically_ready")
+        issue["window_start"]="2026-11-22"
+        self.assertEqual(assess(issue,self.manifest,now=self.now)["status"],"alert")
+
+    def test_manual_delivery_is_not_a_validated_artifact_or_later_week(self):
+        current={"issue_number":"007","window_start":"2026-12-06","window_end":"2026-12-19",
+                 "release_mode":"production","published_at":"2026-12-07T20:19:21+01:00"}
+        receipt={"issue_number":"007","window_start":"2026-12-06","window_end":"2026-12-19",
+                 "delivery_verified":True,"provider_sent_label_verified":True,"prior_recipient_set_match":True,
+                 "delivery_method":"manual-approved-owner-html","validation_status":"not_ci_sealed",
+                 "bcc_count":7,"cc_count":0}
+        history={"records":[receipt]}
+        now=datetime(2026,12,7,21,tzinfo=timezone.utc)
+        r=assess(current,None,now=now,manual_history=history)
+        self.assertEqual(r["status"],"manual_delivery_recorded")
+        self.assertEqual(r["email_delivery"],"PUBLIC_ATTESTATION_ONLY")
+        self.assertEqual(assess(current,None,now=datetime(2026,12,13,17,tzinfo=timezone.utc),
+                                manual_history=history)["status"],"alert")
+        receipt["prior_recipient_set_match"]=False
+        self.assertEqual(assess(current,None,now=now,manual_history=history)["status"],"alert")
+
     def test_test_release_never_qualifies(self):
         issue = dict(self.new_issue, rehearsal=True)
         self.assertEqual(assess(issue, self.manifest, now=self.now)["status"], "alert")

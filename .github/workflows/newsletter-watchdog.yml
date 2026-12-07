@@ -9,6 +9,12 @@ on:
       - 'Sweep every registered public source (no email)'
       - 'Validate fresh Sunday newsletter (no sending)'
     types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - release_watchdog.py
+      - test_release_watchdog.py
+      - .github/workflows/newsletter-watchdog.yml
   pull_request:
     paths:
       - release_watchdog.py
@@ -48,17 +54,22 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p /tmp/stockholm-watchdog
-          if [[ "$EVENT_NAME" == "pull_request" ]]; then
+          if [[ "$EVENT_NAME" == "pull_request" || "$EVENT_NAME" == "push" ]]; then
             echo 'alert=false' >> "$GITHUB_OUTPUT"
-            echo "PR: tests only" >> "$GITHUB_STEP_SUMMARY"
+            echo "Code change: tests only" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           if [[ "$EVENT_NAME" == "workflow_run" ]]; then
-            if [[ "$WATCH_CONCLUSION" == "success" ]]; then
-              echo 'alert=false' >> "$GITHUB_OUTPUT"
-              echo 'Upstream workflow succeeded; no alert.' >> "$GITHUB_STEP_SUMMARY"
-              exit 0
-            fi
+            case "$WATCH_CONCLUSION" in
+              success|skipped|neutral)
+                echo 'alert=false' >> "$GITHUB_OUTPUT"
+                echo "Upstream status $WATCH_CONCLUSION; no failure alert." >> "$GITHUB_STEP_SUMMARY"
+                exit 0;;
+              cancelled)
+                echo 'alert=false' >> "$GITHUB_OUTPUT"
+                echo 'Upstream cancelled (possibly superseded); Sunday health check still runs.' >> "$GITHUB_STEP_SUMMARY"
+                exit 0;;
+            esac
             python - <<'PY'
           import json, os
           from datetime import datetime, timezone
@@ -84,30 +95,37 @@ jobs:
               > /tmp/stockholm-watchdog/validated.json || true
             python release_watchdog.py --issue issues/current.json \
               --draft issues/next-draft.json \
+              --manual-history issues/manual-delivery-history.json \
               --manifest /tmp/stockholm-watchdog/validated.json \
               --output /tmp/stockholm-watchdog/report.json || true
           fi
           python - <<'PY'
-          import json, os
+          import hashlib, json, os
           from pathlib import Path
           r=json.loads(Path('/tmp/stockholm-watchdog/report.json').read_text())
+          signature=hashlib.sha256(json.dumps([r['issue_week'],r['status'],r.get('errors',[]),r.get('workflow_run_url','')],sort_keys=True).encode()).hexdigest()
           with open(os.environ['GITHUB_OUTPUT'],'a') as fh:
               fh.write('alert=' + ('true' if r['status']=='alert' else 'false') + '\n')
               fh.write('week=' + r['issue_week'] + '\n')
+              fh.write('signature=' + signature + '\n')
           lines=['# Stockholm Guide watchdog',
                  f"Week: {r['issue_week']}",
                  f"Status: {r['status']}",
                  *['- '+str(s) for s in r.get('errors',[])],
-                 'Gmail delivery is verified separately, never inferred from CI.']
+                 str(r.get('message','')),
+                 'Gmail delivery is verified separately, never inferred from CI.',
+                 f"<!-- stockholm-watchdog:{signature} -->"]
           Path('/tmp/stockholm-watchdog/message.md').write_text('\n'.join(lines)+'\n')
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as fh:
               fh.write('\n'.join(lines)+'\n')
           PY
       - name: Notify repository owner through an assigned GitHub issue
+        id: notify
         if: steps.decision.outputs.alert == 'true' && github.event.inputs.dry_run != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           WEEK: ${{ steps.decision.outputs.week }}
+          ALERT_SIGNATURE: ${{ steps.decision.outputs.signature }}
         run: |
           set -euo pipefail
           title="[Stockholm Guide] Newsletter release alert — week of ${WEEK}"
@@ -121,14 +139,28 @@ jobs:
             echo "Workflow: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           } >> /tmp/stockholm-watchdog/message.md
           if [[ -n "$existing" ]]; then
+            gh issue view "$existing" --json body,comments > /tmp/stockholm-watchdog/existing.json
+            if python - <<'PY'
+          import json, os
+          r=json.load(open('/tmp/stockholm-watchdog/existing.json'))
+          marker='<!-- stockholm-watchdog:'+os.environ['ALERT_SIGNATURE']+' -->'
+          texts=[r.get('body','')]+[c.get('body','') for c in r.get('comments',[])]
+          raise SystemExit(0 if any(marker in t for t in texts) else 1)
+          PY
+            then
+              echo 'new_alert=false' >> "$GITHUB_OUTPUT"
+              echo 'Identical actionable alert already recorded; no repeat notification.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
             gh issue comment "$existing" --body-file /tmp/stockholm-watchdog/message.md
           else
             gh issue create --title "$title" \
               --body-file /tmp/stockholm-watchdog/message.md \
               --assignee fixingman
           fi
-      - name: Fail the watcher to trigger GitHub's owner email notification
-        if: steps.decision.outputs.alert == 'true' && github.event.inputs.dry_run != 'true'
+          echo 'new_alert=true' >> "$GITHUB_OUTPUT"
+      - name: Fail the watcher to trigger GitHub's owner email notification for a new alert
+        if: steps.notify.outputs.new_alert == 'true'
         run: |
           echo 'The weekly release requires attention. See the assigned GitHub issue.'
           exit 1

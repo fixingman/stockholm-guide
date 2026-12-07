@@ -1,7 +1,7 @@
 import json
 import tempfile
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from editorial_checkpoint import apply_inbox, apply_packet
 
@@ -57,6 +57,26 @@ class CheckpointTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.apply(dict(self.p,unresolved_relevant_leads=[],resolved_urls=[self.url],
                             source_scan=dict(scan,review_method="probe")))
+    def test_batch_packets_use_observation_order_not_filename(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/"issues").mkdir()
+            (root/"issues/next-draft.json").write_text(json.dumps(self.draft))
+            (root/"discovery_sources.json").write_text(json.dumps(self.registry))
+            folder=root/"research/checkpoints/007-2026-12-06-to-2026-12-19/a"
+            folder.mkdir(parents=True)
+            older=dict(self.p,checked_at=(self.now-timedelta(minutes=20)).isoformat())
+            newer=dict(self.p,unresolved_relevant_leads=[],resolved_urls=[self.url],
+                       finding="Fixture: original event detail resolves the earlier lead.",
+                       leads=[{"url":self.url,"finding":"Fixture: event date now confirmed."}])
+            (folder/"z-first-observation.json").write_text(json.dumps(older))
+            (folder/"a-later-resolution.json").write_text(json.dumps(newer))
+            result=apply_inbox(root,self.now)
+            self.assertEqual(len(result["accepted"]),2)
+            self.assertEqual(result["rejected"],[])
+            d=json.loads((root/"issues/next-draft.json").read_text())
+            self.assertEqual(d["review_progress"]["index_checks"]["a"]["unresolved_relevant_leads"],[])
+
     def test_inbox_rejects_bad_packet_and_preserves_good(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

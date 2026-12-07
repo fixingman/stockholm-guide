@@ -142,7 +142,7 @@ def apply_inbox(root, now):
     registry = json.loads((root/"discovery_sources.json").read_text(encoding="utf-8"))
     issue, start, end = scope(draft)
     folder = root/"research/checkpoints"/f"{issue}-{start}-to-{end}"
-    accepted, rejected = [], []
+    accepted, rejected, pending = [], [], []
     for path in sorted(folder.glob("*/*.json")):
         receipt_id = path.relative_to(root).as_posix()
         digest = None
@@ -157,6 +157,14 @@ def apply_inbox(root, now):
             packet = json.loads(raw)
             require(isinstance(packet, dict) and packet.get("source_id") == path.parent.name,
                     "source folder mismatch")
+            observed = checked(packet.get("checked_at"), now)
+            pending.append((observed, receipt_id, digest, packet))
+        except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
+            rejected.append({"path": receipt_id, "sha256": digest, "error": str(exc)})
+    # Packet filenames are arbitrary. A later resolution must not run before
+    # an earlier discovery merely because its filename sorts first.
+    for _, receipt_id, digest, packet in sorted(pending, key=lambda row: (row[0], row[1])):
+        try:
             draft, applied = apply_packet(draft, registry, packet, receipt_id, digest, now)
             if applied:
                 accepted.append(receipt_id)
