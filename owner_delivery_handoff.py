@@ -56,7 +56,47 @@ def assess(manifest, issue, *, html, client_qa, visual_qa,
     if type(count) is not int or count < 0:
         errors.append('Duplicate search must report the actual matching Sent count')
     elif count:
-        errors.append('A matching owner test already exists; verify its Inbox copy, never resend automatically')
+        # Only a separately authorized owner revision may follow earlier tests.
+        # All matching prior messages must have verified owner Inbox receipts.
+        revision = private.get('revision_authorization') or {}
+        prior = duplicate.get('prior_verified_receipts') or []
+        digest = manifest.get('html_sha256')
+        if (revision.get('explicit_owner_approval') is not True
+                or revision.get('issue_number') != issue.get('issue_number')
+                or revision.get('source_commit_sha') != expected_source_sha
+                or revision.get('html_sha256') != digest
+                or revision.get('window_start') != issue.get('window_start')
+                or revision.get('window_end') != issue.get('window_end')
+                or not issue.get('window_start') or not issue.get('window_end')
+                or type(revision.get('revision_number')) is not int
+                or revision.get('revision_number') != count + 1
+                or private.get('subject') != revision.get('subject')
+                or not isinstance(private.get('subject'), str)
+                or not private['subject'].startswith('[TEST]')
+                or f"revision {count + 1}" not in private['subject'].lower()):
+            errors.append('Existing owner test: require explicit authorization for exact new revision')
+        if not isinstance(prior, list) or len(prior) != count:
+            errors.append('Every matching prior message requires a verified receipt')
+        else:
+            ids = set()
+            for old in prior:
+                old_digest = old.get('html_sha256')
+                if (old.get('issue_number') != issue.get('issue_number')
+                        or old.get('inbox_label_verified') is not True
+                        or not isinstance(old_digest, str) or len(old_digest) != 64
+                        or any(ch not in '0123456789abcdef' for ch in old_digest)
+                        or old_digest == digest
+                        or not old.get('source_commit_sha')
+                        or old.get('source_commit_sha') == expected_source_sha
+                        or old.get('message_id') in ids):
+                    errors.append('Prior test is unverified, duplicated or matches this revision')
+                ids.add(old.get('message_id'))
+                errors += verify_test_delivery({'html_sha256': old_digest}, owner=owner,
+                    to=old.get('to', []), cc=old.get('cc', []), bcc=old.get('bcc', []),
+                    message_id=old.get('message_id'), received_html_sha256=old.get('received_html_sha256'),
+                    received=old.get('received') is True, subject=old.get('subject', ''))
+    elif private.get('revision_authorization'):
+        errors.append('Revision authorization requires the actual earlier matching tests')
     if [clean_address(x) for x in private.get('to', [])] != [owner] or private.get('cc') or private.get('bcc'):
         errors.append('Test must have exactly the owner in To and no CC/BCC')
     errors += audit_freshness(issue, now=now)['errors']
