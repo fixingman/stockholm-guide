@@ -292,3 +292,43 @@ HTML as a transferable connector file for Gmail body_file.
 ## Active research scope — effective Issue 007 (6 December 2026)
 
 This policy supersedes earlier instructions to allocate full editorial research to all 49 registry identities. Keep all 49 IDs for historical event provenance and the lightweight public probe/checklist contract; never delete existing source scans, accepted checkpoints or events. The live queue and strict source audit compute the active target by issue window: 46 outside October–November and 47 in season. The 18 genuine full-window review minimum, 20% blocked rule, event-pool, freshness, image and delivery gates are unchanged. No policy deferral counts as a review. All 42 core sources receive recurring full-window work; MDT, Konsthall C, Richter Holtermann and OPI Lab remain four fallback sources. For fallback sources try actual official alternatives; after a valid blocked_after_retry record (two documented attempts plus alternate search), defer further work for that issue and retry in the next edition. Stockholm Film Festival is active only when the issue overlaps October or November; special off-season events can still enter through other active organizers. Eken Marknad and Stockholm Events cross-index are retired from recurring editorial work; use Fållan/Slakthusguiden and Luma/Meetup respectively. Use only actionable pending_sources/research_waves and report policy_deferred_sources; do not reselect a deferred source from historical records or the raw probe. Preserve prior issue audit behavior for Issues 006 and earlier.
+
+## Delivery completion and explicitly authorized owner revisions
+
+After a real send and matching provider read-back, finish the delivery checkpoint
+before reporting success. For owner tests use exact owner Inbox/MIME and
+recipient proof; for production use actual Sent MIME, successful private
+production authorization and exact authorized BCC reconciliation. Execute
+`delivery_history.py` with the exact validated issue/manifest, current public
+history files and real private receipt via stdin. The helper emits only
+allowlisted public history JSON; no mail IDs, recipient lists, MIME or private
+authorization data. Fetch current blobs and merge/write only changed
+`issues/owner-rehearsal-history.json`, `issues/featured-history.json` and
+`issues/production-delivery-history.json` as applicable. Read back the committed
+history. If a history write races or fails, reload current records and recover
+from the actual receipt; never resend to repair bookkeeping. Recording a
+receipt is idempotent and is not permission to send. A production history
+conflict requires investigation; no second production delivery is authorized.
+
+An owner may explicitly request another test of the same issue. Keep the
+canonical issue/window and distinct validated source SHA/HTML digest; label
+the subject [TEST] and revision N. The private duplicate snapshot must include
+all matching Sent messages across both mailboxes and a verified prior owner
+receipt for every one. Pass revision_authorization to owner_delivery_handoff:
+explicit_owner_approval=true only from the actual request, issue_number,
+window_start/window_end, source_commit_sha, html_sha256, revision_number
+(matching prior count + 1), and the exact subject (also private.subject).
+Each duplicate_check.prior_verified_receipts entry contains issue_number,
+source_commit_sha, html_sha256 and the real Inbox receipt fields including
+message_id, to/cc/bcc, received, inbox_label_verified, received_html_sha256 and
+subject. No private data in GitHub or CI. Require actual SEND_OWNER_ONCE and
+authorized=true from the updated runtime. Same digest, uncertain prior delivery,
+missing receipt or missing explicit approval blocks sending. Keep all normal
+freshness and artifact checks. Same-window owner-only Top Picks can remain
+in an explicitly requested revision, but cross-edition repetition and all
+production repeat checks remain enforced. The revision path never authorizes
+subscriber delivery. If already verified, only recover missing history.
+
+Issue 007's two owner-only deliveries (original and revision 2) are verified;
+both are recorded. No new test or subscriber send is authorized by this entry.
+
