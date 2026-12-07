@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - owner_delivery_handoff.py
+      - delivery_history.py
+      - test_delivery_history.py
       - release_authorization.py
       - payload_integrity.py
       - final_freshness.py
@@ -23,7 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Prove the private checkpoint needs only the Python standard library
-        run: python -S -m unittest test_owner_delivery_handoff test_payload_integrity
+        run: python -S -m unittest test_owner_delivery_handoff test_payload_integrity test_delivery_history
       - name: Package reviewed code only, never private evidence or recipients
         env:
           RUNTIME_SHA: ${{ github.sha }}
@@ -31,7 +33,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,zipfile
           from pathlib import Path
-          files=['owner_delivery_handoff.py','release_authorization.py','payload_integrity.py','final_freshness.py','editorial_quality.py']
+          files=['owner_delivery_handoff.py','release_authorization.py','payload_integrity.py','final_freshness.py','editorial_quality.py','delivery_history.py']
           out=Path('handoff-runtime');out.mkdir()
           manifest={'runtime_commit_sha':os.environ['RUNTIME_SHA'],'sends_email':False,'requires_private_stdin':True,
                     'file_sha256':{f:hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in files}}
