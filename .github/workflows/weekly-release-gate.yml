@@ -101,6 +101,27 @@ jobs:
               raise SystemExit("Missing issue publication timestamp")
           print("Fresh issue:", g.get("issue_number"), g.get("date_range"))
           PY
+      - name: Verify explicitly approved same-edition owner promotion against pinned original
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          issue=json.loads(Path('issues/current.json').read_text())
+          approval=issue.get('approved_owner_promotion')
+          if approval:
+              assert issue['release_mode']=='production' and issue['rehearsal'] is False
+              sha=approval['source_commit_sha']
+              subprocess.run(['git','fetch','--no-tags','origin',sha],check=True)
+              original=json.loads(subprocess.check_output(['git','show',sha+':issues/next-draft.json'],text=True))
+              assert original['release_mode']=='owner_only' and original['draft_status']=='editorially_complete'
+              for key in ('issue_number','window_start','window_end'):
+                  assert issue[key]==original[key]==approval[key], key
+              rows=json.loads(Path('issues/owner-rehearsal-history.json').read_text())['records']
+              assert any(r.get('delivery_verified') is True and all(r.get(k)==approval[k] for k in ('issue_number','window_start','window_end','source_commit_sha','html_sha256')) for r in rows), 'No verified matching owner delivery'
+              ignored={'release_mode','rehearsal','visual_test','published_at','approved_owner_promotion'}
+              assert {k:v for k,v in issue.items() if k not in ignored}=={k:v for k,v in original.items() if k not in ignored}, 'Editorial content differs from approved owner edition'
+              print('Verified same-edition promotion; no email authorization granted by CI.')
+          PY
       - name: Require minimum 18 genuine full-window source reviews; report full target (Issue 006+)
         run: |
           mkdir -p release
