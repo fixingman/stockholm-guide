@@ -28,6 +28,28 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(job["remaining_urls"],[stuck])
         self.assertEqual(job["editorial_instructions"],"Use the official calendar filter.")
 
+    def test_partial_closure_is_not_starved_by_untouched_sources(self):
+        now=datetime.fromisoformat("2026-12-10T12:00:00+01:00")
+        registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d")]}
+        draft={"issue_number":"008","window_start":"2026-12-13","window_end":"2026-12-26",
+               "research_coverage":{"source_scans":[],"eligible_verified_events":[],
+               "checkpoint_receipts":{"packet":{"source_id":"a"}}},
+               "review_progress":{"index_checks":{"a":{"checked_at":now.isoformat(),
+                   "window_start":"2026-12-13","window_end":"2026-12-26",
+                   "listing_pages":["https://a.example/events"],
+                   "unresolved_relevant_leads":["https://a.example/event"]}}}}
+        def dispatch():
+            q=plan(draft,registry,now=now)
+            r={"queue":q,"action":"RESUME","planned_publication":"2026-12-13T09:00:00+01:00"}
+            return make_dispatch(r,draft,json.dumps(draft).encode(),{},registry,now)
+        d=dispatch()
+        self.assertEqual(d["jobs"][0]["source_id"],"a")
+        self.assertEqual(d["jobs"][0]["first_page_url"],"https://a.example/event")
+        self.assertEqual(d["jobs"][0]["priority_lane"],"completion")
+        self.assertEqual(len({j["source_id"] for j in d["jobs"]}),3)
+        draft["research_coverage"]["checkpoint_receipts"]["packet2"]={"source_id":"a"}
+        self.assertEqual(dispatch()["jobs"][0]["priority_lane"],"discovery")
+
     def test_compact_job_and_rotation(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")
         registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d")]}

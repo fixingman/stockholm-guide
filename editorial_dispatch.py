@@ -7,6 +7,7 @@ import json
 from datetime import datetime, timedelta
 from pathlib import Path
 from editorial_pool_audit import audit as pool_audit
+from editorial_ranking import audit as ranking_audit
 from source_coverage import audit as source_audit, timestamp
 
 def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
@@ -17,18 +18,29 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
     receipts = draft.get("research_coverage", {}).get("checkpoint_receipts", {})
     pending = q["pending_sources"]
     by_id = {src["id"]: src for src in registry["sources"]}
-    # Prefer the completion lane but rotate after durable partial receipts.
-    # An unresolved source remains in the queue; it never becomes complete
-    # merely because it was attempted.
-    touched = {r["source_id"]: 0 for r in receipts.values()}
+    # A worker may have time for only one job. Do not make it visit every
+    # untouched source before closing partials. Reserve completion capacity,
+    # rotate the first lane after durable receipts and keep distinct sources.
+    touched = {}
     for r in receipts.values():
-        touched[r["source_id"]] += 1
-    ranked = sorted(enumerate(pending), key=lambda x: (
-        x[1].get("research_tier") == "fallback",
-        touched.get(x[1]["source_id"], 0),
-        0 if x[1].get("priority_lane") == "completion" else 1, x[0]))
+        sid = r["source_id"]
+        touched[sid] = touched.get(sid, 0) + 1
+    ranked = []
+    for fallback in (False, True):
+        group = [(i, p) for i, p in enumerate(pending)
+                 if (p.get("research_tier") == "fallback") == fallback]
+        def key(row):
+            i, p = row
+            return (touched.get(p["source_id"], 0), p.get("attempts", 0), i)
+        completion = sorted((x for x in group if x[1].get("priority_lane") == "completion"), key=key)
+        discovery = sorted((x for x in group if x[1].get("priority_lane") != "completion"), key=key)
+        lanes = (discovery, completion, completion) if len(receipts) % 3 == 2 else (completion, discovery, completion)
+        while (completion or discovery) and len(ranked) < 3:
+            for lane in lanes:
+                if lane and len(ranked) < 3:
+                    ranked.append(lane.pop(0))
     jobs = []
-    for _, entry in ranked[:3]:
+    for _, entry in ranked:
         sid = entry["source_id"]
         old = progress.get(sid, {})
         hints = entry.get("resume_hint") or {}
@@ -46,12 +58,14 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
                      "saved_lead":known.get(candidate), "saved_checked_at":old.get("checked_at"),
                      "unexamined_discovery_urls":unexamined,
                      "last_obstacle":entry.get("last_obstacle"),
+                     "priority_lane":entry.get("priority_lane", "discovery"),
                      "editorial_instructions":by_id[sid].get("editorial_instructions",""),
                      "unresolved_count":len(unresolved), "remaining_urls":unresolved,
                      "next_action":"Open first_page_url and persist actual new evidence before more research.",
                      "packet_directory":f"research/checkpoints/{q['issue_number']}-{q['window_start']}-to-{q['window_end']}/{sid}/"})
     planning = source_audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
     pool = pool_audit(draft, root=root)
+    ranking = ranking_audit(draft)
     return {"issue_number":q["issue_number"],"window_start":q["window_start"],"window_end":q["window_end"],
             "action":result["action"],"planned_publication":result["planned_publication"],
             "active_until":end.isoformat(),"generated_at":now.isoformat(),
@@ -63,6 +77,8 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
             "policy_deferred_sources":q.get("policy_deferred_sources", []),"jobs":jobs,
             "publication_minimum_met":planning["ready_for_source_coverage"],
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
+            "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
+            "dispatch_policy":"Core before fallback; reserve completion slots and rotate discovery after two receipts.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}
 
 def write_dispatch(root, result, now):

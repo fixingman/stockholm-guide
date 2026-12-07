@@ -648,8 +648,11 @@ events into both the pool and calendar, and applies a source scan only if
 the strict source audit and all configured discovery URLs pass. Accepted packet
 hashes are recorded in the canonical draft, preventing double application.
 Invalid/conflicting packets stay durable and are reported in checkpoint_inbox;
-they do not prevent other valid packets being applied. Submit corrections as
-new packets; do not edit an accepted packet. A source scan already present is
+they do not prevent other valid packets being applied. New or changed rejected
+packets fail CI once; identical already-reported rejections remain visible in
+the queue and job summary, without making every later run red. They are never
+accepted merely because they were reported before. Submit corrections as new
+packets; do not edit an accepted packet. A source scan already present is
 not overwritten by inbox ingestion. Direct canonical writes remain available
 for explicit corrections and curation. No real-world verification is performed
 by the merge code; the assistant still must actually read and verify pages.
@@ -675,8 +678,9 @@ control. Manual-run success is not a substitute for scheduled-run success.
 The lifecycle now emits research/editorial-dispatch.json from the exact active
 draft and registry, with at most three bounded first-page jobs, source URLs,
 saved evidence timestamps, unresolved leads, the Git blob SHA, expiration,
-planning coverage and independent event-pool audit. It rotates sources after
-durable receipts while retaining every unfinished source in the full queue.
+planning coverage and independent event-pool audit. It reserves completion slots before all untouched sources have been visited,
+rotates discovery after durable receipts, and retains every unfinished source
+in the full queue.
 The scheduled AI worker should fetch dispatch and check actual draft/current
 scope in a single grouped read, open the first official page, and immediately
 save a small immutable evidence packet before any further exploration. This is

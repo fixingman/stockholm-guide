@@ -145,10 +145,11 @@ def apply_inbox(root, now):
     accepted, rejected = [], []
     for path in sorted(folder.glob("*/*.json")):
         receipt_id = path.relative_to(root).as_posix()
+        digest = None
         try:
             raw = path.read_bytes()
-            require(len(raw) <= 256000, "packet exceeds 256 KB")
             digest = hashlib.sha256(raw).hexdigest()
+            require(len(raw) <= 256000, "packet exceeds 256 KB")
             prior = draft["research_coverage"].get("checkpoint_receipts", {}).get(receipt_id)
             if prior:
                 require(prior["sha256"] == digest, "accepted checkpoint was modified")
@@ -160,7 +161,7 @@ def apply_inbox(root, now):
             if applied:
                 accepted.append(receipt_id)
         except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
-            rejected.append({"path": receipt_id, "error": str(exc)})
+            rejected.append({"path": receipt_id, "sha256": digest, "error": str(exc)})
     if accepted:
         draft_path.write_text(json.dumps(draft, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     return {"accepted": accepted, "rejected": rejected}

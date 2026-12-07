@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
-from edition_lifecycle import prepare, observe, window, scope_snapshot
+from edition_lifecycle import prepare, observe, window, scope_snapshot, classify_rejections
 
 class LifecycleTests(unittest.TestCase):
     def setUp(self):
@@ -109,6 +109,20 @@ class LifecycleTests(unittest.TestCase):
         self.current.write_text(json.dumps(c))
         self.assertEqual(prepare(self.root,self.now)["action"],"ALREADY_PUBLISHED")
         self.assertEqual(self.draft.read_bytes(),self.old_bytes)
+
+    def test_rejection_reports_new_bad_evidence_once_and_keeps_it_visible(self):
+        scope={"window_start":"2026-12-13","window_end":"2026-12-26"}
+        invalid={"path":"bad.json","sha256":"a"*64,"error":"wrong window"}
+        inbox={"accepted":[],"rejected":[invalid]}
+        first=classify_rejections(inbox,{},scope)
+        self.assertEqual(first["new_rejected"],[invalid])
+        prior=dict(scope,checkpoint_inbox=first)
+        second=classify_rejections(inbox,prior,scope)
+        self.assertEqual(second["new_rejected"],[])
+        self.assertEqual(second["rejected"],[invalid])
+        changed=dict(invalid,sha256="b"*64)
+        self.assertEqual(classify_rejections({"accepted":[],"rejected":[changed]},prior,scope)["new_rejected"],[changed])
+        self.assertEqual(classify_rejections(inbox,prior,dict(scope,window_start="2026-12-20"))["new_rejected"],[invalid])
 
     def test_stall_and_reset(self):
         r=prepare(self.root,self.now)

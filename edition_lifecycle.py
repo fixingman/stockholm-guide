@@ -180,12 +180,28 @@ def observe(root, result, now):
                       "closure_stalled":closure_stalled, "stalled":stalled})
     return stalled
 
+def classify_rejections(inbox, prior, result):
+    """Report each new/changed rejected packet as a real failure once.
+
+    Keep all currently rejected packets visible, never approve them; an
+    immutable prior rejection must not fail every future run indefinitely.
+    """
+    same_window = all(prior.get(k) == result.get(k) for k in ("window_start", "window_end"))
+    previous = prior.get("checkpoint_inbox", {}).get("rejected", []) if same_window else []
+    def key(row):
+        return row.get("path"), row.get("sha256"), row.get("error")
+    known = {key(row) for row in previous}
+    return dict(inbox, new_rejected=[row for row in inbox.get("rejected", []) if key(row) not in known])
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root",default=".")
     parser.add_argument("--now",help="Explicit ISO timestamp for tests")
     args=parser.parse_args()
     now=datetime.fromisoformat(args.now) if args.now else datetime.now(timezone.utc)
+    prior_path=Path(args.root)/"research"/"editorial-work-queue.json"
+    prior=read(prior_path) if prior_path.exists() else {}
     result=prepare(args.root,now)
     if result["action"] in ("RESUME", "INITIALIZED"):
         inbox = apply_inbox(args.root, now)
@@ -193,14 +209,14 @@ def main():
             initial_action = result["action"]
             result = prepare(args.root, now)
             result["action"] = initial_action
-        result["checkpoint_inbox"] = inbox
+        result["checkpoint_inbox"] = classify_rejections(inbox, prior, result)
     result["stalled"]=observe(args.root,result,now)
     if result["action"] in ("RESUME", "INITIALIZED"):
         write_dispatch(args.root, result, now)
     write(Path(args.root)/"research"/"editorial-work-queue.json",result)
     write(Path(args.root)/"research"/"editorial-scope.json",scope_snapshot(args.root,result,now))
     print(json.dumps(result,ensure_ascii=False,indent=2))
-    return 2 if (result["stalled"] or result.get("closure_stalled") or result.get("checkpoint_inbox", {}).get("rejected")) else 0
+    return 2 if (result["stalled"] or result.get("closure_stalled") or result.get("checkpoint_inbox", {}).get("new_rejected")) else 0
 
 if __name__=="__main__":
     raise SystemExit(main())

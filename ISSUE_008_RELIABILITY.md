@@ -47,3 +47,7 @@ Issue 008+ production uses one deterministic no-send authorization helper in the
 ## Scheduled worker scope regression — 7 December
 
 The 21:00 scheduled result reported next publication Dec 20 and a work-queue 404. Direct connector read confirmed research/editorial-work-queue.json exists (blob 7594ea81); lifecycle window() targets Dec 13, not Dec 20. The reported 404 may be a wrong path or transient error; actual scheduled tool trace unavailable. Added deterministic scope projection published even for idle lifecycle runs (no draft mutation), fixed exact paths, no timestamp churn, and regression tests for the actual December 7/13/26 example. Existing cadence retained. New CI and scheduled read-back pending. No new mail or source evidence.
+
+## Completion throughput and repeated checkpoint failures
+
+Compact dispatch previously sorted untouched sources ahead of completion-lane partials, so short runs could visit dozens of sources before closing one. Balanced completion/discovery slots prioritize core work, rotate the first lane after receipts and keep distinct source jobs. Ranking counts are included in compact dispatch. Rejected checkpoint bytes retain actual SHA-256 and errors. A new or modified rejected packet fails CI; an unchanged already-reported rejection remains visible, never counts as accepted evidence and does not create an identical red run every time. Added regression tests. Scope repair bf064097 passed lifecycle 47906603611 and Node24 47906603769. New throughput/rejection changes await CI; no real source review or email.

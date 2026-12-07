@@ -98,10 +98,14 @@ jobs:
               continue
             fi
           fi
+          old_rejections=$(python3 -c 'import json; q=json.load(open("research/editorial-work-queue.json")); print(len(q.get("checkpoint_inbox", {}).get("rejected", [])))')
+          if [ "$old_rejections" -gt 0 ]; then
+            echo "## Checkpoint inbox: $old_rejections rejected packet(s) remain visible; never counted as evidence" >> "$GITHUB_STEP_SUMMARY"
+          fi
           if [ "$rc" -eq 2 ]; then
-            rejected=$(python3 -c 'import json; q=json.load(open("research/editorial-work-queue.json")); print(bool(q.get("checkpoint_inbox", {}).get("rejected")))' )
+            rejected=$(python3 -c 'import json; q=json.load(open("research/editorial-work-queue.json")); print(bool(q.get("checkpoint_inbox", {}).get("new_rejected")))' )
             if [ "$rejected" = True ]; then
-              echo "::error::Checkpoint inbox rejected evidence; inspect the saved queue. Invalid evidence is a real failure."
+              echo "::error::New or changed checkpoint rejected; inspect the saved queue. Invalid evidence is a real failure."
               exit 1
             fi
             echo "::warning::Editorial progress stalled; saved queue requires the next worker action. This is a research status, not a software failure."
