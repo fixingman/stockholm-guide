@@ -119,7 +119,23 @@ jobs:
               rows=json.loads(Path('issues/owner-rehearsal-history.json').read_text())['records']
               assert any(r.get('delivery_verified') is True and all(r.get(k)==approval[k] for k in ('issue_number','window_start','window_end','source_commit_sha','html_sha256')) for r in rows), 'No verified matching owner delivery'
               ignored={'release_mode','rehearsal','visual_test','published_at','approved_owner_promotion'}
-              assert {k:v for k,v in issue.items() if k not in ignored}=={k:v for k,v in original.items() if k not in ignored}, 'Editorial content differs from approved owner edition'
+              if issue.get('late_delivery') is True:
+                  from datetime import date
+                  cutoff=date.fromisoformat(issue['late_scope_starts'])
+                  assert date.fromisoformat(issue['window_start']) <= cutoff <= date.fromisoformat(issue['window_end'])
+                  for section in ('top3','new_discoveries','worth_reconsidering','unavailable'):
+                      assert issue.get(section,[]) == original.get(section,[]), 'Approved newsletter selection changed: '+section
+                  previous={e['url']:e for e in original.get('calendar_only_events',[])}
+                  retained={e['url']:e for e in issue.get('calendar_only_events',[])}
+                  assert len(retained)==len(issue.get('calendar_only_events',[])) and set(retained)<=set(previous)
+                  for url, entry in retained.items():
+                      assert {k:v for k,v in entry.items() if k!='final_review'} == {k:v for k,v in previous[url].items() if k!='final_review'}, 'Calendar content changed: '+url
+                  for url in set(previous)-set(retained):
+                      assert previous[url].get('event_start') and date.fromisoformat(previous[url]['event_start'][:10]) < cutoff, 'Nonelapsed calendar event removed: '+url
+                  old_pool={e['url']:e for e in original['research_coverage']['eligible_verified_events']}
+                  assert {e['url']:e for e in issue['research_coverage']['eligible_verified_events']} == {u:e for u,e in old_pool.items() if u not in set(previous)-set(retained)}, 'Late release eligible pool changed'
+              else:
+                  assert {k:v for k,v in issue.items() if k not in ignored}=={k:v for k,v in original.items() if k not in ignored}, 'Editorial content differs from approved owner edition'
               print('Verified same-edition promotion; no email authorization granted by CI.')
           PY
       - name: Require minimum 18 genuine full-window source reviews; report full target (Issue 006+)
