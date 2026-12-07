@@ -1,7 +1,7 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 008: 2026-12-13–2026-12-26**
-Public source probe: 2026-12-07T19:50:21.119582+00:00
-**49/49 sources in 7 batches; 1918 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-07T19:54:29.868847+00:00
+**49/49 sources in 7 batches; 1921 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
@@ -45,7 +45,7 @@ Do not release or describe these links as verified. Work from original organizer
 - kollektivet-livet — 34 links (25 not in last issue); index_reachable
 - richter-holtermann — 1 links (1 not in last issue); index_reachable
 - stadsgardsterminalen — 26 links (26 not in last issue); index_reachable
-- bio-fagel-bla — 83 links (76 not in last issue); index_reachable
+- bio-fagel-bla — 86 links (79 not in last issue); index_reachable
 - opi-lab — 1 links (1 not in last issue); index_reachable
 - nattoga — 0 links (0 not in last issue); index_unavailable
 - the-well-zone — 4 links (4 not in last issue); index_reachable
