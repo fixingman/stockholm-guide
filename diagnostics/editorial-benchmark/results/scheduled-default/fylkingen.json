@@ -1,0 +1,80 @@
+{
+  "source_id": "fylkingen",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-26",
+  "checked_at": "2026-12-07T21:16:03.497Z",
+  "status": "reviewed_leads",
+  "listing_pages": [
+    "https://www.fylkingen.se/en/events",
+    "https://www.fylkingen.se/sv/events"
+  ],
+  "leads": [
+    {
+      "url": "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+      "finding": "Current exact page Dec 13 2026 17:00, SEK 150/80, Cecilia Enberg, Meghan Quinlan, Fredrika Gullfot. Older search index date differs; direct page matches listing."
+    },
+    {
+      "url": "https://www.tickster.com/se/sv/events/1187a6uvlly7kr5/2026-12-13/microcosm-macrocosm",
+      "finding": "Organizer Fylkingen, Dec 13 17:00, ticket purchase link."
+    },
+    {
+      "url": "https://fylkingen.se/en/events/vems-juleljud-Rq8",
+      "finding": "Dec 16 19:00, free, artists include Lars Bröndum and Lise-Lotte Norelius."
+    },
+    {
+      "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+      "finding": "Dec 17 19:00, SEK 150/80, performers include Arne Forsén and Annelie Nederberg; search index indicates door sales, direct page does not display booking instructions."
+    },
+    {
+      "url": "https://fylkingen.se/en/events/simpleton",
+      "finding": "Dec 18 18:30 free, four named performers; direct page resolves stale search snippet showing 19:00."
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+    "https://www.tickster.com/se/sv/events/1187a6uvlly7kr5/2026-12-13/microcosm-macrocosm",
+    "https://fylkingen.se/en/events/vems-juleljud-Rq8",
+    "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+    "https://fylkingen.se/en/events/simpleton"
+  ],
+  "finding": "Both complete upcoming calendars show four in-window entries; next dated listing Jan 9 2027, no pagination visible. All four exact organizer pages opened and dates match current listings.",
+  "source_scan": {
+    "source_id": "fylkingen",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-07T21:16:03.497Z",
+    "checked_urls": [
+      "https://www.fylkingen.se/en/events",
+      "https://www.fylkingen.se/sv/events",
+      "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+      "https://www.tickster.com/se/sv/events/1187a6uvlly7kr5/2026-12-13/microcosm-macrocosm",
+      "https://fylkingen.se/en/events/vems-juleljud-Rq8",
+      "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+      "https://fylkingen.se/en/events/simpleton"
+    ],
+    "candidate_urls": [
+      "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+      "https://fylkingen.se/en/events/vems-juleljud-Rq8",
+      "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+      "https://fylkingen.se/en/events/simpleton"
+    ],
+    "finding": "Four exact current organizer details match both calendars.",
+    "reviewer": "scheduled-default (model unverified)",
+    "review_method": "Direct listing and detail retrieval plus targeted discovery searches",
+    "window_review": {
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-26",
+      "listing_pages": [
+        "https://www.fylkingen.se/en/events",
+        "https://www.fylkingen.se/sv/events"
+      ],
+      "pagination_status": "exhausted",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Chronological listings cross both boundaries, next entry Jan 9; all four in-window organizer details read."
+    }
+  },
+  "last_obstacle": "No live stock or image identity verification; door-sale instruction for Dec 17 only in search index. Source closure is not event release QA.",
+  "retrieval_attempts": 7,
+  "retrieval_successes": 7,
+  "search_queries": 5
+}
