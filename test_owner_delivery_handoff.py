@@ -31,6 +31,27 @@ class OwnerHandoffTests(unittest.TestCase):
                   expected_source_sha=self.manifest['source_commit_sha'],private=self.private,now=self.now)
         args.update(kw);return assess(self.manifest,self.issue,**args)
 
+    def test_production_candidate_staging_requires_exact_approval_and_never_subscribers(self):
+        self.issue.update(release_mode='production',rehearsal=False,visual_test=False,
+                          window_start='2026-11-29',window_end='2026-12-12')
+        self.manifest['release_channel']='production'
+        self.assertFalse(self.check()['authorized'])
+        self.private.update(production_staging=True,subject='[TEST] Stockholm Guide #006')
+        self.assertFalse(self.check()['authorized'])
+        self.private['staging_authorization']={
+            'explicit_owner_approval':True, 'issue_number':'006',
+            'window_start':self.issue['window_start'], 'window_end':self.issue['window_end'],
+            'source_commit_sha':self.manifest['source_commit_sha'],
+            'html_sha256':self.manifest['html_sha256'], 'subject':self.private['subject']}
+        result=self.check()
+        self.assertEqual(result['action'],'SEND_OWNER_ONCE')
+        self.assertFalse(result['subscriber_delivery_authorized'])
+        self.private['bcc']=['subscriber@example.org']
+        self.assertFalse(self.check()['authorized'])
+        self.private['bcc']=[]
+        self.private['staging_authorization']['html_sha256']='wrong'
+        self.assertFalse(self.check()['authorized'])
+
     def test_exact_fresh_owner_test_requires_real_duplicate_search(self):
         self.assertEqual(self.check()['action'],'SEND_OWNER_ONCE')
         self.private.pop('duplicate_check');self.assertFalse(self.check()['authorized'])

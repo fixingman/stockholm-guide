@@ -19,11 +19,18 @@ from release_authorization import (artifact_errors, clean_address, verify_releas
 def assess(manifest, issue, *, html, client_qa, visual_qa,
            expected_source_sha, private, now=None):
     now = now or datetime.now(timezone.utc)
-    errors = verify_release(manifest, issue, channel='smoke')
+    # The explicit production-staging path still authorizes ONLY an owner test.
+    staging = private.get('production_staging') is True
+    channel = 'production' if staging else 'smoke'
+    errors = verify_release(manifest, issue, channel=channel)
     errors += artifact_errors(manifest, html=html, client_qa=client_qa, visual_qa=visual_qa)
     if not expected_source_sha or manifest.get('source_commit_sha') != expected_source_sha:
         errors.append('Validated artifacts do not match the requested immutable source commit')
-    if issue.get('release_mode') != 'owner_only':
+    if staging:
+        if (issue.get('release_mode') != 'production' or issue.get('rehearsal') is not False
+                or issue.get('visual_test') is not False):
+            errors.append('Production staging requires the sealed non-rehearsal candidate')
+    elif issue.get('release_mode') != 'owner_only':
         errors.append('Owner handoff requires an explicitly owner_only issue')
     owner = clean_address(private.get('owner', ''))
     if not owner:
@@ -46,6 +53,19 @@ def assess(manifest, issue, *, html, client_qa, visual_qa,
         return {'authorized': False, 'action': 'BLOCKED' if errors else 'ALREADY_VERIFIED',
                 'errors': errors, 'send_again': False}
 
+    if staging:
+        approval = private.get('staging_authorization') or {}
+        if (approval.get('explicit_owner_approval') is not True
+                or approval.get('issue_number') != issue.get('issue_number')
+                or approval.get('window_start') != issue.get('window_start')
+                or approval.get('window_end') != issue.get('window_end')
+                or not issue.get('window_start') or not issue.get('window_end')
+                or approval.get('source_commit_sha') != expected_source_sha
+                or approval.get('html_sha256') != manifest.get('html_sha256')
+                or not isinstance(private.get('subject'), str)
+                or not private['subject'].startswith('[TEST]')
+                or approval.get('subject') != private.get('subject')):
+            errors.append('Exact explicit approval required for production staging')
     duplicate = private.get('duplicate_check') or {}
     checked = verified_timestamp(duplicate.get('checked_at'))
     if not checked or not timedelta(0) <= now - checked <= timedelta(minutes=10):

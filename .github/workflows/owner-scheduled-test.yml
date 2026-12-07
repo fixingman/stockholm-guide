@@ -1,11 +1,6 @@
 name: Scheduled owner-only test 20261201 (NO EMAIL)
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - issues/owner-scheduled-2026-12-01.json
-      - .github/workflows/owner-scheduled-test.yml
 permissions:
   contents: read
 concurrency:

@@ -69,17 +69,28 @@ def early_images(issue, checker=None):
             "private_send_authorized": False}
 
 
-def seal_bundle(directory, source_sha, root=Path(".")):
+def seal_bundle(directory, source_sha, root=Path("."), *, channel="smoke"):
     """Bind exact public bytes to their validation commit BEFORE artifact upload."""
     directory, root = Path(directory), Path(root)
     if not source_sha or len(source_sha) != 40 or any(c not in "0123456789abcdef" for c in source_sha):
         raise ValueError("Exact source commit SHA required")
     read = lambda name: json.loads((directory / name).read_text())
     m, issue = read("delivery-manifest.json"), read("issue.json")
-    if issue.get("release_mode") != "owner_only":
-        raise ValueError("Owner-only bundle required")
-    m.update(release_channel="smoke", smoke_test_only=True, source_commit_sha=source_sha)
-    errors = verify_release(m, issue, channel="smoke") + artifact_errors(
+    if channel == "smoke":
+        if issue.get("release_mode") != "owner_only":
+            raise ValueError("Owner-only bundle required")
+    elif channel == "production":
+        if (issue.get("release_mode") != "production" or issue.get("rehearsal") is not False
+                or issue.get("visual_test") is not False):
+            raise ValueError("Explicit non-rehearsal production candidate required")
+    else:
+        raise ValueError("Unknown seal channel")
+    m.update(release_channel=channel, source_commit_sha=source_sha)
+    if channel == "smoke":
+        m["smoke_test_only"] = True
+    else:
+        m.pop("smoke_test_only", None)
+    errors = verify_release(m, issue, channel=channel) + artifact_errors(
         m, html=(directory / "outgoing.html").read_text(),
         client_qa=read("client-qa.json"), visual_qa=read("visual-qa.json"))
     if errors:
@@ -99,7 +110,8 @@ def seal_bundle(directory, source_sha, root=Path(".")):
              "client-qa.json", "visual-qa.json", "owner-handoff-runtime.zip")
     receipt = {"issue_number": issue["issue_number"], "window_start": issue["window_start"],
                "window_end": issue["window_end"], "source_commit_sha": source_sha,
-               "html_sha256": m["html_sha256"], "next_action": "PRIVATE_DELIVERY_CHECK",
+               "html_sha256": m["html_sha256"], "release_channel": channel,
+               "next_action": "PRIVATE_DELIVERY_CHECK" if channel == "smoke" else "PRIVATE_PRODUCTION_STAGING",
                "private_send_authorized": False,
                "file_sha256": {n: hashlib.sha256((directory/n).read_bytes()).hexdigest() for n in names}}
     (directory/"bundle-index.json").write_text(json.dumps(receipt, indent=2)+"\n")
@@ -115,13 +127,14 @@ def main():
     b = sub.add_parser("seal")
     b.add_argument("--directory", required=True)
     b.add_argument("--source-sha", default=os.environ.get("GITHUB_SHA"))
+    b.add_argument("--channel", choices=("smoke", "production"), default="smoke")
     args = p.parse_args()
     if args.action == "images":
         result = early_images(json.loads(Path(args.data).read_text()))
         Path(args.report).write_text(json.dumps(result, indent=2, ensure_ascii=False)+"\n")
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 0 if result["ok"] else 1
-    print(json.dumps(seal_bundle(args.directory, args.source_sha), indent=2))
+    print(json.dumps(seal_bundle(args.directory, args.source_sha, channel=args.channel), indent=2))
     return 0
 
 

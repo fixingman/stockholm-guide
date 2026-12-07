@@ -1,12 +1,5 @@
 name: Owner-only Issue 005 — full-source rehearsal (no email sending)
 on:
-  push:
-    branches: [main]
-    paths:
-      - issues/owner-rehearsal-2026-11-22.json
-      - editorial_pool_audit.py
-      - test_editorial_pool_audit.py
-      - .github/workflows/owner-fullsource-rehearsal.yml
   workflow_dispatch:
 permissions:
   contents: write

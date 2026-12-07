@@ -4,7 +4,12 @@
 set -euo pipefail
 source_dir="${1:?Usage: publish_verified_release.sh RELEASE_DIR production|smoke}"
 channel="${2:?channel required}"
-case "$channel" in production) branch="validated-sunday";; smoke) branch="validated-sunday-smoke";; *) echo "Invalid channel" >&2; exit 2;; esac
+case "$channel" in
+    production) branch="validated-sunday";;
+    production-candidate) branch="validated-sunday-candidate"; channel="production";;
+    smoke) branch="validated-sunday-smoke";;
+    *) echo "Invalid channel" >&2; exit 2;;
+esac
 test -f "$source_dir/outgoing.html"
 test -f "$source_dir/delivery-manifest.json"
 test -f "$source_dir/issue.json"

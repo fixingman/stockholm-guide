@@ -72,9 +72,23 @@ class ReleaseStageTests(unittest.TestCase):
             self.assertEqual(json.loads((d/"delivery-manifest.json").read_text())["source_commit_sha"],"a"*40)
             with zipfile.ZipFile(d/"owner-handoff-runtime.zip") as z:
                 self.assertEqual(set(z.namelist()),set(RUNTIME)|{"runtime-manifest.json"})
-            (d/"outgoing.html").write_text(html+"changed")
+            # The same bytes can be sealed for production, without owner-only labels.
+            with self.assertRaises(ValueError):
+                seal_bundle(d,"a"*40,channel="production")
+            issue.update(release_mode="production", rehearsal=False, visual_test=False)
+            (d/"issue.json").write_text(json.dumps(issue))
+            candidate=seal_bundle(d,"a"*40,channel="production")
+            self.assertEqual(candidate["html_sha256"],digest)
+            self.assertEqual(candidate["next_action"],"PRIVATE_PRODUCTION_STAGING")
+            self.assertFalse(candidate["private_send_authorized"])
+            sealed=json.loads((d/"delivery-manifest.json").read_text())
+            self.assertEqual(sealed["release_channel"],"production")
+            self.assertNotIn("smoke_test_only",sealed)
             with self.assertRaises(ValueError):
                 seal_bundle(d,"a"*40)
+            (d/"outgoing.html").write_text(html+"changed")
+            with self.assertRaises(ValueError):
+                seal_bundle(d,"a"*40,channel="production")
 
 if __name__ == "__main__":
     unittest.main()

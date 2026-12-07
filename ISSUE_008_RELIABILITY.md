@@ -19,3 +19,7 @@ Baseline: 218 failed workflow runs, 269 cancellations, 4 startup failures in ava
 | R11 | Watchdog intentional failures mixed with real bugs | deduplicate actionable alerts, preserve owner failure notification | Open |
 
 Do not mark verified merely from a commit or a completed GPT response. Record CI run IDs, actual tool receipts and acceptance evidence. Preserve cadence, private recipients and no-send rehearsal constraints. All acceptance tests must pass before declaring Issue 008 ready.
+
+## 2026-12-07 — production candidate and historical CI isolation
+
+Committed design: production-mode next-draft stays production through existing draft preflight, strict ranking/coverage/pool checks, live image checks and browser QA. Separate fully-validated-production-candidate artifact and validated-sunday-candidate branch; owner-only smoke stays separate. Exact private staging authorization, owner-only recipient isolation, fresh duplicate search and digest checks are required; no subscriber send is authorized by CI or by the owner handoff. Historical Issue 005 full-source and one-time December 1 rehearsal workflows become manual-only. No current issue mutation. Tests added for both channels and mismatched approval; CI proof pending. Remaining: private production staging receipt -> actual separately authorized subscriber delivery -> exact sealed public publication without rebuilding; test and document before unattended enablement.

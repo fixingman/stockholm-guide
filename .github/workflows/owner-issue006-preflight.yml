@@ -151,10 +151,12 @@ jobs:
           from pathlib import Path
           issue=json.loads(Path('issues/next-draft.json').read_text())
           assert issue['release_mode'] in ('owner_only','production')
-          issue['source_release_mode']=issue['release_mode']
-          issue['release_mode']='owner_only'
-          issue['rehearsal']=True
-          issue['visual_test']=True
+          if issue['release_mode']=='owner_only':
+              assert issue.get('rehearsal') is True and issue.get('visual_test') is True
+          else:
+              assert issue.get('rehearsal') is False and issue.get('visual_test') is False
+          # Production drafts stay production. The same sealed HTML can be used
+          # for a private owner staging message and the later authorized send.
           Path('release/owner-input.json').write_text(json.dumps(issue))
           PY
           python optimize_issue_images.py --data release/owner-input.json --output release/issue.json --report release/image-optimization.json
@@ -182,11 +184,19 @@ jobs:
           PY
       - name: Seal immutable public handoff bundle (no private recipients or mail authorization)
         if: needs.inspect-draft.outputs.ready == 'true'
-        run: python release_stage.py seal --directory release --source-sha "$GITHUB_SHA"
+        run: |
+          CHANNEL=$(python -c 'import json; print("smoke" if json.load(open("release/issue.json"))["release_mode"]=="owner_only" else "production")')
+          python release_stage.py seal --directory release --source-sha "$GITHUB_SHA" --channel "$CHANNEL"
       - uses: actions/upload-artifact@v6
-        if: success() && needs.inspect-draft.outputs.ready == 'true'
+        if: success() && needs.inspect-draft.outputs.ready == 'true' && needs.inspect-draft.outputs.owner_only == 'true'
         with:
           name: fully-validated-owner-draft
+          path: release/
+          retention-days: 14
+      - uses: actions/upload-artifact@v6
+        if: success() && needs.inspect-draft.outputs.ready == 'true' && needs.inspect-draft.outputs.owner_only == 'false'
+        with:
+          name: fully-validated-production-candidate
           path: release/
           retention-days: 14
       - name: Preserve early checks and concrete repair evidence even when validation stops
@@ -204,6 +214,8 @@ jobs:
             release/visual-qa.json
           if-no-files-found: warn
           retention-days: 14
-      - name: Publish only isolated owner-test artifacts
+      - name: Publish isolated verified artifact; no public issue mutation or email
         if: success() && needs.inspect-draft.outputs.ready == 'true'
-        run: bash publish_verified_release.sh release smoke
+        run: |
+          CHANNEL=$(python -c 'import json; print("smoke" if json.load(open("release/issue.json"))["release_mode"]=="owner_only" else "production-candidate")')
+          bash publish_verified_release.sh release "$CHANNEL"
