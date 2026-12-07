@@ -56,6 +56,15 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertIn('--editorial-strict', text)
         self.assertIn('--network', text)
 
+    def test_new_production_path_preserves_candidate_and_requires_delivery_history(self):
+        draft = (ROOT / ".github/workflows/owner-issue006-preflight.yml").read_text()
+        release = (ROOT / ".github/workflows/weekly-release-gate.yml").read_text()
+        self.assertIn("fully-validated-production-candidate", draft)
+        self.assertIn("production-candidate", draft)
+        self.assertIn("verify_published_candidate.py", release)
+        self.assertIn("--history issues/production-delivery-history.json", release)
+        self.assertIn("steps.candidate.outputs.reuse == 'false'", release)
+
     def test_archival_transport_fixture_cannot_replace_live_owner_artifacts(self):
         text = (ROOT / '.github/workflows/release-handoff-smoke.yml').read_text()
         self.assertIn('contents: read', text)

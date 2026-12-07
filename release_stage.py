@@ -12,7 +12,8 @@ from final_freshness import audit_freshness
 from release_authorization import artifact_errors, verify_release
 
 RUNTIME = ("owner_delivery_handoff.py", "release_authorization.py",
-           "payload_integrity.py", "final_freshness.py", "editorial_quality.py", "delivery_history.py")
+           "payload_integrity.py", "final_freshness.py", "editorial_quality.py", "delivery_history.py",
+           "recipient_guard.py")
 
 
 def readiness(draft, queue, preflight, history, *, now=None):

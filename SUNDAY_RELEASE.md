@@ -1,5 +1,30 @@
 # Sunday release integration, subscriber privacy and scanning cues
 
+## Issue 008 onward — candidate first, publication after delivery
+
+This section supersedes older instructions that promote current.json before the
+owner staging message. Keep the existing Sunday cadence with a 14-day coverage
+window. Within the 72-hour preparation window, finish the production-mode
+next-draft and let the existing draft workflow seal its exact production candidate.
+The fully-validated-production-candidate artifact contains the HTML, issue,
+manifest, both QA reports, runtime and hash index. The validated-sunday-candidate
+branch contains the same checked public files. Nothing is sent by CI.
+
+Private staging uses the exact candidate HTML with a [TEST] subject, explicit
+artifact-bound owner authorization and owner-only To, empty CC/BCC; verify the
+actual Inbox receipt and decoded digest. Production requires separate explicit
+authorization, matching staging receipt, fresh timestamp/recipient/suppression
+and duplicate checks and exact runtime authorization. Send the unchanged HTML
+once; verify actual Sent MIME. Run delivery_history.py privately and atomically
+publish the exact sealed issue.json plus matching public history. The Issue 008+
+weekly gate refuses to rebuild or publish an unsealed/mismatched candidate; it
+copies verified bytes, retaining the original candidate source commit.
+Never reconstruct delivery history or resend when publication fails. Previous
+owner-only tests are not production candidates. The production schedule remains
+paused until explicitly re-enabled. Issue 007 was manually delivered; it is
+not an example of a sealed production artifact and must never be resent.
+
+
 ## Full-window source review — minimum 18, target 49
 
 Target every registered source, including every configured discovery URL. Publication requires a minimum of 18 genuinely full-window reviewed sources out of the current 49; incomplete coverage above that minimum is reported honestly and does not itself block publication. The discovery sweep retains all extracted candidate links and publishes individual source packets under `source-audit:research/source-packets/`. A source packet is not evidence that a source has been reviewed. Examine the complete issue date window, including relevant pagination, date selectors, additional categories and browser-rendered listings; verify suitable candidates against original organizer pages. Do not stop after finding one event or after any fixed sample size. Save partial findings and unresolved relevant leads without promoting the source to complete.

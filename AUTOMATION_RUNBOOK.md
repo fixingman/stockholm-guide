@@ -47,10 +47,12 @@ of current.json; it is not subscriber authorization.
   entire edition. Real image identity review and final network checks remain.
 - VALIDATE: save editorially_complete only after actual evidence. Let GitHub
   validate the exact commit; reuse successful matching artifacts, never
-  manufacture validation or poll blindly. An isolated owner-only copy of
-  a production candidate is a NO EMAIL visual rehearsal, not a change to
-  the canonical release mode. Full production release still needs its own
-  separate exact production validation and authorization.
+  manufacture validation or poll blindly. For Issue 008+ a production draft
+  remains production through the full strict preflight; CI emits the
+  fully-validated-production-candidate artifact and validated-sunday-candidate
+  branch without changing current.json or sending mail. An explicit owner_only
+  draft still follows the separate smoke channel. Never convert smoke into
+  production. The production candidate is validated once before owner staging.
 - PRIVATE_DELIVERY_CHECK: the fully-validated-owner-draft artifact now
   contains the already-bound smoke delivery manifest, five checked files,
   runtime ZIP and bundle-index.json with file hashes. Download one artifact,
@@ -64,6 +66,27 @@ of current.json; it is not subscriber authorization.
   privately. If authorization or runtime is unavailable, stop with actual
   error; never bypass. If already sent or uncertain, verify the existing
   message and never retry blindly. Do not enable subscriber delivery.
+- PRIVATE_PRODUCTION_STAGING (Issue 008+): use the exact production-candidate
+  bundle and embedded runtime. On separate exact-artifact owner authorization,
+  call owner_delivery_handoff.py with production_staging=true and
+  staging_authorization containing explicit_owner_approval=true, issue number,
+  window_start/end, source_commit_sha, html_sha256 and matching [TEST] subject.
+  Require SEND_OWNER_ONCE, owner To only, no CC/BCC, real fresh duplicate
+  evidence and freshness. Verify Inbox and exact decoded HTML. Keep the staging
+  receipt private; it is not a production delivery receipt and is not a smoke
+  artifact. On retry recover verified receipt, never resend.
+- PRODUCTION (separately authorized private agent only): reuse precisely that
+  sealed production HTML, not another render. Recheck freshness timestamps,
+  actual suppression/consent, recipient_guard and both Gmail Sent accounts.
+  Execute release_authorization.py with the matching private staging receipt.
+  Only explicit subscriber release authorization and actual successful gates
+  allow one send. After actual Sent MIME readback run delivery_history.py.
+  Atomically commit the exact sealed issue.json as issues/current.json and
+  matching public production/featured history. The weekly gate verifies exact
+  candidate, digest, QA reports and verified delivery record and republishes
+  sealed bytes without a new render. A conflict or missing evidence stops
+  publication; never resend to fix bookkeeping. No automatic subscriber
+  permission is introduced by this repair.
 
 The worker does not need a new scheduled task per stage. Preserve successful
 outputs, correct only the named failed stage, and return a concrete commit,
@@ -109,7 +132,11 @@ production repeat checks remain enforced. The revision path never authorizes
 subscriber delivery. If already verified, only recover missing history.
 
 Issue 007's two owner-only deliveries (original and revision 2) are verified;
-both are recorded. No new test or subscriber send is authorized by this entry.
+both are recorded. The explicitly requested manual subscriber delivery on
+7 December is separately recorded in issues/manual-delivery-history.json
+and featured-history.json, not falsely represented as a CI-sealed production
+receipt. Do not resend Issue 007. No new test or subscriber send is authorized
+by this entry.
 
 
 ## Pool-first editorial curation

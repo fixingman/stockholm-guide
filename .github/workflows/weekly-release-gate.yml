@@ -11,6 +11,11 @@ on:
       - release_authorization.py
       - test_release_authorization.py
       - release_intent.py
+      - verify_published_candidate.py
+      - test_verify_published_candidate.py
+      - release_stage.py
+      - test_release_stage.py
+      - test_workflow_contract.py
       - test_release_intent.py
       - final_freshness.py
       - editorial_scanning.py
@@ -74,7 +79,7 @@ jobs:
       - name: Install offline regression dependencies
         run: python -m pip install 'Jinja2>=3.1.6,<4' 'Pillow>=11,<14'
       - name: Check release intent and all existing offline release guards
-        run: python -m unittest test_payload_integrity test_owner_delivery_handoff test_release_intent test_minimal test_image_pipeline test_optimize_issue_images test_delivery_guard test_editorial_operations test_freshness_scanning test_release_authorization test_source_coverage test_editorial_pool_audit
+        run: python -m unittest test_payload_integrity test_owner_delivery_handoff test_release_intent test_minimal test_image_pipeline test_optimize_issue_images test_delivery_guard test_editorial_operations test_freshness_scanning test_release_authorization test_source_coverage test_editorial_pool_audit test_release_stage test_verify_published_candidate test_workflow_contract
   fresh-issue-release:
     needs: [release-intent, regression-checks]
     if: needs.release-intent.outputs.validate == 'true'
@@ -84,11 +89,39 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Reuse the exact sealed and delivered production candidate (Issue 008+)
+        id: candidate
+        run: |
+          REUSE=$(python -c 'import json; d=json.load(open("issues/current.json")); print("true" if int(d["issue_number"])>=8 and d.get("release_mode")=="production" else "false")')
+          echo "reuse=$REUSE" >> "$GITHUB_OUTPUT"
+          if [ "$REUSE" = "true" ]; then
+            git fetch --no-tags origin validated-sunday-candidate
+            CANDIDATE_COMMIT=$(git rev-parse FETCH_HEAD)
+            mkdir -p release
+            for file in issue.json delivery-manifest.json outgoing.html client-qa.json visual-qa.json; do
+              git show "$CANDIDATE_COMMIT:verified/$file" > "release/$file"
+            done
+            python verify_published_candidate.py --issue issues/current.json --directory release --history issues/production-delivery-history.json
+            SOURCE_SHA=$(python -c 'import json; print(json.load(open("release/delivery-manifest.json"))["source_commit_sha"])')
+            git fetch --no-tags origin "$SOURCE_SHA"
+            git show "$SOURCE_SHA:issues/next-draft.json" > /tmp/validated-source-draft.json
+            python - <<'PY'
+          import json
+          draft=json.load(open('/tmp/validated-source-draft.json'))
+          sealed=json.load(open('release/issue.json'))
+          assert draft['release_mode']=='production' and draft['draft_status']=='editorially_complete'
+          assert all(draft[k]==sealed[k] for k in ('issue_number','window_start','window_end'))
+          PY
+            echo "source_sha=$SOURCE_SHA" >> "$GITHUB_OUTPUT"
+            echo "Reused candidate $CANDIDATE_COMMIT from $SOURCE_SHA; no render or editorial recheck" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Install renderer and image checks
+        if: steps.candidate.outputs.reuse == 'false'
         run: |
           python -m pip install 'Jinja2>=3.1.6,<4' 'Pillow>=11,<14' 'playwright>=1.55,<2'
           python -m playwright install --with-deps chromium
       - name: Assert a genuinely supplied current issue exists
+        if: steps.candidate.outputs.reuse == 'false'
         run: |
           test -f issues/current.json || { echo "No fresh issues/current.json. Sample guide_data.json is NOT valid for a Sunday release."; exit 1; }
           python - <<'PY'
@@ -102,6 +135,7 @@ jobs:
           print("Fresh issue:", g.get("issue_number"), g.get("date_range"))
           PY
       - name: Verify explicitly approved same-edition owner promotion against pinned original
+        if: steps.candidate.outputs.reuse == 'false'
         run: |
           python - <<'PY'
           import json, subprocess
@@ -139,10 +173,12 @@ jobs:
               print('Verified same-edition promotion; no email authorization granted by CI.')
           PY
       - name: Require minimum 18 genuine full-window source reviews; report full target (Issue 006+)
+        if: steps.candidate.outputs.reuse == 'false'
         run: |
           mkdir -p release
           python source_coverage.py --issue issues/current.json --registry discovery_sources.json --strict --report release/source-coverage-report.json
       - name: Verify entire eligible event pool flows into email or calendar (Issue 006+)
+        if: steps.candidate.outputs.reuse == 'false'
         run: |
           mkdir -p release
           python - <<'PY'
@@ -156,9 +192,8 @@ jobs:
               raise SystemExit(main())
           print('Historical Issue 005 already sent; event-pool gate enforced from 006')
           PY
-      - name: Run all offline regression tests
-        run: python -m unittest test_minimal test_image_pipeline test_optimize_issue_images test_delivery_guard test_editorial_operations test_freshness_scanning test_release_authorization test_source_coverage test_editorial_pool_audit
       - name: Render new issue, validate organizer evidence, links, live photos and final review
+        if: steps.candidate.outputs.reuse == 'false'
         run: |
           mkdir -p release
           python optimize_issue_images.py --data issues/current.json --output release/optimized-issue.json --report release/image-optimization.json
@@ -204,4 +239,8 @@ jobs:
           PY
           )
           echo "Publishing validated channel: $CHANNEL"
-          bash publish_verified_release.sh release "$CHANNEL"
+          if [ "${{ steps.candidate.outputs.reuse }}" = "true" ]; then
+            GITHUB_SHA="${{ steps.candidate.outputs.source_sha }}" bash publish_verified_release.sh release "$CHANNEL"
+          else
+            bash publish_verified_release.sh release "$CHANNEL"
+          fi
