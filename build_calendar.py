@@ -214,7 +214,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
             if not title:
                 continue
             # Do not collapse separate events pointing to a general venue calendar.
-            key = re.sub(r"[^a-z0-9]+", " ", title.casefold()).strip()
+            key = (url, re.sub(r"[^a-z0-9]+", " ", title.casefold()).strip())
             if key in seen:
                 continue
             seen.add(key)
