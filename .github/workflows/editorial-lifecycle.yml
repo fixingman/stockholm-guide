@@ -98,6 +98,16 @@ jobs:
               continue
             fi
           fi
+          python3 - <<'PY'
+          import json, os
+          q=json.load(open("research/editorial-work-queue.json"))
+          inbox=q.get("checkpoint_inbox", {})
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as summary:
+              for row in inbox.get("normalized", []):
+                  summary.write("Normalized known schema aliases: " + row["path"] + "\n")
+              for row in inbox.get("closure_deferred", []):
+                  summary.write("Retained partial evidence; closure deferred: " + row["path"] + " — " + row["error"] + "\n")
+          PY
           old_rejections=$(python3 -c 'import json; q=json.load(open("research/editorial-work-queue.json")); print(len(q.get("checkpoint_inbox", {}).get("rejected", [])))')
           if [ "$old_rejections" -gt 0 ]; then
             echo "## Checkpoint inbox: $old_rejections rejected packet(s) remain visible; never counted as evidence" >> "$GITHUB_STEP_SUMMARY"

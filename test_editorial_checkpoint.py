@@ -1,3 +1,4 @@
+import copy
 import json
 import tempfile
 import unittest
@@ -45,8 +46,9 @@ class CheckpointTests(unittest.TestCase):
                 "window_review":{"window_start":"2026-12-06","window_end":"2026-12-19",
                  "listing_pages":["https://a.example/events"],"pagination_status":"window_exhausted",
                  "unresolved_relevant_leads":[],"completion_evidence":"Fixture: all dates and page boundaries examined."}}
-        with self.assertRaises(ValueError):
-            self.apply(dict(self.p,source_scan=scan))
+        partial,_=self.apply(dict(self.p,source_scan=scan))
+        self.assertEqual(partial["research_coverage"]["source_scans"], [])
+        self.assertIn("unresolved leads", partial["research_coverage"]["checkpoint_receipts"]["test"]["closure_error"])
         event = {"source_id":"a","url":self.url,"title":"Fixture event","dates":"7 Dec","venue":"Fixture venue",
                  "price":"Unknown","description":"Fixture description","booking":"Unknown",
                  "final_review":{"organizer_source_url":self.url,"event_status":"scheduled","booking_status":"unknown","checked_at":self.now.isoformat()}}
@@ -54,9 +56,100 @@ class CheckpointTests(unittest.TestCase):
         self.assertEqual(d["research_coverage"]["source_scans"],[scan])
         self.assertEqual(d["calendar_only_events"],[event])
         self.assertEqual(d["research_coverage"]["eligible_verified_events"][0]["url"],self.url)
+        partial,_=self.apply(dict(self.p,unresolved_relevant_leads=[],resolved_urls=[self.url],
+                                  source_scan=dict(scan,review_method="probe")))
+        self.assertEqual(partial["research_coverage"]["source_scans"], [])
+        self.assertIn("closure_error",partial["research_coverage"]["checkpoint_receipts"]["test"])
+        self.assertFalse(partial["research_coverage"]["checkpoint_receipts"]["test"]["full_review_accepted"])
+
+    def valid_scan(self):
+        return {"source_id":"a","status":"reviewed_leads","checked_at":self.now.isoformat(),
+                "checked_urls":["https://a.example/events",self.url],"candidate_urls":[self.url],
+                "finding":"Fixture: event and calendar window individually verified.",
+                "reviewer":"Test fixture","review_method":"public_original_pages",
+                "window_review":{"window_start":"2026-12-06","window_end":"2026-12-19",
+                 "listing_pages":["https://a.example/events"],"pagination_status":"window_exhausted",
+                 "unresolved_relevant_leads":[],"completion_evidence":"Fixture: all dates and page boundaries examined."}}
+
+    def test_benchmark_aliases_normalized_without_changing_raw_packet(self):
+        for method in ("Direct listing and detail retrieval plus targeted discovery searches",
+                       "Direct official homepage, seasonal programme, booking calendar and detail pages"):
+            scan=self.valid_scan()
+            scan["review_method"]=method
+            scan["window_review"]["pagination_status"]="exhausted"
+            packet=dict(self.p,source_scan=scan,unresolved_relevant_leads=[],resolved_urls=[self.url])
+            original=copy.deepcopy(packet)
+            d,applied=self.apply(packet)
+            self.assertTrue(applied)
+            self.assertEqual(packet,original)
+            self.assertEqual(d["research_coverage"]["source_scans"],[self.valid_scan()])
+            receipt=d["research_coverage"]["checkpoint_receipts"]["test"]
+            self.assertEqual(receipt["sha256"],"digest")
+            self.assertTrue(receipt["full_review_accepted"])
+            self.assertEqual(len(receipt["normalizations"]),2)
+
+    def test_no_alias_or_metadata_can_invent_closure(self):
+        for mutation in ("missing_method","unknown_method","unknown_pagination","missing_completion","missing_listing"):
+            scan=self.valid_scan()
+            if mutation=="missing_method": scan.pop("review_method")
+            if mutation=="unknown_method": scan["review_method"]="probe"
+            if mutation=="unknown_pagination": scan["window_review"]["pagination_status"]="maybe done"
+            if mutation=="missing_completion": scan["window_review"].pop("completion_evidence")
+            if mutation=="missing_listing": scan["checked_urls"]=[self.url]
+            packet=dict(self.p,source_scan=scan,unresolved_relevant_leads=[],resolved_urls=[self.url])
+            d,_=self.apply(packet)
+            self.assertEqual(d["research_coverage"]["source_scans"],[],mutation)
+            self.assertEqual(len(d["research_coverage"]["partial_reviews"]),1)
+            receipt=d["research_coverage"]["checkpoint_receipts"]["test"]
+            self.assertFalse(receipt["full_review_accepted"])
+            self.assertIn("closure_error",receipt)
+            self.assertIn("Source closure deferred",d["review_progress"]["attempts"]["a"]["last_obstacle"])
+
+    def test_wrong_scan_scope_still_rejected(self):
+        scan=self.valid_scan()
+        scan["window_review"]["window_start"]="2026-11-29"
         with self.assertRaises(ValueError):
-            self.apply(dict(self.p,unresolved_relevant_leads=[],resolved_urls=[self.url],
-                            source_scan=dict(scan,review_method="probe")))
+            self.apply(dict(self.p,source_scan=scan))
+        with self.assertRaises(ValueError):
+            self.apply(dict(self.p,source_scan=dict(self.valid_scan(),source_id="b")))
+
+    def test_deferred_closure_can_be_corrected_without_duplicate_review(self):
+        scan=self.valid_scan()
+        scan["review_method"]="unknown"
+        d,_=self.apply(dict(self.p,source_scan=scan,unresolved_relevant_leads=[],resolved_urls=[self.url]))
+        d,_=self.apply(dict(self.p,source_scan=self.valid_scan(),unresolved_relevant_leads=[],resolved_urls=[self.url]),
+                       d,rid="repair",digest="new")
+        self.assertEqual(len(d["research_coverage"]["source_scans"]),1)
+        self.assertTrue(d["research_coverage"]["checkpoint_receipts"]["repair"]["full_review_accepted"])
+        self.assertEqual(d["review_progress"]["attempts"]["a"]["last_obstacle"],"")
+        self.assertIn("closure_error",d["research_coverage"]["checkpoint_receipts"]["test"])
+
+    def test_inbox_reports_deferred_closure_and_continues(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/"issues").mkdir()
+            (root/"issues/next-draft.json").write_text(json.dumps(self.draft))
+            (root/"discovery_sources.json").write_text(json.dumps(self.registry))
+            folder=root/"research/checkpoints/007-2026-12-06-to-2026-12-19/a"
+            folder.mkdir(parents=True)
+            scan=self.valid_scan()
+            scan["review_method"]="unknown"
+            (folder/"01-partial.json").write_text(json.dumps(dict(self.p,source_scan=scan)))
+            fix=self.valid_scan()
+            fix["window_review"]["pagination_status"]="exhausted"
+            (folder/"02-corrected.json").write_text(json.dumps(dict(self.p,source_scan=fix,
+                         unresolved_relevant_leads=[],resolved_urls=[self.url])))
+            result=apply_inbox(root,self.now)
+            self.assertEqual(len(result["accepted"]),2)
+            self.assertEqual(result["rejected"],[])
+            self.assertEqual(len(result["closure_deferred"]),1)
+            self.assertEqual(len(result["normalized"]),1)
+            d=json.loads((root/"issues/next-draft.json").read_text())
+            self.assertEqual(len(d["research_coverage"]["source_scans"]),1)
+            again=apply_inbox(root,self.now)
+            self.assertEqual(again["accepted"],[])
+            self.assertEqual(again["closure_deferred"],[])
+            self.assertEqual(again["normalized"],[])
     def test_batch_packets_use_observation_order_not_filename(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

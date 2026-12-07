@@ -652,6 +652,8 @@ scheduled recovery, validates scope, preserves old evidence, merges exact-URL
 events into both the pool and calendar, and applies a source scan only if
 the strict source audit and all configured discovery URLs pass. Accepted packet
 hashes are recorded in the canonical draft, preventing double application.
+At ingestion only, normalize explicitly allowlisted equivalent enum values on a copy of the proposed source_scan; preserve the immutable original and digest and report the before/after fields. Run the unchanged strict coverage audit on the normalized scan. If the optional source closure fails, preserve the validated partial packet and event evidence, record closure_error/last_obstacle, and queue the specific correction without counting a full review. Wrong packet/source/window, invalid core evidence, or tampering remains a hard rejection. No inferred completion or timestamps.
+
 Invalid/conflicting packets stay durable and are reported in checkpoint_inbox;
 they do not prevent other valid packets being applied. New or changed rejected
 packets fail CI once; identical already-reported rejections remain visible in

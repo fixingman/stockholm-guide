@@ -35,6 +35,61 @@ def checked(value, now):
 def scope(d):
     return (str(d.get("issue_number")), d.get("window_start"), d.get("window_end"))
 
+# Only explicitly reviewed semantic equivalents. Never use fuzzy matching
+# or infer a completed review from a missing/unknown value.
+REVIEW_METHOD_ALIASES = {
+    "public original pages": "public_original_pages",
+    "public browser": "public_browser",
+    "public organizer calendar": "public_organizer_calendar",
+    "direct listing and detail retrieval plus targeted discovery searches": "public_original_pages",
+    "direct official homepage, seasonal programme, booking calendar and detail pages": "public_original_pages",
+}
+PAGINATION_ALIASES = {
+    "exhausted": "window_exhausted",
+    "window exhausted": "window_exhausted",
+    "not applicable": "not_applicable",
+}
+
+
+def normalize_scan(raw):
+    """Normalize documented aliases on a copy; retain raw packet/hash unchanged."""
+    scan = copy.deepcopy(raw)
+    changes = []
+    def normalize(obj, key, aliases, field):
+        value = obj.get(key)
+        if isinstance(value, str):
+            canonical = aliases.get(" ".join(value.casefold().split()))
+            if canonical is not None and value != canonical:
+                obj[key] = canonical
+                changes.append({"field": field, "from": value, "to": canonical})
+    normalize(scan, "review_method", REVIEW_METHOD_ALIASES, "source_scan.review_method")
+    window_review = scan.get("window_review")
+    if isinstance(window_review, dict):
+        normalize(window_review, "pagination_status", PAGINATION_ALIASES, "source_scan.window_review.pagination_status")
+    return scan, changes
+
+
+def close_source(d, coverage, scan, sid, source, index, outstanding, now):
+    """Closure can fail without discarding already validated partial evidence."""
+    require(scan.get("status") in ("reviewed_leads", "reviewed_no_fit"), "inbox only promotes full reviews")
+    require(not outstanding, "unresolved leads prevent completion")
+    checked_urls = urls(scan.get("checked_urls"), "source_scan.checked_urls")
+    require(set(discovery_urls(source)) <= set(checked_urls), "configured discovery index missing")
+    window_review = scan.get("window_review")
+    require(isinstance(window_review, dict), "missing full-window review evidence")
+    pages = urls(window_review.get("listing_pages"), "source_scan.window_review.listing_pages")
+    require(set(pages) <= set(index[sid]["listing_pages"]), "scan listing pages lack checkpoint evidence")
+    # Use the actual planning clock, not a persisted invented publication time.
+    result = audit(dict(d, published_at=now.isoformat(), research_coverage={"source_scans": [scan]}),
+                   {"sources": [source]}, strict=True, as_of=now, minimum_reviews=0)
+    require(result["ready_for_source_coverage"] and result["reviewed_count"] == 1,
+            "strict source audit failed: " + json.dumps(result["incomplete_details"]))
+    scans = coverage.setdefault("source_scans", [])
+    require(not any(x.get("source_id") == sid for x in scans),
+            "existing source scan requires explicit canonical correction, not inbox overwrite")
+    scans.append(scan)
+
+
 def apply_packet(draft, registry, packet, receipt_id, digest, now):
     require(isinstance(packet, dict), "packet must be an object")
     require(scope(packet) == scope(draft), "packet issue/window mismatch")
@@ -114,25 +169,33 @@ def apply_packet(draft, registry, packet, receipt_id, digest, now):
         pool.append({"source_id": sid, "title": event["title"], "url": url,
                      "verification_status": "verified_eligible"})
     scan = packet.get("source_scan")
+    normalizations, closure_error = [], None
+    full_review_accepted = False
     if scan is not None:
+        # Conflicting scope or source is not a harmless formatting error.
         require(isinstance(scan, dict) and scan.get("source_id") == sid, "scan/source mismatch")
-        require(scan.get("status") in ("reviewed_leads", "reviewed_no_fit"), "inbox only promotes full reviews")
-        require(not outstanding, "unresolved leads prevent completion")
-        require(set(discovery_urls(sources[sid])) <= set(scan.get("checked_urls", [])), "configured discovery index missing")
-        require(set(scan.get("window_review", {}).get("listing_pages", [])) <= set(index[sid]["listing_pages"]),
-                "scan listing pages lack checkpoint evidence")
-        # Use the actual planning clock, not a persisted invented publication time.
-        result = audit(dict(d, published_at=now.isoformat(), research_coverage={"source_scans": [scan]}),
-                       {"sources": [sources[sid]]}, strict=True, as_of=now, minimum_reviews=0)
-        require(result["ready_for_source_coverage"] and result["reviewed_count"] == 1,
-                "strict source audit failed: " + json.dumps(result["incomplete_details"]))
-        scans = coverage.setdefault("source_scans", [])
-        require(not any(x.get("source_id") == sid for x in scans),
-                "existing source scan requires explicit canonical correction, not inbox overwrite")
-        scans.append(scan)
-        attempt["last_obstacle"] = ""
+        window_review = scan.get("window_review")
+        if isinstance(window_review, dict):
+            for key in ("window_start", "window_end"):
+                require(key not in window_review or window_review[key] == d[key],
+                        "scan/packet window mismatch")
+        scan, normalizations = normalize_scan(scan)
+        try:
+            close_source(d, coverage, scan, sid, sources[sid], index, outstanding, now)
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            closure_error = str(exc)
+            # The raw immutable packet, valid leads and event evidence remain.
+            # Do not count this source as closed or bypass the strict audit.
+            attempt["last_obstacle"] = "Source closure deferred: " + closure_error
+        else:
+            full_review_accepted = True
+            attempt["last_obstacle"] = ""
     receipts[receipt_id] = {"sha256": digest, "source_id": sid, "checked_at": at,
-                            "full_review_submitted": scan is not None}
+                            "full_review_submitted": scan is not None,
+                            "full_review_accepted": full_review_accepted,
+                            "normalizations": normalizations}
+    if closure_error is not None:
+        receipts[receipt_id]["closure_error"] = closure_error
     return d, True
 
 def apply_inbox(root, now):
@@ -143,6 +206,7 @@ def apply_inbox(root, now):
     issue, start, end = scope(draft)
     folder = root/"research/checkpoints"/f"{issue}-{start}-to-{end}"
     accepted, rejected, pending = [], [], []
+    normalized, closure_deferred = [], []
     for path in sorted(folder.glob("*/*.json")):
         receipt_id = path.relative_to(root).as_posix()
         digest = None
@@ -168,8 +232,15 @@ def apply_inbox(root, now):
             draft, applied = apply_packet(draft, registry, packet, receipt_id, digest, now)
             if applied:
                 accepted.append(receipt_id)
+                receipt = draft["research_coverage"]["checkpoint_receipts"][receipt_id]
+                if receipt["normalizations"]:
+                    normalized.append({"path": receipt_id, "changes": receipt["normalizations"]})
+                if receipt.get("closure_error"):
+                    closure_deferred.append({"path": receipt_id, "source_id": receipt["source_id"],
+                                             "error": receipt["closure_error"]})
         except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
             rejected.append({"path": receipt_id, "sha256": digest, "error": str(exc)})
     if accepted:
         draft_path.write_text(json.dumps(draft, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-    return {"accepted": accepted, "rejected": rejected}
+    return {"accepted": accepted, "rejected": rejected,
+            "normalized": normalized, "closure_deferred": closure_deferred}
