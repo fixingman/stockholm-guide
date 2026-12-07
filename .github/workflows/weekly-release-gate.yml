@@ -18,6 +18,8 @@ on:
       - test_workflow_contract.py
       - delivery_history.py
       - test_delivery_history.py
+      - recipient_guard.py
+      - test_production_handoff.py
       - test_release_intent.py
       - final_freshness.py
       - editorial_scanning.py
@@ -81,7 +83,7 @@ jobs:
       - name: Install offline regression dependencies
         run: python -m pip install 'Jinja2>=3.1.6,<4' 'Pillow>=11,<14'
       - name: Check release intent and all existing offline release guards
-        run: python -m unittest test_payload_integrity test_owner_delivery_handoff test_release_intent test_minimal test_image_pipeline test_optimize_issue_images test_delivery_guard test_editorial_operations test_freshness_scanning test_release_authorization test_source_coverage test_editorial_pool_audit test_release_stage test_verify_published_candidate test_workflow_contract test_delivery_history
+        run: python -m unittest test_payload_integrity test_owner_delivery_handoff test_release_intent test_minimal test_image_pipeline test_optimize_issue_images test_delivery_guard test_editorial_operations test_freshness_scanning test_release_authorization test_source_coverage test_editorial_pool_audit test_release_stage test_verify_published_candidate test_workflow_contract test_delivery_history test_production_handoff
   fresh-issue-release:
     needs: [release-intent, regression-checks]
     if: needs.release-intent.outputs.validate == 'true'

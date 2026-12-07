@@ -17,7 +17,9 @@ Private staging uses the exact candidate HTML with a [TEST] subject, explicit
 artifact-bound owner authorization and owner-only To, empty CC/BCC; verify the
 actual Inbox receipt and decoded digest. Production requires separate explicit
 authorization, matching staging receipt, fresh timestamp/recipient/suppression
-and duplicate checks and exact runtime authorization. Send the unchanged HTML
+and duplicate checks using the bundled release_authorization.py --handoff.
+Only SEND_PRODUCTION_ONCE / authorized=true permits delivery; ALREADY_VERIFIED
+means recover existing receipt only. Send the unchanged HTML
 once; verify actual Sent MIME. Run delivery_history.py privately and atomically
 publish the exact sealed issue.json plus matching public history. The Issue 008+
 weekly gate refuses to rebuild or publish an unsealed/mismatched candidate; it

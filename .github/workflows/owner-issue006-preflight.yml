@@ -12,6 +12,8 @@ on:
       - release_stage.py
       - editorial_ranking.py
       - test_release_stage.py
+      - recipient_guard.py
+      - test_production_handoff.py
       - delivery_guard.py
       - optimize_issue_images.py
       - image_pipeline.py
@@ -83,7 +85,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Test queue continuation and existing strict gates
-        run: python -m unittest test_editorial_queue test_owner_issue_preflight test_editorial_pool_audit test_source_coverage test_release_stage test_owner_delivery_handoff test_delivery_history test_editorial_operations
+        run: python -m unittest test_editorial_queue test_owner_issue_preflight test_editorial_pool_audit test_source_coverage test_release_stage test_owner_delivery_handoff test_delivery_history test_editorial_operations test_production_handoff
       - name: Determine the next action from the committed draft
         id: status
         run: |

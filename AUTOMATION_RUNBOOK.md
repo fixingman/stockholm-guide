@@ -80,9 +80,13 @@ of current.json; it is not subscriber authorization.
 - PRODUCTION (separately authorized private agent only): reuse precisely that
   sealed production HTML, not another render. Recheck freshness timestamps,
   actual suppression/consent, recipient_guard and both Gmail Sent accounts.
-  Execute release_authorization.py with the matching private staging receipt.
-  Only explicit subscriber release authorization and actual successful gates
-  allow one send. After actual Sent MIME readback run delivery_history.py.
+  Execute the bundled release_authorization.py --handoff with expected source
+  and artifact commit SHAs, exact sealed files and genuine private stdin.
+  The consolidated helper checks explicit artifact-bound release approval,
+  actual staging Inbox, timestamp freshness, fresh duplicate search across
+  both accounts and exact approved/consented/non-suppressed recipient set.
+  Only actual SEND_PRODUCTION_ONCE / authorized=true permits one send.
+  If ALREADY_VERIFIED, recover history only; otherwise stop with named errors. After actual Sent MIME readback run delivery_history.py.
   For Issue 008+ the verified production receipt passed privately to
   delivery_history.py must include the pinned artifact_commit_sha; its public
   projection retains that immutable commit alongside source SHA and digest.
