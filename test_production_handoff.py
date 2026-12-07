@@ -4,7 +4,11 @@ No network, email, subscriber addresses or real delivery claims.
 """
 import copy
 import json
+import os
+import subprocess
+import sys
 import tempfile
+import zipfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -100,6 +104,54 @@ class ProductionHandoffTests(unittest.TestCase):
             self.assertEqual(verify(self.issue,self.issue,self.manifest,merged["production_history"],
                 html=self.html,client_qa=self.client,visual_qa=self.visual,
                 artifact_commit_sha=self.artifact),[])
+
+    def test_extracted_sealed_runtime_executes_without_repository_imports(self):
+        # Actual subprocess using only the sealed ZIP's code. Synthetic values
+        # only; no Gmail connector, real addresses, or provider calls.
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            bundle=root/"bundle"
+            bundle.mkdir()
+            for name,obj in (("issue.json",self.issue),("delivery-manifest.json",self.manifest),
+                ("client-qa.json",self.client),("visual-qa.json",self.visual)):
+                (bundle/name).write_text(json.dumps(obj))
+            (bundle/"outgoing.html").write_text(self.html)
+            seal_bundle(bundle,self.sha,channel="production")
+            runtime=root/"extracted"
+            runtime.mkdir()
+            with zipfile.ZipFile(bundle/"owner-handoff-runtime.zip") as z:
+                z.extractall(runtime)
+            payload={"manifest":json.loads((bundle/"delivery-manifest.json").read_text()),
+                     "issue":self.issue,"html":self.html,"client_qa":self.client,
+                     "visual_qa":self.visual,"expected_source_sha":self.sha,
+                     "expected_artifact_commit_sha":self.artifact,"private":self.private,
+                     "now":self.now.isoformat()}
+            code="""import json,sys,copy
+from datetime import datetime
+from release_authorization import production_handoff
+from owner_delivery_handoff import assess
+from recipient_guard import audit
+p=json.load(sys.stdin)
+p["now"]=datetime.fromisoformat(p["now"])
+private=p["private"]
+good=production_handoff(**p)
+duplicate=copy.deepcopy(p)
+duplicate["private"]["duplicate_check"]["matching_production_sent_count"]=1
+blocked=production_handoff(**duplicate)
+receipt=dict(private["release_approval"],to=[private["owner"]],cc=[],bcc=private["approved_bcc"],
+    sent_label_verified=True,sent_html_sha256=p["manifest"]["html_sha256"],
+    message_id="synthetic-production",subject="Stockholm Guide #008")
+duplicate["private"]["delivery_receipt"]=receipt
+duplicate["private"]["prior_production_authorized"]=True
+recovered=production_handoff(**duplicate)
+print(json.dumps([good["action"],blocked["action"],recovered["action"]]))
+"""
+            env=dict(os.environ)
+            env.pop("PYTHONPATH",None)
+            result=subprocess.run([sys.executable,"-S","-c",code],cwd=runtime,env=env,
+                input=json.dumps(payload),text=True,capture_output=True,check=True)
+            self.assertEqual(json.loads(result.stdout),
+                ["SEND_PRODUCTION_ONCE","BLOCKED","ALREADY_VERIFIED"])
 
     def test_wrong_recipient_stale_evidence_and_unapproved_candidate_block(self):
         for mutate in (

@@ -150,6 +150,67 @@ class CheckpointTests(unittest.TestCase):
             self.assertEqual(again["accepted"],[])
             self.assertEqual(again["closure_deferred"],[])
             self.assertEqual(again["normalized"],[])
+    def test_mixed_inbox_preserves_threshold_and_recovers_after_restart(self):
+        from source_coverage import audit
+        # Synthetic independent sources; exercises real inbox and strict gate,
+        # not benchmark event promotion or real-world review claims.
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/"issues").mkdir()
+            draft=copy.deepcopy(self.draft)
+            draft["issue_number"]="008"
+            draft["window_start"]="2026-12-13"
+            draft["window_end"]="2026-12-26"
+            ids=[f"fixture-{i:02}" for i in range(20)]
+            registry={"sources":[{"id":sid,"official_calendar_url":f"https://{sid}.example/events"} for sid in ids]}
+            (root/"issues/next-draft.json").write_text(json.dumps(draft))
+            (root/"discovery_sources.json").write_text(json.dumps(registry))
+            now=datetime.fromisoformat("2026-12-10T12:00:00+01:00")
+            window={k:draft[k] for k in ("window_start","window_end")}
+            scope=dict(window,issue_number="008")
+            def packet(sid,method="public_original_pages",pagination="window_exhausted"):
+                primary=f"https://{sid}.example/events"
+                at=now.isoformat()
+                finding=f"Synthetic {sid} fixture: whole calendar examined with no relevant events."
+                scan={"source_id":sid,"status":"reviewed_no_fit","checked_at":at,
+                      "checked_urls":[primary],"candidate_urls":[],"finding":finding,
+                      "reviewer":"Synthetic test fixture","review_method":method,
+                      "window_review":dict(window,listing_pages=[primary],
+                         pagination_status=pagination,unresolved_relevant_leads=[],
+                         completion_evidence="Synthetic listing crosses both date boundaries; no leads remain.")}
+                return dict(scope,source_id=sid,checked_at=at,finding=finding,listing_pages=[primary],
+                    leads=[],unresolved_relevant_leads=[],source_scan=scan)
+            def save(sid,name,p):
+                folder=root/"research/checkpoints/008-2026-12-13-to-2026-12-26"/sid
+                folder.mkdir(parents=True,exist_ok=True)
+                (folder/name).write_text(json.dumps(p))
+            for sid in ids[:16]:
+                save(sid,"first.json",packet(sid))
+            save(ids[16],"first.json",packet(ids[16],"Direct listing and detail retrieval plus targeted discovery searches","exhausted"))
+            save(ids[17],"first.json",packet(ids[17],"unrecognized method","exhausted"))
+            save(ids[18],"first.json",dict(packet(ids[18]),issue_number="007"))
+            save(ids[19],"first.json",dict(packet(ids[19]),source_scan=None))
+            result=apply_inbox(root,now)
+            self.assertEqual(len(result["accepted"]),19)
+            self.assertEqual(len(result["rejected"]),1)
+            self.assertEqual(len(result["closure_deferred"]),1)
+            self.assertEqual(len(result["normalized"]),2)
+            def coverage():
+                data=json.loads((root/"issues/next-draft.json").read_text())
+                return audit(dict(data,published_at=now.isoformat()),registry,strict=True,as_of=now)
+            self.assertEqual(coverage()["reviewed_count"],17)
+            self.assertFalse(coverage()["ready_for_source_coverage"])
+            # Restart, then repair only a known missing schema field.
+            repeated=apply_inbox(root,now)
+            self.assertEqual(repeated["accepted"],[])
+            self.assertEqual(len(repeated["rejected"]),1)
+            save(ids[17],"repair.json",packet(ids[17]))
+            repaired=apply_inbox(root,now)
+            self.assertEqual(len(repaired["accepted"]),1)
+            self.assertEqual(coverage()["reviewed_count"],18)
+            self.assertTrue(coverage()["ready_for_source_coverage"])
+            self.assertEqual(apply_inbox(root,now)["accepted"],[])
+
     def test_batch_packets_use_observation_order_not_filename(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

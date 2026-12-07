@@ -12,6 +12,10 @@ on:
       - editorial_quality.py
       - test_owner_delivery_handoff.py
       - test_payload_integrity.py
+      - recipient_guard.py
+      - release_stage.py
+      - test_production_handoff.py
+      - test_release_authorization.py
       - .github/workflows/owner-handoff-runtime.yml
   workflow_dispatch:
 permissions:
@@ -25,7 +29,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Prove the private checkpoint needs only the Python standard library
-        run: python -S -m unittest test_owner_delivery_handoff test_payload_integrity test_delivery_history
+        run: python -S -m unittest -v test_owner_delivery_handoff test_payload_integrity test_delivery_history test_production_handoff
       - name: Package reviewed code only, never private evidence or recipients
         env:
           RUNTIME_SHA: ${{ github.sha }}
@@ -33,7 +37,8 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,zipfile
           from pathlib import Path
-          files=['owner_delivery_handoff.py','release_authorization.py','payload_integrity.py','final_freshness.py','editorial_quality.py','delivery_history.py']
+          from release_stage import RUNTIME
+          files=list(RUNTIME)
           out=Path('handoff-runtime');out.mkdir()
           manifest={'runtime_commit_sha':os.environ['RUNTIME_SHA'],'sends_email':False,'requires_private_stdin':True,
                     'file_sha256':{f:hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in files}}
@@ -41,6 +46,21 @@ jobs:
               for f in files:z.write(f,f)
               z.writestr('runtime-manifest.json',json.dumps(manifest,indent=2)+'\n')
           print('Portable no-send checkpoint packaged; zero third-party dependencies and no private data.')
+          PY
+      - name: Verify the packaged standalone runtime in an empty directory
+        run: |
+          python -S - <<'PY'
+          import hashlib, json, os, subprocess, sys, tempfile, zipfile
+          from pathlib import Path
+          with tempfile.TemporaryDirectory() as tmp:
+              with zipfile.ZipFile("handoff-runtime/owner-handoff-runtime.zip") as z:
+                  manifest=json.loads(z.read("runtime-manifest.json"))
+                  assert set(z.namelist()) == set(manifest["file_sha256"]) | {"runtime-manifest.json"}
+                  for name,digest in manifest["file_sha256"].items():
+                      assert hashlib.sha256(z.read(name)).hexdigest()==digest
+                  z.extractall(tmp)
+              env=dict(os.environ); env.pop("PYTHONPATH",None)
+              subprocess.run([sys.executable,"-S","-c","from release_authorization import production_handoff; from owner_delivery_handoff import assess; from recipient_guard import audit; from delivery_history import project; print('Standalone runtime imports passed')"],cwd=tmp,env=env,check=True)
           PY
       - uses: actions/upload-artifact@v6
         with:
