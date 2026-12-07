@@ -46,6 +46,43 @@ class OwnerHandoffTests(unittest.TestCase):
         self.private['receipt']=dict(self.receipt,inbox_label_verified=False)
         self.assertEqual(self.check()['action'],'BLOCKED')
 
+    def revision(self):
+        self.issue.update(window_start='2026-11-29', window_end='2026-12-12')
+        subject = '[TEST] Stockholm Guide #006 — revision 2'
+        self.private['subject'] = subject
+        self.private['revision_authorization'] = {
+            'explicit_owner_approval': True, 'issue_number':'006',
+            'window_start':self.issue['window_start'], 'window_end':self.issue['window_end'],
+            'source_commit_sha':self.manifest['source_commit_sha'],
+            'html_sha256':self.manifest['html_sha256'], 'revision_number':2, 'subject':subject}
+        old = dict(self.receipt, issue_number='006', source_commit_sha='a'*40,
+                   html_sha256='b'*64, received_html_sha256='b'*64)
+        self.private['duplicate_check'].update(matching_issue_sent_count=1,
+                                                prior_verified_receipts=[old])
+        return old
+
+    def test_explicit_revision_of_different_html_can_send_once(self):
+        self.revision()
+        self.assertEqual(self.check()['action'], 'SEND_OWNER_ONCE')
+        self.private['duplicate_check']['matching_issue_sent_count'] = 2
+        self.assertFalse(self.check()['authorized'])
+
+    def test_revision_requires_exact_approval_and_distinct_verified_prior_messages(self):
+        old = self.revision()
+        original = copy.deepcopy(self.private)
+        for key, value in [('explicit_owner_approval',False),('html_sha256','c'*64),
+                           ('source_commit_sha','c'*40),('revision_number',3),
+                           ('window_end','2026-12-13'),('subject','[TEST] different')]:
+            p=copy.deepcopy(original);p['revision_authorization'][key]=value
+            self.assertFalse(self.check(private=p)['authorized'], key)
+        for key, value in [('inbox_label_verified',False),('received',False),
+                           ('received_html_sha256','c'*64),('bcc',['other@example.org']),
+                           ('html_sha256',self.manifest['html_sha256'])]:
+            p=copy.deepcopy(original);p['duplicate_check']['prior_verified_receipts'][0][key]=value
+            self.assertFalse(self.check(private=p)['authorized'], key)
+        self.private['duplicate_check']['prior_verified_receipts']=[]
+        self.assertFalse(self.check()['authorized'])
+
     def test_wrong_recipient_or_bcc_is_blocked(self):
         for field in ('to','cc','bcc'):
             p=copy.deepcopy(self.private);p[field]=['other@example.org']
