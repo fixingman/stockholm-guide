@@ -9,6 +9,11 @@ Every event, image, freshness, privacy and duplicate-delivery gate still applies
 
 ## Stage-based continuation (Issue 008 onward)
 
+The scheduled worker uses `skills/stockholm-guide-worker/SKILL.md` as its concise
+execution aid. Read the relevant canonical policy section when a full review,
+curation, validation or private staging requires it; do not reread the entire
+manual before opening a bounded research job.
+
 Read `research/editorial-scope.json` first, then the actual draft/current.
 This is the lifecycle's compact schedule projection: target issue, weekly Sunday
 publication (14-day coverage), preparation opening, active-until and exact

@@ -51,3 +51,7 @@ The 21:00 scheduled result reported next publication Dec 20 and a work-queue 404
 ## Completion throughput and repeated checkpoint failures
 
 Compact dispatch previously sorted untouched sources ahead of completion-lane partials, so short runs could visit dozens of sources before closing one. Balanced completion/discovery slots prioritize core work, rotate the first lane after receipts and keep distinct source jobs. Ranking counts are included in compact dispatch. Rejected checkpoint bytes retain actual SHA-256 and errors. A new or modified rejected packet fails CI; an unchanged already-reported rejection remains visible, never counts as accepted evidence and does not create an identical red run every time. Added regression tests. Scope repair bf064097 passed lifecycle 47906603611 and Node24 47906603769. New throughput/rejection changes await CI; no real source review or email.
+
+## Worker skill and next actual execution
+
+Added repository-local skills/stockholm-guide-worker/SKILL.md, a concise scope/research/checkpoint/ranking/validation execution aid based on existing gates. It is explicitly fetched by the scheduled worker, not a claim of installing a platform skill. The full runbook and release policy stay authoritative. Completion-throughput/rejection regression passed in lifecycle run 47907045246 (regression job 146934232735, prepare job 146934309532); Node24 47907045304 passed. No source evidence created outside active window; scheduled throughput still requires genuine active-window proof.
