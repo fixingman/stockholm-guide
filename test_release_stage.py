@@ -21,6 +21,18 @@ class ReleaseStageTests(unittest.TestCase):
         issue["editorial_ranking"]["rows"][a]["scores"] = [5,5,5,5,5,True]
         self.assertFalse(audit(issue)["ok"])
 
+    def test_scope_guard_skips_old_draft_but_allows_active_candidate(self):
+        from datetime import datetime, timezone
+        from release_stage import scope_status
+        old={"window_start":"2026-12-06","window_end":"2026-12-19"}
+        draft={"window_start":"2026-12-13","window_end":"2026-12-26"}
+        monday=datetime(2026,12,7,10,tzinfo=timezone.utc)
+        thursday=datetime(2026,12,10,9,tzinfo=timezone.utc)
+        self.assertEqual(scope_status(old,old,now=monday),"OUTSIDE_WINDOW")
+        self.assertEqual(scope_status(old,old,now=thursday),"AWAIT_MATCHING_DRAFT")
+        self.assertEqual(scope_status(draft,old,now=thursday),"ACTIVE")
+        self.assertEqual(scope_status(draft,draft,now=thursday),"ALREADY_PUBLISHED")
+
     def test_bad_image_stops_before_render(self):
         issue = {"top3": [{"title": str(i), "image_url": f"https://example.org/{i}.jpg",
                           "image_verified": True} for i in range(3)]}

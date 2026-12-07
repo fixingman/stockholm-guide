@@ -37,6 +37,19 @@ class DeliveryHistoryTests(unittest.TestCase):
         self.private["receipt"]["received_html_sha256"]="wrong"
         with self.assertRaises(ValueError):project(self.issue,self.manifest,self.private)
 
+    def test_issue008_receipt_requires_immutable_candidate_commit(self):
+        self.issue.update(issue_number="008", release_mode="production", rehearsal=False, visual_test=False)
+        self.manifest.update(issue_number="008", release_channel="production")
+        self.private.update(production_authorized=True, approved_bcc=["subscriber@example.org"])
+        self.private["receipt"].update(issue_number="008", sent_label_verified=True,
+            sent_html_sha256="b"*64, subject="Stockholm Guide", bcc=["subscriber@example.org"])
+        with self.assertRaises(ValueError):
+            project(self.issue,self.manifest,self.private)
+        self.private["receipt"]["artifact_commit_sha"]="e"*40
+        result=project(self.issue,self.manifest,self.private)
+        self.assertEqual(result["record"]["artifact_commit_sha"],"e"*40)
+        self.assertNotIn("subscriber@example.org",json.dumps(result))
+
     def test_production_receipt_recovery_is_separate_and_conflicts_block(self):
         self.issue.update(release_mode="production",rehearsal=False)
         self.manifest["release_channel"]="production"

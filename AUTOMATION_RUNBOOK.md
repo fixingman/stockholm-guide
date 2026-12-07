@@ -67,7 +67,9 @@ of current.json; it is not subscriber authorization.
   error; never bypass. If already sent or uncertain, verify the existing
   message and never retry blindly. Do not enable subscriber delivery.
 - PRIVATE_PRODUCTION_STAGING (Issue 008+): use the exact production-candidate
-  bundle and embedded runtime. On separate exact-artifact owner authorization,
+  bundle and embedded runtime. Pin the verified candidate branch commit (40-hex
+  artifact_commit_sha) containing the same sealed files; never use its later
+  moving branch tip. On separate exact-artifact owner authorization,
   call owner_delivery_handoff.py with production_staging=true and
   staging_authorization containing explicit_owner_approval=true, issue number,
   window_start/end, source_commit_sha, html_sha256 and matching [TEST] subject.
@@ -81,6 +83,9 @@ of current.json; it is not subscriber authorization.
   Execute release_authorization.py with the matching private staging receipt.
   Only explicit subscriber release authorization and actual successful gates
   allow one send. After actual Sent MIME readback run delivery_history.py.
+  For Issue 008+ the verified production receipt passed privately to
+  delivery_history.py must include the pinned artifact_commit_sha; its public
+  projection retains that immutable commit alongside source SHA and digest.
   Atomically commit the exact sealed issue.json as issues/current.json and
   matching public production/featured history. The weekly gate verifies exact
   candidate, digest, QA reports and verified delivery record and republishes

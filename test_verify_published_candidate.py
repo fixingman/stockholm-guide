@@ -16,7 +16,7 @@ class PublishedCandidateTests(unittest.TestCase):
         self.manifest.update(issue_number="008", source_commit_sha="a"*40, html_sha256=digest)
         self.history = {"records": [{"issue_number":"008", "window_start":"2026-12-13",
                         "window_end":"2026-12-26", "source_commit_sha":"a"*40,
-                        "html_sha256":digest, "delivery_verified":True}]}
+                        "html_sha256":digest, "delivery_verified":True, "artifact_commit_sha":"e"*40}]}
         self.client = {"ok":True,"html_sha256":digest,"browser_scenarios":[
             {"width":w,"scheme":s,"ok":True} for w in (320,390,650) for s in ("light","dark")]}
         self.visual = {"ok":True,"html_sha256":digest,"visual_scenarios":[
@@ -25,7 +25,7 @@ class PublishedCandidateTests(unittest.TestCase):
     def check(self, **kw):
         args = dict(current=copy.deepcopy(self.issue), candidate=self.issue,
                     manifest=self.manifest, history=self.history, html=self.html,
-                    client_qa=self.client, visual_qa=self.visual)
+                    client_qa=self.client, visual_qa=self.visual, artifact_commit_sha="e"*40)
         args.update(kw)
         return verify(**args)
 
@@ -44,6 +44,10 @@ class PublishedCandidateTests(unittest.TestCase):
     def test_duplicate_delivery_history_blocks(self):
         self.history["records"].append(copy.deepcopy(self.history["records"][0]))
         self.assertTrue(self.check())
+
+    def test_moving_candidate_branch_does_not_replace_pinned_delivery(self):
+        self.assertTrue(self.check(artifact_commit_sha="f"*40))
+        self.assertEqual(self.check(artifact_commit_sha="e"*40), [])
 
     def test_smoke_is_never_publication(self):
         self.manifest["release_channel"]="smoke"

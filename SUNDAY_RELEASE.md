@@ -8,7 +8,10 @@ window. Within the 72-hour preparation window, finish the production-mode
 next-draft and let the existing draft workflow seal its exact production candidate.
 The fully-validated-production-candidate artifact contains the HTML, issue,
 manifest, both QA reports, runtime and hash index. The validated-sunday-candidate
-branch contains the same checked public files. Nothing is sent by CI.
+branch contains the same checked public files. Pin its exact verified commit
+before staging (artifact_commit_sha); the public production delivery record must
+retain that commit so later branch updates cannot replace an approved artifact.
+Nothing is sent by CI.
 
 Private staging uses the exact candidate HTML with a [TEST] subject, explicit
 artifact-bound owner authorization and owner-only To, empty CC/BCC; verify the

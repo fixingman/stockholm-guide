@@ -93,13 +93,18 @@ jobs:
           import hashlib,json,os
           from pathlib import Path
           from owner_issue_preflight import assess
-          from release_stage import readiness
+          from release_stage import readiness, scope_status
           load=lambda p: json.loads(Path(p).read_text())
           draft=load('issues/next-draft.json')
           q=load('release/editorial-queue.json')
           p=assess(draft,load('discovery_sources.json'),previously_sent=load('issues/current.json'),owner_history=load('issues/owner-rehearsal-history.json')['records'])
           Path('release/owner-preflight.json').write_text(json.dumps(p,indent=2))
-          stage=readiness(draft,q,p,[load('issues/current.json'),load('issues/featured-history.json')])
+          current=load('issues/current.json')
+          stage=readiness(draft,q,p,[current,load('issues/featured-history.json')])
+          scope=scope_status(draft,current)
+          stage['scope_status']=scope
+          if scope!='ACTIVE':
+              stage.update(next_action=scope, ready_for_validation=False, image_candidates_ready=False)
           raw=Path('issues/next-draft.json').read_bytes()
           stage.update(source_commit_sha=os.environ['GITHUB_SHA'],draft_blob_sha=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest())
           Path('release/continuation.json').write_text(json.dumps(stage,indent=2))

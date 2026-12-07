@@ -16,6 +16,23 @@ RUNTIME = ("owner_delivery_handoff.py", "release_authorization.py",
            "recipient_guard.py")
 
 
+def scope_status(draft, current, *, now=None):
+    """Do not perform image/network validation for obsolete or inactive drafts."""
+    from datetime import datetime, timezone
+    from edition_lifecycle import window
+    now = now or datetime.now(timezone.utc)
+    start, end, _, active = window(now)
+    scope = (draft.get("window_start"), draft.get("window_end"))
+    target = (start.isoformat(), end.isoformat())
+    if not active:
+        return "OUTSIDE_WINDOW"
+    if (current.get("window_start"), current.get("window_end")) == target:
+        return "ALREADY_PUBLISHED"
+    if scope != target:
+        return "AWAIT_MATCHING_DRAFT"
+    return "ACTIVE"
+
+
 def readiness(draft, queue, preflight, history, *, now=None):
     """Report one next editorial stage and retain concrete repair reasons."""
     editorial = editorial_audit(draft, history=history, strict=True, as_of=now)

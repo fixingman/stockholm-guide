@@ -55,11 +55,19 @@ def project(issue, manifest, private):
         errors.append("Three distinct exact featured events required")
     if not issue.get("window_start") or not issue.get("window_end"):
         errors.append("Issue window missing")
+    artifact_commit = receipt.get("artifact_commit_sha")
+    issue_number = str(issue.get("issue_number", ""))
+    pin_required = channel == "production" and issue_number.isdigit() and int(issue_number) >= 8
+    if pin_required or artifact_commit is not None:
+        if not isinstance(artifact_commit, str) or not re.fullmatch(r"[a-f0-9]{40}", artifact_commit):
+            errors.append("Exact published candidate artifact commit is required")
     if errors:
         raise ValueError("; ".join(errors))
     record = {"issue_number": issue["issue_number"], "window_start": issue["window_start"],
               "window_end": issue["window_end"], "source_commit_sha": source,
               "html_sha256": digest, "delivery_verified": True}
+    if channel == "production" and artifact_commit:
+        record["artifact_commit_sha"] = artifact_commit
     kind = "owner-only-test" if channel == "smoke" else "production-sent"
     featured = [{"title": e["title"], "url": e["url"], "issue": issue["issue_number"],
                  "kind": kind, "window_start": issue["window_start"], "window_end": issue["window_end"],
