@@ -29,6 +29,7 @@ class ProductionHandoffTests(unittest.TestCase):
             window_start="2026-12-13",window_end="2026-12-26",
             release_mode="production",rehearsal=False,visual_test=False,
             top3=[{"title":str(n),"url":f"https://example.org/event{n}",
+                   "dates": "14 Dec · 19:00", "event_start": "2026-12-14T19:00:00+01:00",
                    "final_review":{"checked_at":self.now.isoformat(),
                    "organizer_source_url":f"https://example.org/event{n}",
                    "event_status":"scheduled","booking_status":"not_required"}} for n in range(3)])

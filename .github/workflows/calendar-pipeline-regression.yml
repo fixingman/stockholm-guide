@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - build_calendar.py
+      - release_stage.py
+      - test_release_stage.py
       - calendar_source.py
       - test_calendar_source.py
       - issues/calendar-current.json
@@ -22,6 +24,8 @@ on:
     branches: [main]
     paths:
       - build_calendar.py
+      - release_stage.py
+      - test_release_stage.py
       - calendar_source.py
       - test_calendar_source.py
       - issues/calendar-current.json
@@ -46,7 +50,7 @@ jobs:
       - name: Install calendar rendering dependencies
         run: python -m pip install 'Jinja2>=3.1.6,<4'
       - name: Source review and calendar selection regression
-        run: python -m unittest test_calendar test_calendar_ical test_retain_exhibition_closings test_source_coverage test_discovery_sources test_calendar_source test_calendar_release_check
+        run: python -m unittest test_calendar test_calendar_ical test_retain_exhibition_closings test_source_coverage test_discovery_sources test_calendar_source test_calendar_release_check test_release_stage
       - name: Calendar JavaScript syntax and actual current issue render
         run: |
           node --check calendar.js

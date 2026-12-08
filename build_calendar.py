@@ -13,7 +13,6 @@ from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
-from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 from editorial_scanning import enhance, has_verified_last_chance
 from calendar_ical import filename as ical_filename, PUBLIC_BASE
 from editorial_pool_audit import has_event_provenance
@@ -379,6 +378,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
 
 
 def render(source, output, *, feed_file="calendar.ics", events_dir="calendar-events", archive_file=None):
+    from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
     archive = json.loads(Path(archive_file).read_text(encoding="utf-8")) if archive_file and Path(archive_file).exists() else {}
     data = build_data(json.loads(Path(source).read_text(encoding="utf-8")),
                       feed_file=feed_file, events_dir=events_dir,
