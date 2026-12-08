@@ -17,6 +17,7 @@ on:
       - source_coverage.py
       - test_source_coverage.py
       - calendar.js
+      - test_calendar_live.py
       - calendar_template.html.j2
       - calendar.css
       - .github/workflows/calendar-pipeline-regression.yml
@@ -33,6 +34,7 @@ on:
       - test_calendar_ical.py
       - test_calendar.py
       - calendar.js
+      - test_calendar_live.py
       - calendar_template.html.j2
       - calendar.css
       - .github/workflows/calendar-pipeline-regression.yml
@@ -64,5 +66,22 @@ jobs:
           test "$(find calendar-events -name '*.ics' | wc -l)" -gt 0
           grep -q 'calendar-data' calendar.html
           grep -q 'calendar_only_events' calendar.html
+      - name: Browser acceptance against locally rendered candidate (no email)
+        run: |
+          python -m pip install 'playwright>=1.55,<2'
+          python -m playwright install --with-deps chromium
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/calendar-server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          CALENDAR_TEST_URL=http://127.0.0.1:8765/calendar.html python test_calendar_live.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: calendar-candidate-browser-report
+          path: |
+            live-calendar-test-report.json
+            live-calendar-desktop.png
+            live-calendar-mobile.png
+          if-no-files-found: warn
       - name: Assert no Gmail or subscriber actions in this workflow
         run: echo 'Public read-only calendar test; no email sending or subscriber access'

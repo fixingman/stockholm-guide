@@ -23,23 +23,80 @@
     <main>
       <section class="introduction" aria-labelledby="main-heading">
         <div>
-          <p class="eyebrow">EXPLORE BY DATE</p>
-          <h1 id="main-heading">Good things are<br><em>happening.</em></h1>
-          <p class="dek">Verified discoveries from all reviewed sources, including events that didn't fit in the email, arranged around your calendar. Choose a date, discover an event, then check the organizer for final details.</p>
+          <p class="eyebrow">DISCOVER STOCKHOLM</p>
+          <h1 id="main-heading">Good things are <em>happening.</em></h1>
+          <p class="dek">Find something interesting to do, by date or by editorial selection. All events link to their official organizers.</p>
         </div>
         <p class="count">{{ data.event_count }} CURATED EXPERIENCES<br><span>{{ data.date_range }}</span></p>
       </section>
 
       <section class="calendar-shell" aria-label="Events calendar">
+        <div class="discovery-controls" id="discovery-controls">
         <div class="toolbar">
           <div class="view-switch" role="group" aria-label="Calendar display">
-            <button type="button" data-view="calendar" aria-pressed="true" class="switch active">Calendar</button>
-            <button type="button" data-view="list" aria-pressed="false" class="switch">All events</button>
+            <button type="button" data-view="list" aria-pressed="true" class="switch active">Browse</button>
+            <button type="button" data-view="calendar" aria-pressed="false" class="switch">Calendar</button>
+            
           </div>
           <label class="search-label"><span class="sr-only">Search events</span>
             <input id="search" type="search" placeholder="Search events or venues" autocomplete="off">
           </label>
+          <a class="subscription-jump" href="#subscription-settings">Subscribe</a>
         </div>
+          <div class="date-controls" role="group" aria-label="Filter by date">
+            <button type="button" class="date-filter" data-scope="upcoming" aria-pressed="true">Upcoming</button>
+            <button type="button" class="date-filter" data-scope="today" aria-pressed="false">Today</button>
+            <button type="button" class="date-filter" data-scope="weekend" aria-pressed="false">This weekend</button>
+            <button type="button" class="date-filter" data-scope="all" aria-pressed="false">All dates</button>
+            <label class="date-choice"><span class="sr-only">Choose a specific date</span><input id="browse-date" type="date" aria-label="Choose a specific date"></label>
+          </div>
+        <div class="filter-bar" id="filters" role="group" aria-label="Filter events">
+          <button type="button" class="filter active" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="top3">Top picks</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="new_discoveries">New discoveries</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="calendar_only_events">More events</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="worth_reconsidering">Worth a look</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="last_chance">Last chance</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="ongoing">Ongoing</button>
+        </div>
+
+          <div class="results-status"><p id="results-summary" role="status" aria-live="polite"></p><button id="clear-filters" type="button">Reset</button></div>
+        </div>
+        <div class="discovery-layout" id="discovery-layout" data-mode="list">
+          <aside class="calendar-overview" id="calendar-overview" hidden aria-label="Calendar date overview">
+            <p class="overview-hint">Choose a day to see its events. Ongoing experiences are included in the results, not repeated as bars.</p>
+            <div id="fullcalendar" aria-label="Interactive month calendar"></div>
+            <div id="calendar-unavailable" class="unavailable-calendar" hidden>Calendar display is temporarily unavailable. Use the date controls above.</div>
+            <button type="button" class="view-results" id="view-results">View matching events</button>
+          </aside>
+          <div class="discovery-results" id="discovery-results">
+        <div class="calendar-panel">
+          <div class="day-details" aria-live="polite">
+            <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span id="results-label">EVENTS TO EXPLORE</span></div>
+            <div class="day-title"><h3 id="day-heading">Select a date</h3><span id="day-count"></span></div>
+            <div id="day-events" class="event-list"></div>
+          </div>
+        </div>
+
+        <section class="flexible-section" id="flexible-section" aria-labelledby="flexible-title">
+          <div class="flexible-head">
+            <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span>VISIT WHEN IT SUITS</span></div>
+            <h2 id="flexible-title">Ongoing &amp; flexible dates</h2>
+            <p>Exhibitions and experiences without a confirmed single session time. A final-day pin is a closing reminder, not an invitation to arrive at that hour.</p>
+          </div>
+          <div id="flexible-events" class="event-list"></div>
+        </section>
+        <section class="later-closings-section" id="later-closings-section" aria-labelledby="later-closings-heading" hidden>
+          <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span>MARK YOUR RADAR</span></div>
+          <h2 id="later-closings-heading">Exhibitions closing later</h2>
+          <p>Closing dates can fall beyond this fortnight. Jump to the final day to see details. These later closing markers live on this website. The subscription includes closing reminders within the current edition, not multi-day exhibition blocks.</p>
+          <div id="later-closing-list" class="later-closing-list"></div>
+        </section>
+
+          </div>
+        </div>
+        <details class="subscription-settings" id="subscription-settings">
+          <summary>Calendar subscription &amp; downloads</summary>
         <div class="subscription-bar" aria-label="Calendar subscription">
           <div class="subscription-copy">
             <strong>Keep the good things coming.</strong>
@@ -53,40 +110,7 @@
           <p class="subscription-hint">Apple Calendar / Outlook: Subscribe. Google Calendar (desktop): Add calendar → From URL, then paste the feed link. Refresh timing is controlled by your calendar app. Includes actual timed sessions and single-day closing reminders only, without ongoing all-day blocks. Choose a flexible visit date on this website.</p>
           <p class="copy-feedback" id="copy-subscription-feedback" role="status" aria-live="polite"></p>
         </div>
-        <div class="filter-bar" id="filters" role="group" aria-label="Filter events">
-          <button type="button" class="filter active" aria-pressed="true" data-filter="all">All</button>
-          <button type="button" class="filter" aria-pressed="false" data-filter="top3">Top picks</button>
-          <button type="button" class="filter" aria-pressed="false" data-filter="new_discoveries">New discoveries</button>
-          <button type="button" class="filter" aria-pressed="false" data-filter="calendar_only_events">More verified events</button>
-          <button type="button" class="filter" aria-pressed="false" data-filter="worth_reconsidering">Reconsider</button>
-          <button type="button" class="filter" aria-pressed="false" data-filter="last_chance">Last chance</button>
-        </div>
-
-        <div class="calendar-panel">
-          <div id="fullcalendar" aria-label="Interactive month and list calendar"></div>
-          <div id="calendar-unavailable" class="unavailable-calendar" hidden>Calendar display is temporarily unavailable. The individual event listings below remain accessible.</div>
-          <div class="day-details" aria-live="polite">
-            <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span>EVENTS ON THIS DATE</span></div>
-            <div class="day-title"><h3 id="day-heading">Select a date</h3><span id="day-count"></span></div>
-            <div id="day-events" class="event-list"></div>
-          </div>
-        </div>
-
-        <section class="later-closings-section" id="later-closings-section" aria-labelledby="later-closings-heading" hidden>
-          <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span>MARK YOUR RADAR</span></div>
-          <h2 id="later-closings-heading">Exhibitions closing later</h2>
-          <p>Closing dates can fall beyond this fortnight. Jump to the final day to see details. These later closing markers live on this website. The subscription includes closing reminders within the current edition, not multi-day exhibition blocks.</p>
-          <div id="later-closing-list" class="later-closing-list"></div>
-        </section>
-
-        <section class="flexible-section" aria-labelledby="flexible-title">
-          <div class="flexible-head">
-            <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span>VISIT WHEN IT SUITS</span></div>
-            <h2 id="flexible-title">Ongoing &amp; flexible dates</h2>
-            <p>Exhibitions and experiences without a confirmed single session time. A final-day pin is a closing reminder, not an invitation to arrive at that hour.</p>
-          </div>
-          <div id="flexible-events" class="event-list"></div>
-        </section>
+        </details>
       </section>
     </main>
     <footer><span>THE STOCKHOLM GUIDE · INDEPENDENTLY CURATED</span><span>Dates and tickets may change. Always confirm with the organizer. Times in Stockholm (CET/CEST).</span></footer>
