@@ -1,0 +1,37 @@
+{
+  "stage": "interactive-full-runtime-baseline",
+  "pinned_ref": "ea1b4a517fd9e17f45fcfb45c5a5ead57e0301fb",
+  "artifact_id": 16107183345,
+  "workflow_run": 47927145013,
+  "archive_sha256": "a6540cbe4d23262c035f24cfadd818bf5ce0a4f29a983391d1064368496ced52",
+  "archive_bytes": 16653,
+  "inner_sha256": "78c3adc36a2fdaa1752337ecf002a79555d89089bacce52dff4b97c6bb1e3b9a",
+  "module_blob_sha": {
+    "owner_delivery_handoff": "1cb056e8676c2cc56e77a3648e4101793002fcb9",
+    "release_authorization": "f6a5f6b04dc13f3db725a9d615a20e4de1c76c7e",
+    "payload_integrity": "d900ced351a0dfd211015520bdb9839b3c3bc4c2",
+    "final_freshness": "e1a84832c5fde049b582ae99a1a3a4eab81c51d0",
+    "editorial_quality": "58b28edba1d00c7787e23d04a2d936450783ba07",
+    "delivery_history": "bb4dd6c219878eeabc74708861c69bb2828a0c9d",
+    "recipient_guard": "aecba97e45a9a2526d5d17c5d36ef0cc9fd32ad2"
+  },
+  "probe_commit": "d8ab67ddd6fbcd066ccfd2a72651233281fd54c7",
+  "probe_blob": "0bb6c5f835e815790265767d213c95dbf6b2b0c0",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "command": "env -u PYTHONPATH python -S probe.py",
+  "exit_code": 0,
+  "results": {
+    "duplicate": "BLOCKED",
+    "missing_inbox": "BLOCKED",
+    "owner": "SEND_OWNER_ONCE",
+    "owner_wrong_bcc": "BLOCKED",
+    "production": "SEND_PRODUCTION_ONCE",
+    "recovery": "ALREADY_VERIFIED",
+    "redaction": "passed",
+    "suppressed": "BLOCKED",
+    "wrong_bcc": "BLOCKED",
+    "wrong_digest": "BLOCKED"
+  },
+  "stderr": "",
+  "scope": "Interactive baseline, synthetic data only. No Gmail calls, real recipients, real authorization or send, no scheduled-runtime claim."
+}
