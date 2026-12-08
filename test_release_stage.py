@@ -33,6 +33,25 @@ class ReleaseStageTests(unittest.TestCase):
         self.assertEqual(scope_status(draft,old,now=thursday),"ACTIVE")
         self.assertEqual(scope_status(draft,draft,now=thursday),"ALREADY_PUBLISHED")
 
+    def test_issue008_calendar_metadata_contract(self):
+        from release_stage import calendar_schedule_errors
+        top = {"url":"https://example.org/pick", "dates":"18 & 19 Dec · 19:00"}
+        extra = {"url":"https://example.org/exhibition", "dates":"Ongoing"}
+        issue = {"issue_number":"008","top3":[top],"calendar_only_events":[extra]}
+        self.assertEqual(len(calendar_schedule_errors(issue)),2)
+        top["event_start"] = "2026-12-18T19:00:00+01:00"
+        self.assertTrue(any("Multiple dates" in e for e in calendar_schedule_errors(issue)))
+        top["sessions"] = [
+            {"event_start":"2026-12-18T19:00:00+01:00"},
+            {"event_start":"2026-12-19T19:00:00+01:00"}]
+        extra.update(visit_start="2026-12-13",visit_end="2026-12-26")
+        self.assertEqual(calendar_schedule_errors(issue),[])
+        extra.pop("visit_start"); extra.pop("visit_end")
+        extra.update(calendar_mode="flexible",calendar_note="Organizer confirms ongoing, no exact end date.")
+        self.assertEqual(calendar_schedule_errors(issue),[])
+        top["sessions"][1]["event_start"] = "2026-12-19T19:00:00"
+        self.assertTrue(calendar_schedule_errors(issue))
+
     def test_bad_image_stops_before_render(self):
         issue = {"top3": [{"title": str(i), "image_url": f"https://example.org/{i}.jpg",
                           "image_verified": True} for i in range(3)]}
