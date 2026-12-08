@@ -1,0 +1,48 @@
+{
+  "stage": "F",
+  "pinned_ref": "ea1b4a517fd9e17f45fcfb45c5a5ead57e0301fb",
+  "start_commit": "5e086e0f17387da23d3014e7205322d07679660e",
+  "artifact_id": 16107183345,
+  "workflow_run": 47927145013,
+  "archive_bytes": 16653,
+  "outer_sha256": "a6540cbe4d23262c035f24cfadd818bf5ce0a4f29a983391d1064368496ced52",
+  "inner_sha256": "78c3adc36a2fdaa1752337ecf002a79555d89089bacce52dff4b97c6bb1e3b9a",
+  "module_hashes": {
+    "delivery_history.py": {
+      "blob": "bb4dd6c219878eeabc74708861c69bb2828a0c9d",
+      "sha256": "943d401949c2a8a79412dec0d10958b46a37c1fad85d39d5db9b1c4457492dd6"
+    },
+    "editorial_quality.py": {
+      "blob": "58b28edba1d00c7787e23d04a2d936450783ba07",
+      "sha256": "cce899f6c787402b2e1873a7f039467f97f18991776fcb47f3ff3528f96f1ef5"
+    },
+    "final_freshness.py": {
+      "blob": "e1a84832c5fde049b582ae99a1a3a4eab81c51d0",
+      "sha256": "8ebe8401f5671cefe83daf76825939037b1a4ee67738a5b2fe6a1288fe6cd32d"
+    },
+    "owner_delivery_handoff.py": {
+      "blob": "1cb056e8676c2cc56e77a3648e4101793002fcb9",
+      "sha256": "9acb9a4b9228db1f2c84ffe770fb2cd9ac5b1310b69dfad6b8442f9b7d59d51a"
+    },
+    "payload_integrity.py": {
+      "blob": "d900ced351a0dfd211015520bdb9839b3c3bc4c2",
+      "sha256": "dfee99e59c337218a8a110b6b26fb7b01c84161344c255e62ca73931a0e062b9"
+    },
+    "recipient_guard.py": {
+      "blob": "aecba97e45a9a2526d5d17c5d36ef0cc9fd32ad2",
+      "sha256": "21ba846b1535ae879a35221fedbaf5d959a11dc05155a9d79cd5bab1025ddd8a"
+    },
+    "release_authorization.py": {
+      "blob": "f6a5f6b04dc13f3db725a9d615a20e4de1c76c7e",
+      "sha256": "be15789cd625ad52687c1fcd529643deb7083b8d622fc05b8cc5c5be571d5862"
+    }
+  },
+  "probe_commit": "d8ab67ddd6fbcd066ccfd2a72651233281fd54c7",
+  "probe_blob": "0bb6c5f835e815790265767d213c95dbf6b2b0c0",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "exit_code": 0,
+  "stdout": "{\"python\": \"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]\", \"results\": {\"duplicate\": \"BLOCKED\", \"missing_inbox\": \"BLOCKED\", \"owner\": \"SEND_OWNER_ONCE\", \"owner_wrong_bcc\": \"BLOCKED\", \"production\": \"SEND_PRODUCTION_ONCE\", \"recovery\": \"ALREADY_VERIFIED\", \"redaction\": \"passed\", \"suppressed\": \"BLOCKED\", \"wrong_bcc\": \"BLOCKED\", \"wrong_digest\": \"BLOCKED\"}}\n",
+  "stderr": "",
+  "status": "passed",
+  "scope": "Fresh archive; verified manifest and pinned tree hashes; copied exact probe verified by Git blob; actual subprocess Python -S with PYTHONPATH unset; synthetic only, no Gmail or live delivery."
+}
