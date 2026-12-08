@@ -7,6 +7,7 @@ import json
 from html.parser import HTMLParser
 from pathlib import Path
 from calendar_ical import ical_bytes
+from build_calendar import calendar_schedule, verified_sessions, verified_visit_window
 
 
 class CalendarDataParser(HTMLParser):
@@ -45,6 +46,27 @@ def validate_calendar(issue, data, feed=None):
     actual = {(e.get('section'), e.get('url')) for e in events}
     if actual != expected or len(events) != len(expected):
         errors.append('Calendar does not contain every canonical eligible event exactly once')
+    # Membership alone previously passed even when real scheduled picks
+    # were omitted from the month view and feed.
+    normalized = calendar_schedule(issue)
+    by_key = {(e.get("section"), e.get("url")): e for e in events}
+    for section in ("top3", "new_discoveries", "worth_reconsidering", "calendar_only_events"):
+        for row in normalized.get(section, []):
+            item = by_key.get((section, row.get("url")), {})
+            if section == "top3" and not (item.get("date") or item.get("range_start")):
+                errors.append("Top Pick has no calendar date or verified range: " + row["url"])
+            sessions = verified_sessions(row)
+            if len(sessions) > 1 and (item.get("sessions") != sessions or not item.get("range_start")):
+                errors.append("Missing calendar session choices: " + row["url"])
+            window = verified_visit_window(row)
+            if window and item.get("visit_window") != window:
+                errors.append("Missing calendar visit window: " + row["url"])
+            if row.get("event_start") and not (item.get("date") or item.get("range_start")):
+                errors.append("Dated event missing from calendar grid: " + row["url"])
+            if row.get("last_open_day") and item.get("reminder_date") != row["last_open_day"]:
+                errors.append("Missing last-open-day reminder: " + row["url"])
+            if row.get("exhibition_close_date") and item.get("exhibition_close_date") != row["exhibition_close_date"]:
+                errors.append("Missing exhibition closing: " + row["url"])
     if data.get('event_count') != len(events):
         errors.append('Calendar event count differs from its entries')
     if feed is not None:

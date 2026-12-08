@@ -119,13 +119,13 @@
     label.append(input);
     const button = text("button", "personal-download", "Add chosen day (.ics)");
     button.type = "button";
-    const note = text("p", "visit-picker-note", "A free, all-day reminder on your chosen date—not an appointment or an all-week calendar block. Check opening hours first.");
+    const note = text("p", "visit-picker-note", "A free, all-day personal reminder, not an appointment. Your chosen day is not a guarantee of opening hours or availability; check the organizer first.");
     const message = text("p", "visit-picker-status");
     message.setAttribute("role", "status");
     button.addEventListener("click", () => {
       const date = input.value;
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date < input.min || date > input.max) {
-        message.textContent = "Choose a date within the published exhibition dates.";
+        message.textContent = "Choose a date within the available reminder range.";
         input.focus();
         return;
       }
@@ -170,7 +170,7 @@
     const tags = text("div", "tags");
     if (e.section === "top3") tags.append(text("span", "tag featured", "TOP PICK"));
     if (e.section === "calendar_only_events") tags.append(text("span", "tag", "ALSO DISCOVERED"));
-    if (e.last_chance) tags.append(text("span", "tag closing", "LAST CHANCE"));
+    if (e.last_chance) tags.append(text("span", "tag closing", e.last_open_day ? "LAST CHANCE BEFORE BREAK" : "LAST CHANCE"));
     if (e.kind === "closing" || e.kind === "future_closing" || selectedClosing)
       tags.append(text("span", "tag", "CLOSING DAY"));
     if (e.kind === "flexible") tags.append(text("span", "tag", "FLEXIBLE DATE"));
@@ -200,6 +200,13 @@
     article.append(actions);
     if (e.sessions && e.sessions.length > 1) article.append(sessionPicker(e, selectedDate));
     else if (e.visit_window) article.append(visitPicker(e));
+    else if (e.kind === "flexible") article.append(visitPicker({...e, visit_window: {start: guide.display_start || guide.window_start, end: guide.window_end}}));
+    if (e.reminder_date && e.kind !== "closing") {
+      const addClosing = text("button", "personal-download", e.last_open_day ? "Add last open day (.ics)" : "Add closing day (.ics)");
+      addClosing.type = "button";
+      addClosing.addEventListener("click", () => downloadPersonalICal({...e, title: (e.last_open_day ? "Last open day before break: " : "Closing reminder: ") + e.title}, {date: e.reminder_date, allDay: true}));
+      article.append(addClosing);
+    }
     return article;
   }
 
@@ -211,7 +218,8 @@
 
   function renderSelected() {
     $("day-heading").textContent = formatDate(selected);
-    const matches = filtered().filter(e => e.date === selected ||
+    const matches = filtered().filter(e => e.date === selected || e.reminder_date === selected ||
+      (e.kind === "flexible" && e.range_start && e.range_start <= selected && e.range_end >= selected) ||
       (e.sessions && e.sessions.some(session => session.date === selected)) ||
       futureClosings.some(c => !c.archive && c.origin_event_id === e.id && c.date === selected));
     if (category === "all") {
@@ -238,6 +246,11 @@
 
   function toCalendar(rows) {
     return rows.flatMap(e => {
+      if (!e.date && e.range_start && e.range_end) return [{
+        id: e.id, title: e.title, start: e.range_start,
+        end: nextICalDay(e.range_end).replace(/^(\d{4})(\d{2})(\d{2})$/, "$1-$2-$3"), allDay: true,
+        extendedProps: {originalDate: e.range_start, section: e.section, last_chance: e.last_chance, original: e}
+      }];
       if (!e.date) return [];
       const dates = (e.sessions && e.sessions.length > 1)
         ? e.sessions.map((session, index) => ({date: session.date, time: session.time, id: e.id + "-" + index}))
@@ -262,6 +275,11 @@
     const visible = filtered();
     const entries = toCalendar(visible);
     const visibleIds = new Set(visible.map(e => e.id));
+    for (const e of visible.filter(e => e.reminder_date && e.kind !== "closing")) {
+      entries.push({id: "reminder-" + e.id, title: (e.last_open_day ? "Last open day · " : "Closes · ") + e.title,
+        start: e.reminder_date, allDay: true, extendedProps: {originalDate: e.reminder_date,
+          section: e.section, last_chance: true, is_closing: true, original: e}});
+    }
     for (const closing of futureClosings) {
       if (!closing.archive && !visibleIds.has(closing.origin_event_id)) continue;
       if (closing.archive && (category !== "all" ||

@@ -113,8 +113,8 @@ class CalendarICSTests(unittest.TestCase):
             "start": "2026-11-27", "end": "2027-01-10"
         })
         self.assertIsNone(exhibition["ical_url"])
-        self.assertNotIn("Ongoing design exhibition",
-                         ical_bytes(data["events"], data["published_at"]).decode())
+        self.assertIn("Ongoing design exhibition",
+                      ical_bytes(data["events"], data["published_at"]).decode())
 
         # No unbounded/vague dates may produce a visit picker.
         issue["new_discoveries"][0]["schedule_note"] = "Open all winter; ask venue."
@@ -135,8 +135,10 @@ class CalendarICSTests(unittest.TestCase):
         self.assertEqual(item["visit_window"]["end"], "2026-12-01")
         self.assertIsNone(item["ical_url"])
         feed = ical_bytes(data["events"], data["published_at"]).decode()
-        self.assertNotIn("Evening concert", feed)
-        self.assertNotIn("DTSTART;VALUE=DATE:20261129", feed)
+        self.assertIn("Evening concert", feed)
+        self.assertIn("DTSTART;VALUE=DATE:20261129", feed)
+        self.assertIn("DTEND;VALUE=DATE:20261202", feed)
+        self.assertIn("TRANSP:TRANSPARENT", feed)
         self.assertIn("DTSTART;VALUE=DATE:20261206", feed)  # existing closing reminder
 
     def test_structured_multiple_sessions_offer_precise_choices_not_durations(self):
@@ -161,6 +163,9 @@ class CalendarICSTests(unittest.TestCase):
         self.assertIsNone(item["sessions"][0]["end_utc"])
         self.assertEqual(item["sessions"][1]["end_utc"], "20261130T210000Z")
         self.assertEqual(item["sessions"][1]["time"], "20:00")
+        feed = ical_bytes(data["events"], data["published_at"]).decode()
+        self.assertIn("DTSTART;VALUE=DATE:20261129", feed)
+        self.assertIn("DTEND;VALUE=DATE:20261201", feed)
 
     def test_exhibition_range_metadata_is_not_overridden_by_session_end(self):
         issue = sample()
