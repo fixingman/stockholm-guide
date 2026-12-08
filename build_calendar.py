@@ -17,6 +17,7 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoes
 from editorial_scanning import enhance, has_verified_last_chance
 from calendar_ical import filename as ical_filename, PUBLIC_BASE
 from editorial_pool_audit import has_event_provenance
+from copy import deepcopy
 
 ROOT = Path(__file__).resolve().parent
 TZ = ZoneInfo("Europe/Stockholm")
@@ -138,14 +139,14 @@ def verified_visit_window(entry):
             first = calendar_date.fromisoformat(entry["visit_start"])
             last = calendar_date.fromisoformat(entry["visit_end"])
         else:
-            note = entry.get("schedule_note") or ""
+            note = (entry.get("schedule_note") or "") + " " + (entry.get("dates") or "")
             match = _EXACT_WINDOW.search(note)
             if not match:
                 return None
             a, am, ay, b, bm, by = match.groups()
             first = calendar_date(int(ay), _MONTHS[am.lower()], int(a))
             last = calendar_date(int(by), _MONTHS[bm.lower()], int(b))
-        if not (first < last and (last - first).days <= 730):
+        if not (first <= last and (last - first).days <= 730):
             return None
         return {"start": first.isoformat(), "end": last.isoformat()}
     except (ValueError, KeyError, TypeError):
@@ -190,13 +191,35 @@ def verified_sessions(entry):
     return sorted(choices, key=lambda row: row["start_utc"])[:20]
 
 
+def calendar_schedule(issue):
+    """Apply exact Issue 007 calendar-only transcription, never to another issue."""
+    issue = deepcopy(issue)
+    if (issue.get("issue_number"), issue.get("window_start"), issue.get("window_end")) != ("007", "2026-12-06", "2026-12-19"):
+        return issue
+    path = ROOT / "issues/calendar-schedule-007.json"
+    if not path.exists():
+        return issue
+    rows = json.loads(path.read_text(encoding="utf-8"))["rows"]
+    for section in SECTIONS:
+        for entry in issue.get(section, []):
+            correction = rows.get(entry.get("url"))
+            review = entry.get("final_review") or {}
+            if (correction and correction["title"] == entry.get("title")
+                    and correction["dates"] == entry.get("dates")
+                    and correction["checked_at"] == review.get("checked_at")
+                    and review.get("organizer_source_url") == entry.get("url")
+                    and review.get("event_status") == "scheduled"):
+                entry.update(correction["fields"])
+    return issue
+
+
 def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events", archived_closings=None):
     if not issue.get("issue_number") or not issue.get("published_at"):
         raise ValueError("A published issue with a dated publication time is required")
     publication = timestamp(issue["published_at"])
     if publication is None:
         raise ValueError("published_at requires a timezone")
-    issue = enhance(issue)
+    issue = enhance(calendar_schedule(issue))
     start = calendar_date.fromisoformat(issue['window_start']) if issue.get('window_start') else publication.date()
     end = start + timedelta(days=13)
     display_start = calendar_date.fromisoformat(issue.get("late_scope_starts") or start.isoformat())
@@ -220,7 +243,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
             seen.add(key)
             sessions = verified_sessions(entry)
             beginning = timestamp(entry.get("event_start"))
-            if beginning is None and sessions:
+            if sessions:
                 beginning = datetime.strptime(sessions[0]["start_utc"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc).astimezone(TZ)
             if section == "calendar_only_events" and beginning and not (start <= beginning.date() <= end):
                 continue
@@ -228,6 +251,8 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
             verified_closing = bool(closing and has_verified_last_chance(entry, issue))
             visit_window = verified_visit_window(entry)
             session_end = verified_session_end(entry, beginning)
+            if sessions and sessions[0]["end_utc"]:
+                session_end = datetime.strptime(sessions[0]["end_utc"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc).astimezone(TZ)
             # A multi-day exhibition/festival is not a continuous hourly
             # session. Only a distinct scheduled opening/session stays timed.
             span = (closing - beginning) if closing and beginning else timedelta(0)
@@ -243,6 +268,25 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
             # session is specified; don't imply it is a one-day performance.
             date = beginning.date().isoformat() if beginning else closing.date().isoformat() if verified_closing else None
             kind = "event" if beginning else "closing" if verified_closing else "flexible"
+            # Keep actual closing dates separate from a temporary holiday break.
+            review = entry.get("final_review") or {}
+            reviewed = (review.get("organizer_source_url") == url and review.get("event_status") == "scheduled"
+                        and review.get("booking_status") not in ("sold_out", "cancelled", "unavailable"))
+            exhibition = is_ongoing_exhibition(entry)
+            close_day = entry.get("exhibition_close_date") if reviewed and exhibition else None
+            if close_day is None and reviewed and exhibition and visit_window:
+                if entry.get("calendar_mode") != "multi_day":
+                    close_day = visit_window["end"]
+            last_open = entry.get("last_open_day") if reviewed else None
+            reminder = last_open or (close_day if close_day and display_start.isoformat() <= close_day <= end.isoformat() else None)
+            range_start = range_end = None
+            if len(sessions) > 1:
+                range_start, range_end = sessions[0]["date"], sessions[-1]["date"]
+            elif kind == "flexible" and visit_window:
+                range_start = max(visit_window["start"], display_start.isoformat())
+                range_end = min(visit_window["end"], end.isoformat())
+                if range_start > range_end:
+                    range_start = range_end = None
             event = {
                 "id": f"{section}-{index}",
                 "title": title,
@@ -258,10 +302,15 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
                 "time": beginning.strftime("%H:%M") if beginning else None,
                 "single_event_end": session_end.isoformat() if session_end else None,
                 "visit_window": visit_window,
-                "is_ongoing_exhibition": is_ongoing_exhibition(entry),
+                "is_ongoing_exhibition": exhibition,
+                "range_start": range_start,
+                "range_end": range_end,
+                "exhibition_close_date": close_day,
+                "reminder_date": reminder,
+                "last_open_day": last_open,
                 "sessions": sessions if len(sessions) > 1 else [],
                 "closing_date": closing.date().isoformat() if verified_closing else None,
-                "last_chance": verified_closing,
+                "last_chance": verified_closing or bool(reminder),
                 "kind": kind,
             }
             event["ical_url"] = "./" + events_dir + "/" + ical_filename(event) if date and kind in ("event", "closing") else None
@@ -272,7 +321,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
     later_closings, closing_keys = [], set()
     for event in items:
         window = event.get("visit_window")
-        closing_day = window.get("end") if window and event.get("is_ongoing_exhibition") else None
+        closing_day = event.get("exhibition_close_date") or (window.get("end") if window and event.get("is_ongoing_exhibition") and not event.get("last_open_day") else None)
         if closing_day and closing_day > end.isoformat() and closing_day >= publication.date().isoformat():
             key = (event["url"], closing_day)
             closing_keys.add(key)
