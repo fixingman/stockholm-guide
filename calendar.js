@@ -109,7 +109,7 @@
     // Give browsers (especially mobile) enough time to initiate the download.
     setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
-  function visitPicker(e) {
+  function visitPicker(e, selectedDate) {
     const details = text("details", "visit-picker");
     const summary = text("summary", "", "Choose a visit date");
     const label = text("label", "", "Your visit day");
@@ -118,6 +118,7 @@
     input.className = "visit-date";
     input.min = e.visit_window.start;
     input.max = e.visit_window.end;
+    if (selectedDate && selectedDate >= input.min && selectedDate <= input.max) input.value = selectedDate;
     input.required = true;
     label.append(input);
     const button = text("button", "personal-download", "Add chosen day (.ics)");
@@ -202,7 +203,7 @@
     }
     article.append(actions);
     if (e.sessions && e.sessions.length > 1) article.append(sessionPicker(e, selectedDate));
-    else if (e.visit_window) article.append(visitPicker(e));
+    else if (e.visit_window) article.append(visitPicker(e, selectedDate));
     else if (e.kind === "flexible") article.append(visitPicker({...e, visit_window: {start: guide.display_start || guide.window_start, end: guide.window_end}}));
     if (e.reminder_date && e.kind !== "closing") {
       const addClosing = text("button", "personal-download", e.last_open_day ? "Add last open day (.ics)" : "Add closing day (.ics)");
@@ -233,16 +234,16 @@
       const saturday = addDays(today, weekday === 0 ? -1 : (6 - weekday));
       return [saturday, addDays(saturday, 1)];
     }
-    return [scope === "upcoming" && today > displayStart ? today : displayStart, guide.window_end];
+    return [scope === "all" ? guide.window_start : today > displayStart ? today : displayStart, guide.window_end];
   }
   function eventMatches(e, first, last) {
     if (first > last) return false;
     const inRange = day => day && day >= first && day <= last;
     if (inRange(e.date) || inRange(e.reminder_date) ||
         (e.sessions || []).some(s => inRange(s.date))) return true;
+    if (futureClosings.some(c => !c.archive && c.origin_event_id === e.id && inRange(c.date))) return true;
     if (e.kind === "flexible" && e.range_start && e.range_end)
       return e.range_start <= last && e.range_end >= first;
-    if (futureClosings.some(c => !c.archive && c.origin_event_id === e.id && inRange(c.date))) return true;
     // Unbounded flexible experiences belong to broad discovery, not a confirmed day.
     return e.kind === "flexible" && !e.date && !e.range_start && ["all", "upcoming"].includes(scope);
   }
@@ -390,10 +391,18 @@
         info.jsEvent.preventDefault();
         selectDay(info.event.extendedProps.originalDate);
       },
+      datesSet: info => {
+        if (mode === "calendar" && scope === "day") {
+          const first = info.view.currentStart.toISOString().slice(0, 10);
+          const end = info.view.currentEnd.toISOString().slice(0, 10);
+          if (selected < first || selected >= end) selected = today >= first && today < end ? today : first;
+        }
+        renderSelected();
+      },
       dayCellDidMount: info => {
         const number = info.el.querySelector(".fc-daygrid-day-number");
         if (!number) return;
-        const day = info.el.dataset.date;
+        const day = info.el.dataset.date || info.date.toISOString().slice(0, 10);
         number.setAttribute("role", "button");
         number.setAttribute("tabindex", "0");
         number.setAttribute("aria-label", "Show events on " + formatDate(day));
@@ -501,6 +510,11 @@
         status.textContent = "Copy this feed URL: " + guide.subscribe_url;
       }
     });
+  }
+  if (window.ResizeObserver) {
+    new ResizeObserver(() => {
+      document.documentElement.style.setProperty("--discovery-control-height", $("discovery-controls").offsetHeight + "px");
+    }).observe($("discovery-controls"));
   }
   refresh();
   refreshView();

@@ -425,3 +425,7 @@ footer{border-top:1px solid #777}
   .introduction{padding:18px 4px}
 }
 @media(max-height:500px){.discovery-controls,.calendar-overview{position:static}}
+
+.discovery-results,.subscription-settings{scroll-margin-top:calc(var(--discovery-control-height, 185px) + 12px)}
+@media(min-width:851px) and (min-height:501px){.calendar-overview{top:calc(var(--discovery-control-height, 185px) + 12px)}}
+@media(max-height:500px){.discovery-results,.subscription-settings{scroll-margin-top:12px}}
