@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Publish standards-compliant, read-only iCalendar feeds from verified calendar data.
 
-Precise events, transparent verified date ranges and closing reminders are
-exported. Unbounded flexible events remain personal reminders only.
+The subscription is for planning: timed sessions and one-day closing reminders.
+The website and individual downloads retain flexible visit choices.
 """
 import argparse
 import hashlib
@@ -42,33 +42,30 @@ def folded(line):
 
 
 def event_lines(event, stamp, *, single_download=False):
-    span = not single_download and event.get("range_start") and event.get("range_end")
-    if not span and (not event.get("date") or event.get("kind") not in ("event", "closing")):
+    if not event.get("date") or event.get("kind") not in ("event", "closing"):
         return []
-    day = date.fromisoformat(event["range_start"] if span else event["date"])
+    day = date.fromisoformat(event["date"])
     summary = ("Closing reminder: " if event["kind"] == "closing" and not event.get("last_open_day") else "") + event["title"]
     notes = [event.get("description", ""), event.get("dates", "")]
     if event.get("price"):
         notes.append("Price: " + event["price"])
     if event.get("booking"):
         notes.append("Booking: " + event["booking"])
-    if span:
-        notes.append("Date range only; not a continuous appointment. Check exact sessions, opening hours and booking with the organizer.")
-    elif event["kind"] == "closing":
+    if event["kind"] == "closing":
         notes.append("Last open day before a temporary break; not the final exhibition date." if event.get("last_open_day") else "Closing-day reminder only; no opening time is implied.")
     else:
-        if not (single_download and event.get("single_event_end")):
+        if not event.get("single_event_end"):
             notes.append("End time is not confirmed; check the organizer.")
     notes.append("Official event page: " + event["url"])
     content = [
         "BEGIN:VEVENT",
-        "UID:" + filename(event)[:-4] + "@fixingman.github.io",
+        "UID:" + event.get("subscription_uid", filename(event)[:-4]) + "@fixingman.github.io",
         "DTSTAMP:" + stamp,
         "SUMMARY:" + ical_text(summary),
         "DESCRIPTION:" + ical_text("\n".join(x for x in notes if x)),
     ]
-    if span or event["kind"] == "closing":
-        last_day = date.fromisoformat(event["range_end"]) if span else day
+    if event["kind"] == "closing":
+        last_day = day
         content += [
             "DTSTART;VALUE=DATE:" + day.strftime("%Y%m%d"),
             "DTEND;VALUE=DATE:" + (last_day + timedelta(days=1)).strftime("%Y%m%d"),
@@ -80,8 +77,8 @@ def event_lines(event, stamp, *, single_download=False):
         hour, minute = map(int, event["time"].split(":"))
         start = datetime(day.year, day.month, day.day, hour, minute, tzinfo=STOCKHOLM)
         content.append("DTSTART:" + start.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ"))
-        # Subscription feed intentionally stays start-only, as before.
-        if single_download and event.get("single_event_end"):
+        # Include confirmed intervals only, never infer an end.
+        if event.get("single_event_end"):
             end = datetime.fromisoformat(event["single_event_end"])
             if end.tzinfo is None or end <= start:
                 raise ValueError("Single-event end must be an offset-aware time after start")
@@ -93,6 +90,51 @@ def event_lines(event, stamp, *, single_download=False):
         raise ValueError("Invalid event URL control character")
     content.extend(["URL:" + url, "END:VEVENT"])
     return content
+
+
+def subscription_events(events):
+    """Project website experiences into planning entries without all-day ranges."""
+    result = []
+    seen = set()
+    for event in events:
+        sessions = event.get("sessions") or []
+        if sessions and event.get("kind") == "event":
+            for session in sessions:
+                start = datetime.strptime(session["start_utc"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+                end = session.get("end_utc")
+                end = datetime.strptime(end, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc).isoformat() if end else None
+                local = start.astimezone(STOCKHOLM)
+                uid = hashlib.sha256((event["url"] + "\n" + event["title"] + "\n" + session["start_utc"]).encode()).hexdigest()[:24]
+                if uid in seen:
+                    continue
+                seen.add(uid)
+                result.append(dict(event, date=local.date().isoformat(), time=local.strftime("%H:%M"),
+                                   single_event_end=end, subscription_uid=uid))
+        elif event.get("kind") == "event" and event.get("date") and event.get("time"):
+            uid = filename(event)[:-4]
+            if uid not in seen:
+                seen.add(uid)
+                result.append(event)
+        # Closing day or verified last open day before a temporary break.
+        reminder_day = event.get("reminder_date") or (event.get("date") if event.get("kind") == "closing" else None)
+        if reminder_day:
+            reminder = dict(event, date=reminder_day, kind="closing",
+                            single_event_end=None, reminder_date=None)
+            uid = filename(reminder)[:-4]
+            if uid not in seen:
+                seen.add(uid)
+                if event.get("last_open_day"):
+                    reminder["title"] = "Last open day before break: " + event["title"]
+                reminder["subscription_uid"] = uid
+                result.append(reminder)
+    return result
+
+
+def subscription_counts(events):
+    rows = subscription_events(events)
+    return {"timed_sessions": sum(e["kind"] == "event" for e in rows),
+            "all_day_reminders": sum(e["kind"] == "closing" for e in rows),
+            "website_only_flexible": sum(e["kind"] == "flexible" and not e.get("reminder_date") for e in events)}
 
 
 def ical_bytes(events, published_at, *, single_download=False):
@@ -109,14 +151,8 @@ def ical_bytes(events, published_at, *, single_download=False):
         "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
         "X-PUBLISHED-TTL:PT12H",
     ]
-    for event in events:
+    for event in (events if single_download else subscription_events(events)):
         lines.extend(event_lines(event, stamp, single_download=single_download))
-        if not single_download and event.get("reminder_date") and event.get("kind") != "closing":
-            reminder = dict(event, date=event["reminder_date"], kind="closing",
-                            range_start=None, range_end=None, reminder_date=None)
-            if event.get("last_open_day"):
-                reminder["title"] = "Last open day before break: " + event["title"]
-            lines.extend(event_lines(reminder, stamp))
     lines.append("END:VCALENDAR")
     return ("\r\n".join(folded(line) for line in lines) + "\r\n").encode("utf-8")
 
@@ -148,4 +184,4 @@ if __name__ == "__main__":
     from build_calendar import build_data
     guide = build_data(json.loads(Path(args.data).read_text(encoding="utf-8")))
     count = write_feeds(guide, args.output, args.events_dir)
-    print(f"Public read-only iCalendar: {count} verified dated items; no subscribers or email")
+    print(f"Public read-only iCalendar: {count} individual downloads; subscription counts: {json.dumps(subscription_counts(guide['events']))}; no subscribers or email")

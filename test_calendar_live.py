@@ -174,8 +174,14 @@ def run():
             visitable = next((e for e in data["events"]
                               if e.get("visit_window") and e["kind"] == "flexible"), None)
             assert_that(visitable is not None, "No verified exhibition visit window surfaced")
-            assert_that(visitable.get("range_start") and b"TRANSP:TRANSPARENT" in feed_bytes,
-                        "Verified exhibition must have a transparent subscription range")
+            unfolded = feed_bytes.decode("utf-8").replace("\r\n ", "")
+            for block in unfolded.split("BEGIN:VEVENT")[1:]:
+                starts = [x.split(":")[1] for x in block.splitlines() if x.startswith("DTSTART;VALUE=DATE:")]
+                if starts:
+                    ends = [x.split(":")[1] for x in block.splitlines() if x.startswith("DTEND;VALUE=DATE:")]
+                    assert_that(len(ends) == 1 and date.fromisoformat(ends[0]) - date.fromisoformat(starts[0]) == timedelta(days=1),
+                                "Subscription contains a multi-day all-day block")
+                    assert_that("TRANSP:TRANSPARENT" in block, "All-day reminder blocks availability")
             card = page.locator("#flexible-events .event-card").filter(
                 has_text=visitable["title"]).first
             assert_that(card.count() == 1, "Verified exhibition card missing")
@@ -203,7 +209,7 @@ def run():
                         "Personal visit reminder blocks the reader's availability")
             assert_that(b"BEGIN:VEVENT" in imported and b"END:VCALENDAR" in imported,
                         "Personal visit calendar file malformed")
-            checks.append("Chosen exhibition visit downloads as one free all-day reminder; subscription ranges are transparent")
+            checks.append("Chosen exhibition visit downloads as one free all-day reminder; no multi-day subscription blocks")
 
             # Exercise multi-session selection with an IN-BROWSER fixture, not
             # a fabricated event published to the actual public feed.
