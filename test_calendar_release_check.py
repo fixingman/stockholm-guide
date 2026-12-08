@@ -27,6 +27,12 @@ class CalendarReleaseTests(unittest.TestCase):
         incomplete['event_count'] -= 1
         self.assertTrue(validate_calendar(self.issue, incomplete))
 
+    def test_featured_title_present_but_not_scheduled_is_rejected(self):
+        broken = copy.deepcopy(self.data)
+        top = next(e for e in broken["events"] if e["section"] == "top3")
+        top["date"] = None
+        self.assertTrue(any("Top Pick has no calendar date" in e for e in validate_calendar(self.issue, broken)))
+
     def test_old_or_edited_subscription_feed_blocks_deployment(self):
         self.assertTrue(validate_calendar(self.issue, self.data, self.feed.replace(b'Evening concert', b'Old concert')))
         self.assertTrue(validate_calendar(self.issue, self.data, ical_bytes([], self.data['published_at'])))

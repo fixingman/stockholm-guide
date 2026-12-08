@@ -105,13 +105,13 @@ def run():
                 initial_month = candidates[0]["date"][:7] if candidates else guide_month
                 picks_visible = [e for e in candidates if e["date"].startswith(initial_month)]
             assert_that(bool(picks_visible), "No dated Top Picks found in current or adjacent month")
-            assert_that(page.locator(".fc-list-event").count() == len(picks_visible),
-                        "Top Picks filter does not match dated featured events")
+            assert_that(all(page.locator(".fc-list-event").filter(has_text=e["title"]).count() >= 1 for e in picks_visible),
+                        "Top Picks filter omits a dated featured event")
             checks.append("Top Picks filter matches actual featured event dates")
 
             page.locator("#search").fill(picks_visible[0]["title"])
             page.wait_for_timeout(150)
-            assert_that(page.locator(".fc-list-event").count() == 1,
+            assert_that(page.locator(".fc-list-event").count() >= 1 and all(picks_visible[0]["title"] in x for x in page.locator(".fc-list-event-title").all_text_contents()),
                         "Search did not isolate an exact featured event")
             page.locator("#search").fill("")
             page.get_by_role("button", name="All", exact=True).click()
@@ -122,6 +122,12 @@ def run():
             date_buckets = {}
             for event in data["events"]:
                 dates = {s["date"] for s in event.get("sessions", [])} or {event["date"]}
+                if event.get("kind") == "flexible" and event.get("range_start"):
+                    start = date.fromisoformat(event["range_start"])
+                    end = date.fromisoformat(event["range_end"])
+                    dates.update((start + timedelta(days=i)).isoformat() for i in range((end-start).days+1))
+                if event.get("reminder_date"):
+                    dates.add(event["reminder_date"])
                 for day in dates:
                     if day and day[:7] == initial_month:
                         date_buckets.setdefault(day, []).append(event)
@@ -168,8 +174,8 @@ def run():
             visitable = next((e for e in data["events"]
                               if e.get("visit_window") and e["kind"] == "flexible"), None)
             assert_that(visitable is not None, "No verified exhibition visit window surfaced")
-            assert_that(visitable["title"].encode("utf-8") not in feed_bytes,
-                        "Flexible exhibition unexpectedly populated subscription feed")
+            assert_that(visitable.get("range_start") and b"TRANSP:TRANSPARENT" in feed_bytes,
+                        "Verified exhibition must have a transparent subscription range")
             card = page.locator("#flexible-events .event-card").filter(
                 has_text=visitable["title"]).first
             assert_that(card.count() == 1, "Verified exhibition card missing")
@@ -197,7 +203,7 @@ def run():
                         "Personal visit reminder blocks the reader's availability")
             assert_that(b"BEGIN:VEVENT" in imported and b"END:VCALENDAR" in imported,
                         "Personal visit calendar file malformed")
-            checks.append("Chosen exhibition visit downloads as one free all-day reminder; subscription unchanged")
+            checks.append("Chosen exhibition visit downloads as one free all-day reminder; subscription ranges are transparent")
 
             # Exercise multi-session selection with an IN-BROWSER fixture, not
             # a fabricated event published to the actual public feed.

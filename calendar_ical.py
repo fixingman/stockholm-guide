@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Publish standards-compliant, read-only iCalendar feeds from verified calendar data.
 
-Only precise event starts and verified closing dates are exported. Flexible
-events are deliberately omitted: their schedule cannot be safely invented.
+Precise events, transparent verified date ranges and closing reminders are
+exported. Unbounded flexible events remain personal reminders only.
 """
 import argparse
 import hashlib
@@ -42,17 +42,20 @@ def folded(line):
 
 
 def event_lines(event, stamp, *, single_download=False):
-    if not event.get("date") or event.get("kind") not in ("event", "closing"):
+    span = not single_download and event.get("range_start") and event.get("range_end")
+    if not span and (not event.get("date") or event.get("kind") not in ("event", "closing")):
         return []
-    day = date.fromisoformat(event["date"])
-    summary = ("Closing reminder: " if event["kind"] == "closing" else "") + event["title"]
+    day = date.fromisoformat(event["range_start"] if span else event["date"])
+    summary = ("Closing reminder: " if event["kind"] == "closing" and not event.get("last_open_day") else "") + event["title"]
     notes = [event.get("description", ""), event.get("dates", "")]
     if event.get("price"):
         notes.append("Price: " + event["price"])
     if event.get("booking"):
         notes.append("Booking: " + event["booking"])
-    if event["kind"] == "closing":
-        notes.append("Closing-day reminder only; no opening time is implied.")
+    if span:
+        notes.append("Date range only; not a continuous appointment. Check exact sessions, opening hours and booking with the organizer.")
+    elif event["kind"] == "closing":
+        notes.append("Last open day before a temporary break; not the final exhibition date." if event.get("last_open_day") else "Closing-day reminder only; no opening time is implied.")
     else:
         if not (single_download and event.get("single_event_end")):
             notes.append("End time is not confirmed; check the organizer.")
@@ -64,10 +67,11 @@ def event_lines(event, stamp, *, single_download=False):
         "SUMMARY:" + ical_text(summary),
         "DESCRIPTION:" + ical_text("\n".join(x for x in notes if x)),
     ]
-    if event["kind"] == "closing":
+    if span or event["kind"] == "closing":
+        last_day = date.fromisoformat(event["range_end"]) if span else day
         content += [
             "DTSTART;VALUE=DATE:" + day.strftime("%Y%m%d"),
-            "DTEND;VALUE=DATE:" + (day + timedelta(days=1)).strftime("%Y%m%d"),
+            "DTEND;VALUE=DATE:" + (last_day + timedelta(days=1)).strftime("%Y%m%d"),
             "TRANSP:TRANSPARENT",
         ]
     else:
@@ -107,6 +111,12 @@ def ical_bytes(events, published_at, *, single_download=False):
     ]
     for event in events:
         lines.extend(event_lines(event, stamp, single_download=single_download))
+        if not single_download and event.get("reminder_date") and event.get("kind") != "closing":
+            reminder = dict(event, date=event["reminder_date"], kind="closing",
+                            range_start=None, range_end=None, reminder_date=None)
+            if event.get("last_open_day"):
+                reminder["title"] = "Last open day before break: " + event["title"]
+            lines.extend(event_lines(reminder, stamp))
     lines.append("END:VCALENDAR")
     return ("\r\n".join(folded(line) for line in lines) + "\r\n").encode("utf-8")
 
@@ -120,7 +130,7 @@ def write_feeds(data, feed_path, events_dir):
     directory.mkdir(parents=True, exist_ok=True)
     for stale in directory.glob("*.ics"):
         stale.unlink()
-    target.write_bytes(ical_bytes(events, data["published_at"]))
+    target.write_bytes(ical_bytes(data["events"], data["published_at"]))
     for event in events:
         (directory / filename(event)).write_bytes(ical_bytes([event], data["published_at"], single_download=True))
     if len({filename(e) for e in events}) != len(events):

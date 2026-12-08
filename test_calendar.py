@@ -219,6 +219,23 @@ class CalendarTests(unittest.TestCase):
         issue["calendar_only_events"][0]["final_review"]["checked_at"] = "2026-11-20T07:00:00+01:00"
         self.assertEqual(build_data(issue)["event_count"], 3)
 
+    def test_real_issue007_calendar_schedule(self):
+        repo = Path(__file__).resolve().parent
+        issue = json.loads((repo / "issues/current.json").read_text())
+        if issue.get("issue_number") != "007":
+            self.skipTest("Issue 007 no longer current")
+        result = build_data(issue)
+        rows = {e["title"]: e for e in result["events"]}
+        self.assertEqual(result["event_count"], sum(len(issue.get(k, [])) for k in ("top3", "new_discoveries", "worth_reconsidering", "calendar_only_events")))
+        self.assertTrue(all(e["date"] or e["range_start"] for e in result["events"]))
+        self.assertEqual(len(rows["Desire Paths"]["sessions"]), 5)
+        self.assertEqual(len(rows["Långtifrån var det en Ö — Anna Pehrsson"]["sessions"]), 2)
+        self.assertEqual(rows["Aerpiemaahtoe"]["last_open_day"], "2026-12-13")
+        self.assertEqual(rows["Aerpiemaahtoe"]["exhibition_close_date"], "2027-02-14")
+        self.assertTrue(rows["Aerpiemaahtoe"]["last_chance"])
+        self.assertEqual(rows["Monir Shahroudy Farmanfarmaian: Tehran/New York"]["visit_window"]["end"], "2027-02-28")
+        self.assertTrue(all(e["date"] or e["range_start"] for e in rows.values() if e["section"] == "top3"))
+
     def test_public_issue_renders_and_every_dated_card_has_source(self):
         repo = Path(__file__).resolve().parent
         current = repo / "issues" / "current.json"

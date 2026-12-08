@@ -58,7 +58,7 @@ def update_archive(issue, previous=None):
             continue
         if review.get("booking_status") in ("sold_out", "cancelled", "unavailable"):
             continue
-        end = date.fromisoformat(window["end"])
+        end = date.fromisoformat(event.get("exhibition_close_date") or window["end"])
         begin = date.fromisoformat(window["start"])
         if (end - begin).days < 14 or end < publication:
             continue
