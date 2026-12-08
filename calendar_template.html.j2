@@ -15,7 +15,7 @@
     <header class="masthead">
       <div class="masthead-top">
         <a class="brand" href="./calendar.html" aria-label="Stockholm Guide calendar home">The<br>Stockholm<br>Guide</a>
-        <div class="descriptor">A CURATED GUIDE TO<br>CULTURE, ART AND<br>IDEAS IN STOCKHOLM</div>
+        <div class="masthead-actions"><div class="descriptor">A CURATED GUIDE TO<br>CULTURE, ART AND<br>IDEAS IN STOCKHOLM</div><a class="subscription-jump" aria-label="Open calendar subscription options" href="#subscription-settings"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M7.5 3.5v4M16.5 3.5v4M3.5 10h17M12 12.5v5M9.5 15h5"/></svg><span>Subscribe to calendar</span></a></div>
       </div>
       <div class="edition"><span>THE EVENT CALENDAR</span><span>{{ data.date_range }}</span><span>ISSUE #{{ data.issue_number }}</span></div>
     </header>
@@ -27,28 +27,26 @@
           <h1 id="main-heading">Good things are <em>happening.</em></h1>
           <p class="dek">Find something interesting to do, by date or by editorial selection. All events link to their official organizers.</p>
         </div>
-        <p class="count">{{ data.event_count }} CURATED EXPERIENCES<br><span>{{ data.date_range }}</span></p>
       </section>
 
       <section class="calendar-shell" aria-label="Events calendar">
         <div class="discovery-controls" id="discovery-controls">
         <div class="toolbar">
           <div class="view-switch" role="group" aria-label="Calendar display">
-            <button type="button" data-view="list" aria-pressed="true" class="switch active">Browse</button>
-            <button type="button" data-view="calendar" aria-pressed="false" class="switch">Calendar</button>
+            <button type="button" data-view="list" aria-pressed="true" class="switch active"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg><span>Browse</span></button>
+            <button type="button" data-view="calendar" aria-pressed="false" class="switch"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M7.5 3.5v4M16.5 3.5v4M3.5 10.5h17"/></svg><span>Calendar</span></button>
             
           </div>
-          <label class="search-label"><span class="sr-only">Search events</span>
+          <label class="search-label"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4 4"/></svg><span class="sr-only">Search events</span>
             <input id="search" type="search" placeholder="Search events or venues" autocomplete="off">
           </label>
-          <a class="subscription-jump" href="#subscription-settings">Subscribe</a>
         </div>
           <div class="date-controls" role="group" aria-label="Filter by date">
             <button type="button" class="date-filter" data-scope="upcoming" aria-pressed="true">Upcoming</button>
             <button type="button" class="date-filter" data-scope="today" aria-pressed="false">Today</button>
             <button type="button" class="date-filter" data-scope="weekend" aria-pressed="false">This weekend</button>
             <button type="button" class="date-filter" data-scope="all" aria-pressed="false">All dates</button>
-            <label class="date-choice"><span class="sr-only">Choose a specific date</span><input id="browse-date" type="date" aria-label="Choose a specific date"></label>
+            <label class="date-choice"><span class="date-choice-label">Pick a date</span><span class="sr-only">Choose a specific date</span><input id="browse-date" type="date" aria-label="Choose a specific date"></label>
           </div>
         <div class="filter-bar" id="filters" role="group" aria-label="Filter events">
           <button type="button" class="filter active" aria-pressed="true" data-filter="all">All</button>
@@ -73,7 +71,7 @@
         <div class="calendar-panel">
           <div class="day-details" aria-live="polite">
             <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span id="results-label">EVENTS TO EXPLORE</span></div>
-            <div class="day-title"><h3 id="day-heading">Select a date</h3><span id="day-count"></span></div>
+            <div class="day-title"><h3 id="day-heading">Select a date</h3><span id="day-count" class="sr-only"></span></div>
             <div id="day-events" class="event-list"></div>
           </div>
         </div>
@@ -82,14 +80,14 @@
           <div class="flexible-head">
             <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span>VISIT WHEN IT SUITS</span></div>
             <h2 id="flexible-title">Ongoing &amp; flexible dates</h2>
-            <p>Exhibitions and experiences without a confirmed single session time. A final-day pin is a closing reminder, not an invitation to arrive at that hour.</p>
+            <p>Explore at your own pace. Check opening hours before visiting.</p>
           </div>
           <div id="flexible-events" class="event-list"></div>
         </section>
         <section class="later-closings-section" id="later-closings-section" aria-labelledby="later-closings-heading" hidden>
           <div class="section-band"><span class="section-dot" aria-hidden="true"></span><span>MARK YOUR RADAR</span></div>
           <h2 id="later-closings-heading">Exhibitions closing later</h2>
-          <p>Closing dates can fall beyond this fortnight. Jump to the final day to see details. These later closing markers live on this website. The subscription includes closing reminders within the current edition, not multi-day exhibition blocks.</p>
+          <p>Jump to an exhibition’s final day for details.</p>
           <div id="later-closing-list" class="later-closing-list"></div>
         </section>
 

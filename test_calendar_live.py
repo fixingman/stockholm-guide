@@ -84,9 +84,17 @@ def run():
             check(page.get_by_role("button", name="Browse", exact=True).get_attribute("aria-pressed") == "true", "Browse is not the default")
             check(page.locator("#calendar-overview").is_hidden(), "Calendar obscures discovery by default")
             check(not page.locator("#subscription-settings").get_attribute("open"), "Subscription setup dominates discovery")
+            check(page.locator(".masthead .subscription-jump").is_visible() and page.locator(".toolbar .subscription-jump").count() == 0, "Subscription action must be separate from search")
+            check(page.locator(".masthead .subscription-jump").bounding_box()["height"] >= 40, "Subscription action too small")
             check(page.locator('link[href="./calendar.css"]').count() == 1, "Missing stylesheet")
             click(page, "All dates")
             check(cards(page).count() == len(data["events"]), "All dates must reveal every canonical experience once")
+            check(page.get_by_text("ALSO DISCOVERED", exact=True).count() == 0, "Redundant source badge clutters cards")
+            free = next((e for e in data["events"] if e.get("price") == "Free" and e.get("booking") == "Free entry; no registration required"), None)
+            if free:
+                sample = cards(page).filter(has_text=free["title"]).first
+                check(sample.locator(".price").inner_text() == "Free" and sample.locator(".booking").inner_text() == "No registration required", "Duplicate free-entry copy")
+            check(page.locator(".event-card .official-link").count() == len(data["events"]), "Event actions lost")
             check(page.locator("#results-summary").inner_text().startswith(str(len(data["events"])) + " "), "Wrong result count")
             click(page, "Top picks")
             picks = [e for e in data["events"] if e["section"] == "top3"]
@@ -206,6 +214,7 @@ def run():
             check(response and response.status == 200, "Mobile site unavailable")
             mobile.wait_for_function("document.querySelector('#results-summary').textContent.length > 0")
             check(mobile.locator("#calendar-overview").is_hidden(), "Mobile default should show discovery cards")
+            check(mobile.locator(".masthead .subscription-jump").is_visible(), "Prominent mobile subscription action missing")
             click(mobile, "All dates")
             check(cards(mobile).count() == len(data["events"]), "Mobile list lost experiences")
             mobile.evaluate("window.scrollTo(0, 1000)")
