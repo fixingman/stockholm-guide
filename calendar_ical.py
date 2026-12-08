@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Publish standards-compliant, read-only iCalendar feeds from verified calendar data.
 
-Only precise event starts and verified closing dates are exported. Flexible
-events are deliberately omitted: their schedule cannot be safely invented.
+Precise events, transparent verified date ranges and closing reminders are
+exported. Unbounded flexible events remain personal reminders only.
 """
 import argparse
 import hashlib
@@ -46,7 +46,7 @@ def event_lines(event, stamp, *, single_download=False):
     if not span and (not event.get("date") or event.get("kind") not in ("event", "closing")):
         return []
     day = date.fromisoformat(event["range_start"] if span else event["date"])
-    summary = ("Closing reminder: " if event["kind"] == "closing" else "") + event["title"]
+    summary = ("Closing reminder: " if event["kind"] == "closing" and not event.get("last_open_day") else "") + event["title"]
     notes = [event.get("description", ""), event.get("dates", "")]
     if event.get("price"):
         notes.append("Price: " + event["price"])
@@ -55,7 +55,7 @@ def event_lines(event, stamp, *, single_download=False):
     if span:
         notes.append("Date range only; not a continuous appointment. Check exact sessions, opening hours and booking with the organizer.")
     elif event["kind"] == "closing":
-        notes.append("Closing-day reminder only; no opening time is implied.")
+        notes.append("Last open day before a temporary break; not the final exhibition date." if event.get("last_open_day") else "Closing-day reminder only; no opening time is implied.")
     else:
         if not (single_download and event.get("single_event_end")):
             notes.append("End time is not confirmed; check the organizer.")

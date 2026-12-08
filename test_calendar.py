@@ -226,6 +226,8 @@ class CalendarTests(unittest.TestCase):
             self.skipTest("Issue 007 no longer current")
         result = build_data(issue)
         rows = {e["title"]: e for e in result["events"]}
+        self.assertEqual(result["event_count"], sum(len(issue.get(k, [])) for k in ("top3", "new_discoveries", "worth_reconsidering", "calendar_only_events")))
+        self.assertTrue(all(e["date"] or e["range_start"] for e in result["events"]))
         self.assertEqual(len(rows["Desire Paths"]["sessions"]), 5)
         self.assertEqual(len(rows["Långtifrån var det en Ö — Anna Pehrsson"]["sessions"]), 2)
         self.assertEqual(rows["Aerpiemaahtoe"]["last_open_day"], "2026-12-13")

@@ -2,8 +2,8 @@
 """Render a public, no-send events calendar from the current editorial issue.
 
 No subscriber, Gmail, authorization, or private records are read. No invented
-dates: only timestamped event_start and *verified* last-chance event_end dates
-become calendar pins. Other items remain discoverable as flexible listings.
+dates: exact verified sessions, visit ranges and closing dates can appear in the
+calendar. Unknown dates remain flexible personal reminders.
 """
 import argparse
 import json
@@ -118,8 +118,8 @@ def verified_session_end(entry, beginning):
     return end if timedelta(0) < delta <= timedelta(hours=24) else None
 
 
-# Date ranges are used for optional PERSONAL visit reminders, never as
-# all-day subscriptions. Only exact dated curator notes/fields are accepted.
+# Exact date ranges support optional personal visits and transparent
+# all-day subscription entries. Never infer opening hours or sessions.
 _MONTHS = {name: n for n, names in enumerate((
     ("jan", "january"), ("feb", "february"), ("mar", "march"),
     ("apr", "april"), ("may",), ("jun", "june"),
@@ -219,6 +219,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
     publication = timestamp(issue["published_at"])
     if publication is None:
         raise ValueError("published_at requires a timezone")
+    canonical_issue = issue
     issue = enhance(calendar_schedule(issue))
     start = calendar_date.fromisoformat(issue['window_start']) if issue.get('window_start') else publication.date()
     end = start + timedelta(days=13)
@@ -228,7 +229,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
     items, seen = [], set()
     for section in SECTIONS:
         for index, entry in enumerate(issue.get(section, [])):
-            if section == "calendar_only_events" and not calendar_extra_approved(entry, issue):
+            if section == "calendar_only_events" and not calendar_extra_approved(canonical_issue[section][index], canonical_issue):
                 continue
             url = entry.get("url", "")
             if not https_url(url):
@@ -309,7 +310,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
                 "reminder_date": reminder,
                 "last_open_day": last_open,
                 "sessions": sessions if len(sessions) > 1 else [],
-                "closing_date": closing.date().isoformat() if verified_closing else None,
+                "closing_date": closing.date().isoformat() if verified_closing else close_day,
                 "last_chance": verified_closing or bool(reminder),
                 "kind": kind,
             }
