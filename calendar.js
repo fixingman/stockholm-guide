@@ -18,6 +18,9 @@
     || guide.window_start;
   let category = "all";
   let search = "";
+  let scope = today > guide.window_end ? "all" : "upcoming";
+  let mode = new URLSearchParams(location.search).get("view") === "calendar" ? "calendar" : "list";
+  if (mode === "calendar") scope = "day";
 
   const text = (tag, className, value) => {
     const el = document.createElement(tag);
@@ -29,7 +32,7 @@
     timeZone: "UTC", weekday: "long", day: "numeric", month: "long", year: "numeric"
   }).format(new Date(date + "T12:00:00Z"));
   const filtered = () => events.filter(e =>
-    (category === "all" || (category === "last_chance" ? e.last_chance : e.section === category))
+    (category === "all" || (category === "last_chance" ? e.last_chance : category === "ongoing" ? e.kind !== "event" : e.section === category))
     && [e.title, e.venue, e.description, e.dates].join(" ").toLocaleLowerCase().includes(search)
   );
 
@@ -216,41 +219,74 @@
     else for (const event of rows) container.append(card(event, selectedDate));
   }
 
+  const addDays = (day, offset) => {
+    const d = new Date(day + "T12:00:00Z");
+    d.setUTCDate(d.getUTCDate() + offset);
+    return d.toISOString().slice(0, 10);
+  };
+  const displayStart = guide.display_start || guide.window_start;
+  function dateBounds() {
+    if (scope === "day") return [selected, selected];
+    if (scope === "today") return [today, today];
+    if (scope === "weekend") {
+      const weekday = new Date(today + "T12:00:00Z").getUTCDay();
+      const saturday = addDays(today, weekday === 0 ? -1 : (6 - weekday));
+      return [saturday, addDays(saturday, 1)];
+    }
+    return [scope === "upcoming" && today > displayStart ? today : displayStart, guide.window_end];
+  }
+  function eventMatches(e, first, last) {
+    if (first > last) return false;
+    const inRange = day => day && day >= first && day <= last;
+    if (inRange(e.date) || inRange(e.reminder_date) ||
+        (e.sessions || []).some(s => inRange(s.date))) return true;
+    if (e.kind === "flexible" && e.range_start && e.range_end)
+      return e.range_start <= last && e.range_end >= first;
+    if (futureClosings.some(c => !c.archive && c.origin_event_id === e.id && inRange(c.date))) return true;
+    // Unbounded flexible experiences belong to broad discovery, not a confirmed day.
+    return e.kind === "flexible" && !e.date && !e.range_start && ["all", "upcoming"].includes(scope);
+  }
   function renderSelected() {
-    $("day-heading").textContent = formatDate(selected);
-    const matches = filtered().filter(e => e.date === selected || e.reminder_date === selected ||
-      (e.kind === "flexible" && e.range_start && e.range_start <= selected && e.range_end >= selected) ||
-      (e.sessions && e.sessions.some(session => session.date === selected)) ||
-      futureClosings.some(c => !c.archive && c.origin_event_id === e.id && c.date === selected));
-    if (category === "all") {
-      for (const closing of futureClosings.filter(c => c.archive && c.date === selected)) {
+    const [first, last] = dateBounds();
+    const day = first === last;
+    const matches = filtered().filter(e => eventMatches(e, first, last));
+    if (category === "all" && day) {
+      for (const closing of futureClosings.filter(c => c.archive && c.date === first)) {
         if (![closing.title, closing.venue].join(" ").toLocaleLowerCase().includes(search)) continue;
-        matches.push({
-          ...closing,
-          kind: "future_closing",
-          section: "historical_closing",
-          last_chance: false,
-          dates: "Closes " + formatDate(closing.date) +
-            " · Last reviewed " + formatDate(closing.last_verified),
-          ical_url: null,
-        });
+        matches.push({...closing, kind: "future_closing", section: "historical_closing",
+          last_chance: false, dates: "Closes " + formatDate(closing.date) +
+          " · Last reviewed " + formatDate(closing.last_verified), ical_url: null});
       }
     }
-    $("day-count").textContent = matches.length + (matches.length === 1 ? " EVENT" : " EVENTS");
-    display($("day-events"), matches, "No matching events on this date. Select another day or change the filters.", selected);
-  }
-  function renderFlexible() {
-    display($("flexible-events"), filtered().filter(e => e.kind !== "event"),
-      "No flexible or last-chance experiences match these filters.");
+    const label = day ? formatDate(first) : scope === "weekend" ? "This weekend" :
+      scope === "all" ? "All dates in this edition" : "Upcoming events";
+    const primary = day ? matches : matches.filter(e => e.kind === "event" || e.kind === "closing");
+    const flexible = day ? [] : matches.filter(e => e.kind !== "event" && e.kind !== "closing");
+    $("day-heading").textContent = label;
+    $("results-label").textContent = day ? "EVENTS ON THIS DATE" : "EVENTS TO EXPLORE";
+    $("day-count").textContent = primary.length + (primary.length === 1 ? " event" : " events");
+    $("day-events").parentElement.hidden = primary.length === 0 && flexible.length > 0;
+    display($("day-events"), primary, "No matching events. Try All dates or reset the filters.", day ? first : undefined);
+    $("flexible-section").hidden = !flexible.length;
+    display($("flexible-events"), flexible, "No matching ongoing experiences.", undefined);
+    const categoryLabel = document.querySelector('[data-filter="' + category + '"]').textContent.trim();
+    $("results-summary").textContent = matches.length + (matches.length === 1 ? " experience" : " experiences") +
+      " · " + label + (category !== "all" ? " · " + categoryLabel : "") +
+      (search ? " · Search: " + $("search").value.trim() : "");
+    $("browse-date").value = day ? first : "";
+    for (const button of document.querySelectorAll("[data-scope]"))
+      button.setAttribute("aria-pressed", String(button.dataset.scope === scope));
+    $("clear-filters").disabled = category === "all" && !search && scope === (today > guide.window_end ? "all" : "upcoming");
+    for (const cell of document.querySelectorAll(".fc-daygrid-day[data-date]")) {
+      const active = day && cell.dataset.date === first;
+      cell.classList.toggle("selected-day", active);
+      const button = cell.querySelector(".fc-daygrid-day-number");
+      if (button) button.setAttribute("aria-pressed", String(active));
+    }
   }
 
   function toCalendar(rows) {
     return rows.flatMap(e => {
-      if (!e.date && e.range_start && e.range_end) return [{
-        id: e.id, title: e.title, start: e.range_start,
-        end: nextICalDay(e.range_end).replace(/^(\d{4})(\d{2})(\d{2})$/, "$1-$2-$3"), allDay: true,
-        extendedProps: {originalDate: e.range_start, section: e.section, last_chance: e.last_chance, original: e}
-      }];
       if (!e.date) return [];
       const dates = (e.sessions && e.sessions.length > 1)
         ? e.sessions.map((session, index) => ({date: session.date, time: session.time, id: e.id + "-" + index}))
@@ -319,23 +355,24 @@
       button.setAttribute("aria-label", "Jump to exhibition closing: " +
         closing.title + ", " + formatDate(closing.date));
       button.addEventListener("click", () => {
-        category = "all";
-        search = "";
-        $("search").value = "";
-        selected = closing.date;
-        if (calendar) calendar.gotoDate(selected);
-        refresh();
-        $("day-heading").scrollIntoView({behavior: "smooth", block: "start"});
+        selectDay(closing.date, true);
+        $("discovery-results").scrollIntoView({block: "start"});
       });
       list.append(button);
     }
   }
 
   let calendar = null;
+  function selectDay(day, navigate = false) {
+    selected = day;
+    scope = "day";
+    if (navigate && calendar) calendar.gotoDate(day);
+    renderSelected();
+  }
   if (window.FullCalendar && window.FullCalendar.Calendar) {
     calendar = new window.FullCalendar.Calendar($("fullcalendar"), {
-      initialView: new URLSearchParams(location.search).get("view") === "agenda" ? "listMonth" : "dayGridMonth",
-      initialDate: guide.display_start || guide.window_start,
+      initialView: "dayGridMonth",
+      initialDate: selected,
       firstDay: 1,
       timeZone: "Europe/Stockholm",
       height: "auto",
@@ -348,15 +385,22 @@
       headerToolbar: { left: "prev,next today", center: "title", right: "" },
       buttonText: { today: "Today" },
       events: calendarEntries(),
-      dateClick: info => {
-        selected = info.dateStr;
-        renderSelected();
-      },
+      dateClick: info => selectDay(info.dateStr),
       eventClick: info => {
         info.jsEvent.preventDefault();
-        selected = info.event.extendedProps.originalDate;
-        renderSelected();
-        $("day-heading").scrollIntoView({ behavior: "smooth", block: "start" });
+        selectDay(info.event.extendedProps.originalDate);
+      },
+      dayCellDidMount: info => {
+        const number = info.el.querySelector(".fc-daygrid-day-number");
+        if (!number) return;
+        const day = info.el.dataset.date;
+        number.setAttribute("role", "button");
+        number.setAttribute("tabindex", "0");
+        number.setAttribute("aria-label", "Show events on " + formatDate(day));
+        number.addEventListener("click", event => { event.preventDefault(); event.stopPropagation(); selectDay(day); });
+        number.addEventListener("keydown", event => {
+          if (event.key === "Enter" || event.key === " ") { event.preventDefault(); selectDay(day); }
+        });
       },
       eventClassNames: info => [
         info.event.extendedProps.section === "top3" ? "fc-top-pick" : "",
@@ -372,19 +416,15 @@
   } else {
     // A blocked CDN must leave all useful dates and organizer links accessible.
     $("calendar-unavailable").hidden = false;
-    display($("day-events"), filtered().filter(e => e.date),
-      "No dated events available.");
-    $("day-heading").textContent = "All dated events";
-    $("day-count").textContent = "";
+
   }
 
   function refresh() {
     if (calendar) {
       calendar.removeAllEvents();
       calendar.addEventSource(calendarEntries());
-      renderSelected();
     }
-    renderFlexible();
+    renderSelected();
     renderLaterClosings();
     for (const button of document.querySelectorAll("[data-filter]")) {
       const active = category === button.dataset.filter;
@@ -404,19 +444,50 @@
     refresh();
   });
   function refreshView() {
-    const list = calendar && calendar.view.type === "listMonth";
+    $("discovery-layout").dataset.mode = mode;
+    $("calendar-overview").hidden = mode !== "calendar";
     for (const button of document.querySelectorAll("[data-view]")) {
-      const active = (button.dataset.view === "list") === !!list;
+      const active = button.dataset.view === mode;
       button.classList.toggle("active", active);
       button.setAttribute("aria-pressed", String(active));
     }
+    if (calendar && mode === "calendar") {
+      calendar.updateSize();
+      calendar.gotoDate(selected);
+    }
+    renderSelected();
   }
   for (const button of document.querySelectorAll("[data-view]")) {
     button.addEventListener("click", () => {
-      if (calendar) calendar.changeView(button.dataset.view === "list" ? "listMonth" : "dayGridMonth");
+      mode = button.dataset.view;
       refreshView();
     });
   }
+  for (const button of document.querySelectorAll("[data-scope]")) {
+    button.addEventListener("click", () => {
+      scope = button.dataset.scope;
+      const [first] = dateBounds();
+      selected = first;
+      if (calendar && mode === "calendar") calendar.gotoDate(first);
+      refresh();
+    });
+  }
+  $("browse-date").addEventListener("change", event => {
+    if (event.target.value) selectDay(event.target.value, true);
+  });
+  $("clear-filters").addEventListener("click", () => {
+    category = "all"; search = ""; $("search").value = "";
+    scope = today > guide.window_end ? "all" : "upcoming";
+    selected = dateBounds()[0];
+    if (calendar && mode === "calendar") calendar.gotoDate(selected);
+    refresh();
+  });
+  $("view-results").addEventListener("click", () => {
+    $("discovery-results").scrollIntoView({block: "start"});
+  });
+  document.querySelector(".subscription-jump").addEventListener("click", () => {
+    $("subscription-settings").open = true;
+  });
   const copySubscription = $("copy-subscription-url");
   if (copySubscription) {
     copySubscription.addEventListener("click", async () => {
