@@ -442,15 +442,27 @@
     }
   }
 
+  function revealResultsIfScrolled() {
+    const results = $("discovery-results");
+    const controls = $("discovery-controls");
+    // When refining a long list, reveal its new beginning; do not jump if
+    // the reader is already near the filters. Leave mobile month overview
+    // visible until its explicit View matching events action is selected.
+    if (mode === "calendar" && window.matchMedia("(max-width:850px)").matches) return;
+    if (results.getBoundingClientRect().top < controls.getBoundingClientRect().bottom)
+      results.scrollIntoView({block: "start", behavior: "auto"});
+  }
   for (const button of document.querySelectorAll("[data-filter]")) {
     button.addEventListener("click", () => {
       category = button.dataset.filter;
       refresh();
+      revealResultsIfScrolled();
     });
   }
   $("search").addEventListener("input", e => {
     search = e.target.value.trim().toLocaleLowerCase();
     refresh();
+    revealResultsIfScrolled();
   });
   function refreshView() {
     $("discovery-layout").dataset.mode = mode;
@@ -479,6 +491,7 @@
       selected = first;
       if (calendar && mode === "calendar") calendar.gotoDate(first);
       refresh();
+      revealResultsIfScrolled();
     });
   }
   $("browse-date").addEventListener("change", event => {
@@ -490,6 +503,7 @@
     selected = dateBounds()[0];
     if (calendar && mode === "calendar") calendar.gotoDate(selected);
     refresh();
+    revealResultsIfScrolled();
   });
   $("view-results").addEventListener("click", () => {
     $("discovery-results").scrollIntoView({block: "start"});
