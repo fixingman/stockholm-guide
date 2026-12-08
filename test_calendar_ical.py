@@ -61,8 +61,8 @@ class CalendarICSTests(unittest.TestCase):
         feed = ical_bytes([event], data["published_at"]).decode()
         self.assertIn("DTSTART:20261129T180000Z", single)
         self.assertIn("DTEND:20261129T200000Z", single)
-        self.assertNotIn("DTEND:20261129T200000Z", feed)
-        self.assertIn("End time is not confirmed", feed)
+        self.assertIn("DTEND:20261129T200000Z", feed)
+        self.assertNotIn("End time is not confirmed", feed)
 
     def test_explicit_end_cue_and_overnight_intervals(self):
         issue = sample()
@@ -98,9 +98,9 @@ class CalendarICSTests(unittest.TestCase):
             individual = (root / "events" / filename(event)).read_text()
             subscribed = (root / "calendar.ics").read_text()
             self.assertIn("DTEND:20261129T213000Z", individual)
-            self.assertNotIn("DTEND:20261129T213000Z", subscribed)
+            self.assertIn("DTEND:20261129T213000Z", subscribed)
             self.assertNotIn("End time is not confirmed", individual)
-            self.assertIn("End time is not confirmed", subscribed)
+            self.assertNotIn("End time is not confirmed", subscribed)
 
     def test_exact_exhibition_date_window_is_offered_only_as_optional_visit(self):
         issue = sample()
@@ -113,7 +113,7 @@ class CalendarICSTests(unittest.TestCase):
             "start": "2026-11-27", "end": "2027-01-10"
         })
         self.assertIsNone(exhibition["ical_url"])
-        self.assertIn("Ongoing design exhibition",
+        self.assertNotIn("Ongoing design exhibition",
                       ical_bytes(data["events"], data["published_at"]).decode())
 
         # No unbounded/vague dates may produce a visit picker.
@@ -135,9 +135,9 @@ class CalendarICSTests(unittest.TestCase):
         self.assertEqual(item["visit_window"]["end"], "2026-12-01")
         self.assertIsNone(item["ical_url"])
         feed = ical_bytes(data["events"], data["published_at"]).decode()
-        self.assertIn("Evening concert", feed)
-        self.assertIn("DTSTART;VALUE=DATE:20261129", feed)
-        self.assertIn("DTEND;VALUE=DATE:20261202", feed)
+        self.assertNotIn("Evening concert", feed)
+        self.assertNotIn("DTSTART;VALUE=DATE:20261129", feed)
+        self.assertNotIn("DTEND;VALUE=DATE:20261202", feed)
         self.assertIn("TRANSP:TRANSPARENT", feed)
         self.assertIn("DTSTART;VALUE=DATE:20261206", feed)  # existing closing reminder
 
@@ -164,8 +164,33 @@ class CalendarICSTests(unittest.TestCase):
         self.assertEqual(item["sessions"][1]["end_utc"], "20261130T210000Z")
         self.assertEqual(item["sessions"][1]["time"], "20:00")
         feed = ical_bytes(data["events"], data["published_at"]).decode()
-        self.assertIn("DTSTART;VALUE=DATE:20261129", feed)
-        self.assertIn("DTEND;VALUE=DATE:20261201", feed)
+        self.assertIn("DTSTART:20261129T180000Z", feed)
+        self.assertIn("DTSTART:20261130T190000Z", feed)
+        self.assertIn("DTEND:20261130T210000Z", feed)
+        self.assertNotIn("DTSTART;VALUE=DATE:20261129", feed)
+        self.assertEqual(len(set(line for line in feed.splitlines() if line.startswith("UID:"))), 3)
+
+    def test_all_day_subscription_entries_are_single_day_reminders(self):
+        from datetime import date, timedelta
+        from calendar_ical import subscription_counts
+        repo = Path(__file__).resolve().parent
+        import json
+        issue = json.loads((repo / "issues/current.json").read_text())
+        data = build_data(issue)
+        feed = ical_bytes(data["events"], data["published_at"]).decode().replace("\r\n ", "")
+        counts = subscription_counts(data["events"])
+        self.assertEqual(feed.count("BEGIN:VEVENT"), counts["timed_sessions"] + counts["all_day_reminders"])
+        for block in feed.split("BEGIN:VEVENT")[1:]:
+            starts = [line.split(":")[1] for line in block.splitlines() if line.startswith("DTSTART;VALUE=DATE:")]
+            if starts:
+                ends = [line.split(":")[1] for line in block.splitlines() if line.startswith("DTEND;VALUE=DATE:")]
+                self.assertEqual(date.fromisoformat(ends[0]) - date.fromisoformat(starts[0]), timedelta(days=1))
+                self.assertIn("TRANSP:TRANSPARENT", block)
+        if issue["issue_number"] == "007":
+            self.assertIn("Last open day before break: Aerpiemaahtoe", feed)
+            self.assertEqual(feed.count("SUMMARY:Desire Paths"), 5)
+            self.assertEqual(feed.count("SUMMARY:Långtifrån var det en Ö"), 2)
+            self.assertNotIn("SUMMARY:Women Behind the Camera", feed)
 
     def test_exhibition_range_metadata_is_not_overridden_by_session_end(self):
         issue = sample()

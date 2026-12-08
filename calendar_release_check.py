@@ -6,7 +6,7 @@ import argparse
 import json
 from html.parser import HTMLParser
 from pathlib import Path
-from calendar_ical import ical_bytes
+from calendar_ical import ical_bytes, subscription_counts
 from build_calendar import calendar_schedule, verified_sessions, verified_visit_window
 
 
@@ -87,7 +87,7 @@ def main():
     if errors:
         raise SystemExit('; '.join(errors))
     print(f"Calendar {data['issue_number']}: {data['event_count']} canonical events; "
-          + ('subscription bytes match' if args.feed else 'published edition matches'))
+          + ('subscription bytes match; planning counts: ' + json.dumps(subscription_counts(data['events'])) if args.feed else 'published edition matches'))
 
 
 if __name__ == '__main__':
