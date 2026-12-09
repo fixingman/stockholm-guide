@@ -14,7 +14,7 @@ from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 from calendar_release_check import validate_calendar
 from calendar_source import selected_source
-from calendar_ical import subscription_counts
+from calendar_ical import subscription_counts, subscription_events
 
 URL = os.environ.get("CALENDAR_TEST_URL", "https://fixingman.github.io/stockholm-guide/calendar.html")
 EXPECTED = json.loads(selected_source().read_text(encoding="utf-8"))
@@ -71,6 +71,10 @@ def run():
             check(feed_bytes.startswith(b"BEGIN:VCALENDAR\r\n"), "Invalid iCalendar feed")
             counts = subscription_counts(data["events"], data.get("subscription_closings", []), publication_date=data["published_at"][:10])
             check(feed_bytes.count(b"BEGIN:VEVENT") == counts["timed_sessions"] + counts["all_day_reminders"], "Wrong subscription counts")
+            timed = [e for e in subscription_events(data["events"], data.get("subscription_closings", []), publication_date=data["published_at"][:10]) if e["kind"] == "event"]
+            check(all(e["section"] in ("top3", "new_discoveries") for e in timed), "Non-curated timed marker in subscription")
+            check(len(timed) == len({(e["url"], e["title"]) for e in timed}), "Repeated session clutter in subscription")
+            check(len(timed) <= sum(e["section"] in ("top3", "new_discoveries") and e["kind"] == "event" for e in data["events"]), "Subscription timed count exceeds editorial picks")
             for block in feed_bytes.decode().replace("\r\n ", "").split("BEGIN:VEVENT")[1:]:
                 starts = [x.split(":")[1] for x in block.splitlines() if x.startswith("DTSTART;VALUE=DATE:")]
                 if starts:

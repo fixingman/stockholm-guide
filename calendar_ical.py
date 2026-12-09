@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 STOCKHOLM = ZoneInfo("Europe/Stockholm")
 PUBLIC_BASE = "https://fixingman.github.io/stockholm-guide/"
+SUBSCRIPTION_TIMED_SECTIONS = frozenset(("top3", "new_discoveries"))
 
 
 def filename(event):
@@ -70,6 +71,8 @@ def event_lines(event, stamp, *, single_download=False):
             minutes = int((end.astimezone(timezone.utc) - start.astimezone(timezone.utc)).total_seconds() // 60)
             schedule += f" · Duration: {minutes // 60}h {minutes % 60:02d}m"
         notes += [schedule + " (Stockholm time).", "15-minute discovery marker only; not the event duration. Add individually for the actual interval."]
+        if event.get("subscription_alternative_sessions"):
+            notes.append("First upcoming verified session shown. Other session choices: " + PUBLIC_BASE + "calendar.html")
     notes.append("Official event page: " + event["url"])
     content = [
         "BEGIN:VEVENT",
@@ -110,7 +113,7 @@ def event_lines(event, stamp, *, single_download=False):
 
 
 def subscription_events(events, closings=(), *, publication_date=None):
-    """Project website experiences into planning entries without all-day ranges."""
+    """Curated timed picks plus all verified closing dates; no all-day ranges."""
     result = []
     seen = set()
     closing_keys = set()
@@ -137,8 +140,13 @@ def subscription_events(events, closings=(), *, publication_date=None):
 
     for event in events:
         sessions = event.get("sessions") or []
-        if sessions and event.get("kind") == "event":
-            for session in sessions:
+        timed_pick = event.get("section") in SUBSCRIPTION_TIMED_SECTIONS and event.get("kind") == "event"
+        if sessions and timed_pick:
+            # One deterministic planning suggestion, not a claim that one
+            # performance is better: choose the first verified upcoming session.
+            eligible = [s for s in sessions if not publication_date or
+                        datetime.strptime(s["start_utc"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc).astimezone(STOCKHOLM).date().isoformat() >= publication_date]
+            for session in sorted(eligible, key=lambda s: s["start_utc"])[:1]:
                 start = datetime.strptime(session["start_utc"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
                 end = session.get("end_utc")
                 end = datetime.strptime(end, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc).isoformat() if end else None
@@ -148,8 +156,9 @@ def subscription_events(events, closings=(), *, publication_date=None):
                     continue
                 seen.add(uid)
                 result.append(dict(event, date=local.date().isoformat(), time=local.strftime("%H:%M"),
-                                   single_event_end=end, subscription_uid=uid))
-        elif event.get("kind") == "event" and event.get("date") and event.get("time"):
+                                   single_event_end=end, subscription_uid=uid,
+                                   subscription_alternative_sessions=len(sessions) > 1))
+        elif not sessions and timed_pick and event.get("date") and event.get("time") and (not publication_date or event["date"] >= publication_date):
             uid = filename(event)[:-4]
             if uid not in seen:
                 seen.add(uid)
@@ -171,6 +180,7 @@ def subscription_counts(events, closings=(), *, publication_date=None):
     rows = subscription_events(events, closings, publication_date=publication_date)
     return {"timed_sessions": sum(e["kind"] == "event" for e in rows),
             "all_day_reminders": sum(e["kind"] == "closing" for e in rows),
+            "website_only_timed_experiences": sum(e["kind"] == "event" and e.get("section") not in SUBSCRIPTION_TIMED_SECTIONS for e in events),
             "website_only_flexible": sum(e["kind"] == "flexible" and not (e.get("reminder_date") or e.get("exhibition_close_date")) for e in events)}
 
 
