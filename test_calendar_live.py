@@ -237,8 +237,8 @@ def run():
             overflow = mobile.evaluate("""() => ({width: innerWidth, scroll: document.documentElement.scrollWidth,
                 offenders: [...document.querySelectorAll('body *')].filter(e => {
                   const r=e.getBoundingClientRect();
-                  return r.width && r.right > innerWidth+3 && !e.closest('.date-controls,.filter-bar');
-                }).slice(0,12).map(e => ({tag:e.tagName, cls:e.getAttribute('class'), right:Math.round(e.getBoundingClientRect().right)}))})""")
+                  return r.width && r.right > innerWidth+3;
+                }).slice(0,12).map(e => ({tag:e.tagName, cls:e.getAttribute('class'), right:Math.round(e.getBoundingClientRect().right), position:getComputedStyle(e).position, offsetParent:e.offsetParent?.className, scrollParent:e.closest('.date-controls,.filter-bar')?.className}))})""")
             check(overflow["scroll"] <= overflow["width"] + 3, "Mobile horizontal overflow: " + json.dumps(overflow))
             mobile.locator("#browse-date").fill(target)
             mobile.locator("#browse-date").dispatch_event("change")

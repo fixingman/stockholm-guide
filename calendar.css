@@ -584,3 +584,14 @@ html{font-family:var(--ui-font)}
   .masthead-actions{min-width:0}
   .masthead-actions .subscription-jump{white-space:normal;text-align:center}
 }
+
+/* The native date input already has an accessible name. Contain positioned
+   descendants and their visual overflow inside the scrolling filter rows.
+   Do not clip the document itself or mask viewport regressions. */
+@media(max-width:850px){
+  .discovery-controls .date-controls,.discovery-controls .filter-bar{
+    position:relative;width:100%;overflow-x:auto;overflow-y:hidden;
+  }
+  .date-choice{position:relative}
+  .date-choice input{min-width:0}
+}
