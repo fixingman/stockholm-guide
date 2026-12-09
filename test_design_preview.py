@@ -50,6 +50,10 @@ def main(data_path, before_path, after_path):
                     value="No registration required"
                 elif field=="booking" and value.strip().lower()==item.get("price","").strip().lower(): value=item["price"]
                 assert " ".join(value.split()) in copy, (field,item.get("title"),value)
+    assert "Explore the full event calendar on our website" in copy
+    cta=after.split('class="calendar-link"',1)[1].split("</a>",1)[0]
+    assert "display:inline-block" in cta and "text-decoration:underline" in cta
+    assert "background:" not in cta and "border:" not in cta
     assert data["disclaimer"] in copy
     assert "Unsubscribe" in copy and "No tracking service is used." in copy
     print(json.dumps({"reference_issue":"007","original_sha256":html_digest(before),"proposed_sha256":html_digest(after),
