@@ -234,7 +234,12 @@ def run():
             check(days.count() == 7, "Missing weekday columns")
             left, right = days.first.bounding_box(), days.last.bounding_box()
             check(left and right and left["x"] >= -2 and right["x"] + right["width"] <= 393, "Mobile weekday columns clipped")
-            check(mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 3"), "Mobile horizontal overflow")
+            overflow = mobile.evaluate("""() => ({width: innerWidth, scroll: document.documentElement.scrollWidth,
+                offenders: [...document.querySelectorAll('body *')].filter(e => {
+                  const r=e.getBoundingClientRect();
+                  return r.width && r.right > innerWidth+3 && !e.closest('.date-controls,.filter-bar');
+                }).slice(0,12).map(e => ({tag:e.tagName, cls:e.getAttribute('class'), right:Math.round(e.getBoundingClientRect().right)}))})""")
+            check(overflow["scroll"] <= overflow["width"] + 3, "Mobile horizontal overflow: " + json.dumps(overflow))
             mobile.locator("#browse-date").fill(target)
             mobile.locator("#browse-date").dispatch_event("change")
             mobile.locator(f'.fc-daygrid-day[data-date="{target}"] .fc-daygrid-day-number').click()

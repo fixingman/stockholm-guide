@@ -564,3 +564,23 @@ html{font-family:var(--ui-font)}
 @media(prefers-reduced-motion:no-preference){
   :is(.switch,.date-filter,.filter,.subscription-jump,.event-ical-link,.personal-download,.fc-button){transition:background-color .14s,color .14s,border-color .14s}
 }
+
+/* Keep intrinsic content inside the narrow discovery layout, rather than
+   hiding document overflow. Horizontal filter scrolling stays local. */
+.discovery-controls,.discovery-layout,.discovery-results,.calendar-overview,.calendar-panel,.day-details,.event-list,.event-card,.subscription-settings{min-width:0;max-width:100%}
+.event-card :is(h4,p,a,summary),.later-closing-link,.later-closing-title{overflow-wrap:anywhere}
+.event-card .event-actions>*{min-width:0;max-width:100%}
+.event-card .personal-download{white-space:normal;max-width:100%}
+@media(max-width:850px){
+  .discovery-controls .date-controls,.discovery-controls .filter-bar{min-width:0;max-width:100%}
+  .calendar-overview{padding:8px}
+  .calendar-overview #fullcalendar{min-width:0;max-width:100%}
+  .calendar-overview .fc-toolbar{gap:6px;justify-content:space-between}
+  .calendar-overview .fc-toolbar-chunk{min-width:0}
+  .calendar-overview .fc-toolbar-title{font-size:21px}
+  .calendar-overview .fc-daygrid-day-number{min-width:22px;padding:4px}
+  .calendar-overview .fc-daygrid-event{width:7px;margin:1px;padding:0}
+  .calendar-overview .fc-daygrid-more-link{white-space:normal;overflow-wrap:anywhere}
+  .masthead-actions{min-width:0}
+  .masthead-actions .subscription-jump{white-space:normal;text-align:center}
+}
