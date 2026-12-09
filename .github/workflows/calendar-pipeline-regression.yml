@@ -59,7 +59,7 @@ jobs:
           CALENDAR_SOURCE=$(python calendar_source.py)
           python retain_exhibition_closings.py --issue "$CALENDAR_SOURCE" --archive issues/retained-exhibition-closings.json
           python build_calendar.py --data "$CALENDAR_SOURCE" --output calendar.html --archive-file issues/retained-exhibition-closings.json
-          python calendar_ical.py --data "$CALENDAR_SOURCE" --output calendar.ics --events-dir calendar-events
+          python calendar_ical.py --data "$CALENDAR_SOURCE" --output calendar.ics --events-dir calendar-events --archive-file issues/retained-exhibition-closings.json
           python calendar_release_check.py --issue "$CALENDAR_SOURCE" --html calendar.html --feed calendar.ics
           test -s calendar.html
           test -s calendar.ics

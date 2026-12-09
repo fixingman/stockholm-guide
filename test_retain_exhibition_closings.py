@@ -28,7 +28,7 @@ class RetainedExhibitionClosingsTests(unittest.TestCase):
         self.assertGreaterEqual(len(endings), 2)
         self.assertTrue(all(entry["last_verified_at"] for entry in archive["closings"]))
 
-    def test_future_closings_appear_as_one_day_website_pins_not_subscriptions(self):
+    def test_future_closings_appear_as_one_day_website_pins_and_subscriptions(self):
         current = build_data(self.issue)
         endings = {x["title"]: x for x in current["future_closings"]}
         self.assertEqual(endings[
@@ -36,10 +36,9 @@ class RetainedExhibitionClosingsTests(unittest.TestCase):
             "2027-01-10")
         self.assertTrue(all(x["date"] > current["window_end"] for x in current["future_closings"]))
         self.assertTrue(all(x["origin_event_id"] for x in current["future_closings"]))
-        # The same items NEVER enter the subscribed or single-ICS event stream.
         feed = ical_bytes(current["events"], current["published_at"])
-        self.assertNotIn(b"20270110", feed)
-        self.assertNotIn(b"20270411", feed)
+        self.assertIn(b"DTSTART;VALUE=DATE:20270110", feed)
+        self.assertIn(b"DTSTART;VALUE=DATE:20270411", feed)
 
     def test_later_edition_still_shows_prior_closings_after_current_items_change(self):
         archived = update_archive(self.issue)
@@ -57,6 +56,27 @@ class RetainedExhibitionClosingsTests(unittest.TestCase):
         self.assertTrue(all(x.get("last_verified") for x in future["future_closings"]))
         # Stable, official links are retained even when old issue is gone.
         self.assertTrue(all(x["url"].startswith("https://") for x in future["future_closings"]))
+        feed = ical_bytes(future["events"], future["published_at"], closings=future["subscription_closings"])
+        self.assertIn(b"DTSTART;VALUE=DATE:20270110", feed)
+        self.assertIn(b"DTSTART;VALUE=DATE:20270411", feed)
+        # When the retained closing enters the new edition, it must still be subscribed.
+        next_issue["published_at"] = "2027-01-03T10:00:00+01:00"
+        next_issue["date_range"] = "3–16 January 2027"
+        future = build_data(next_issue, archived_closings=archived["closings"])
+        feed = ical_bytes(future["events"], future["published_at"], closings=future["subscription_closings"])
+        self.assertIn(b"DTSTART;VALUE=DATE:20270110", feed)
+        self.assertEqual(feed.count(b"DTSTART;VALUE=DATE:20270110"), 1)
+
+    def test_current_and_retained_closings_deduplicate_and_preserve_uid(self):
+        archive = update_archive(self.issue)
+        current = build_data(self.issue, archived_closings=archive["closings"])
+        raw = ical_bytes(current["events"], current["published_at"], closings=current["subscription_closings"])
+        self.assertEqual(raw.count(b"DTSTART;VALUE=DATE:20270411"), 1)
+        original = next(b for b in raw.split(b"BEGIN:VEVENT") if b"DTSTART;VALUE=DATE:20270411" in b)
+        future = build_data({"issue_number": "006", "published_at": "2026-12-06T10:00:00+01:00", "date_range": "6–19 December 2026"}, archived_closings=archive["closings"])
+        carried = ical_bytes(future["events"], future["published_at"], closings=future["subscription_closings"])
+        carried = next(b for b in carried.split(b"BEGIN:VEVENT") if b"DTSTART;VALUE=DATE:20270411" in b)
+        self.assertEqual(next(x for x in original.splitlines() if x.startswith(b"UID:")), next(x for x in carried.splitlines() if x.startswith(b"UID:")))
 
     def test_theatre_run_does_not_become_exhibition_closing(self):
         import copy
