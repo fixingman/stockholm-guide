@@ -173,11 +173,11 @@
       c.origin_event_id === e.id && c.date === selectedDate);
     const tags = text("div", "tags");
     if (e.section === "top3") tags.append(text("span", "tag featured", "TOP PICK"));
-    if (e.section === "calendar_only_events") tags.append(text("span", "tag", "ALSO DISCOVERED"));
-    if (e.last_chance) tags.append(text("span", "tag closing", e.last_open_day ? "LAST CHANCE BEFORE BREAK" : "LAST CHANCE"));
+    // Editorial badges communicate a distinction, not the source bucket or repeated schedule.
     if (e.kind === "closing" || e.kind === "future_closing" || selectedClosing)
-      tags.append(text("span", "tag", "CLOSING DAY"));
-    if (e.kind === "flexible") tags.append(text("span", "tag", "FLEXIBLE DATE"));
+      tags.append(text("span", "tag closing", "CLOSING DAY"));
+    else if (e.last_chance) tags.append(text("span", "tag closing", e.last_open_day ? "LAST CHANCE BEFORE BREAK" : "LAST CHANCE"));
+    else if (e.kind === "flexible" && selectedDate) tags.append(text("span", "tag", "ONGOING"));
     if (tags.childNodes.length) article.append(tags);
     article.append(text("h4", "", e.title));
     article.append(text("p", selectedClosing || e.kind === "closing" || e.kind === "future_closing"
@@ -186,16 +186,29 @@
       : e.dates || e.schedule_note || "Confirm organizer's dates"));
     if (e.venue) article.append(text("p", "where", e.venue));
     if (e.description) article.append(text("p", "description", e.description));
-    if (e.price || e.booking) article.append(text("p", "booking",
-      [e.price, e.booking].filter(Boolean).join(" · ")));
-    const link = text("a", "", "View official event details");
+    // Show concise price and booking essentials. Preserve the full source wording in
+    // a disclosure when it contains additional information; never silently drop terms.
+    const price = (e.price || "").trim();
+    const booking = (e.booking || "").trim();
+    const redundantFree = /^free\.?$/i.test(price) && /^free entry[;,. ]+no registration required\.?$/i.test(booking);
+    const unknownPrice = /^(?:price (?:not published|not stated|not verified)|admission price not stated)/i.test(price);
+    if (price && !unknownPrice) article.append(text("p", "price", price));
+    if (redundantFree) article.append(text("p", "booking", "No registration required"));
+    else if (booking || unknownPrice) {
+      const details = text("details", "booking-details");
+      details.append(text("summary", "", "Booking details"));
+      if (unknownPrice) details.append(text("p", "booking", price));
+      if (booking && booking.toLowerCase() !== price.toLowerCase()) details.append(text("p", "booking", booking));
+      article.append(details);
+    }
+    const link = text("a", "official-link", "Event details");
     link.href = e.url;
     link.rel = "noopener noreferrer";
     link.target = "_blank";
     const actions = text("div", "event-actions");
     actions.append(link);
     if (e.ical_url && !(e.sessions && e.sessions.length > 1)) {
-      const add = text("a", "event-ical-link", "Add to calendar (.ics)");
+      const add = text("a", "event-ical-link", "Add to calendar");
       add.href = e.ical_url;
       add.download = "stockholm-guide-" + e.ical_url.split("/").pop();
       add.setAttribute("aria-label", "Download calendar entry for " + e.title);
@@ -209,6 +222,7 @@
       const addClosing = text("button", "personal-download", e.last_open_day ? "Add last open day (.ics)" : "Add closing day (.ics)");
       addClosing.type = "button";
       addClosing.addEventListener("click", () => downloadPersonalICal({...e, title: (e.last_open_day ? "Last open day before break: " : "Closing reminder: ") + e.title}, {date: e.reminder_date, allDay: true}));
+      addClosing.classList.add("closing-action");
       article.append(addClosing);
     }
     return article;
