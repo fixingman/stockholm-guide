@@ -18,6 +18,39 @@ jobs:
       - name: Generate alternate newsletter HTML
         run: |
           python render_minimal.py --output minimal-preview.html
+      - name: Issue 007 design comparison (preview only)
+        if: github.head_ref == 'design/newsletter-editorial-polish' || github.ref_name == 'design/newsletter-editorial-polish'
+        run: |
+          set -eu
+          mkdir -p design-comparison
+          git fetch --no-tags origin 70752d96147d5d48736632ae057cc97169b95b6a
+          git show 70752d96147d5d48736632ae057cc97169b95b6a:issues/current.json > design-comparison/issue-007.json
+          test "$(git hash-object design-comparison/issue-007.json)" = e74fa962b531ce3d887dd55ff2f2c66a3b7260f2
+          python render_minimal.py --data design-comparison/issue-007.json --output design-comparison/proposed.html
+          cp minimal_template.html.j2 /tmp/design-candidate.html.j2
+          trap 'cp /tmp/design-candidate.html.j2 minimal_template.html.j2' EXIT
+          git show 70752d96147d5d48736632ae057cc97169b95b6a:minimal_template.html.j2 > minimal_template.html.j2
+          python render_minimal.py --data design-comparison/issue-007.json --output design-comparison/original.html
+          cp /tmp/design-candidate.html.j2 minimal_template.html.j2
+          python test_design_preview.py design-comparison/issue-007.json design-comparison/original.html design-comparison/proposed.html > design-comparison/parity.json
+          python delivery_guard.py --data design-comparison/issue-007.json --html design-comparison/proposed.html --manifest design-comparison/structural-guard.json --require-featured-photos
+          python -m pip install 'playwright>=1.55,<2'
+          python -m playwright install --with-deps chromium
+          python email_client_qa.py --html design-comparison/original.html --report design-comparison/original-qa.json --screenshots design-comparison/original-screens --browser
+          python email_client_qa.py --html design-comparison/proposed.html --report design-comparison/proposed-qa.json --screenshots design-comparison/proposed-screens --browser --visual
+      - uses: actions/upload-artifact@v6
+        if: always() && (github.head_ref == 'design/newsletter-editorial-polish' || github.ref_name == 'design/newsletter-editorial-polish')
+        with:
+          name: issue007-newsletter-design-comparison
+          path: |
+            design-comparison/original.html
+            design-comparison/proposed.html
+            design-comparison/*-qa.json
+            design-comparison/parity.json
+            design-comparison/structural-guard.json
+            design-comparison/*-screens/
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v6
         with:
           name: minimal-editorial-preview
