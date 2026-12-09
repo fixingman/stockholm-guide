@@ -316,9 +316,13 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
             event["ical_url"] = "./" + events_dir + "/" + ical_filename(event) if date and kind in ("event", "closing") else None
             items.append(event)
     items.sort(key=lambda x: (x["date"] is None, x["date"] or "", x["time"] or "99:99", x["title"].casefold()))
-    # Website-only, single-day markers. Do not add these to 'events': that
-    # collection drives the subscription feed and 14-day issue event counts.
+    # Separate long-term closing records from the current edition's experience count.
     later_closings, closing_keys = [], set()
+    subscription_closings = []
+    current_endings = {e["url"]: e["exhibition_close_date"] for e in items if e.get("exhibition_close_date")}
+    invalidated = {row["url"] for section in SECTIONS for row in issue.get(section, [])
+                   if row.get("url") and (row.get("final_review") or {}).get("organizer_source_url") == row["url"]
+                   and (row.get("final_review") or {}).get("event_status") in ("cancelled", "rescheduled")}
     for event in items:
         window = event.get("visit_window")
         closing_day = event.get("exhibition_close_date") or (window.get("end") if window and event.get("is_ongoing_exhibition") and not event.get("last_open_day") else None)
@@ -343,12 +347,20 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
         except ValueError:
             continue
         key = (url, closing_day)
-        if closing_day <= end.isoformat() or key in closing_keys:
-            continue
-        closing_keys.add(key)
         last_reviewed = timestamp(entry.get("last_verified_at"))
         if not last_reviewed:
             continue
+        if (closing_day >= publication.date().isoformat() and url not in invalidated
+                and current_endings.get(url, closing_day) == closing_day):
+            subscription_closings.append({
+                "title": entry.get("title") or "Exhibition", "url": url,
+                "venue": entry.get("venue", ""), "close_date": closing_day,
+                "description": entry.get("description", ""),
+                "last_verified": last_reviewed.date().isoformat(),
+            })
+        if closing_day <= end.isoformat() or key in closing_keys:
+            continue
+        closing_keys.add(key)
         later_closings.append({
             "id": "retained-" + str(len(later_closings)),
             "origin_event_id": None,
@@ -374,6 +386,7 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
         "event_count": len(items),
         "events": items,
         "future_closings": later_closings,
+        "subscription_closings": sorted(subscription_closings, key=lambda x: (x["close_date"], x["url"])),
     }
 
 

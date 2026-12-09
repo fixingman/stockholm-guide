@@ -68,7 +68,7 @@ def update_archive(issue, previous=None):
             "venue": event.get("venue", ""),
             "description": event.get("description", ""),
             "start_date": window["start"],
-            "close_date": window["end"],
+            "close_date": end.isoformat(),
             "last_verified_at": review["checked_at"],
             "source_issue": issue["issue_number"],
         }
@@ -88,7 +88,7 @@ def main():
     result = update_archive(issue, prior)
     archive.parent.mkdir(parents=True, exist_ok=True)
     archive.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Retained", len(result["closings"]), "verified exhibition closings; public website only")
+    print("Retained", len(result["closings"]), "verified exhibition closings; public calendar and subscription")
 
 
 if __name__ == "__main__":

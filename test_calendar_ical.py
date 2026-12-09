@@ -19,7 +19,8 @@ class CalendarICSTests(unittest.TestCase):
         self.assertEqual(feed.count(b"BEGIN:VEVENT"), 2)
         text = feed.decode("utf-8")
         self.assertIn("DTSTART:20261129T180000Z", text)
-        self.assertNotIn("DTEND:20261129", text, "Never guess session end times")
+        self.assertIn("DTEND:20261129T181500Z", text)
+        self.assertIn("End time is not confirmed", text)
         self.assertIn("DTSTART;VALUE=DATE:20261206", text)
         self.assertIn("DTEND;VALUE=DATE:20261207", text)
         self.assertIn("TRANSP:TRANSPARENT", text)
@@ -61,7 +62,9 @@ class CalendarICSTests(unittest.TestCase):
         feed = ical_bytes([event], data["published_at"]).decode()
         self.assertIn("DTSTART:20261129T180000Z", single)
         self.assertIn("DTEND:20261129T200000Z", single)
-        self.assertIn("DTEND:20261129T200000Z", feed)
+        self.assertIn("DTEND:20261129T181500Z", feed)
+        self.assertIn("Actual end: 21:00", feed.replace("\r\n ", ""))
+        self.assertIn("TRANSP:TRANSPARENT", feed)
         self.assertNotIn("End time is not confirmed", feed)
 
     def test_explicit_end_cue_and_overnight_intervals(self):
@@ -98,7 +101,8 @@ class CalendarICSTests(unittest.TestCase):
             individual = (root / "events" / filename(event)).read_text()
             subscribed = (root / "calendar.ics").read_text()
             self.assertIn("DTEND:20261129T213000Z", individual)
-            self.assertIn("DTEND:20261129T213000Z", subscribed)
+            self.assertIn("DTEND:20261129T181500Z", subscribed)
+            self.assertIn("Actual end: 22:30", subscribed.replace("\n ", ""))
             self.assertNotIn("End time is not confirmed", individual)
             self.assertNotIn("End time is not confirmed", subscribed)
 
@@ -113,7 +117,8 @@ class CalendarICSTests(unittest.TestCase):
             "start": "2026-11-27", "end": "2027-01-10"
         })
         self.assertIsNone(exhibition["ical_url"])
-        self.assertNotIn("Ongoing design exhibition",
+        # The range alone is not a continuous subscription block.
+        self.assertNotIn("DTSTART;VALUE=DATE:20261127",
                       ical_bytes(data["events"], data["published_at"]).decode())
 
         # No unbounded/vague dates may produce a visit picker.
@@ -166,7 +171,8 @@ class CalendarICSTests(unittest.TestCase):
         feed = ical_bytes(data["events"], data["published_at"]).decode()
         self.assertIn("DTSTART:20261129T180000Z", feed)
         self.assertIn("DTSTART:20261130T190000Z", feed)
-        self.assertIn("DTEND:20261130T210000Z", feed)
+        self.assertIn("DTEND:20261130T191500Z", feed)
+        self.assertIn("Actual end: 22:00", feed.replace("\r\n ", ""))
         self.assertNotIn("DTSTART;VALUE=DATE:20261129", feed)
         self.assertEqual(len(set(line for line in feed.splitlines() if line.startswith("UID:"))), 3)
 
@@ -190,7 +196,27 @@ class CalendarICSTests(unittest.TestCase):
             self.assertIn("Last open day before break: Aerpiemaahtoe", feed)
             self.assertEqual(feed.count("SUMMARY:Desire Paths"), 5)
             self.assertEqual(feed.count("SUMMARY:Långtifrån var det en Ö"), 2)
-            self.assertNotIn("SUMMARY:Women Behind the Camera", feed)
+            self.assertIn("SUMMARY:Closing reminder: Women Behind the Camera", feed)
+            self.assertIn("DTSTART;VALUE=DATE:20270411", feed)
+            self.assertIn("DTSTART;VALUE=DATE:20270214", feed)
+
+    def test_marker_and_individual_bytes_are_distinct_and_uid_stable(self):
+        issue = sample()
+        issue["top3"][0]["session_end"] = "2026-11-29T22:30:00+01:00"
+        data = build_data(issue)
+        event = next(e for e in data["events"] if e["kind"] == "event")
+        stamp = data["published_at"]
+        marker = ical_bytes([event], stamp).decode().replace("\\r\\n ", "")
+        individual = ical_bytes([event], stamp, single_download=True).decode()
+        self.assertEqual(next(x for x in marker.splitlines() if x.startswith("UID:")),
+                         next(x for x in individual.splitlines() if x.startswith("UID:")))
+        self.assertIn("DTEND:20261129T181500Z", marker)
+        self.assertIn("Actual end: 22:30", marker)
+        self.assertIn("Duration: 3h 30m", marker)
+        self.assertIn("TRANSP:TRANSPARENT", marker)
+        self.assertIn("DTEND:20261129T213000Z", individual)
+        self.assertNotIn("15-minute discovery marker", individual)
+        self.assertNotIn("TRANSP:TRANSPARENT", individual)
 
     def test_exhibition_range_metadata_is_not_overridden_by_session_end(self):
         issue = sample()

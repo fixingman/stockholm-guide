@@ -70,7 +70,7 @@ def validate_calendar(issue, data, feed=None):
     if data.get('event_count') != len(events):
         errors.append('Calendar event count differs from its entries')
     if feed is not None:
-        if feed != ical_bytes(events, data['published_at']):
+        if feed != ical_bytes(events, data['published_at'], closings=data.get('subscription_closings', [])):
             errors.append('Subscription feed differs from the published calendar dates, UIDs, or content')
     return errors
 
@@ -87,7 +87,7 @@ def main():
     if errors:
         raise SystemExit('; '.join(errors))
     print(f"Calendar {data['issue_number']}: {data['event_count']} canonical events; "
-          + ('subscription bytes match; planning counts: ' + json.dumps(subscription_counts(data['events'])) if args.feed else 'published edition matches'))
+          + ('subscription bytes match; planning counts: ' + json.dumps(subscription_counts(data['events'], data.get('subscription_closings', []), publication_date=data['published_at'][:10])) if args.feed else 'published edition matches'))
 
 
 if __name__ == '__main__':

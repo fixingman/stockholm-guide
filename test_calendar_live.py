@@ -69,7 +69,7 @@ def run():
             feed_bytes = feed.body()
             check(not validate_calendar(EXPECTED, data, feed_bytes), "Canonical website and subscription disagree")
             check(feed_bytes.startswith(b"BEGIN:VCALENDAR\r\n"), "Invalid iCalendar feed")
-            counts = subscription_counts(data["events"])
+            counts = subscription_counts(data["events"], data.get("subscription_closings", []), publication_date=data["published_at"][:10])
             check(feed_bytes.count(b"BEGIN:VEVENT") == counts["timed_sessions"] + counts["all_day_reminders"], "Wrong subscription counts")
             for block in feed_bytes.decode().replace("\r\n ", "").split("BEGIN:VEVENT")[1:]:
                 starts = [x.split(":")[1] for x in block.splitlines() if x.startswith("DTSTART;VALUE=DATE:")]
@@ -77,6 +77,14 @@ def run():
                     ends = [x.split(":")[1] for x in block.splitlines() if x.startswith("DTEND;VALUE=DATE:")]
                     check(len(ends) == 1 and date.fromisoformat(ends[0]) - date.fromisoformat(starts[0]) == timedelta(days=1), "Multi-day subscription block")
                     check("TRANSP:TRANSPARENT" in block, "All-day reminder blocks availability")
+                else:
+                    from datetime import datetime
+                    start = next(x.split(":")[1] for x in block.splitlines() if x.startswith("DTSTART:"))
+                    end = next(x.split(":")[1] for x in block.splitlines() if x.startswith("DTEND:"))
+                    check(datetime.strptime(end, "%Y%m%dT%H%M%SZ") - datetime.strptime(start, "%Y%m%dT%H%M%SZ") == timedelta(minutes=15), "Timed subscription marker is not 15 minutes")
+                    check("TRANSP:TRANSPARENT" in block, "Timed marker blocks availability")
+                    check("Actual start:" in block and "15-minute discovery marker" in block, "Actual timing missing from marker details")
+            check(len(set(x for x in feed_bytes.decode().replace("\\r\\n ", "").splitlines() if x.startswith("UID:"))) == feed_bytes.count(b"BEGIN:VEVENT"), "Duplicate subscription UIDs")
             checks.append("All canonical experiences and selective planning subscription verified")
 
             page.locator("#results-summary").wait_for()
