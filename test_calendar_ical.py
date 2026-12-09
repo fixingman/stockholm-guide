@@ -170,11 +170,11 @@ class CalendarICSTests(unittest.TestCase):
         self.assertEqual(item["sessions"][1]["time"], "20:00")
         feed = ical_bytes(data["events"], data["published_at"]).decode()
         self.assertIn("DTSTART:20261129T180000Z", feed)
-        self.assertIn("DTSTART:20261130T190000Z", feed)
-        self.assertIn("DTEND:20261130T191500Z", feed)
-        self.assertIn("Actual end: 22:00", feed.replace("\r\n ", ""))
+        self.assertNotIn("DTSTART:20261130T190000Z", feed)
+        self.assertIn("First upcoming verified session shown", feed.replace("\r\n ", ""))
+        self.assertIn("Other session choices:", feed.replace("\r\n ", ""))
         self.assertNotIn("DTSTART;VALUE=DATE:20261129", feed)
-        self.assertEqual(len(set(line for line in feed.splitlines() if line.startswith("UID:"))), 3)
+        self.assertEqual(len(set(line for line in feed.splitlines() if line.startswith("UID:"))), 2)
 
     def test_all_day_subscription_entries_are_single_day_reminders(self):
         from datetime import date, timedelta
@@ -194,11 +194,43 @@ class CalendarICSTests(unittest.TestCase):
                 self.assertIn("TRANSP:TRANSPARENT", block)
         if issue["issue_number"] == "007":
             self.assertIn("Last open day before break: Aerpiemaahtoe", feed)
-            self.assertEqual(feed.count("SUMMARY:Desire Paths"), 5)
-            self.assertEqual(feed.count("SUMMARY:Långtifrån var det en Ö"), 2)
+            self.assertEqual(feed.count("SUMMARY:Desire Paths"), 1)
+            self.assertEqual(feed.count("SUMMARY:Långtifrån var det en Ö"), 1)
             self.assertIn("SUMMARY:Closing reminder: Women Behind the Camera", feed)
             self.assertIn("DTSTART;VALUE=DATE:20270411", feed)
             self.assertIn("DTSTART;VALUE=DATE:20270214", feed)
+
+    def test_curated_timed_entries_and_all_verified_closings(self):
+        from calendar_ical import subscription_events, subscription_counts
+        base = next(e for e in self.data["events"] if e["kind"] == "event")
+        discovery = dict(base, title="New discovery", url="https://example.org/new", section="new_discoveries")
+        extra = dict(base, title="Extra performance", url="https://example.org/extra", section="calendar_only_events")
+        reconsider = dict(base, title="Returning performance", url="https://example.org/return", section="worth_reconsidering")
+        closing = dict(extra, title="Closing exhibition", url="https://example.org/closing", exhibition_close_date="2027-04-01")
+        events = [base, discovery, extra, reconsider, closing]
+        rows = subscription_events(events, publication_date="2026-11-29")
+        self.assertEqual({e["title"] for e in rows if e["kind"] == "event"}, {base["title"], discovery["title"]})
+        self.assertEqual([e["date"] for e in rows if e["kind"] == "closing"], ["2027-04-01"])
+        self.assertEqual(subscription_counts(events)["website_only_timed_experiences"], 3)
+        single = ical_bytes([extra], self.data["published_at"], single_download=True)
+        self.assertIn(b"SUMMARY:Extra performance", single)
+        self.assertNotIn(b"SUMMARY:Extra performance", ical_bytes(events, self.data["published_at"]))
+
+    def test_repeated_session_selects_first_upcoming_and_keeps_real_end(self):
+        from calendar_ical import subscription_events
+        base = next(e for e in self.data["events"] if e["kind"] == "event")
+        event = dict(base, sessions=[
+            {"start_utc": "20261202T180000Z", "end_utc": "20261202T200000Z"},
+            {"start_utc": "20261129T180000Z", "end_utc": "20261129T200000Z"},
+            {"start_utc": "20261201T190000Z", "end_utc": "20261201T213000Z"},
+        ])
+        rows = subscription_events([event], publication_date="2026-12-01")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["date"], "2026-12-01")
+        self.assertEqual(rows[0]["single_event_end"], "2026-12-01T21:30:00+00:00")
+        self.assertTrue(rows[0]["subscription_alternative_sessions"])
+        self.assertEqual(subscription_events([event], publication_date="2026-12-03"), [])
+        self.assertEqual(len(event["sessions"]), 3)
 
     def test_marker_and_individual_bytes_are_distinct_and_uid_stable(self):
         issue = sample()
