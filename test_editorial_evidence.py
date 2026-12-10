@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
 from editorial_evidence import (ROOT, load_scope, scope_dir, targets, selected_candidates,
     persist, read_record, records_for, reusable, choose_jobs, host, component, read_json,
-    MAX_TEXT_PREVIEW)
+    MAX_TEXT_PREVIEW, allowed, category_targets, editorial_date_hint)
 
 AT=datetime(2026,12,10,20,0,tzinfo=timezone.utc)
 SCOPE={"action":"RESUME","target_issue":"008","draft_issue":"008","window_start":"2026-12-13",
@@ -85,6 +85,42 @@ class EvidenceTests(unittest.TestCase):
         candidates,omitted=selected_candidates([record],base,hosts,date(2026,12,13),date(2026,12,26),1)
         self.assertEqual(candidates,[("https://example.com/event/2026-12-19","detail")])
         self.assertEqual(omitted,1)
+    def test_exclude_private_navigation_and_expand_programme_categories(self):
+        record=self.record()
+        record["candidate_links"]=[
+            {"url":"https://example.com/mina-favourite-events","label":"Favorite events"},
+            {"url":"https://example.com/kalender/","label":"Calendar"},
+            {"url":"https://example.com/kalender","label":"Calendar duplicate"},
+            {"url":"https://example.com/exhibitions","label":"Exhibitions"},
+            {"url":"https://example.com/event/one","label":"Detail"},
+        ]
+        base,hosts=targets(JOB)
+        self.assertFalse(allowed("https://example.com/mina-favourite-events",hosts))
+        self.assertFalse(allowed("https://example.com/my-bookings",hosts))
+        self.assertTrue(allowed("https://example.com/events/one",hosts))
+        categories,omitted=category_targets([record],base,hosts,1)
+        self.assertEqual(categories,[("https://example.com/kalender/","listing")])
+        self.assertEqual(omitted,1)
+        selected,_=selected_candidates([record],base+categories,hosts,date(2026,12,13),date(2026,12,26),10)
+        self.assertNotIn(("https://example.com/mina-favourite-events","detail"),selected)
+        self.assertNotIn(("https://example.com/kalender","detail"),selected)
+
+    def test_month_name_dates_prioritize_not_exclude(self):
+        start,end=date(2026,12,13),date(2026,12,26)
+        self.assertEqual(editorial_date_hint("https://example.com/event/a","9 DEC - 13 DEC",start,end),"in_window_token")
+        self.assertEqual(editorial_date_hint("https://example.com/event/b","10 dec",start,end),"outside_window_token")
+        self.assertEqual(editorial_date_hint("https://example.com/event/c","December 19",start,end),"in_window_token")
+        self.assertEqual(editorial_date_hint("https://example.com/event/d","Unknown dates",start,end),"unknown")
+        record=self.record()
+        record["candidate_links"]=[
+            {"url":"https://example.com/event/a","label":"10 DEC"},
+            {"url":"https://example.com/event/b","label":"9 DEC - 13 DEC"},
+        ]
+        base,hosts=targets(JOB)
+        selected,omitted=selected_candidates([record],base,hosts,start,end,1)
+        self.assertEqual(selected,[("https://example.com/event/b","detail")])
+        self.assertEqual(omitted,1)
+
     def test_rotates_completed_and_fresh_sources(self):
         from editorial_evidence import write_bundle
         latest={}
