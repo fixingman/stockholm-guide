@@ -116,13 +116,56 @@
         "discovery_urls": [
           "https://www.fylkingen.se/en/events"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-10T16:15:58+01:00",
+          "examined_listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fylkingen.se/en/events/simpleton"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-10T16:15:58+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "finding": "Saved pilot browser observation at 2026-12-10T15:00:18.274596+00:00 contains the full visible Next Events list, four in-window events on 13, 16, 17 and 18 December and the next listed event 9 January 2027; no listing expansion controls captured. Three original detail pages retrieved separately; the fourth was inaccessible. This is partial evidence, not source closure.",
+          "leads": [
+            {
+              "url": "https://www.fylkingen.se/en/events",
+              "finding": "Four dated entries in the issue window; next listed event 9 January 2027. Source: immutable pilot file on experiment/008-durable-evidence-pilot, Git blob 44612629346662c1c64c4b3c0fc37a55c4449d36.",
+              "checked_at": "2026-12-10T15:00:18.274596+00:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+              "finding": "Organizer detail confirms Microcosm/Macrocosm, 13 December 2026 at 17:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Tickster link shown; stock not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
+              "finding": "Organizer detail confirms VEMS JulELjud, 16 December 2026 at 19:00, free entry; multiple named participants; Fylkingen, Saltmätargatan 2. Admission conditions not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+              "finding": "Organizer detail confirms Provisional Ensemble celebration, 17 December 2026 at 19:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Booking stock not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fylkingen.se/en/events/simpleton"
+          ],
+          "latest_followup_at": "2026-12-10T16:15:58+01:00"
+        },
         "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
+        "attempts": 1,
+        "last_obstacle": "Simpleton listing 18 December 18:30 free; its English organizer detail URL was inaccessible via web retrieval. Try public browser capture or organizer language alternative; verify event facts and selection before source closure.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "fotografiska",
@@ -834,13 +877,56 @@
         "discovery_urls": [
           "https://www.fylkingen.se/en/events"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-10T16:15:58+01:00",
+          "examined_listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fylkingen.se/en/events/simpleton"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-10T16:15:58+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "finding": "Saved pilot browser observation at 2026-12-10T15:00:18.274596+00:00 contains the full visible Next Events list, four in-window events on 13, 16, 17 and 18 December and the next listed event 9 January 2027; no listing expansion controls captured. Three original detail pages retrieved separately; the fourth was inaccessible. This is partial evidence, not source closure.",
+          "leads": [
+            {
+              "url": "https://www.fylkingen.se/en/events",
+              "finding": "Four dated entries in the issue window; next listed event 9 January 2027. Source: immutable pilot file on experiment/008-durable-evidence-pilot, Git blob 44612629346662c1c64c4b3c0fc37a55c4449d36.",
+              "checked_at": "2026-12-10T15:00:18.274596+00:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+              "finding": "Organizer detail confirms Microcosm/Macrocosm, 13 December 2026 at 17:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Tickster link shown; stock not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
+              "finding": "Organizer detail confirms VEMS JulELjud, 16 December 2026 at 19:00, free entry; multiple named participants; Fylkingen, Saltmätargatan 2. Admission conditions not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+              "finding": "Organizer detail confirms Provisional Ensemble celebration, 17 December 2026 at 19:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Booking stock not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fylkingen.se/en/events/simpleton"
+          ],
+          "latest_followup_at": "2026-12-10T16:15:58+01:00"
+        },
         "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
+        "attempts": 1,
+        "last_obstacle": "Simpleton listing 18 December 18:30 free; its English organizer detail URL was inaccessible via web retrieval. Try public browser capture or organizer language alternative; verify event facts and selection before source closure.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "fotografiska",
@@ -974,13 +1060,56 @@
           "discovery_urls": [
             "https://www.fylkingen.se/en/events"
           ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-10T16:15:58+01:00",
+            "examined_listing_pages": [
+              "https://www.fylkingen.se/en/events"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.fylkingen.se/en/events/simpleton"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-10T16:15:58+01:00",
+            "window_start": "2026-12-13",
+            "window_end": "2026-12-26",
+            "listing_pages": [
+              "https://www.fylkingen.se/en/events"
+            ],
+            "finding": "Saved pilot browser observation at 2026-12-10T15:00:18.274596+00:00 contains the full visible Next Events list, four in-window events on 13, 16, 17 and 18 December and the next listed event 9 January 2027; no listing expansion controls captured. Three original detail pages retrieved separately; the fourth was inaccessible. This is partial evidence, not source closure.",
+            "leads": [
+              {
+                "url": "https://www.fylkingen.se/en/events",
+                "finding": "Four dated entries in the issue window; next listed event 9 January 2027. Source: immutable pilot file on experiment/008-durable-evidence-pilot, Git blob 44612629346662c1c64c4b3c0fc37a55c4449d36.",
+                "checked_at": "2026-12-10T15:00:18.274596+00:00"
+              },
+              {
+                "url": "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+                "finding": "Organizer detail confirms Microcosm/Macrocosm, 13 December 2026 at 17:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Tickster link shown; stock not verified.",
+                "checked_at": "2026-12-10T16:15:58+01:00"
+              },
+              {
+                "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
+                "finding": "Organizer detail confirms VEMS JulELjud, 16 December 2026 at 19:00, free entry; multiple named participants; Fylkingen, Saltmätargatan 2. Admission conditions not verified.",
+                "checked_at": "2026-12-10T16:15:58+01:00"
+              },
+              {
+                "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+                "finding": "Organizer detail confirms Provisional Ensemble celebration, 17 December 2026 at 19:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Booking stock not verified.",
+                "checked_at": "2026-12-10T16:15:58+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.fylkingen.se/en/events/simpleton"
+            ],
+            "latest_followup_at": "2026-12-10T16:15:58+01:00"
+          },
           "source_packet": "research/source-packets/fylkingen.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
+          "attempts": 1,
+          "last_obstacle": "Simpleton listing 18 December 18:30 free; its English organizer detail URL was inaccessible via web retrieval. Try public browser capture or organizer language alternative; verify event facts and selection before source closure.",
+          "priority_lane": "completion"
         },
         {
           "source_id": "fotografiska",
@@ -1756,13 +1885,56 @@
         "discovery_urls": [
           "https://www.fylkingen.se/en/events"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-10T16:15:58+01:00",
+          "examined_listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fylkingen.se/en/events/simpleton"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-10T16:15:58+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "finding": "Saved pilot browser observation at 2026-12-10T15:00:18.274596+00:00 contains the full visible Next Events list, four in-window events on 13, 16, 17 and 18 December and the next listed event 9 January 2027; no listing expansion controls captured. Three original detail pages retrieved separately; the fourth was inaccessible. This is partial evidence, not source closure.",
+          "leads": [
+            {
+              "url": "https://www.fylkingen.se/en/events",
+              "finding": "Four dated entries in the issue window; next listed event 9 January 2027. Source: immutable pilot file on experiment/008-durable-evidence-pilot, Git blob 44612629346662c1c64c4b3c0fc37a55c4449d36.",
+              "checked_at": "2026-12-10T15:00:18.274596+00:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+              "finding": "Organizer detail confirms Microcosm/Macrocosm, 13 December 2026 at 17:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Tickster link shown; stock not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
+              "finding": "Organizer detail confirms VEMS JulELjud, 16 December 2026 at 19:00, free entry; multiple named participants; Fylkingen, Saltmätargatan 2. Admission conditions not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            },
+            {
+              "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+              "finding": "Organizer detail confirms Provisional Ensemble celebration, 17 December 2026 at 19:00, 150 SEK general / 80 SEK members and friends; Fylkingen, Saltmätargatan 2. Booking stock not verified.",
+              "checked_at": "2026-12-10T16:15:58+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.fylkingen.se/en/events/simpleton"
+          ],
+          "latest_followup_at": "2026-12-10T16:15:58+01:00"
+        },
         "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
+        "attempts": 1,
+        "last_obstacle": "Simpleton listing 18 December 18:30 free; its English organizer detail URL was inaccessible via web retrieval. Try public browser capture or organizer language alternative; verify event facts and selection before source closure.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "fotografiska",
@@ -2407,12 +2579,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "ff72b6d6bc14d2652baec24c9ac2f8eeab81e001ecfa683e53795204e4d8ac57",
+  "draft_sha256": "7d88f659966862a0ddd54ff8e7fa27b3448dd5934d9a5793260dbc612383a139",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-10T14:50:13.212032+00:00",
+  "generated_at": "2026-12-10T15:16:39.843709+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/008-2026-12-13-to-2026-12-26/reimersholme-hotel/20261210-154920-listing-details.json"
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/fylkingen/20261210-161558-pilot-evidence.json"
     ],
     "rejected": [],
     "normalized": [],

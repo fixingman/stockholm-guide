@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-10T14:50:13.212032+00:00",
-  "draft_blob_sha": "4599a5680d0ec49e9baa1283af8daa69154d7493",
+  "generated_at": "2026-12-10T15:16:39.843709+00:00",
+  "draft_blob_sha": "d935c53fe6228b66dacf67358193c253955d3792",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
   "reviewed_count": 0,
@@ -43,6 +43,28 @@
   ],
   "jobs": [
     {
+      "source_id": "fotografiska",
+      "official_url": "https://stockholm.fotografiska.com/en/events",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://stockholm.fotografiska.com/en/events",
+      "discovery_urls": [
+        "https://stockholm.fotografiska.com/en/events"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://stockholm.fotografiska.com/en/events"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/"
+    },
+    {
       "source_id": "reimersholme-hotel",
       "official_url": "https://reimersholmehotel.se/evenemang/",
       "job_type": "research",
@@ -73,44 +95,22 @@
       "official_url": "https://www.fylkingen.se/en/events",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://www.fylkingen.se/en/events",
+      "first_page_url": "https://www.fylkingen.se/en/events/simpleton",
       "discovery_urls": [
         "https://www.fylkingen.se/en/events"
       ],
       "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://www.fylkingen.se/en/events"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
+      "saved_checked_at": "2026-12-10T16:15:58+01:00",
+      "unexamined_discovery_urls": [],
+      "last_obstacle": "Simpleton listing 18 December 18:30 free; its English organizer detail URL was inaccessible via web retrieval. Try public browser capture or organizer language alternative; verify event facts and selection before source closure.",
+      "priority_lane": "completion",
       "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.fylkingen.se/en/events/simpleton"
+      ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fylkingen/"
-    },
-    {
-      "source_id": "fotografiska",
-      "official_url": "https://stockholm.fotografiska.com/en/events",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://stockholm.fotografiska.com/en/events",
-      "discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/"
     }
   ],
   "publication_minimum_met": false,
