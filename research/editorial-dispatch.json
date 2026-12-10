@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-10T15:20:22.205143+00:00",
-  "draft_blob_sha": "15c900096790386d973e89a8df3eb18d8f3d11fa",
+  "generated_at": "2026-12-10T15:22:09.627806+00:00",
+  "draft_blob_sha": "6f7e444ca909acfaf6ac7b91fcdfb9d816b9137a",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 1,
+  "reviewed_count": 2,
   "registered_count": 44,
-  "pending_count": 43,
-  "actionable_count": 43,
+  "pending_count": 42,
+  "actionable_count": 42,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -42,32 +42,6 @@
     }
   ],
   "jobs": [
-    {
-      "source_id": "reimersholme-hotel",
-      "official_url": "https://reimersholmehotel.se/evenemang/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/",
-      "discovery_urls": [
-        "https://reimersholmehotel.se/evenemang/",
-        "https://reimersholmehotel.se/en/upcoming-events/",
-        "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-10T15:49:20+01:00",
-      "unexamined_discovery_urls": [
-        "https://reimersholmehotel.se/evenemang/"
-      ],
-      "last_obstacle": "Swedish listing and Swedish Moose Mob Brass Band English detail URL returned inaccessible via web retrieval; try Swedish listing and official Tickster detail. Stand Up Yours price not shown on organizer detail; ticket availability unverified.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Check at each weekly discovery cycle, across the full rolling 14-day window. Use the official event detail page for title, year, start/doors, venue, price and booking, and use Tickster as supplementary ticketing evidence. Do not assume listed tickets mean remaining stock. Avoid flooding a single issue with the same organizer; select distinctive relevant experiences. Do not recycle an event after its date passes.",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/reimersholme-hotel/"
-    },
     {
       "source_id": "fotografiska",
       "official_url": "https://stockholm.fotografiska.com/en/events",
@@ -111,6 +85,28 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/kontrar/"
+    },
+    {
+      "source_id": "weld",
+      "official_url": "https://www.weld.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.weld.se/",
+      "discovery_urls": [
+        "https://www.weld.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://www.weld.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/weld/"
     }
   ],
   "publication_minimum_met": false,
@@ -118,7 +114,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 4,
+    "pool_count": 9,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
