@@ -15,7 +15,7 @@ import re
 import subprocess
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, unquote
 
 from source_browser_sweep import capture_page
 from source_sweep import discover_links, safe_https
@@ -112,7 +112,7 @@ MONTH_NAMES = {name:i for i, names in enumerate(
 
 def allowed(url, hosts):
     return bool(host(url) and host(url) in hosts
-                and not PRIVATE_NAVIGATION.search(urlsplit(url).path))
+                and not PRIVATE_NAVIGATION.search(unquote(urlsplit(url).path)))
 
 def category_url(url):
     p = urlsplit(url)
@@ -156,12 +156,11 @@ def targets(job):
     hosts = {host(u) for u in listings} - {None}
     extra = [job.get("first_page_url")] + job.get("remaining_urls", [])
     ordered = list(dict.fromkeys(listings + extra))
-    return [(u, "listing" if u in listings else "detail") for u in ordered if allowed(u, hosts)], hosts
+    return [(u, "listing" if u in listings or category_url(u) else "detail") for u in ordered if allowed(u, hosts)], hosts
 
 def selected_candidates(records, base_targets, hosts, start, end, cap):
     """Prioritize exact links, never claim that a bounded sample is exhaustive."""
     known = {url for url, _ in base_targets}
-    known_categories = {category_key(url) for url, _ in base_targets}
     found = {}
     for record in records:
         if record.get("status") != "captured" or record.get("kind") != "listing":
@@ -169,7 +168,7 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
         for link in record.get("candidate_links", []):
             url = link["url"]
             if (url not in known and allowed(url, hosts) and
-                    not (category_url(url) and category_key(url) in known_categories)):
+                    not category_url(url)):
                 found.setdefault(url, link.get("label", ""))
     def priority(item):
         url, label = item
@@ -359,10 +358,11 @@ async def collect(scope,jobs,worktree,detail_limit):
                 for url,kind in initial:
                     await obtain(url,kind)
                 records=[item for _,item in latest.values() if reusable(item,now())]
-                categories,category_omitted=category_targets(records,initial,hosts)
+                categories,_=category_targets(records,initial,hosts)
                 for url,kind in categories:
                     await obtain(url,kind)
                 records=[item for _,item in latest.values() if reusable(item,now())]
+                _,category_omitted=category_targets(records,initial+categories,hosts,cap=0)
                 additional,omitted=selected_candidates(records,initial+categories,hosts,start,end,detail_limit)
                 for url,kind in additional:
                     await obtain(url,kind)
