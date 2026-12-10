@@ -1,0 +1,108 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone, date
+from pathlib import Path
+from editorial_evidence import (ROOT, load_scope, scope_dir, targets, selected_candidates,
+    persist, read_record, records_for, reusable, choose_jobs, host, component, read_json,
+    MAX_TEXT_PREVIEW)
+
+AT=datetime(2026,12,10,20,0,tzinfo=timezone.utc)
+SCOPE={"action":"RESUME","target_issue":"008","draft_issue":"008","window_start":"2026-12-13",
+       "window_end":"2026-12-26","preparation_opens_at":"2026-12-10T09:00:00+01:00",
+       "active_until":"2026-12-14T00:00:00+01:00","draft_blob_sha":"fixture-blob"}
+ROW={"issue_number":"008","window_start":"2026-12-13","window_end":"2026-12-26"}
+JOB={"source_id":"fixture","official_url":"https://example.com/events","discovery_urls":["https://example.com/events"],
+     "remaining_urls":["https://example.com/event/one","https://other.example.org/unapproved"]}
+class EvidenceTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root=Path(self.temp.name)
+        self.folder=self.root/scope_dir(SCOPE)/"fixture"
+    def put(self,path,value):
+        dest=self.root/path
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        dest.write_text(json.dumps(value))
+    def record(self,url=None,status="captured",at=AT):
+        return dict(ROW,source_id="fixture",url=url or "https://example.com/events",kind="listing",
+                    observed_at=at.isoformat(),status=status,coverage_complete=False,
+                    classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+                    snapshots=[{"visible_text":"a"*(MAX_TEXT_PREVIEW+1),"text_truncated":False,"url":"https://example.com/events"}],
+                    candidate_links=[{"url":"https://example.com/event/2026-12-19","label":"19 Dec"}])
+    def test_scope_and_blob_mismatch(self):
+        self.put("research/editorial-scope.json",SCOPE)
+        self.put("research/editorial-dispatch.json",dict(ROW,draft_blob_sha="fixture-blob",jobs=[JOB]))
+        self.put("research/editorial-work-queue.json",{"queue":dict(ROW,reviewed_ids=[])})
+        self.put("issues/next-draft.json",ROW)
+        self.assertIsNotNone(load_scope(self.root,AT,"fixture-blob"))
+        self.assertIsNone(load_scope(self.root,AT-timedelta(days=1),"fixture-blob"))
+        with self.assertRaises(ValueError):
+            load_scope(self.root,AT,"wrong-blob")
+        self.put("research/editorial-dispatch.json",dict(ROW,window_end="2026-12-25",draft_blob_sha="fixture-blob"))
+        with self.assertRaises(ValueError):
+            load_scope(self.root,AT,"fixture-blob")
+    def test_targets_and_url_safety(self):
+        rows,hosts=targets(JOB)
+        self.assertEqual(rows,[("https://example.com/events","listing"),("https://example.com/event/one","detail")])
+        self.assertEqual(hosts,{"example.com"})
+        self.assertEqual(host("https://www.example.com/a"),"example.com")
+        for url in ["http://example.com/","https://127.0.0.1/","https://example.com:8443/","https://x.local/","https://u:p@example.com/"]:
+            self.assertIsNone(host(url),url)
+        with self.assertRaises(ValueError):
+            component("../escape")
+    def test_immutable_resume_and_preview(self):
+        latest={}
+        record=self.record()
+        path=persist(self.root,self.folder,SCOPE,"fixture",latest,record,push=False)
+        self.assertEqual(read_record(path),record)
+        self.assertEqual(records_for(self.folder)[record["url"]][1],record)
+        self.assertTrue(reusable(record,AT+timedelta(hours=5)))
+        self.assertFalse(reusable(record,AT+timedelta(hours=6)))
+        self.assertFalse(reusable(record,AT-timedelta(seconds=1)))
+        bundle=read_json(self.folder/"bundle.json")
+        self.assertFalse(bundle["editorial_review_complete"])
+        self.assertTrue(bundle["observations"][0]["snapshots"][0]["preview_truncated"])
+        self.assertEqual(len(bundle["observations"][0]["snapshots"][0]["visible_text"]),MAX_TEXT_PREVIEW)
+        self.assertFalse(read_record(path)["snapshots"][0]["text_truncated"])
+        with self.assertRaises(FileExistsError):
+            persist(self.root,self.folder,SCOPE,"fixture",latest,record,push=False)
+        path.write_text(path.read_text().replace("captured","edited"))
+        with self.assertRaises(ValueError):
+            read_record(path)
+    def test_failed_attempt_does_not_count_and_retries(self):
+        record=self.record(status="failed")
+        self.assertTrue(reusable(record,AT+timedelta(minutes=30)))
+        self.assertFalse(reusable(record,AT+timedelta(hours=1)))
+        path=persist(self.root,self.folder,SCOPE,"fixture",{},record,push=False)
+        self.assertFalse(read_record(path)["coverage_complete"])
+    def test_dynamic_candidates_only_official_and_bounded(self):
+        record=self.record()
+        record["candidate_links"] += [{"url":"https://example.com/event/2027-01-19","label":"later"},
+                                      {"url":"https://other.example.org/event/2026-12-19","label":"outside host"},
+                                      {"url":"https://example.com/events","label":"listing"}]
+        base,hosts=targets(JOB)
+        candidates,omitted=selected_candidates([record],base,hosts,date(2026,12,13),date(2026,12,26),1)
+        self.assertEqual(candidates,[("https://example.com/event/2026-12-19","detail")])
+        self.assertEqual(omitted,1)
+    def test_rotates_completed_and_fresh_sources(self):
+        from editorial_evidence import write_bundle
+        latest={}
+        for url,kind in targets(JOB)[0]:
+            r=self.record(url=url)
+            r["kind"]=kind
+            persist(self.root,self.folder,SCOPE,"fixture",latest,r,push=False)
+        write_bundle(self.root,self.folder,SCOPE,"fixture",latest,AT.isoformat(),0)
+        second={"source_id":"second","discovery_urls":["https://second.example.org/"]}
+        third={"source_id":"third","discovery_urls":["https://third.example.org/"]}
+        repair=dict(third,job_type="repair_saved_closure")
+        dispatch={"jobs":[JOB,repair]}
+        queue={"reviewed_ids":["second"],"next_sources":[JOB,second,third,{"source_id":"fourth","discovery_urls":["https://fourth.example.org/"]}]}
+        jobs=choose_jobs(dispatch,queue,self.root/scope_dir(SCOPE),AT,6)
+        self.assertEqual([x["source_id"] for x in jobs],["fourth"])
+        self.assertEqual(choose_jobs(dispatch,queue,self.root/scope_dir(SCOPE),AT+timedelta(hours=5),1)[0]["source_id"],"fixture")
+        missing=dict(JOB,remaining_urls=["https://example.com/event/new"])
+        self.assertEqual(choose_jobs({"jobs":[missing]},queue,self.root/scope_dir(SCOPE),AT,1)[0]["source_id"],"fixture")
+
+if __name__=="__main__":
+    unittest.main()
