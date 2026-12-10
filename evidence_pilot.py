@@ -88,7 +88,54 @@ async def observe(browser, source_id, url):
             await page.close()
     return record
 
-async def collect(limit):
+
+# Exact public links observed in the immutable pilot listings; selected for
+# editorial follow-up, not a claim that the source inventory is exhaustive.
+# Swedish language alternatives are explicit, not guessed automated redirects.
+DETAIL_URLS = {
+    "reimersholme-hotel": [
+        "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
+        "https://reimersholmehotel.se/event/sleepwalker-releasefest-med-decibel-blonde/",
+        "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
+        "https://reimersholmehotel.se/event/stand-up-yours-8/",
+        "https://reimersholmehotel.se/event/%e2%9c%a8mkt-jul-2026%e2%9c%a8/",
+        "https://www.tickster.com/se/sv/events/kr9txzdfnp6xuv7/2026-12-13/swedish-moose-mob-brass-band",
+    ],
+    "fylkingen": [
+        "https://www.fylkingen.se/en/events/microcosmmacrocosm-sensing-beyond-the-human-present",
+        "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
+        "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+        "https://www.fylkingen.se/en/events/simpleton",
+        "https://www.fylkingen.se/sv/events/simpleton",
+    ],
+    "fotografiska": [
+        "https://stockholm.fotografiska.com/en/events/filmscreening-the-holdovers",
+        "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2",
+        "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok",
+        "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+        "https://stockholm.fotografiska.com/en/events/guided-tours",
+        "https://stockholm.fotografiska.com/en/events/stroller-tour",
+        "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+        "https://stockholm.fotografiska.com/en/exhibition",
+        "https://stockholm.fotografiska.com/en/live",
+        "https://stockholm.fotografiska.com/en/in-focus",
+        "https://stockholm.fotografiska.com/en/academy",
+    ],
+    "bio-fagel-bla": [
+        "https://biofagelbla.se/movie/fanny-och-alexander/?showtime=60390",
+        "https://biofagelbla.se/movie/mannen-fran-mallorca/?showtime=60555",
+        "https://biofagelbla.se/movie/eyes-wide-shut/?showtime=60554",
+    ],
+}
+
+def capture_targets(source, details=False):
+    listing = urls_for(source)
+    if not details:
+        return listing
+    return list(dict.fromkeys(listing + DETAIL_URLS.get(source["id"], [])))
+
+
+async def collect(limit, details=False):
     from playwright.async_api import async_playwright
     scope = json.loads(Path("research/editorial-scope.json").read_text())
     if (scope["target_issue"],scope["window_start"],scope["window_end"],scope["draft_issue"]) != ("008","2026-12-13","2026-12-26","008"):
@@ -102,7 +149,7 @@ async def collect(limit):
         browser = await p.chromium.launch(headless=True)
         try:
             for source_id in IDS:
-                for url in urls_for(sources[source_id]):
+                for url in capture_targets(sources[source_id], details):
                     folder = ROOT / source_id / digest(url)[:16]
                     old = reusable(folder.glob("*.json"), url, now())
                     if old:
@@ -123,5 +170,6 @@ async def collect(limit):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--details", action="store_true", help="Collect selected original event pages as well as listings")
     args = parser.parse_args()
-    asyncio.run(collect(args.limit))
+    asyncio.run(collect(args.limit, args.details))
