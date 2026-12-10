@@ -12,9 +12,9 @@
     "window_end": "2026-12-26",
     "stage": "REVIEW",
     "registry_count": 44,
-    "reviewed_count": 3,
+    "reviewed_count": 4,
     "blocked_count": 0,
-    "pending_count": 41,
+    "pending_count": 40,
     "historical_registry_count": 49,
     "policy_deferred_count": 5,
     "policy_deferred_sources": [
@@ -47,25 +47,11 @@
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
+      "fotografiska",
       "kontrar"
     ],
     "blocked_ids": [],
     "next_sources": [
-      {
-        "source_id": "fotografiska",
-        "research_tier": "core",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-        "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
       {
         "source_id": "weld",
         "research_tier": "core",
@@ -678,21 +664,6 @@
     ],
     "research_batch": [
       {
-        "source_id": "fotografiska",
-        "research_tier": "core",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-        "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "weld",
         "research_tier": "core",
         "official_calendar_url": "https://www.weld.se/",
@@ -769,25 +740,25 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       }
     ],
     "research_waves": [
       [
-        {
-          "source_id": "fotografiska",
-          "research_tier": "core",
-          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-          "discovery_urls": [
-            "https://stockholm.fotografiska.com/en/events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fotografiska.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
         {
           "source_id": "weld",
           "research_tier": "core",
@@ -865,9 +836,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "fargfabriken",
           "research_tier": "core",
@@ -882,7 +851,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "sound-of-stockholm",
           "research_tier": "core",
@@ -957,9 +928,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "lumen-project",
           "research_tier": "core",
@@ -974,7 +943,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "fallan",
           "research_tier": "core",
@@ -1052,9 +1023,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "tickster-stockholm",
           "research_tier": "core",
@@ -1069,7 +1038,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kollektivet-livet",
           "research_tier": "core",
@@ -1147,9 +1118,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "sthlm-baile",
           "research_tier": "core",
@@ -1164,7 +1133,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "varmeverket",
           "research_tier": "core",
@@ -1239,9 +1210,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "filmform",
           "research_tier": "core",
@@ -1256,7 +1225,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "frim-stockholm",
           "research_tier": "core",
@@ -1331,9 +1302,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "startskott-stockholm",
           "research_tier": "core",
@@ -1348,7 +1317,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -1411,10 +1382,9 @@
         }
       ]
     ],
-    "actionable_count": 41,
+    "actionable_count": 40,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
-      "fotografiska",
       "mdt",
       "weld",
       "dansens-hus",
@@ -1458,21 +1428,6 @@
     ],
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
-      {
-        "source_id": "fotografiska",
-        "research_tier": "core",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-        "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
       {
         "source_id": "weld",
         "research_tier": "core",
@@ -2086,12 +2041,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "3235f148c25b8607940678aaa1e732cc6263f0bc4dc23ee79842301f66660af4",
+  "draft_sha256": "fcbcb003d31127f2242f024bfab416c46e2bcf9ab3e5fd8cd108e876deb0f458",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-10T16:43:52.814567+00:00",
+  "generated_at": "2026-12-10T19:44:13.123843+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/008-2026-12-13-to-2026-12-26/kontrar/20261210-174307-full-window.json"
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/20261210-204250-full-window.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -2099,6 +2054,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-10T16:43:52.814567+00:00",
+  "closure_since": "2026-12-10T19:44:13.123843+00:00",
   "stalled": false
 }

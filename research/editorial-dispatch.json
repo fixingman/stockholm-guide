@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-10T16:43:52.814567+00:00",
-  "draft_blob_sha": "c9089f2b23fc86c190eaca0d3f5c96900a1de66e",
+  "generated_at": "2026-12-10T19:44:13.123843+00:00",
+  "draft_blob_sha": "8b6adeed76d6819168032b94f5f6f8c2470d26ac",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 3,
+  "reviewed_count": 4,
   "registered_count": 44,
-  "pending_count": 41,
-  "actionable_count": 41,
+  "pending_count": 40,
+  "actionable_count": 40,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -42,28 +42,6 @@
     }
   ],
   "jobs": [
-    {
-      "source_id": "fotografiska",
-      "official_url": "https://stockholm.fotografiska.com/en/events",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://stockholm.fotografiska.com/en/events",
-      "discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/"
-    },
     {
       "source_id": "weld",
       "official_url": "https://www.weld.se/",
@@ -107,6 +85,34 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/dansens-hus/"
+    },
+    {
+      "source_id": "kulturhuset",
+      "official_url": "https://kulturhusetstadsteatern.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://kulturhusetstadsteatern.se/",
+      "discovery_urls": [
+        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/kulturhuset/"
     }
   ],
   "publication_minimum_met": false,
@@ -114,7 +120,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 10,
+    "pool_count": 17,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
