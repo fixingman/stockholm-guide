@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from evidence_pilot import digest, persist, read_record, reusable, urls_for
+from evidence_pilot import digest, persist, read_record, reusable, urls_for, capture_targets, DETAIL_URLS
 
 class PilotTests(unittest.TestCase):
     def setUp(self):
@@ -33,6 +33,12 @@ class PilotTests(unittest.TestCase):
         p.write_text(p.read_text().replace("captured", "edited"))
         with self.assertRaises(ValueError):
             read_record(p)
+
+    def test_detail_targets_are_explicit_and_deduped(self):
+        row={"id":"fylkingen","official_calendar_url":self.url}
+        self.assertEqual(capture_targets(row),[self.url])
+        self.assertEqual(capture_targets(row,True),[self.url]+DETAIL_URLS["fylkingen"])
+        self.assertEqual(len(set(capture_targets(row,True))),len(capture_targets(row,True)))
 
     def test_all_configured_listings(self):
         row={"official_calendar_url":self.url,
