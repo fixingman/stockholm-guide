@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-10T15:22:09.627806+00:00",
-  "draft_blob_sha": "6f7e444ca909acfaf6ac7b91fcdfb9d816b9137a",
+  "generated_at": "2026-12-10T16:43:52.814567+00:00",
+  "draft_blob_sha": "c9089f2b23fc86c190eaca0d3f5c96900a1de66e",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 2,
+  "reviewed_count": 3,
   "registered_count": 44,
-  "pending_count": 42,
-  "actionable_count": 42,
+  "pending_count": 41,
+  "actionable_count": 41,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -65,28 +65,6 @@
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/"
     },
     {
-      "source_id": "kontrar",
-      "official_url": "https://kontrar.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://kontrar.se/",
-      "discovery_urls": [
-        "https://kontrar.se/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://kontrar.se/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/kontrar/"
-    },
-    {
       "source_id": "weld",
       "official_url": "https://www.weld.se/",
       "job_type": "research",
@@ -107,6 +85,28 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/weld/"
+    },
+    {
+      "source_id": "dansens-hus",
+      "official_url": "https://dansenshus.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://dansenshus.se/",
+      "discovery_urls": [
+        "https://dansenshus.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://dansenshus.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/dansens-hus/"
     }
   ],
   "publication_minimum_met": false,
@@ -114,7 +114,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 9,
+    "pool_count": 10,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
