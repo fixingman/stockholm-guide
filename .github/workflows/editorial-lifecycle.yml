@@ -11,6 +11,8 @@ on:
       - edition_lifecycle.py
       - editorial_checkpoint.py
       - editorial_dispatch.py
+      - editorial_evidence.py
+      - test_editorial_evidence.py
       - test_editorial_dispatch.py
       - editorial_pool_audit.py
       - test_editorial_pool_audit.py
@@ -28,6 +30,8 @@ on:
       - edition_lifecycle.py
       - editorial_checkpoint.py
       - editorial_dispatch.py
+      - editorial_evidence.py
+      - test_editorial_evidence.py
       - test_editorial_dispatch.py
       - editorial_pool_audit.py
       - test_editorial_pool_audit.py
@@ -49,7 +53,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue test_research_workpack test_editorial_checkpoint test_editorial_dispatch test_editorial_pool_audit test_source_coverage test_workflow_contract
+      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue test_research_workpack test_editorial_checkpoint test_editorial_dispatch test_editorial_pool_audit test_source_coverage test_workflow_contract test_editorial_evidence
   prepare:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: regression
@@ -130,3 +134,58 @@ jobs:
           done
           echo "::error::Queue refresh could not publish after five non-forced attempts"
           exit 1
+  public-evidence-prefetch:
+    # Non-editorial public-page collection, isolated from the canonical queue.
+    # This job never writes main, sends mail or authorizes a release.
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    concurrency:
+      group: stockholm-public-evidence-branch
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Plan against latest matching active scope and isolated evidence branch
+        id: evidence-plan
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin editorial-evidence
+          git worktree add --detach /tmp/stockholm-page-evidence FETCH_HEAD
+          result=$(python3 editorial_evidence.py --worktree /tmp/stockholm-page-evidence --plan)
+          printf '%s\n' "$result"
+          if [[ "$result" == PREFETCH_NEEDED* ]]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install existing public browser extraction dependency only when needed
+        if: steps.evidence-plan.outputs.needed == 'true'
+        run: |
+          python3 -m pip install 'playwright>=1.55,<2'
+          python3 -m playwright install --with-deps chromium
+      - name: Persist public page evidence incrementally on separate branch
+        if: steps.evidence-plan.outputs.needed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C /tmp/stockholm-page-evidence config user.name "Stockholm Guide public evidence"
+          git -C /tmp/stockholm-page-evidence config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 editorial_evidence.py --worktree /tmp/stockholm-page-evidence --sources 6 --details 6
+      - name: Retain public observations on failure for diagnosis
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: public-evidence-diagnostic
+          path: /tmp/stockholm-page-evidence/research/page-evidence/
+          if-no-files-found: ignore
+          retention-days: 7
