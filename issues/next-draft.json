@@ -374,6 +374,32 @@
         "event_status": "scheduled",
         "booking_status": "required_unverified"
       }
+    },
+    {
+      "source_id": "weld",
+      "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+      "title": "Långtifrån var det en Ö – Anna Pehrsson",
+      "dates": "18 & 19 Dec · 19:00–20:00",
+      "venue": "Weld, Norrtullsgatan 7, Stockholm",
+      "price": "SEK 140 standard / 100 student",
+      "description": "A contemporary dance premiere exploring the relationship between the fleeting body and the geological timescales of stone, performed by Hana Erdman and Jade Stenhuijs.",
+      "booking": "Reserve through Weld's official booking site; ticket stock not independently verified.",
+      "sessions": [
+        {
+          "event_start": "2026-12-18T19:00:00+01:00",
+          "session_end": "2026-12-18T20:00:00+01:00"
+        },
+        {
+          "event_start": "2026-12-19T19:00:00+01:00",
+          "session_end": "2026-12-19T20:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+        "checked_at": "2026-12-10T22:41:46+01:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
     }
   ],
   "unavailable": [],
@@ -528,6 +554,37 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Immutable browser captures at commit 40b3cb4152aba579cd22f1d861506db2bc15dc28 are untruncated and show no expansion controls on the relevant calendar/category/current exhibition listings. Dated calendar jumps from 19 to 31 December. Five current exhibitions independently re-opened (two via Swedish organizer alternatives); recurring programmes and targeted tour explicitly reconciled. Official admission page reviewed. No additional event category or relevant candidate remained unresolved."
         }
+      },
+      {
+        "source_id": "weld",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-10T22:41:46+01:00",
+        "checked_urls": [
+          "https://www.weld.se/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://book.weld.se/",
+          "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+          "https://book.weld.se/e/langt-ifran-var-det-en-o-anna-pehrsson/",
+          "https://book.weld.se/e/langt-ifran-var-det-en-o-anna-pehrsson-2/"
+        ],
+        "candidate_urls": [
+          "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/"
+        ],
+        "finding": "One distinct qualifying performance with two confirmed sessions in the 13–26 December window. The entire autumn programme and December booking index corroborate the homepage's chronology.",
+        "reviewer": "ChatGPT editorial worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://www.weld.se/",
+            "https://www.weld.se/program/weld-autumn-2026/sv/",
+            "https://book.weld.se/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Full autumn programme ends with the December 18–19 premiere, preceding event December 4–6; homepage's next entry is January 8–10 and official December booking index lists exactly both performances. No further programme pagination."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -632,6 +689,12 @@
         "title": "Nils Petter Löfstedt — The Unmeasurable",
         "url": "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "weld",
+        "title": "Långtifrån var det en Ö – Anna Pehrsson",
+        "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -730,6 +793,20 @@
           "https://stockholm.fotografiska.com/en/visit"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/20261210-204250-full-window.json"
+      },
+      {
+        "source_id": "weld",
+        "checked_at": "2026-12-10T22:41:46+01:00",
+        "finding": "Homepage has upcoming entries December 18+19 and January 8–10. Full autumn 2026 programme ends with Anna Pehrsson's premiere December 18+19, preceding entry Nemeton December 4–6 outside window. The linked organizer booking index lists exactly the two December performances, and both session pages were reviewed.",
+        "candidate_urls": [
+          "https://www.weld.se/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://book.weld.se/",
+          "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+          "https://book.weld.se/e/langt-ifran-var-det-en-o-anna-pehrsson/",
+          "https://book.weld.se/e/langt-ifran-var-det-en-o-anna-pehrsson-2/"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/weld/20261210-224146-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -780,6 +857,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/weld/20261210-224146-full-window.json": {
+        "sha256": "47015ca37871e6c8d9154caa00372a5dd2ec4c3463cae11cc553ecba2e248acb",
+        "source_id": "weld",
+        "checked_at": "2026-12-10T22:41:46+01:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -798,6 +883,10 @@
         "last_obstacle": ""
       },
       "fotografiska": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "weld": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -1057,6 +1146,36 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-10T20:42:50+01:00"
+      },
+      "weld": {
+        "checked_at": "2026-12-10T22:41:46+01:00",
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-26",
+        "listing_pages": [
+          "https://www.weld.se/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://book.weld.se/"
+        ],
+        "finding": "Homepage has upcoming entries December 18+19 and January 8–10. Full autumn 2026 programme ends with Anna Pehrsson's premiere December 18+19, preceding entry Nemeton December 4–6 outside window. The linked organizer booking index lists exactly the two December performances, and both session pages were reviewed.",
+        "leads": [
+          {
+            "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+            "finding": "Weld original performance page states Anna Pehrsson's premiere on 18 and 19 December at 19:00, Norrtullsgatan 7. Hana Erdman and Jade Stenhuijs dance; music includes William Basinski. Organizer booking link.",
+            "checked_at": "2026-12-10T22:41:46+01:00"
+          },
+          {
+            "url": "https://book.weld.se/e/langt-ifran-var-det-en-o-anna-pehrsson/",
+            "finding": "Official booking detail Friday December 18, 19:00–20:00; standard SEK 140, student SEK 100, booking form present; remaining stock not independently verified.",
+            "checked_at": "2026-12-10T22:41:46+01:00"
+          },
+          {
+            "url": "https://book.weld.se/e/langt-ifran-var-det-en-o-anna-pehrsson-2/",
+            "finding": "Official booking detail Saturday December 19, 19:00–20:00; standard SEK 140, student SEK 100, booking form present; remaining stock not independently verified.",
+            "checked_at": "2026-12-10T22:41:46+01:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-10T22:41:46+01:00"
       }
     }
   },

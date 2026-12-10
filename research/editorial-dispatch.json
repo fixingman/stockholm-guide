@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-10T19:44:13.123843+00:00",
-  "draft_blob_sha": "8b6adeed76d6819168032b94f5f6f8c2470d26ac",
+  "generated_at": "2026-12-10T21:42:27.193507+00:00",
+  "draft_blob_sha": "31abfcced1f3cdeae77acc2cd8b05268b7ae229b",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 4,
+  "reviewed_count": 5,
   "registered_count": 44,
-  "pending_count": 40,
-  "actionable_count": 40,
+  "pending_count": 39,
+  "actionable_count": 39,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -42,28 +42,6 @@
     }
   ],
   "jobs": [
-    {
-      "source_id": "weld",
-      "official_url": "https://www.weld.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.weld.se/",
-      "discovery_urls": [
-        "https://www.weld.se/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://www.weld.se/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/weld/"
-    },
     {
       "source_id": "dansens-hus",
       "official_url": "https://dansenshus.se/",
@@ -113,6 +91,28 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/kulturhuset/"
+    },
+    {
+      "source_id": "accelerator",
+      "official_url": "https://acceleratorsu.art/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://acceleratorsu.art/",
+      "discovery_urls": [
+        "https://acceleratorsu.art/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://acceleratorsu.art/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/accelerator/"
     }
   ],
   "publication_minimum_met": false,
@@ -120,7 +120,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 17,
+    "pool_count": 18,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
