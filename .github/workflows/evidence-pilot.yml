@@ -16,7 +16,7 @@ jobs:
   collect-resume:
     if: github.ref == 'refs/heads/experiment/008-durable-evidence-pilot'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
         with:
@@ -42,15 +42,19 @@ jobs:
           git fetch origin experiment/008-durable-evidence-pilot
           git reset --hard FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$(cat /tmp/first-commit)"
-          python evidence_pilot.py
+          python evidence_pilot.py --details
           git diff --exit-code --diff-filter=MD "$(cat /tmp/first-commit)" HEAD -- research/evidence-pilot/
           python - <<'PY'
-          from evidence_pilot import ROOT, IDS, read_record
+          from evidence_pilot import ROOT, IDS, DETAIL_URLS, read_record
           records = [read_record(p) for p in ROOT.rglob("*.json")]
           attempted = {r["source_id"] for r in records}
           captured = {r["source_id"] for r in records if r["status"] == "captured"}
           assert set(IDS) == attempted, (IDS, attempted)
           assert all(not r["coverage_complete"] for r in records)
+          expected_details = {(sid,url) for sid,urls in DETAIL_URLS.items() for url in urls}
+          observed_details = {(r["source_id"],r["url"]) for r in records if (r["source_id"],r["url"]) in expected_details}
+          assert expected_details == observed_details, sorted(expected_details-observed_details)
+          print("DETAIL TARGETS:", len(observed_details), "captured:", sum(r["status"]=="captured" and (r["source_id"],r["url"]) in expected_details for r in records))
           print("RAW EVIDENCE:",len(records), "attempted:",sorted(attempted),
                 "captured:",sorted(captured), "editorial closures: 0")
           PY
