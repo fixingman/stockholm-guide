@@ -503,6 +503,30 @@
         "event_status": "scheduled",
         "booking_status": "not_required"
       }
+    },
+    {
+      "source_id": "fargfabriken",
+      "url": "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/",
+      "title": "Architectures of Governance — Architecture as Witness",
+      "dates": "14 Dec · 13:00–16:30 (public preview and forum)",
+      "venue": "Färgfabriken, top floor, Lövholmsbrinken 1, Stockholm",
+      "price": "Price not published on organizer pages",
+      "description": "A KTH architecture studio presents investigations of housing neglect in Stockholm, using models, drawings and research to consider accountability, stewardship and repair; student presentations followed by a public forum in English.",
+      "booking": "Public preview and forum; organizer does not state registration terms or price. The 15 December studio review is not included because public access is not explicit.",
+      "event_start": "2026-12-14T13:00:00+01:00",
+      "event_end": "2026-12-14T16:30:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-14T13:00:00+01:00",
+          "session_end": "2026-12-14T16:30:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/",
+        "checked_at": "2026-12-10T23:12:15+01:00",
+        "event_status": "scheduled",
+        "booking_status": "unknown"
+      }
     }
   ],
   "unavailable": [],
@@ -761,6 +785,39 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Browser evidence bundle 3a2c302801c983a489db67274020c58b49ae50d9 lists two current exhibitions and calendar. Original calendar page 1 crosses from December 13 to January 16 and page 2 contains only Jan/Feb dates; page 2 of 2. Original details and venue holiday hours reconcile all overlaps; temporary 13 Dec last-open-day is distinct from 14 Feb exhibition end."
         }
+      },
+      {
+        "source_id": "fargfabriken",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-10T23:12:15+01:00",
+        "checked_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/sv/pa-gang/",
+          "https://fargfabrikenevenemang.se/",
+          "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/",
+          "https://fargfabriken.se/en/pa-gang/architectures-of-governance-3/",
+          "https://arcofgov.org/",
+          "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
+          "https://fargfabriken.se/sv/lokal/"
+        ],
+        "candidate_urls": [
+          "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/"
+        ],
+        "finding": "One overlapping gallery programme, Monday public forum confirmed. Tuesday review with invited reviewers not independently confirmed for general public; excluded as a separate session. The next two gallery exhibitions open in 2027; the triennial is April 2027. Independent venue organization showed only dated out-of-window markets and private hire. No further in-window gallery lead.",
+        "reviewer": "ChatGPT editorial worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://fargfabriken.se/",
+            "https://fargfabriken.se/sv/pa-gang/",
+            "https://fargfabrikenevenemang.se/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Immutable root observation ef6995dc28f4bc350e2f48058a1ef6b9246bd67f corroborated by the full unfiltered current official gallery listing showing 14–15 Dec followed by 30 Jan and 4 Sep 2027. All overlapping programme details reconciled; no next page. Separate venue organization homepage checked as supplemental source; Notion links for earlier markets inaccessible, not used as evidence."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -894,6 +951,12 @@
         "source_id": "accelerator",
         "title": "Desire Paths",
         "url": "https://acceleratorsu.art/evenemang/desire-paths-2/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "fargfabriken",
+        "title": "Architectures of Governance — Architecture as Witness",
+        "url": "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/",
         "verification_status": "verified_eligible"
       }
     ],
@@ -1040,6 +1103,22 @@
           "https://acceleratorsu.art/evenemang/15-min-intro-lucia-helgen/"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/accelerator/20261210-230931-full-window.json"
+      },
+      {
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-10T23:12:15+01:00",
+        "finding": "Complete official unfiltered current gallery programme and homepage reconcile one in-window programme, the KTH studio's public forum on Dec 14. Tuesday studio review has no distinct confirmed general-public admission and is not included as a public session. Other exhibitions start in 2027. Separate venue-hire organizer lists only earlier dated markets and private hire.",
+        "candidate_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/sv/pa-gang/",
+          "https://fargfabrikenevenemang.se/",
+          "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/",
+          "https://fargfabriken.se/en/pa-gang/architectures-of-governance-3/",
+          "https://arcofgov.org/",
+          "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
+          "https://fargfabriken.se/sv/lokal/"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/fargfabriken/20261210-231215-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1114,6 +1193,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/fargfabriken/20261210-231215-full-window.json": {
+        "sha256": "1f0e71932cede52f862861817ee996055b879c04259e04601e018b7a55f54868",
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-10T23:12:15+01:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1144,6 +1231,10 @@
         "last_obstacle": ""
       },
       "accelerator": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "fargfabriken": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -1539,6 +1630,61 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-10T23:09:31+01:00"
+      },
+      "fargfabriken": {
+        "checked_at": "2026-12-10T23:12:15+01:00",
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-26",
+        "listing_pages": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/sv/pa-gang/",
+          "https://fargfabrikenevenemang.se/"
+        ],
+        "finding": "Complete official unfiltered current gallery programme and homepage reconcile one in-window programme, the KTH studio's public forum on Dec 14. Tuesday studio review has no distinct confirmed general-public admission and is not included as a public session. Other exhibitions start in 2027. Separate venue-hire organizer lists only earlier dated markets and private hire.",
+        "leads": [
+          {
+            "url": "https://fargfabriken.se/",
+            "checked_at": "2026-12-10T21:51:28.497261+00:00",
+            "finding": "Saved public homepage shows the only December listing Architectures of Governance on 14–15 December; next exhibition opening 30 January 2027, later Meira Ahmemulić opening September 2027."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/pa-gang/",
+            "checked_at": "2026-12-10T23:12:15+01:00",
+            "finding": "Unfiltered current exhibitions and activities listing contains exactly three entries: Architectures of Governance December 14–15, Vinícius dos Santos January 30–March 14 2027, and Meira Ahmemulić September–November 2027; no expansion control."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/pa-gang/architectures-of-governance-2/",
+            "checked_at": "2026-12-10T23:12:15+01:00",
+            "finding": "Monday Dec 14 13:00–16:30 open preview and public forum, top floor, English-language KTH architecture studio presentations about housing neglect and public responsibility. Tuesday Dec 15 09:30–16:00 studio review with invited reviewers; general admission for that day not explicitly confirmed. Price and reservation terms not published."
+          },
+          {
+            "url": "https://fargfabriken.se/en/pa-gang/architectures-of-governance-3/",
+            "checked_at": "2026-12-10T23:12:15+01:00",
+            "finding": "English organizer counterpart confirms Monday public forum schedule and distinguishes Tuesday studio review with invited reviewers. Neither entry specifies a price or reservation requirement."
+          },
+          {
+            "url": "https://arcofgov.org/",
+            "checked_at": "2026-12-10T23:12:15+01:00",
+            "finding": "KTH studio's linked website corroborates Färgfabriken's event and themes; it does not add explicit public access for the Tuesday studio review."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
+            "checked_at": "2026-12-10T21:51:37.766616+00:00",
+            "finding": "Triennial main exhibition April 17–June 20 2027, opening April 15–16; listed preparatory workshop series ends Dec 9, outside issue."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/lokal/",
+            "checked_at": "2026-12-10T21:51:33.459262+00:00",
+            "finding": "Venue rental and separate event organization, not a calendar of public gallery events. Linked organizer has independent markets."
+          },
+          {
+            "url": "https://fargfabrikenevenemang.se/",
+            "checked_at": "2026-12-10T23:12:15+01:00",
+            "finding": "Separate event organization homepage shows Christmas market Dec 5–6 and autumn flea market Nov 8; remaining December offers private venue hire. Linked market and flea-market Notion pages were inaccessible via web retrieval; no dated in-window lead was found on the actual organizer homepage."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-10T23:12:15+01:00"
       }
     }
   },

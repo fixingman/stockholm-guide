@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-10T22:11:30.400554+00:00",
-  "draft_blob_sha": "99b0bfc3533317131e67b9d37a67ff65cd6118af",
+  "generated_at": "2026-12-10T22:13:00.501099+00:00",
+  "draft_blob_sha": "45942f313623fbc8b71bd08831d1126b6f8df269",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 7,
+  "reviewed_count": 8,
   "registered_count": 44,
-  "pending_count": 37,
-  "actionable_count": 37,
+  "pending_count": 36,
+  "actionable_count": 36,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -93,26 +93,26 @@
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/"
     },
     {
-      "source_id": "fargfabriken",
-      "official_url": "https://fargfabriken.se/",
+      "source_id": "sound-of-stockholm",
+      "official_url": "https://soundofstockholm.se/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://fargfabriken.se/",
+      "first_page_url": "https://soundofstockholm.se/",
       "discovery_urls": [
-        "https://fargfabriken.se/"
+        "https://soundofstockholm.se/"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "unexamined_discovery_urls": [
-        "https://fargfabriken.se/"
+        "https://soundofstockholm.se/"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Preserve Färgfabriken as a recurring source. Scan exhibitions, installations, talks and programmed special events every week in addition to the wider aggregator pass; verify dates and booking on original Färgfabriken pages.",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fargfabriken/"
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/sound-of-stockholm/"
     }
   ],
   "publication_minimum_met": false,
@@ -120,7 +120,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 22,
+    "pool_count": 23,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
