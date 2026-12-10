@@ -1,10 +1,13 @@
+import contextlib
+import io
+from unittest.mock import patch
 import hashlib
 import json
 import tempfile
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
-from edition_lifecycle import prepare, observe, window, scope_snapshot, classify_rejections
+from edition_lifecycle import prepare, observe, window, scope_snapshot, classify_rejections, main
 
 class LifecycleTests(unittest.TestCase):
     def setUp(self):
@@ -69,6 +72,44 @@ class LifecycleTests(unittest.TestCase):
         self.assertNotEqual(fresh["draft_sha256"],result["draft_sha256"])
         self.assertEqual(fresh["registry_sha256"],hashlib.sha256(self.registry.read_bytes()).hexdigest())
         self.assertEqual(fresh["queue"]["actionable_count"],1)
+
+    def test_dec10_recovery_cli_initializes_and_repeat_preserves_progress(self):
+        # A late trigger runs the real CLI; no hand-written Issue 008 payload.
+        old = json.loads(self.old_bytes)
+        old.update(issue_number="007", window_start="2026-12-06",
+                   window_end="2026-12-19", release_mode="production")
+        self.draft.write_text(json.dumps(old))
+        self.current.write_text(json.dumps(old))
+        current_bytes = self.current.read_bytes()
+        old_bytes = self.draft.read_bytes()
+        def execute(clock):
+            with patch("sys.argv", ["edition_lifecycle.py", "--root", str(self.root), "--now", clock]):
+                with contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(main(), 0)
+        execute("2026-12-10T12:15:00+01:00")
+        draft = json.loads(self.draft.read_text())
+        self.assertEqual(draft["issue_number"], "008")
+        self.assertEqual(draft["research_coverage"]["source_scans"], [])
+        self.assertEqual(draft["top3"], [])
+        archive = self.root / "issues/archive/issue-007-2026-12-06-to-2026-12-19.json"
+        self.assertEqual(archive.read_bytes(), old_bytes)
+        for path in ("editorial-scope.json", "editorial-work-queue.json", "editorial-dispatch.json"):
+            record = json.loads((self.root / "research" / path).read_text())
+            self.assertEqual(record["window_start"], "2026-12-13")
+            self.assertEqual(record["window_end"], "2026-12-26")
+            self.assertEqual(record["action"], "INITIALIZED")
+        # An independent retry must resume without wiping new same-week work.
+        draft["review_progress"]["index_checks"]["test"] = {"finding": "saved partial evidence"}
+        self.draft.write_text(json.dumps(draft))
+        saved = self.draft.read_bytes()
+        execute("2026-12-10T12:16:00+01:00")
+        self.assertEqual(self.draft.read_bytes(), saved)
+        self.assertEqual(archive.read_bytes(), old_bytes)
+        self.assertEqual(self.current.read_bytes(), current_bytes)
+        dispatch = json.loads((self.root / "research/editorial-dispatch.json").read_text())
+        self.assertEqual(dispatch["issue_number"], "008")
+        self.assertEqual(dispatch["action"], "RESUME")
+        self.assertEqual(dispatch["draft_blob_sha"], hashlib.sha1(b"blob " + str(len(saved)).encode() + b"\x00" + saved).hexdigest())
 
     def test_archive_collision(self):
         path=self.root/"issues/archive/issue-006-2026-11-29-to-2026-12-12.json"

@@ -5,6 +5,8 @@ on:
       - issues/next-draft.json
       - issues/owner-rehearsal-history.json
       - 'research/checkpoints/**'
+      # Independent scheduled worker/audit can wake this same lifecycle by push.
+      - 'research/lifecycle-recovery/**'
       - discovery_sources.json
       - edition_lifecycle.py
       - editorial_checkpoint.py
@@ -14,6 +16,7 @@ on:
       - test_editorial_pool_audit.py
       - test_editorial_checkpoint.py
       - test_edition_lifecycle.py
+      - test_workflow_contract.py
       - test_editorial_queue.py
       - editorial_queue.py
       - research_workpack.py
@@ -30,6 +33,7 @@ on:
       - test_editorial_pool_audit.py
       - test_editorial_checkpoint.py
       - test_edition_lifecycle.py
+      - test_workflow_contract.py
       - editorial_queue.py
       - research_workpack.py
       - test_research_workpack.py
@@ -45,7 +49,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue test_research_workpack test_editorial_checkpoint test_editorial_dispatch test_editorial_pool_audit test_source_coverage
+      - run: python3 -m unittest -v test_edition_lifecycle test_editorial_queue test_research_workpack test_editorial_checkpoint test_editorial_dispatch test_editorial_pool_audit test_source_coverage test_workflow_contract
   prepare:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: regression

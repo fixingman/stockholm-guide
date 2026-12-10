@@ -28,14 +28,34 @@ def bash_blocks(path):
 
 class ReleaseWorkflowTests(unittest.TestCase):
     def test_every_multiline_bash_step_parses(self):
-        for name in ("source-sweep.yml", "newsletter-watchdog.yml", "weekly-release-gate.yml", "release-handoff-smoke.yml", "owner-handoff-runtime.yml", "pages.yml", "e2e-test-email.yml"):
+        for name in ("source-sweep.yml", "newsletter-watchdog.yml", "editorial-lifecycle.yml", "weekly-release-gate.yml", "release-handoff-smoke.yml", "owner-handoff-runtime.yml", "pages.yml", "e2e-test-email.yml"):
             path = ROOT / ".github/workflows" / name
             scripts = bash_blocks(path)
-            self.assertGreaterEqual(len(scripts), 1 if name == "owner-handoff-runtime.yml" else 2, name)
+            self.assertGreaterEqual(len(scripts), 1 if name in ("owner-handoff-runtime.yml", "editorial-lifecycle.yml") else 2, name)
             for i, script in enumerate(scripts):
                 run = subprocess.run(["bash", "-n"], input=script, text=True,
                                      capture_output=True, check=False)
                 self.assertEqual(run.returncode, 0, f"{name} block {i}: {run.stderr}")
+
+    def test_lifecycle_recovery_uses_existing_serialized_no_email_prepare(self):
+        text = (ROOT / ".github/workflows/editorial-lifecycle.yml").read_text()
+        push = text.split("  push:", 1)[1].split("  pull_request:", 1)[0]
+        self.assertIn("- 'research/lifecycle-recovery/**'", push)
+        self.assertIn("cron: '17 * * * 0,4,5,6'", text)
+        self.assertIn("test_workflow_contract", text.split("  prepare:", 1)[0])
+        self.assertIn("needs: regression", text)
+        self.assertIn("github.ref == 'refs/heads/main'", text)
+        self.assertIn("group: stockholm-editorial-lifecycle", text)
+        self.assertIn("cancel-in-progress: false", text)
+        self.assertIn("python3 edition_lifecycle.py", text)
+        self.assertIn("git reset --hard origin/main", text)
+        self.assertIn("git push origin HEAD:main", text)
+        self.assertNotIn("--force", text)
+        self.assertNotIn("gmail", text.lower())
+        self.assertNotIn("smtp", text.lower())
+        self.assertNotIn("release_authorization.py", text)
+        add_lines = [line for line in text.splitlines() if "git add " in line]
+        self.assertFalse(any("current.json" in line for line in add_lines))
 
     def test_failure_notification_is_separate_from_private_subscriber_send(self):
         text = (ROOT / ".github/workflows/newsletter-watchdog.yml").read_text()
