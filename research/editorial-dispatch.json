@@ -1,18 +1,18 @@
 {
-  "issue_number": "007",
-  "window_start": "2026-12-06",
-  "window_end": "2026-12-19",
-  "action": "RESUME",
-  "planned_publication": "2026-12-06T09:00:00+01:00",
-  "active_until": "2026-12-07T00:00:00+01:00",
-  "generated_at": "2026-12-06T22:55:27.921456+00:00",
-  "draft_blob_sha": "e55c8941f349381429321d1d01f1a9f2640b6dbf",
-  "current_window_start": "2026-11-29",
-  "current_window_end": "2026-12-12",
-  "reviewed_count": 33,
+  "issue_number": "008",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-26",
+  "action": "INITIALIZED",
+  "planned_publication": "2026-12-13T09:00:00+01:00",
+  "active_until": "2026-12-14T00:00:00+01:00",
+  "generated_at": "2026-12-10T11:07:10.616075+00:00",
+  "draft_blob_sha": "cd83e4a83b8a732e34077fe386bafd5a2674d210",
+  "current_window_start": "2026-12-06",
+  "current_window_end": "2026-12-19",
+  "reviewed_count": 0,
   "registered_count": 44,
-  "pending_count": 11,
-  "actionable_count": 7,
+  "pending_count": 44,
+  "actionable_count": 44,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -39,99 +39,90 @@
       "source_id": "eken-marknad",
       "research_tier": "retired",
       "reason": "retired"
-    },
-    {
-      "source_id": "mdt",
-      "research_tier": "fallback",
-      "reason": "documented blocked_after_retry; retry next issue"
-    },
-    {
-      "source_id": "konstrhall-c",
-      "research_tier": "fallback",
-      "reason": "documented blocked_after_retry; retry next issue"
-    },
-    {
-      "source_id": "richter-holtermann",
-      "research_tier": "fallback",
-      "reason": "documented blocked_after_retry; retry next issue"
-    },
-    {
-      "source_id": "opi-lab",
-      "research_tier": "fallback",
-      "reason": "documented blocked_after_retry; retry next issue"
     }
   ],
   "jobs": [
     {
-      "source_id": "tickster-stockholm",
-      "official_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-      "first_page_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+      "source_id": "reimersholme-hotel",
+      "official_url": "https://reimersholmehotel.se/evenemang/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://reimersholmehotel.se/evenemang/",
       "discovery_urls": [
-        "https://www.tickster.com/se/sv/events/in/stockholm"
+        "https://reimersholmehotel.se/evenemang/",
+        "https://reimersholmehotel.se/en/upcoming-events/",
+        "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
       ],
-      "saved_lead": {
-        "url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "finding": "Browser captured listing page 1/15; 16 dated event detail anchors. See isolated evidence branch research/browser-evidence-007/tickster.json.",
-        "checked_at": "2026-12-06T16:56:11.486002+00:00"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 3,
-      "remaining_urls": [
-        "https://www.tickster.com/se/sv/events/in/stockholm",
-        "https://www.tickster.com/se/sv/events/in/stockholm?skip=32&sort=eventstart&take=16",
-        "https://www.tickster.com/se/sv/events/in/stockholm?skip=16&sort=eventstart&take=16"
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://reimersholmehotel.se/evenemang/",
+        "https://reimersholmehotel.se/en/upcoming-events/",
+        "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
       ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Check at each weekly discovery cycle, across the full rolling 14-day window. Use the official event detail page for title, year, start/doors, venue, price and booking, and use Tickster as supplementary ticketing evidence. Do not assume listed tickets mean remaining stock. Avoid flooding a single issue with the same organizer; select distinctive relevant experiences. Do not recycle an event after its date passes.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/tickster-stockholm/"
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/reimersholme-hotel/"
     },
     {
-      "source_id": "nattljud",
-      "official_url": "https://nattljud.se/en",
-      "first_page_url": "https://nattljud.se/en",
+      "source_id": "fylkingen",
+      "official_url": "https://www.fylkingen.se/en/events",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.fylkingen.se/en/events",
       "discovery_urls": [
-        "https://nattljud.se/en"
+        "https://www.fylkingen.se/en/events"
       ],
-      "saved_lead": {
-        "url": "https://nattljud.se/en",
-        "finding": "December count now 497; month link and From/To selectors visible. Current page is not full-window inventory.",
-        "checked_at": "2026-12-06T16:47:45.959Z"
-      },
-      "saved_checked_at": "2026-12-04T13:50:07+01:00",
-      "unresolved_count": 3,
-      "remaining_urls": [
-        "https://nattljud.se/en",
-        "https://nattljud.se/en?from=2026-12-01&to=2026-12-31",
-        "https://nattljud.se/en?from=2026-12-13&to=2026-12-19"
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://www.fylkingen.se/en/events"
       ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/nattljud/"
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fylkingen/"
     },
     {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
-      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
+      "source_id": "fotografiska",
+      "official_url": "https://stockholm.fotografiska.com/en/events",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://stockholm.fotografiska.com/en/events",
       "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/"
+        "https://stockholm.fotografiska.com/en/events"
       ],
-      "saved_lead": {
-        "url": "https://kulturhusetstadsteatern.se/kalender",
-        "checked_at": "2026-12-06T17:40:18.665Z",
-        "finding": "Calendar shell contains no dated rows in retrieved text"
-      },
-      "saved_checked_at": "2026-12-04T13:42:58+01:00",
-      "unresolved_count": 4,
-      "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter"
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://stockholm.fotografiska.com/en/events"
       ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/007-2026-12-06-to-2026-12-19/kulturhuset/"
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/"
     }
   ],
-  "publication_minimum_met": true,
-  "pool_audit_ok": true,
-  "pool_audit_errors": [],
+  "publication_minimum_met": false,
+  "pool_audit_ok": false,
+  "pool_audit_errors": [
+    "Missing nonempty research_coverage.eligible_verified_events: source scans alone are not an event pool"
+  ],
+  "ranking": {
+    "ranked_count": 0,
+    "pool_count": 0,
+    "ok": true
+  },
+  "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
   "note": "One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."
 }
