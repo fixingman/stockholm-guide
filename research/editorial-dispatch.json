@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-10T15:16:39.843709+00:00",
-  "draft_blob_sha": "d935c53fe6228b66dacf67358193c253955d3792",
+  "generated_at": "2026-12-10T15:20:22.205143+00:00",
+  "draft_blob_sha": "15c900096790386d973e89a8df3eb18d8f3d11fa",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 0,
+  "reviewed_count": 1,
   "registered_count": 44,
-  "pending_count": 44,
-  "actionable_count": 44,
+  "pending_count": 43,
+  "actionable_count": 43,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -43,28 +43,6 @@
   ],
   "jobs": [
     {
-      "source_id": "fotografiska",
-      "official_url": "https://stockholm.fotografiska.com/en/events",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://stockholm.fotografiska.com/en/events",
-      "discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/"
-    },
-    {
       "source_id": "reimersholme-hotel",
       "official_url": "https://reimersholmehotel.se/evenemang/",
       "job_type": "research",
@@ -91,37 +69,57 @@
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/reimersholme-hotel/"
     },
     {
-      "source_id": "fylkingen",
-      "official_url": "https://www.fylkingen.se/en/events",
+      "source_id": "fotografiska",
+      "official_url": "https://stockholm.fotografiska.com/en/events",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://www.fylkingen.se/en/events/simpleton",
+      "first_page_url": "https://stockholm.fotografiska.com/en/events",
       "discovery_urls": [
-        "https://www.fylkingen.se/en/events"
+        "https://stockholm.fotografiska.com/en/events"
       ],
       "saved_lead": null,
-      "saved_checked_at": "2026-12-10T16:15:58+01:00",
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "Simpleton listing 18 December 18:30 free; its English organizer detail URL was inaccessible via web retrieval. Try public browser capture or organizer language alternative; verify event facts and selection before source closure.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.fylkingen.se/en/events/simpleton"
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://stockholm.fotografiska.com/en/events"
       ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fylkingen/"
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/fotografiska/"
+    },
+    {
+      "source_id": "kontrar",
+      "official_url": "https://kontrar.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://kontrar.se/",
+      "discovery_urls": [
+        "https://kontrar.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://kontrar.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/kontrar/"
     }
   ],
   "publication_minimum_met": false,
-  "pool_audit_ok": false,
-  "pool_audit_errors": [
-    "Missing nonempty research_coverage.eligible_verified_events: source scans alone are not an event pool"
-  ],
+  "pool_audit_ok": true,
+  "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 0,
-    "ok": true
+    "pool_count": 4,
+    "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
   "note": "One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."
