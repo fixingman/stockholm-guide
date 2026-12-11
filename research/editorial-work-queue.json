@@ -12,9 +12,9 @@
     "window_end": "2026-12-26",
     "stage": "REVIEW",
     "registry_count": 44,
-    "reviewed_count": 8,
+    "reviewed_count": 9,
     "blocked_count": 0,
-    "pending_count": 36,
+    "pending_count": 35,
     "historical_registry_count": 49,
     "policy_deferred_count": 5,
     "policy_deferred_sources": [
@@ -52,7 +52,8 @@
       "weld",
       "dansens-hus",
       "accelerator",
-      "fargfabriken"
+      "fargfabriken",
+      "sound-of-stockholm"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -85,21 +86,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "sound-of-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://soundofstockholm.se/",
-        "discovery_urls": [
-          "https://soundofstockholm.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sound-of-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -641,21 +627,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "sound-of-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://soundofstockholm.se/",
-        "discovery_urls": [
-          "https://soundofstockholm.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sound-of-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -699,6 +670,21 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       }
     ],
     "research_waves": [
@@ -732,21 +718,6 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "sound-of-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://soundofstockholm.se/",
-          "discovery_urls": [
-            "https://soundofstockholm.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/sound-of-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -795,9 +766,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "mint",
           "research_tier": "core",
@@ -812,7 +781,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "lumen-project",
           "research_tier": "core",
@@ -887,9 +858,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "luma-stockholm",
           "research_tier": "core",
@@ -907,7 +876,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "tickster-stockholm",
           "research_tier": "core",
@@ -985,9 +956,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "the-well-zone",
           "research_tier": "core",
@@ -1002,7 +971,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "sthlm-baile",
           "research_tier": "core",
@@ -1077,9 +1048,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "ronnells-antikvariat",
           "research_tier": "core",
@@ -1094,7 +1063,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "filmform",
           "research_tier": "core",
@@ -1169,9 +1140,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -1186,7 +1155,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "startskott-stockholm",
           "research_tier": "core",
@@ -1264,13 +1235,12 @@
         }
       ]
     ],
-    "actionable_count": 36,
+    "actionable_count": 35,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
       "kulturhuset",
       "bonniers-konsthall",
-      "sound-of-stockholm",
       "andētāg",
       "visit-stockholm",
       "konstrhall-c",
@@ -1335,21 +1305,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "sound-of-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://soundofstockholm.se/",
-        "discovery_urls": [
-          "https://soundofstockholm.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sound-of-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1859,17 +1814,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "ab0d856f950f8dd2ffc6144f555680ce7908c1e537fa234433547e5097a66356",
+  "draft_sha256": "0b2ec89ee8c883949940c7c78cf8be8aba30298542cc5dfa2f5f9420f5372cd1",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-11T07:37:59.896388+00:00",
+  "generated_at": "2026-12-11T08:49:00.641653+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/sound-of-stockholm/20261211-094826-full-window.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-11T07:37:59.896388+00:00",
+  "closure_since": "2026-12-11T08:49:00.641653+00:00",
   "stalled": false
 }
