@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-11T12:41:30.223728+00:00",
-  "draft_blob_sha": "93ae80aafd87d184a1bfdb49247859909d33fa6c",
+  "generated_at": "2026-12-11T14:48:24.734950+00:00",
+  "draft_blob_sha": "f029635e96e518b4174474b9b004b0ff7130dcc4",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
   "reviewed_count": 9,
@@ -43,6 +43,28 @@
   ],
   "jobs": [
     {
+      "source_id": "visit-stockholm",
+      "official_url": "https://www.visitstockholm.com/events/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.visitstockholm.com/events/",
+      "discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/visit-stockholm/"
+    },
+    {
       "source_id": "andētāg",
       "official_url": "https://www.andetag.museum/en/stockholm/",
       "job_type": "research",
@@ -76,56 +98,21 @@
         "https://bonnierskonsthall.se/"
       ],
       "saved_lead": null,
-      "saved_checked_at": null,
+      "saved_checked_at": "2026-12-11T15:47:43+01:00",
       "unexamined_discovery_urls": [
         "https://bonnierskonsthall.se/"
       ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
+      "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved.",
+      "priority_lane": "completion",
       "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
+      "unresolved_count": 3,
+      "remaining_urls": [
+        "https://bonnierskonsthall.se/en/",
+        "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+        "https://bonnierskonsthall.se/"
+      ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/"
-    },
-    {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://kulturhusetstadsteatern.se/",
-      "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/",
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-10T21:50:48.607345+00:00",
-      "unexamined_discovery_urls": [
-        "https://kulturhusetstadsteatern.se/",
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter"
-      ],
-      "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
-      "unresolved_count": 10,
-      "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/",
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter",
-        "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-        "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-        "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-        "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-        "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-        "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/kulturhuset/"
     }
   ],
   "publication_minimum_met": false,
