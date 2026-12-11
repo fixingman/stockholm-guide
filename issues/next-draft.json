@@ -840,6 +840,32 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Reviewed the complete dated schedule in immutable raw browser record a1bfef351d0fae2ce3b0e34de657c43968578195 (HTTP 200, no text truncation or pagination controls). All listed sessions precede December 13; no in-window candidates."
         }
+      },
+      {
+        "source_id": "lumen-project",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-11T08:50:17.174771+00:00",
+        "checked_urls": [
+          "https://lumenproject.se/events/",
+          "https://lumenproject.se/events/lumen-project-autumn-1511/",
+          "https://lumenproject.se/events/lumen-autumn/",
+          "https://lumenproject.se/events/lumen-project-spring-222/",
+          "https://lumenproject.se/events/lumen-project-winter-2112/"
+        ],
+        "candidate_urls": [],
+        "finding": "All three 2026 entries are past and the one explicitly upcoming event is February 28 2027; past December programme is 2025. No in-window event.",
+        "reviewer": "ChatGPT editorial worker",
+        "review_method": "public_browser",
+        "window_review": {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Immutable browser listing blob 93402366dd2d0b82fdfcafbfc4dc7046507d4c5f is untruncated, contains yearly sections 2027 to 2019, and has no pagination controls. All 2026 details read with original observation timestamps; the 27 non-prefetched links are not evidence of missing current events because current year entries and explicitly upcoming entry were reconciled against the complete listing."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1183,6 +1209,19 @@
           "https://bonnierskonsthall.se/en/event/en-timme-konst-122/"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/20261211-154743-english-alternative.json"
+      },
+      {
+        "source_id": "lumen-project",
+        "checked_at": "2026-12-11T08:50:17.174771+00:00",
+        "finding": "Reviewed the complete untruncated official event listing and all three 2026 event details from saved browser observations. Upcoming February 28 2027 lies after the issue; December 21 winter listing is a 2025 archive item. No qualifying dated event overlaps 13–26 December 2026.",
+        "candidate_urls": [
+          "https://lumenproject.se/events/",
+          "https://lumenproject.se/events/lumen-project-autumn-1511/",
+          "https://lumenproject.se/events/lumen-autumn/",
+          "https://lumenproject.se/events/lumen-project-spring-222/",
+          "https://lumenproject.se/events/lumen-project-winter-2112/"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/lumen-project/20261211-saved-085017-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1297,6 +1336,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/lumen-project/20261211-saved-085017-full-window.json": {
+        "sha256": "6a1573ca4cc1ee473652439002acdf974f157f779807e0f71ed0bf00acb99f36",
+        "source_id": "lumen-project",
+        "checked_at": "2026-12-11T08:50:17.174771+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1349,6 +1396,10 @@
       "bonniers-konsthall": {
         "count": 1,
         "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved."
+      },
+      "lumen-project": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -1918,6 +1969,44 @@
           "https://bonnierskonsthall.se/"
         ],
         "latest_followup_at": "2026-12-11T15:47:43+01:00"
+      },
+      "lumen-project": {
+        "checked_at": "2026-12-11T08:50:17.174771+00:00",
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-26",
+        "listing_pages": [
+          "https://lumenproject.se/events/"
+        ],
+        "finding": "Reviewed the complete untruncated official event listing and all three 2026 event details from saved browser observations. Upcoming February 28 2027 lies after the issue; December 21 winter listing is a 2025 archive item. No qualifying dated event overlaps 13–26 December 2026.",
+        "leads": [
+          {
+            "url": "https://lumenproject.se/events/",
+            "checked_at": "2026-12-11T08:50:17.174771+00:00",
+            "finding": "Untruncated official Events page lists only one upcoming event, 28 February 2027, followed by 2026 entries and historical archive by year. The full 2026 list contains three events, dated November 15, September 18 and February 22 on their individual pages."
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
+            "checked_at": "2026-12-11T08:50:20.107813+00:00",
+            "finding": "Original event detail confirms Nordiska museet concert was 15 November 2026, before issue window."
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-autumn/",
+            "checked_at": "2026-12-11T08:50:22.966917+00:00",
+            "finding": "Original event detail dates this Markuskyrkan concert 18 September 2026."
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-project-spring-222/",
+            "checked_at": "2026-12-11T08:50:25.869458+00:00",
+            "finding": "Original detail dates the spring event 22 February 2026."
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-project-winter-2112/",
+            "checked_at": "2026-12-11T08:50:28.772727+00:00",
+            "finding": "The December 21 winter event is explicitly dated 2025, not 2026."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-11T08:50:17.174771+00:00"
       }
     }
   },
