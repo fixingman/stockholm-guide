@@ -1222,6 +1222,17 @@
           "https://lumenproject.se/events/lumen-project-winter-2112/"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/lumen-project/20261211-saved-085017-full-window.json"
+      },
+      {
+        "source_id": "mint",
+        "checked_at": "2026-12-11T14:51:26.017251+00:00",
+        "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.",
+        "candidate_urls": [
+          "https://m-i-n-t.se/en/programme/",
+          "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+          "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/mint/20261211-184052-programme.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1344,6 +1355,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/mint/20261211-184052-programme.json": {
+        "sha256": "5030182aa5e9285a5367f411c9b7dd269ab828548470a54ab5c6ed053180d3f7",
+        "source_id": "mint",
+        "checked_at": "2026-12-11T14:51:26.017251+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1400,6 +1419,10 @@
       "lumen-project": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "mint": {
+        "count": 1,
+        "last_obstacle": "Need admission and physical visit availability for both current exhibitions, particularly holiday opening for benefit sale."
       }
     },
     "index_checks": {
@@ -2007,6 +2030,37 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-11T08:50:17.174771+00:00"
+      },
+      "mint": {
+        "checked_at": "2026-12-11T14:51:26.017251+00:00",
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-26",
+        "listing_pages": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.",
+        "leads": [
+          {
+            "url": "https://m-i-n-t.se/en/programme/",
+            "checked_at": "2026-12-11T14:51:26.017251+00:00",
+            "finding": "Two current exhibitions precede the archive, whose newest exhibition ended November 21."
+          },
+          {
+            "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+            "checked_at": "2026-12-10T21:58:29.874196+00:00",
+            "finding": "Photography exhibition at Sveavägen 43 sixth floor, appointment only until December 18 via info@m-i-n-t.se; admission price not stated."
+          },
+          {
+            "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
+            "checked_at": "2026-12-10T21:58:33.408242+00:00",
+            "finding": "Benefit sale exhibition December 11 2026–January 23 2027, opening December 11, online from December 12; physical holiday access not stated."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+          "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
+        ],
+        "latest_followup_at": "2026-12-11T14:51:26.017251+00:00"
       }
     }
   },
