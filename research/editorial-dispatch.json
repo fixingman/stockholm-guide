@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-11T08:49:00.641653+00:00",
-  "draft_blob_sha": "57eb6da9d11b1c7cb6c1bd40f82363496445a298",
+  "generated_at": "2026-12-11T10:41:09.174027+00:00",
+  "draft_blob_sha": "9f40610d72adfb30cc9ceafd4eea35cb9637c30c",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
   "reviewed_count": 9,
@@ -42,6 +42,30 @@
     }
   ],
   "jobs": [
+    {
+      "source_id": "andētāg",
+      "official_url": "https://www.andetag.museum/en/stockholm/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+      "discovery_urls": [
+        "https://www.andetag.museum/en/stockholm/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": "2026-12-11T07:39:01.968298+00:00",
+      "unexamined_discovery_urls": [],
+      "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
+      "priority_lane": "completion",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 3,
+      "remaining_urls": [
+        "https://www.andetag.museum/en/stockholm/tickets/",
+        "https://www.andetag.museum/en/stockholm/event-stockholm/",
+        "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/"
+    },
     {
       "source_id": "kulturhuset",
       "official_url": "https://kulturhusetstadsteatern.se/",
@@ -91,28 +115,6 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/"
-    },
-    {
-      "source_id": "andētāg",
-      "official_url": "https://www.andetag.museum/en/stockholm/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.andetag.museum/en/stockholm/",
-      "discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/"
     }
   ],
   "publication_minimum_met": false,
