@@ -610,6 +610,28 @@
         "event_status": "scheduled",
         "booking_status": "not_required"
       }
+    },
+    {
+      "source_id": "filmform",
+      "url": "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+      "title": "Catti Brandelius & Guillermo Álvarez – films at Spårvägsmuseet",
+      "dates": "During museum opening hours: 13, 15–20, 22–23 Dec; Tue–Sun 11:00–17:00. Closed Mondays and 24–26 Dec. Exhibition continues to 24 Jan 2027.",
+      "venue": "Spårvägsmuseet, Gasverkstorget 1, Stockholm",
+      "price": "Filmform lists museum admission 120 SEK; 60 SEK students/pensioners. Recheck current museum tariff before visiting.",
+      "booking": "Museum admission; current capacity and ticket stock unverified.",
+      "description": "Two films by Catti Brandelius and Guillermo Álvarez sit within the museum's exhibition about the metro as a cultural and social space.",
+      "experience_type": "exhibition",
+      "calendar_mode": "multi_day",
+      "visit_start": "2026-12-13",
+      "visit_end": "2026-12-23",
+      "exhibition_close_date": "2027-01-24",
+      "calendar_note": "Only visit on museum opening days: closed Mondays and December 24–26. Temporary holiday closures do not change the exhibition's January 24 closing date.",
+      "final_review": {
+        "organizer_source_url": "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+        "checked_at": "2026-12-11T23:29:36.516Z",
+        "event_status": "scheduled",
+        "booking_status": "unknown"
+      }
     }
   ],
   "unavailable": [],
@@ -1020,6 +1042,39 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Actual untruncated saved public listing from bundle 334926f24b587b178c46b19b2fb20fcf2d6cf5eb, raw observation d89f9bf540b6d87a0c83 at 19:23:15 UTC Dec11, shows full chronological ALL listing crossing Dec17 to Dec31, then into 2027 with no pagination controls. Actual individual saved original pages and direct co-organizer/ticket pages reconcile each candidate; only two eligible events. Eken confirmed public date and common visit interval despite header conflict. Sold-out Slakta excluded."
         }
+      },
+      {
+        "source_id": "filmform",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-11T23:29:36.516Z",
+        "checked_urls": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/",
+          "https://www.filmform.com/ongoing-projects/",
+          "https://www.filmform.com/calendar/exploratorium-screens-hakan-dahlstrom/",
+          "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+          "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/",
+          "https://sparvagsmuseet.se/infor-besoket/oppettider-och-priser/"
+        ],
+        "candidate_urls": [
+          "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+          "https://www.filmform.com/calendar/exploratorium-screens-hakan-dahlstrom/"
+        ],
+        "finding": "One local museum screening installation; five current foreign/online projects and the overseas upcoming screening excluded.",
+        "reviewer": "Codex interactive editorial trial; Cloud environment not provisioned",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/",
+            "https://www.filmform.com/ongoing-projects/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Upcoming and current full rendered lists inspected, plus ongoing projects. Calendar current/upcoming switch categories, with no next-page control; cosmetic LOADING also appears in global catalogue search. All six current entries and sole upcoming entry reconciled by geography/format; local candidate detail and host exhibition/hours read. Past calendar request failed but is archive navigation, not unresolved in-window lead."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1183,6 +1238,12 @@
         "source_id": "bonniers-konsthall",
         "title": "One Hour Art – Maria Bonnier Dahlin Foundation Grant Recipients",
         "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "filmform",
+        "title": "Catti Brandelius & Guillermo Álvarez – films at Spårvägsmuseet",
+        "url": "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
         "verification_status": "verified_eligible"
       }
     ],
@@ -1459,6 +1520,21 @@
           "https://bonnierskonsthall.se/en/event/en-timme-konst-122/"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/20261212-002900-work-trial-partial.json"
+      },
+      {
+        "source_id": "filmform",
+        "checked_at": "2026-12-11T23:29:36.516Z",
+        "finding": "Reviewed upcoming and all current distribution listings. One Stockholm physical experience retained; foreign screenings and online streaming excluded. Host museum resolves the exhibition end-date conflict and Christmas closures.",
+        "candidate_urls": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/",
+          "https://www.filmform.com/ongoing-projects/",
+          "https://www.filmform.com/calendar/exploratorium-screens-hakan-dahlstrom/",
+          "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+          "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/",
+          "https://sparvagsmuseet.se/infor-besoket/oppettider-och-priser/"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/filmform/20261212-interactive-runner-trial-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1613,6 +1689,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/filmform/20261212-interactive-runner-trial-full-window.json": {
+        "sha256": "acb380dffc0a543b19ebda5423894efc3fac661905e283c81a112f5fdb380ec6",
+        "source_id": "filmform",
+        "checked_at": "2026-12-11T23:29:36.516Z",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1679,6 +1763,10 @@
         "last_obstacle": ""
       },
       "fallan": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "filmform": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -2473,6 +2561,56 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-11T19:23:15.707478+00:00"
+      },
+      "filmform": {
+        "checked_at": "2026-12-11T23:29:36.516Z",
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-26",
+        "listing_pages": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/",
+          "https://www.filmform.com/ongoing-projects/"
+        ],
+        "finding": "Reviewed upcoming and all current distribution listings. One Stockholm physical experience retained; foreign screenings and online streaming excluded. Host museum resolves the exhibition end-date conflict and Christmas closures.",
+        "leads": [
+          {
+            "url": "https://www.filmform.com/calendar-upcoming/",
+            "finding": "One upcoming item: December 17 screening in San Francisco, outside Stockholm.",
+            "checked_at": "2026-12-11T23:29:36.516Z"
+          },
+          {
+            "url": "https://www.filmform.com/calendar-current/",
+            "finding": "Six current items: Berlin, Stockholm Transport Museum, Cinemateket Play streaming, Davis, Malmö and London. Only Stockholm museum is eligible as local physical experience.",
+            "checked_at": "2026-12-11T23:29:36.516Z"
+          },
+          {
+            "url": "https://www.filmform.com/ongoing-projects/",
+            "finding": "Ongoing projects lists Filmform RE:VIEW, not an additional dated public event.",
+            "checked_at": "2026-12-11T23:29:36.516Z"
+          },
+          {
+            "url": "https://www.filmform.com/calendar/exploratorium-screens-hakan-dahlstrom/",
+            "finding": "Solstices screening confirmed at Exploratorium, San Francisco, December 17; excluded geographically.",
+            "checked_at": "2026-12-11T23:29:36.516Z"
+          },
+          {
+            "url": "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "finding": "Two art films at Stockholm Transport Museum; structured end January 24, 2027 contradicts older one-year prose. Host museum independently confirms January 24 end.",
+            "checked_at": "2026-12-11T23:29:36.516Z"
+          },
+          {
+            "url": "https://sparvagsmuseet.se/se-och-gora/aktuellt/tunnelbanan-i-takt-med-tiden/",
+            "finding": "Tunnelbanan exhibition confirmed through January 24, 2027, Gasverkstorget 1.",
+            "checked_at": "2026-12-11T23:29:36.516Z"
+          },
+          {
+            "url": "https://sparvagsmuseet.se/infor-besoket/oppettider-och-priser/",
+            "finding": "Open Tue–Sun 11–17, Mondays closed. December 24–26 closed; Thursday evening opening paused until January 14.",
+            "checked_at": "2026-12-11T23:29:36.516Z"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-11T23:29:36.516Z"
       }
     }
   },

@@ -12,9 +12,9 @@
     "window_end": "2026-12-26",
     "stage": "REVIEW",
     "registry_count": 44,
-    "reviewed_count": 12,
+    "reviewed_count": 13,
     "blocked_count": 0,
-    "pending_count": 32,
+    "pending_count": 31,
     "historical_registry_count": 49,
     "policy_deferred_count": 5,
     "policy_deferred_sources": [
@@ -56,7 +56,8 @@
       "sound-of-stockholm",
       "index",
       "lumen-project",
-      "fallan"
+      "fallan",
+      "filmform"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -603,21 +604,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1647,21 +1633,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "filmform",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-          "discovery_urls": [
-            "https://www.filmform.com/calendar-upcoming/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/filmform.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "frim-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -1690,9 +1661,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "arkdes-events",
           "research_tier": "core",
@@ -1707,7 +1676,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "cinemateket-stockholm",
           "research_tier": "core",
@@ -1782,9 +1753,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "richter-holtermann",
           "research_tier": "fallback",
@@ -1799,7 +1768,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "opi-lab",
           "research_tier": "fallback",
@@ -1817,7 +1788,7 @@
         }
       ]
     ],
-    "actionable_count": 32,
+    "actionable_count": 31,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -1845,7 +1816,6 @@
       "selam-music",
       "cyklopen",
       "ronnells-antikvariat",
-      "filmform",
       "frim-stockholm",
       "moderna-museet-stockholm",
       "arkdes-events",
@@ -2403,21 +2373,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "frim-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -2571,12 +2526,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "d97834cd0745fb8a90bda4bccde0a308213b8b7c34f6db19202f6cd799913995",
+  "draft_sha256": "ac7b6dbb1392df8c69d950fab46c2bd890c69cc06f31958428565b2d083b7648",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-11T23:28:42.776077+00:00",
+  "generated_at": "2026-12-11T23:29:57.319416+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/20261212-002900-work-trial-partial.json"
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/filmform/20261212-interactive-runner-trial-full-window.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -2584,6 +2539,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-11T23:28:42.776077+00:00",
+  "closure_since": "2026-12-11T23:29:57.319416+00:00",
   "stalled": false
 }
