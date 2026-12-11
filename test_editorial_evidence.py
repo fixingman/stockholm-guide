@@ -5,7 +5,8 @@ from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
 from editorial_evidence import (ROOT, load_scope, scope_dir, targets, selected_candidates,
     persist, read_record, records_for, reusable, choose_jobs, host, component, read_json,
-    MAX_TEXT_PREVIEW, allowed, category_targets, editorial_date_hint)
+    MAX_TEXT_PREVIEW, allowed, category_targets, editorial_date_hint,
+    discover_support_links, support_targets, support_capture_ready)
 
 AT=datetime(2026,12,10,20,0,tzinfo=timezone.utc)
 SCOPE={"action":"RESUME","target_issue":"008","draft_issue":"008","window_start":"2026-12-13",
@@ -29,7 +30,8 @@ class EvidenceTests(unittest.TestCase):
                     observed_at=at.isoformat(),status=status,coverage_complete=False,
                     classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
                     snapshots=[{"visible_text":"a"*(MAX_TEXT_PREVIEW+1),"text_truncated":False,"url":"https://example.com/events"}],
-                    candidate_links=[{"url":"https://example.com/event/2026-12-19","label":"19 Dec"}])
+                    candidate_links=[{"url":"https://example.com/event/2026-12-19","label":"19 Dec"}],
+                    support_links=[])
     def test_scope_and_blob_mismatch(self):
         self.put("research/editorial-scope.json",SCOPE)
         self.put("research/editorial-dispatch.json",dict(ROW,draft_blob_sha="fixture-blob",jobs=[JOB]))
@@ -120,6 +122,53 @@ class EvidenceTests(unittest.TestCase):
         selected,omitted=selected_candidates([record],base,hosts,start,end,1)
         self.assertEqual(selected,[("https://example.com/event/b","detail")])
         self.assertEqual(omitted,1)
+
+    def test_visitor_pages_have_independent_budget_and_stay_public(self):
+        record = self.record()
+        base, hosts = targets(JOB)
+        anchors = [
+            ("/visit", "Visit"),
+            ("/special/index-is-closed-19-december-2026-6-january-2027", "Index is closed 19 December"),
+            ("/opening-hours", "Opening hours"),
+            ("/visit#access", "Visit"),
+            ("/event/2026-12-19", "19 Dec"),
+            ("/images/2026-event.jpg", "2026 exhibition"),
+            ("https://other.example.org/visit", "Visit"),
+            ("/account/tickets", "Tickets"),
+        ]
+        record["support_links"] = discover_support_links(
+            "https://example.com/events", anchors, hosts)
+        support, omitted = support_targets([record], base, hosts, cap=2)
+        self.assertEqual(support, [
+            ("https://example.com/special/index-is-closed-19-december-2026-6-january-2027", "detail"),
+            ("https://example.com/visit", "detail")])
+        self.assertEqual(omitted, 1)
+        self.assertEqual(len(record["support_links"]), 3)
+        record["candidate_links"].append({"url": "https://example.com/images/2026-event.jpg", "label": "19 Dec"})
+        selected, omitted = selected_candidates(
+            [record], base+support, hosts, date(2026,12,13), date(2026,12,26), cap=1)
+        self.assertEqual(selected, [("https://example.com/event/2026-12-19","detail")])
+        self.assertEqual(omitted, 0)
+        self.assertFalse(allowed("https://example.com/images/2026-event.jpg",hosts))
+
+    def test_old_listing_metadata_refresh_is_bounded_and_failures_reused(self):
+        from editorial_evidence import write_bundle
+        latest = {}
+        for url, kind in targets(JOB)[0]:
+            r = self.record(url=url)
+            r["kind"] = kind
+            r.pop("support_links")
+            persist(self.root, self.folder, SCOPE, "fixture", latest, r, push=False)
+        write_bundle(self.root, self.folder, SCOPE, "fixture", latest, AT.isoformat(), 0)
+        self.assertTrue(support_capture_ready(self.record(), "listing"))
+        legacy = self.record()
+        legacy.pop("support_links")
+        self.assertFalse(support_capture_ready(legacy, "listing"))
+        self.assertTrue(support_capture_ready(legacy, "detail"))
+        self.assertTrue(support_capture_ready(legacy | {"status":"failed"}, "listing"))
+        queue = {"reviewed_ids":[], "next_sources":[JOB]}
+        chosen = choose_jobs({"jobs":[JOB]},queue,self.root/scope_dir(SCOPE),AT,1)
+        self.assertEqual([x["source_id"] for x in chosen],["fixture"])
 
     def test_rotates_completed_and_fresh_sources(self):
         from editorial_evidence import write_bundle
