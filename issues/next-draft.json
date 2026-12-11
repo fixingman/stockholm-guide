@@ -1162,6 +1162,16 @@
           "https://www.andetag.museum/en/stockholm/corporate-events/"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/20261211-114018-saved-programme.json"
+      },
+      {
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-10T21:50:48.607345+00:00",
+        "finding": "Saved official exhibition listing and Saul Leiter detail establish a dated exhibition; full programme and holiday sessions remain unresolved.",
+        "candidate_urls": [
+          "https://kulturhusetstadsteatern.se/utstallningar",
+          "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/kulturhuset/20261211-134052-saved-exhibition.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1260,6 +1270,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/kulturhuset/20261211-134052-saved-exhibition.json": {
+        "sha256": "244e5ff660cc62b5591b69e45affc75a92765e6df268e0bc83228891d774f53e",
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-10T21:50:48.607345+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1304,6 +1322,10 @@
       "andētāg": {
         "count": 1,
         "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted."
+      },
+      "kulturhuset": {
+        "count": 1,
+        "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet."
       }
     },
     "index_checks": {
@@ -1807,6 +1829,40 @@
           "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
         ],
         "latest_followup_at": "2026-12-11T07:39:01.968298+00:00"
+      },
+      "kulturhuset": {
+        "checked_at": "2026-12-10T21:50:48.607345+00:00",
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-26",
+        "listing_pages": [
+          "https://kulturhusetstadsteatern.se/utstallningar"
+        ],
+        "finding": "Saved official exhibition listing and Saul Leiter detail establish a dated exhibition; full programme and holiday sessions remain unresolved.",
+        "leads": [
+          {
+            "url": "https://kulturhusetstadsteatern.se/utstallningar",
+            "checked_at": "2026-12-10T21:50:24.888117+00:00",
+            "finding": "Listing names OMFAMNAD, Saul Leiter, Leif Ericson, Klaraboxen, Rum för minnen and related tours."
+          },
+          {
+            "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+            "checked_at": "2026-12-10T21:50:48.607345+00:00",
+            "finding": "Assemblages runs 3 December 2026–7 March 2027, Galleri 3, floor 3, 0–150 SEK, approximately 180 works. Booking buttons shown for 13 Dec 11–17 and 14–15 Dec 11–19:30; 78 further sessions hidden. Photo walk 30 January and special tour 16 February outside scope."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter",
+          "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+          "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
+          "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
+          "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
+          "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
+          "https://kulturhusetstadsteatern.se/utstallningar/juxta"
+        ],
+        "latest_followup_at": "2026-12-10T21:50:48.607345+00:00"
       }
     }
   },
