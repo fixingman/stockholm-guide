@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-11T19:21:30.373167+00:00",
-  "draft_blob_sha": "c3675de8741788639fd25387d5c6647bf10d53f8",
+  "generated_at": "2026-12-11T22:49:28.706400+00:00",
+  "draft_blob_sha": "4d7f5009cd42adef8b0057328103b63748f685b9",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 11,
+  "reviewed_count": 12,
   "registered_count": 44,
-  "pending_count": 33,
-  "actionable_count": 33,
+  "pending_count": 32,
+  "actionable_count": 32,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -43,28 +43,6 @@
   ],
   "jobs": [
     {
-      "source_id": "visit-stockholm",
-      "official_url": "https://www.visitstockholm.com/events/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.visitstockholm.com/events/",
-      "discovery_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "unexamined_discovery_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/visit-stockholm/"
-    },
-    {
       "source_id": "andētāg",
       "official_url": "https://www.andetag.museum/en/stockholm/",
       "job_type": "research",
@@ -87,6 +65,28 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/"
+    },
+    {
+      "source_id": "visit-stockholm",
+      "official_url": "https://www.visitstockholm.com/events/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.visitstockholm.com/events/",
+      "discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/visit-stockholm/"
     },
     {
       "source_id": "bonniers-konsthall",
@@ -120,7 +120,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 24,
+    "pool_count": 26,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
