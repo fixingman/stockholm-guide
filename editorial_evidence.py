@@ -15,7 +15,7 @@ import re
 import subprocess
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlsplit, unquote
+from urllib.parse import urlsplit, urljoin, unquote
 
 from source_browser_sweep import capture_page
 from source_sweep import discover_links, safe_https
@@ -99,6 +99,14 @@ PRIVATE_NAVIGATION = re.compile(
     r"(?:^|[/_-])(?:favo[u]?rites?|mina[-_]?sidor|mina[-_]?bokningar|"
     r"my[-_]?bookings|login|logga[-_]?in|sign[-_]?in|sign[-_]?up|"
     r"checkout|cart|basket|account|profile|kassa)(?:[/_-]|$)", re.I)
+STATIC_ASSET = re.compile(r"\.(?:jpg|jpeg|png|webp|gif|svg|ico|avif|mp4|webm|mp3|woff2?)(?:$)", re.I)
+VISITOR_HOLIDAY = re.compile(
+    r"(?:^|[/ _-])(?:closed|closure|closing[-_ ]?dates?|holiday[-_ ]?hours|christmas[-_ ]?hours|"
+    r"winter[-_ ]?break|julstängt|julstangt|stängt|stangt)(?:[/ _-]|$)", re.I)
+VISITOR_INFO = re.compile(
+    r"(?:^|[/ _-])(?:visit|besök|besok|besöksinformation|besoksinformation|"
+    r"opening[-_ ]?hours|öppettider|oppettider|admission|entrance[-_ ]?fees?)(?:[/ _-]|$)", re.I)
+VISITOR_TICKET = re.compile(r"^(?:tickets?|biljetter|buy tickets|köp biljetter|kop biljetter)$", re.I)
 CATEGORY_SEGMENTS = {
     "event","events","evenemang","calendar","kalender","program","programme",
     "exhibition","exhibitions","utstallning","utstallningar","utställningar",
@@ -112,7 +120,59 @@ MONTH_NAMES = {name:i for i, names in enumerate(
 
 def allowed(url, hosts):
     return bool(host(url) and host(url) in hosts
-                and not PRIVATE_NAVIGATION.search(unquote(urlsplit(url).path)))
+                and not PRIVATE_NAVIGATION.search(unquote(urlsplit(url).path))
+                and not STATIC_ASSET.search(unquote(urlsplit(url).path)))
+
+def visitor_priority(url, label):
+    path = unquote(urlsplit(url).path).lower()
+    text = " ".join((label or "").split()).lower()
+    if VISITOR_HOLIDAY.search(path) or VISITOR_HOLIDAY.search(text):
+        return 0
+    if VISITOR_INFO.search(path) or VISITOR_INFO.fullmatch(text):
+        return 1
+    if VISITOR_TICKET.fullmatch(path.rstrip("/").rsplit("/", 1)[-1]) or VISITOR_TICKET.fullmatch(text):
+        return 2
+    return None
+
+def discover_support_links(base, anchors, hosts):
+    """Keep actual practical-information links separately from event candidates."""
+    found = {}
+    for href, label in anchors:
+        try:
+            p = urlsplit(urljoin(base, href))
+            url = p._replace(fragment="").geturl()
+        except (ValueError, TypeError):
+            continue
+        if allowed(url, hosts) and visitor_priority(url, label) is not None:
+            found.setdefault(url, {"url": url, "label": " ".join((label or "").split())[:140],
+                                   "unverified": True})
+    return list(found.values())
+
+def support_targets(records, base_targets, hosts, cap=3):
+    """Reserve a small separate budget for access/holiday evidence, not event guesses."""
+    known = {category_key(u) for u, _ in base_targets}
+    found = {}
+    for record in records:
+        if record.get("status") != "captured":
+            continue
+        for link in record.get("support_links", []):
+            url, label = link["url"], link.get("label", "")
+            if not allowed(url, hosts) or category_key(url) in known:
+                continue
+            priority = visitor_priority(url, label)
+            if priority is not None:
+                key = category_key(url)
+                old = found.get(key)
+                if old is None or priority < old[0]:
+                    found[key] = (priority, url)
+    rows = sorted(found.values(), key=lambda row: row[0])
+    return [(u, "detail") for _, u in rows[:cap]], max(0, len(rows)-cap)
+
+def support_capture_ready(record, kind):
+    # Old immutable records stay valid; only a bounded listing refresh adds the
+    # new anchor-discovery metadata. Do not retry failed captures prematurely.
+    return (kind != "listing" or record.get("status") != "captured"
+            or "support_links" in record)
 
 def category_url(url):
     p = urlsplit(url)
@@ -217,7 +277,8 @@ def choose_jobs(dispatch, queue, evidence_dir, at, limit):
             available = {r["url"]:r for r in bundle.get("observations",[])}
             desired, _ = targets(job)
             if (finished and timedelta(0) <= at-stamp(finished) < SOURCE_TTL
-                    and all(url in available and reusable(available[url],at) for url,_ in desired)):
+                    and all(url in available and reusable(available[url],at)
+                            and support_capture_ready(available[url],kind) for url,kind in desired)):
                 continue
         selected.append(job)
         if len(selected)>=limit:
@@ -325,7 +386,8 @@ async def observe(browser, scope, sid, url, kind, hosts):
         await page.wait_for_timeout(900)
         snapshots,anchors=await capture_page(page,max_pages=3 if kind=="listing" else 1)
         record.update(status="captured",http_status=response.status,
-                      snapshots=snapshots,candidate_links=discover_links(page.url,anchors))
+                      snapshots=snapshots,candidate_links=discover_links(page.url,anchors),
+                      support_links=discover_support_links(page.url,anchors,hosts))
     except Exception as exc:
         record.update(status="failed",error=str(exc)[:300])
     finally:
@@ -349,7 +411,8 @@ async def collect(scope,jobs,worktree,detail_limit):
                 initial,hosts=targets(job)
                 async def obtain(url,kind):
                     cached=latest.get(url)
-                    if cached and cached[1].get("kind")==kind and reusable(cached[1],now()):
+                    if (cached and cached[1].get("kind")==kind and reusable(cached[1],now())
+                            and support_capture_ready(cached[1],kind)):
                         print("REUSED",sid,url,cached[1]["status"],flush=True)
                         return
                     record=await observe(browser,scope,sid,url,kind,hosts)
@@ -363,10 +426,13 @@ async def collect(scope,jobs,worktree,detail_limit):
                     await obtain(url,kind)
                 records=[item for _,item in latest.values() if reusable(item,now())]
                 _,category_omitted=category_targets(records,initial+categories,hosts,cap=0)
-                additional,omitted=selected_candidates(records,initial+categories,hosts,start,end,detail_limit)
+                support,support_omitted=support_targets(records,initial+categories,hosts)
+                for url,kind in support:
+                    await obtain(url,kind)
+                additional,omitted=selected_candidates(records,initial+categories+support,hosts,start,end,detail_limit)
                 for url,kind in additional:
                     await obtain(url,kind)
-                bundle=write_bundle(worktree,folder,scope,sid,latest,now().isoformat(),omitted+category_omitted)
+                bundle=write_bundle(worktree,folder,scope,sid,latest,now().isoformat(),omitted+category_omitted+support_omitted)
                 publish(worktree,[bundle],f"Finish bounded public prefetch: {sid}")
         finally:
             await browser.close()
