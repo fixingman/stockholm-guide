@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-11T22:49:28.706400+00:00",
-  "draft_blob_sha": "4d7f5009cd42adef8b0057328103b63748f685b9",
+  "generated_at": "2026-12-11T23:28:42.776077+00:00",
+  "draft_blob_sha": "291a9b2d310459d6779587e442916757ec8d861f",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
   "reviewed_count": 12,
@@ -89,30 +89,31 @@
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/visit-stockholm/"
     },
     {
-      "source_id": "bonniers-konsthall",
-      "official_url": "https://bonnierskonsthall.se/",
+      "source_id": "mint",
+      "official_url": "https://m-i-n-t.se/en/programme/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://bonnierskonsthall.se/",
+      "first_page_url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
       "discovery_urls": [
-        "https://bonnierskonsthall.se/"
+        "https://m-i-n-t.se/en/programme/"
       ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-11T15:47:43+01:00",
-      "unexamined_discovery_urls": [
-        "https://bonnierskonsthall.se/"
-      ],
-      "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved.",
+      "saved_lead": {
+        "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+        "checked_at": "2026-12-10T21:58:29.874196+00:00",
+        "finding": "Photography exhibition at Sveavägen 43 sixth floor, appointment only until December 18 via info@m-i-n-t.se; admission price not stated."
+      },
+      "saved_checked_at": "2026-12-11T14:51:26.017251+00:00",
+      "unexamined_discovery_urls": [],
+      "last_obstacle": "Need admission and physical visit availability for both current exhibitions, particularly holiday opening for benefit sale.",
       "priority_lane": "completion",
       "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 3,
+      "unresolved_count": 2,
       "remaining_urls": [
-        "https://bonnierskonsthall.se/en/",
-        "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-        "https://bonnierskonsthall.se/"
+        "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+        "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/"
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/mint/"
     }
   ],
   "publication_minimum_met": false,
@@ -120,7 +121,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 26,
+    "pool_count": 27,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",

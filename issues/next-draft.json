@@ -586,6 +586,30 @@
         "event_status": "scheduled",
         "booking_status": "required_unverified"
       }
+    },
+    {
+      "source_id": "bonniers-konsthall",
+      "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+      "title": "One Hour Art – Maria Bonnier Dahlin Foundation Grant Recipients",
+      "dates": "Sun 13 Dec 2026 · 14:00–15:00",
+      "event_start": "2026-12-13T14:00:00+01:00",
+      "session_end": "2026-12-13T15:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-13T14:00:00+01:00",
+          "session_end": "2026-12-13T15:00:00+01:00"
+        }
+      ],
+      "venue": "Bonniers Konsthall, Torsgatan 19, Stockholm",
+      "price": "Included in gallery admission: adult 130 SEK; student/senior 100 SEK; under 26, members and job applicants free.",
+      "booking": "No advance registration; limited capacity. Tour in Swedish.",
+      "description": "An hour with an artist guide through the exhibition by Henrik Jonsson, Rakel Bergman Fröberg and Tekla Bergman Fröberg.",
+      "final_review": {
+        "organizer_source_url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+        "checked_at": "2026-12-11T23:29:00+00:00",
+        "event_status": "scheduled",
+        "booking_status": "not_required"
+      }
     }
   ],
   "unavailable": [],
@@ -1154,6 +1178,12 @@
         "title": "Cory Wong – The Fretboard Odyssey",
         "url": "https://www.fallan.nu/whats-on/cory-wong",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "title": "One Hour Art – Maria Bonnier Dahlin Foundation Grant Recipients",
+        "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -1414,6 +1444,21 @@
           "https://unitedstage.se/nyheter/humorkvartett-startar-slakta-comedy-pa-bar15/"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/fallan/20261211-234825-full-window.json"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-11T23:29:00+00:00",
+        "finding": "Official Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
+        "candidate_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+          "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+          "https://bonnierskonsthall.se/en/event/en-timme-konst-122/"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/20261212-002900-work-trial-partial.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1560,6 +1605,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/20261212-002900-work-trial-partial.json": {
+        "sha256": "18602f9328bfebb06f4baefade2b403744e612f9bb76910f6939d0b86d5e1441",
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-11T23:29:00+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1610,8 +1663,8 @@
         "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet."
       },
       "bonniers-konsthall": {
-        "count": 1,
-        "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved."
+        "count": 2,
+        "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage."
       },
       "lumen-project": {
         "count": 1,
@@ -2171,9 +2224,11 @@
         "window_start": "2026-12-13",
         "window_end": "2026-12-26",
         "listing_pages": [
-          "https://bonnierskonsthall.se/en/"
+          "https://bonnierskonsthall.se/en/",
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/"
         ],
-        "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.",
+        "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
         "leads": [
           {
             "url": "https://bonnierskonsthall.se/en/",
@@ -2189,14 +2244,51 @@
             "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
             "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
             "checked_at": "2026-12-11T15:47:43+01:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/",
+            "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
+            "checked_at": "2026-12-11T23:29:00+00:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/",
+            "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
+            "checked_at": "2026-12-11T23:29:00+00:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/calendar/",
+            "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
+            "checked_at": "2026-12-11T23:29:00+00:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/visit-us/",
+            "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
+            "checked_at": "2026-12-11T23:29:00+00:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+            "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
+            "checked_at": "2026-12-11T23:29:00+00:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
+            "checked_at": "2026-12-11T23:29:00+00:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+            "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
+            "checked_at": "2026-12-11T23:29:00+00:00"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://bonnierskonsthall.se/en/",
-          "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-          "https://bonnierskonsthall.se/"
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+          "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
         ],
-        "latest_followup_at": "2026-12-11T15:47:43+01:00"
+        "latest_followup_at": "2026-12-11T23:29:00+00:00"
       },
       "lumen-project": {
         "checked_at": "2026-12-11T08:50:17.174771+00:00",

@@ -61,6 +61,106 @@
     "blocked_ids": [],
     "next_sources": [
       {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-11T15:47:43+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/en/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-11T15:47:43+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/"
+          ],
+          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/",
+              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/",
+              "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+              "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+          ],
+          "latest_followup_at": "2026-12-11T23:29:00+00:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 2,
+        "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -120,63 +220,6 @@
         "source_packet": "research/source-packets/andētāg.json",
         "attempts": 1,
         "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/en/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-            "https://bonnierskonsthall.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/en/"
-          ],
-          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-            "https://bonnierskonsthall.se/"
-          ],
-          "latest_followup_at": "2026-12-11T15:47:43+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 1,
-        "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved.",
         "priority_lane": "completion"
       },
       {
@@ -732,6 +775,106 @@
     ],
     "research_batch": [
       {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-11T15:47:43+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/en/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-11T15:47:43+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/"
+          ],
+          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/",
+              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/",
+              "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+              "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+          ],
+          "latest_followup_at": "2026-12-11T23:29:00+00:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 2,
+        "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -791,63 +934,6 @@
         "source_packet": "research/source-packets/andētāg.json",
         "attempts": 1,
         "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/en/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-            "https://bonnierskonsthall.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/en/"
-          ],
-          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-            "https://bonnierskonsthall.se/"
-          ],
-          "latest_followup_at": "2026-12-11T15:47:43+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 1,
-        "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved.",
         "priority_lane": "completion"
       },
       {
@@ -1008,6 +1094,106 @@
     "research_waves": [
       [
         {
+          "source_id": "bonniers-konsthall",
+          "research_tier": "core",
+          "official_calendar_url": "https://bonnierskonsthall.se/",
+          "discovery_urls": [
+            "https://bonnierskonsthall.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-11T15:47:43+01:00",
+            "examined_listing_pages": [
+              "https://bonnierskonsthall.se/en/",
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/en/calendar/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/en/calendar/",
+              "https://bonnierskonsthall.se/en/visit-us/",
+              "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-11T15:47:43+01:00",
+            "window_start": "2026-12-13",
+            "window_end": "2026-12-26",
+            "listing_pages": [
+              "https://bonnierskonsthall.se/en/",
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/en/calendar/"
+            ],
+            "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
+            "leads": [
+              {
+                "url": "https://bonnierskonsthall.se/en/",
+                "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
+                "checked_at": "2026-12-11T15:47:43+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+                "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
+                "checked_at": "2026-12-11T15:47:43+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+                "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
+                "checked_at": "2026-12-11T15:47:43+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/",
+                "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
+                "checked_at": "2026-12-11T23:29:00+00:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/",
+                "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
+                "checked_at": "2026-12-11T23:29:00+00:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/calendar/",
+                "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
+                "checked_at": "2026-12-11T23:29:00+00:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/visit-us/",
+                "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
+                "checked_at": "2026-12-11T23:29:00+00:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+                "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
+                "checked_at": "2026-12-11T23:29:00+00:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+                "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
+                "checked_at": "2026-12-11T23:29:00+00:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+                "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
+                "checked_at": "2026-12-11T23:29:00+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/en/calendar/",
+              "https://bonnierskonsthall.se/en/visit-us/",
+              "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+            ],
+            "latest_followup_at": "2026-12-11T23:29:00+00:00"
+          },
+          "source_packet": "research/source-packets/bonniers-konsthall.json",
+          "attempts": 2,
+          "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "andētāg",
           "research_tier": "core",
           "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -1067,63 +1253,6 @@
           "source_packet": "research/source-packets/andētāg.json",
           "attempts": 1,
           "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "bonniers-konsthall",
-          "research_tier": "core",
-          "official_calendar_url": "https://bonnierskonsthall.se/",
-          "discovery_urls": [
-            "https://bonnierskonsthall.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-11T15:47:43+01:00",
-            "examined_listing_pages": [
-              "https://bonnierskonsthall.se/en/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://bonnierskonsthall.se/en/",
-              "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "https://bonnierskonsthall.se/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-11T15:47:43+01:00",
-            "window_start": "2026-12-13",
-            "window_end": "2026-12-26",
-            "listing_pages": [
-              "https://bonnierskonsthall.se/en/"
-            ],
-            "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.",
-            "leads": [
-              {
-                "url": "https://bonnierskonsthall.se/en/",
-                "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-                "checked_at": "2026-12-11T15:47:43+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-                "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-                "checked_at": "2026-12-11T15:47:43+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-                "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-                "checked_at": "2026-12-11T15:47:43+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://bonnierskonsthall.se/en/",
-              "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "https://bonnierskonsthall.se/"
-            ],
-            "latest_followup_at": "2026-12-11T15:47:43+01:00"
-          },
-          "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 1,
-          "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved.",
           "priority_lane": "completion"
         },
         {
@@ -1727,6 +1856,106 @@
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
       {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-11T15:47:43+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/en/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-11T15:47:43+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/"
+          ],
+          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/",
+              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
+              "checked_at": "2026-12-11T15:47:43+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/",
+              "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
+              "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
+              "checked_at": "2026-12-11T23:29:00+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+          ],
+          "latest_followup_at": "2026-12-11T23:29:00+00:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 2,
+        "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -1786,63 +2015,6 @@
         "source_packet": "research/source-packets/andētāg.json",
         "attempts": 1,
         "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/en/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-            "https://bonnierskonsthall.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/en/"
-          ],
-          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-            "https://bonnierskonsthall.se/"
-          ],
-          "latest_followup_at": "2026-12-11T15:47:43+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 1,
-        "last_obstacle": "Swedish homepage prefetch HTTP 403; English alternative succeeds. Calendar, Keith Haring detail, holiday hours and tour freshness/eligibility remain unresolved.",
         "priority_lane": "completion"
       },
       {
@@ -2399,12 +2571,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "6042c2be412674c2c89c536216322c33191f2992420ebd1accadd4a732e8ffe3",
+  "draft_sha256": "d97834cd0745fb8a90bda4bccde0a308213b8b7c34f6db19202f6cd799913995",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-11T22:49:28.706400+00:00",
+  "generated_at": "2026-12-11T23:28:42.776077+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/008-2026-12-13-to-2026-12-26/fallan/20261211-234825-full-window.json"
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/bonniers-konsthall/20261212-002900-work-trial-partial.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -2412,6 +2584,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-11T22:49:28.706400+00:00",
+  "closure_since": "2026-12-11T23:28:42.776077+00:00",
   "stalled": false
 }
