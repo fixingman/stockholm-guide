@@ -1,0 +1,129 @@
+{
+  "issue_number": "008",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-26",
+  "source_id": "fallan",
+  "checked_at": "2026-12-11T19:23:15.707478+00:00",
+  "listing_pages": [
+    "https://www.fallan.nu/whats-on"
+  ],
+  "finding": "Exhausted entire official chronological ALL programme, verified each of three dated overlapping entries with original venue/co-organizer details. Two eligible public events, one sold-out event excluded. Christmas market header differs from date-specific text; retain confirmed date and qualified safe visit time, without an unverified precise timed pin. Earlier market sessions and Dec31 beyond window excluded.",
+  "leads": [
+    {
+      "url": "https://www.fallan.nu/whats-on",
+      "checked_at": "2026-12-11T19:23:15.707478+00:00",
+      "finding": "Official unfiltered ALL listing has three in-window entries: Eken market Dec 13, Cory Wong Dec 17, Slakta Comedy Dec 17. Previous entries Dec 12; next Dec 31 and all subsequent January–September 2027. Full untruncated listing, no pagination controls."
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "checked_at": "2026-12-11T23:48:25+01:00",
+      "finding": "Official detail dated Dec 13 2026 confirms Förbindelsehallen Christmas market, tickets at door. Dated body says Sunday 12–16 while header says 11–17; use the date-specific programme's shared safe interval 12–16 and explicitly note discrepancy, not an asserted exact opening/closing time. Price not stated."
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---julmarknad",
+      "checked_at": "2026-12-11T23:48:25+01:00",
+      "finding": "Earlier Dec 5 entry repeats the same multi-session market programme and confirms date-specific Dec 13 12–16. Earlier dates are outside scope and not separate events."
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/cory-wong",
+      "checked_at": "2026-12-11T15:26:04.392164+00:00",
+      "finding": "Venue detail confirms Cory Wong's Fretboard Odyssey concert Dec 17, doors 19, 18+, guests Mark Lettieri, Ariel Posen, Henrik Linder, Kevin Gastonguay and Louis Cato; linked Ticketmaster event 1556817079."
+    },
+    {
+      "url": "https://www.ticketmaster.se/event/cory-wong-%7C-the-fretboard-odyssey-biljetter/1556817079?referralTag=%3Cnot+defined+yet%3E",
+      "checked_at": "2026-12-11T23:48:25+01:00",
+      "finding": "Official linked ticket provider event 1556817079 detail retrieved via canonical descriptive URL: Dec 17 20:00 Fållan, standing 650 SEK including 55 SEK service fee. Cached page marked 3 days old; actual remaining stock cannot be verified; price is published, may change."
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/slakta-comedy",
+      "checked_at": "2026-12-11T15:26:07.227107+00:00",
+      "finding": "Venue detail shows Slakta Comedy interdisciplinary launch Dec 17 18:30–22:30, Bar15, with art and music; presented by United Stage."
+    },
+    {
+      "url": "https://unitedstage.se/nyheter/humorkvartett-startar-slakta-comedy-pa-bar15/",
+      "checked_at": "2026-12-11T23:48:25+01:00",
+      "finding": "Co-organizer United Stage official news page currently labels December 17 Bar15 premiere Slutsålt (sold out). Exclude from eligible pool due to verified sold-out status; February dates outside window."
+    }
+  ],
+  "resolved_urls": [
+    "https://www.fallan.nu/whats-on",
+    "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+    "https://www.fallan.nu/whats-on/eken-marknad---julmarknad",
+    "https://www.fallan.nu/whats-on/cory-wong",
+    "https://www.ticketmaster.se/event/cory-wong-%7C-the-fretboard-odyssey-biljetter/1556817079?referralTag=%3Cnot+defined+yet%3E",
+    "https://www.fallan.nu/whats-on/slakta-comedy",
+    "https://unitedstage.se/nyheter/humorkvartett-startar-slakta-comedy-pa-bar15/"
+  ],
+  "unresolved_relevant_leads": [],
+  "events": [
+    {
+      "source_id": "fallan",
+      "url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "title": "Eken Marknad – Christmas Market",
+      "venue": "Förbindelsehallen, Slakthusområdet, Stockholm",
+      "price": "Admission price not published on venue page",
+      "booking": "Tickets at the door; price and remaining capacity unverified.",
+      "dates": "Sun 13 Dec · date-specific programme 12:00–16:00 (page header differs; confirm opening hours before visiting)",
+      "calendar_mode": "multi_day",
+      "visit_start": "2026-12-13",
+      "visit_end": "2026-12-13",
+      "calendar_note": "Official Sunday schedule says 12–16; header says 11–17. The shared interval is 12–16. Exact opening and closing times not asserted.",
+      "description": "A seasonal pop-up market in the former industrial area of Slakthusområdet, taking over Förbindelsehallen for its Christmas edition.",
+      "final_review": {
+        "organizer_source_url": "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+        "checked_at": "2026-12-11T23:48:25+01:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
+    },
+    {
+      "source_id": "fallan",
+      "url": "https://www.fallan.nu/whats-on/cory-wong",
+      "title": "Cory Wong – The Fretboard Odyssey",
+      "venue": "Fållan, Hallgränd 19, Johanneshov, Stockholm",
+      "price": "Published standing ticket 650 SEK including service fee; possible additional booking fee; recheck current price",
+      "booking": "Ticketmaster event 1556817079. Current stock unverified. Age 18+.",
+      "dates": "Thu 17 Dec · doors 19:00, concert 20:00 (published ticket listing)",
+      "event_start": "2026-12-17T20:00:00+01:00",
+      "description": "A guitar-led live production combining funk, jazz and soul, featuring guest musicians Mark Lettieri, Ariel Posen, Henrik Linder, Kevin Gastonguay and Louis Cato.",
+      "final_review": {
+        "organizer_source_url": "https://www.fallan.nu/whats-on/cory-wong",
+        "checked_at": "2026-12-11T15:26:04.392164+00:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
+    }
+  ],
+  "source_scan": {
+    "source_id": "fallan",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-11T19:23:15.707478+00:00",
+    "checked_urls": [
+      "https://www.fallan.nu/whats-on",
+      "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "https://www.fallan.nu/whats-on/eken-marknad---julmarknad",
+      "https://www.fallan.nu/whats-on/cory-wong",
+      "https://www.ticketmaster.se/event/cory-wong-%7C-the-fretboard-odyssey-biljetter/1556817079?referralTag=%3Cnot+defined+yet%3E",
+      "https://www.fallan.nu/whats-on/slakta-comedy",
+      "https://unitedstage.se/nyheter/humorkvartett-startar-slakta-comedy-pa-bar15/"
+    ],
+    "candidate_urls": [
+      "https://www.fallan.nu/whats-on/eken-marknad---christmas-market-3",
+      "https://www.fallan.nu/whats-on/cory-wong",
+      "https://www.fallan.nu/whats-on/slakta-comedy"
+    ],
+    "finding": "All three in-window items on the complete ALL listing reconciled: market and concert are eligible; comedy launch sold out at co-organizer. No further December 13–26 listings.",
+    "reviewer": "ChatGPT interactive editorial recovery",
+    "review_method": "public_browser",
+    "window_review": {
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-26",
+      "listing_pages": [
+        "https://www.fallan.nu/whats-on"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Actual untruncated saved public listing from bundle 334926f24b587b178c46b19b2fb20fcf2d6cf5eb, raw observation d89f9bf540b6d87a0c83 at 19:23:15 UTC Dec11, shows full chronological ALL listing crossing Dec17 to Dec31, then into 2027 with no pagination controls. Actual individual saved original pages and direct co-organizer/ticket pages reconcile each candidate; only two eligible events. Eken confirmed public date and common visit interval despite header conflict. Sold-out Slakta excluded."
+    }
+  }
+}
