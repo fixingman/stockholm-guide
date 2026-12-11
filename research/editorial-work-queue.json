@@ -12,9 +12,9 @@
     "window_end": "2026-12-26",
     "stage": "REVIEW",
     "registry_count": 44,
-    "reviewed_count": 10,
+    "reviewed_count": 11,
     "blocked_count": 0,
-    "pending_count": 34,
+    "pending_count": 33,
     "historical_registry_count": 49,
     "policy_deferred_count": 5,
     "policy_deferred_sources": [
@@ -54,6 +54,7 @@
       "accelerator",
       "fargfabriken",
       "sound-of-stockholm",
+      "index",
       "lumen-project"
     ],
     "blocked_ids": [],
@@ -315,21 +316,6 @@
         "attempts": 1,
         "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "index",
-        "research_tier": "core",
-        "official_calendar_url": "https://indexfoundation.se/",
-        "discovery_urls": [
-          "https://indexfoundation.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fallan",
@@ -1018,16 +1004,16 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "index",
+        "source_id": "fallan",
         "research_tier": "core",
-        "official_calendar_url": "https://indexfoundation.se/",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
-          "https://indexfoundation.se/"
+          "https://www.fallan.nu/whats-on"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
+        "source_packet": "research/source-packets/fallan.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1294,23 +1280,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "index",
-          "research_tier": "core",
-          "official_calendar_url": "https://indexfoundation.se/",
-          "discovery_urls": [
-            "https://indexfoundation.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/index.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
           "source_id": "fallan",
           "research_tier": "core",
           "official_calendar_url": "https://www.fallan.nu/whats-on",
@@ -1324,7 +1293,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "nattljud",
           "research_tier": "core",
@@ -1402,9 +1373,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "kollektivet-livet",
           "research_tier": "core",
@@ -1420,7 +1389,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "stadsgardsterminalen",
           "research_tier": "core",
@@ -1497,9 +1468,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "varmeverket",
           "research_tier": "core",
@@ -1514,7 +1483,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
@@ -1589,9 +1560,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "frim-stockholm",
           "research_tier": "core",
@@ -1606,7 +1575,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "moderna-museet-stockholm",
           "research_tier": "core",
@@ -1681,9 +1652,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -1698,7 +1667,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -1746,7 +1717,7 @@
         }
       ]
     ],
-    "actionable_count": 34,
+    "actionable_count": 33,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -1755,7 +1726,6 @@
       "andētāg",
       "visit-stockholm",
       "konstrhall-c",
-      "index",
       "mint",
       "fallan",
       "nattljud",
@@ -2043,21 +2013,6 @@
         "attempts": 1,
         "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "index",
-        "research_tier": "core",
-        "official_calendar_url": "https://indexfoundation.se/",
-        "discovery_urls": [
-          "https://indexfoundation.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fallan",
@@ -2489,12 +2444,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "55a4c7dba22ea073c7cf10c01b68ca609c671277487d66483e8d988d8103838b",
+  "draft_sha256": "ea0341af3373cb41248fb042a6900f4b41f8461e0b10da9c2d70536340c80f03",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-11T17:41:27.968248+00:00",
+  "generated_at": "2026-12-11T19:17:56.649963+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/008-2026-12-13-to-2026-12-26/mint/20261211-184052-programme.json"
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/index/20261211-201647-full-window.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -2502,6 +2457,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-11T15:25:22.289240+00:00",
+  "closure_since": "2026-12-11T19:17:56.649963+00:00",
   "stalled": false
 }
