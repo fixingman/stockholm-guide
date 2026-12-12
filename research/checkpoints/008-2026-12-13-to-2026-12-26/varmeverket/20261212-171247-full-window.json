@@ -1,0 +1,59 @@
+{
+  "issue_number": "008",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-26",
+  "source_id": "varmeverket",
+  "checked_at": "2026-12-12T17:12:47+01:00",
+  "listing_pages": [
+    "https://www.varmeverket.com/"
+  ],
+  "finding": "Venue is closed for renovation with reopening announced for autumn 2027. Current homepage labels event carousel as historical; newest original event pages explicitly past. Targeted official-domain December search found no dated current public programme.",
+  "leads": [
+    {
+      "url": "https://www.varmeverket.com/",
+      "finding": "Current venue homepage explicitly states closed for renovation, closure started September 1 2026 and reopening planned autumn 2027. Community, programme, studios and rooms marked closed. Event carousel is expressly past activities, latest November 20 2026.",
+      "checked_at": "2026-12-12T17:12:47+01:00"
+    },
+    {
+      "url": "https://www.varmeverket.com/evenemang/tove-2026-11-20",
+      "finding": "Latest listed concert November 20, marked already occurred on original page.",
+      "checked_at": "2026-12-12T17:12:47+01:00"
+    },
+    {
+      "url": "https://www.varmeverket.com/evenemang/intension-2026-10-08",
+      "finding": "Next most recent listing October 8, original organizer page explicitly past.",
+      "checked_at": "2026-12-12T17:12:47+01:00"
+    }
+  ],
+  "resolved_urls": [
+    "https://www.varmeverket.com/",
+    "https://www.varmeverket.com/evenemang/tove-2026-11-20",
+    "https://www.varmeverket.com/evenemang/intension-2026-10-08"
+  ],
+  "unresolved_relevant_leads": [],
+  "events": [],
+  "source_scan": {
+    "source_id": "varmeverket",
+    "status": "reviewed_no_fit",
+    "checked_at": "2026-12-12T17:12:47+01:00",
+    "checked_urls": [
+      "https://www.varmeverket.com/",
+      "https://www.varmeverket.com/evenemang/tove-2026-11-20",
+      "https://www.varmeverket.com/evenemang/intension-2026-10-08"
+    ],
+    "candidate_urls": [],
+    "finding": "Venue is closed for renovation with reopening announced for autumn 2027. Current homepage labels event carousel as historical; newest original event pages explicitly past. Targeted official-domain December search found no dated current public programme.",
+    "reviewer": "ChatGPT interactive editorial recovery",
+    "review_method": "public_original_pages",
+    "window_review": {
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-26",
+      "listing_pages": [
+        "https://www.varmeverket.com/"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Official homepage's current closure statement covers the full issue window. Past-event carousel is retrospective by its heading and dates; newest two details confirm already occurred. No current public event programme is advertised; carousel paging is historical, not upcoming calendar. Targeted official-domain search yielded old archive and venue-hire pages only."
+    }
+  }
+}
