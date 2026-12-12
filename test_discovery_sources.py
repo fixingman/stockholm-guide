@@ -75,6 +75,19 @@ class DiscoverySourceTests(unittest.TestCase):
         self.assertIn("deduplicate", policy["overlap_policy"].lower())
         self.assertIn("private", self.by_id["luma-stockholm"]["editorial_instructions"].lower())
 
+    def test_bonniers_public_alternatives_and_nattoga_retirement(self):
+        bonniers = self.by_id["bonniers-konsthall"]
+        self.assertEqual(bonniers["research_tier"], "core")
+        self.assertEqual(bonniers["official_calendar_url"], "https://bonnierskonsthall.se/")
+        self.assertEqual(bonniers["alternate_public_research_urls"], [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+        ])
+        self.assertEqual(self.by_id["nattoga"]["research_tier"], "retired")
+        self.assertIn("historical", self.by_id["nattoga"]["editorial_instructions"])
+        self.assertEqual(self.by_id["lumen-project"]["research_tier"], "core")
+
     def test_recurring_scanning_targets(self):
         p = self.registry["source_diversity_policy"]
         self.assertEqual(p["review_target_distinct_sources"], len(self.sources))

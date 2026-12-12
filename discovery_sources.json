@@ -183,8 +183,14 @@
         "contemporary exhibitions",
         "artist talks"
       ],
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "research_tier": "core"
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The official homepage works through public web retrieval even when automated GitHub browser requests receive HTTP 403. Use the linked official calendar, exhibitions and visit-information pages; inspect individual original event/exhibition pages and holiday exceptions. If the collector is blocked, the editor may use ordinary public web retrieval and the organizer-linked pressroom https://www.mynewsdesk.com/se/bonniers_konsthall for supplemental discovery and exhibition confirmation, not as a substitute for complete public programme/access evidence. Never bypass access restrictions or treat press-only invitations as public events.",
+      "research_tier": "core",
+      "alternate_public_research_urls": [
+        "https://bonnierskonsthall.se/en/calendar/",
+        "https://bonnierskonsthall.se/en/showings/",
+        "https://bonnierskonsthall.se/en/visit-us/"
+      ],
+      "source_access_note": "2026-12-12: official Swedish and English homepage, English calendar, exhibitions and visit pages retrieved through public web search/retrieval; anonymous GitHub browser homepage and previous English/detail requests returned HTTP 403. Alternate endpoints are verified public links, not yet proven accessible from GitHub."
     },
     {
       "id": "fargfabriken",
@@ -565,12 +571,13 @@
         "distinctive underground music lineups",
         "special themed club events"
       ],
-      "editorial_instructions": "Review upcoming public events within the rolling 14-day window during Saturday preparation and fresh Sunday research. Follow through to original organizer listings for dates, exact times, location, price, booking, age requirements and authentic images; exclude past events, private hire listings and generic venue marketing. Deduplicate against other registered sources and only recommend events with strong experiential fit. Organizer listings on Resident Advisor are the primary accessible event index; do not treat every standard DJ night as an editorial pick; avoid duplicates with Resident Advisor discovery. Public anonymous HTTP sweep of ra.co/promoters/131068 can return HTTP 403; check public indexed organizer/RA pages or official public Instagram posts for current exact dates, not just their last historical club night. Log 403 and alternate attempts separately; never infer login-only details.",
+      "editorial_instructions": "Retired by owner on 2026-12-12 because recurring public access is unreliable. Preserve historical source ID, evidence and verified events; do not assign recurring editorial jobs. Independently discovered public events can still be considered via other active sources under normal original-organizer verification.",
       "alternate_public_research_urls": [
         "https://www.instagram.com/nattoga.sthlm/",
         "https://ra.co/promoters/se/stockholm"
       ],
-      "research_tier": "core"
+      "research_tier": "retired",
+      "research_policy_reason": "Retired by owner on 2026-12-12 after repeated HTTP 403 on primary RA and HTTP 429 on public Instagram; preserve historical evidence and verified events. No recurring editorial jobs."
     },
     {
       "id": "the-well-zone",
