@@ -1,0 +1,66 @@
+name: Source pool health audit (NO EMAIL, NO NETWORK CRAWL)
+on:
+  pull_request:
+    paths:
+      - source_pool_health.py
+      - .github/workflows/source-pool-health.yml
+  workflow_dispatch:
+    inputs:
+      main_sha:
+        description: Optional exact coherent canonical main commit
+        required: false
+        type: string
+      evidence_sha:
+        description: Optional exact immutable evidence commit
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Test diagnostic classifications
+        run: python3 source_pool_health.py --test
+      - name: Inspect immutable saved evidence for every active source
+        shell: bash
+        env:
+          REQUESTED_MAIN: ${{ inputs.main_sha }}
+          REQUESTED_EVIDENCE: ${{ inputs.evidence_sha }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == "pull_request" ]]; then
+            # Reuse actual saved regression corpus, not newly scraped data.
+            REQUESTED_MAIN=b3efd8da70e99122c97bf99fdbe52f56ff3935f6
+            REQUESTED_EVIDENCE=7d626c8d46ed1308010bfa5fc3a2cd7ea503bbde
+            AS_OF=2026-12-12T16:40:00+00:00
+          else
+            AS_OF="$(date -u +%Y-%m-%dT%H:%M:%S+00:00)"
+          fi
+          for sha in "$REQUESTED_MAIN" "$REQUESTED_EVIDENCE"; do
+            if [[ -n "$sha" && ! "$sha" =~ ^[0-9a-f]{40}$ ]]; then
+              echo "Expected a full immutable commit SHA" >&2
+              exit 1
+            fi
+          done
+          git fetch --no-tags --depth=1 origin "${REQUESTED_MAIN:-refs/heads/main}"
+          MAIN="$(git rev-parse FETCH_HEAD)"
+          git fetch --no-tags --depth=1 origin "${REQUESTED_EVIDENCE:-refs/heads/editorial-evidence}"
+          EVIDENCE="$(git rev-parse FETCH_HEAD)"
+          if [[ -n "$REQUESTED_MAIN" ]]; then test "$MAIN" = "$REQUESTED_MAIN"; fi
+          if [[ -n "$REQUESTED_EVIDENCE" ]]; then test "$EVIDENCE" = "$REQUESTED_EVIDENCE"; fi
+          # After both branch tips have been pinned, establish the actual clock.
+          if [[ "$EVENT_NAME" != "pull_request" ]]; then AS_OF="$(date -u +%Y-%m-%dT%H:%M:%S+00:00)"; fi
+          python3 source_pool_health.py --main "$MAIN" --evidence "$EVIDENCE" --as-of "$AS_OF"
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: full-source-health-report
+          path: source-health/
+          retention-days: 14
+          if-no-files-found: warn
