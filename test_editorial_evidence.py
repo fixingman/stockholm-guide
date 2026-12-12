@@ -189,5 +189,53 @@ class EvidenceTests(unittest.TestCase):
         missing=dict(JOB,remaining_urls=["https://example.com/event/new"])
         self.assertEqual(choose_jobs({"jobs":[missing]},queue,self.root/scope_dir(SCOPE),AT,1)[0]["source_id"],"fixture")
 
+
+    def test_cinema_association_prioritizes_dated_screenings_without_exclusion(self):
+        from cinema_screening_evidence import URL
+        old="https://biofagelbla.se/movie/old/?showtime=1"
+        current="https://biofagelbla.se/movie/current/?showtime=2"
+        other="https://biofagelbla.se/movie/unknown/?showtime=3"
+        record=self.record(url=URL)
+        record["source_id"]="bio-fagel-bla"
+        record["candidate_links"]=[{"url":u,"label":"Biljetter"} for u in (old,other,current)]
+        self.assertFalse(support_capture_ready(record,"listing"))
+        record["screening_association"]={"status":"associated","mappings":[
+            {"url":old,"date":"2026-12-12","title_time":"Old 10:00","heading":"Lördag, 12th December"},
+            {"url":current,"date":"2026-12-13","title_time":"Current 10:00","heading":"Söndag, 13th December"}]}
+        self.assertTrue(support_capture_ready(record,"listing"))
+        selected, omitted=selected_candidates([record],[(URL,"listing")],{"biofagelbla.se"},date(2026,12,13),date(2026,12,26),1)
+        self.assertEqual(selected,[(current,"detail")])
+        self.assertEqual(omitted,2)
+        selected, omitted=selected_candidates([record],[(URL,"listing")],{"biofagelbla.se"},date(2026,12,13),date(2026,12,26),3)
+        self.assertEqual({u for u,_ in selected},{old,current,other})
+        self.assertEqual(omitted,0)
+        record["screening_association"]["status"]="unresolved"
+        self.assertEqual(len(selected_candidates([record],[(URL,"listing")],{"biofagelbla.se"},date(2026,12,13),date(2026,12,26),3)[0]),3)
+        record["screening_association"]["status"]="associated"
+        persist(self.root,self.folder,SCOPE,"bio-fagel-bla",{},record,push=False)
+        summary=read_json(self.folder/"bundle.json")["observations"][0]["screening_association"]
+        self.assertEqual(summary["in_window_count"],1)
+        self.assertEqual(summary["in_window_preview"][0]["url"],current)
+        self.assertNotIn("mappings",summary)
+        self.assertFalse(read_json(self.folder/"bundle.json")["editorial_review_complete"])
+
+    def test_cinema_dom_reconciliation_and_ambiguity(self):
+        from cinema_screening_evidence import validate
+        url="https://biofagelbla.se/movie/current/?showtime=2"
+        heading="Söndag, 13th December"
+        row="CURRENT 10:00\nBiljetter"
+        text="Alla datum\n2026-12-13\n"+heading+"\n"+row+"\nBIO FÅGEL BLÅ\nSkeppargatan"
+        raw={"visible_text":text,"pagination_controls":[],"anchors":[{"url":url,"row":{"title_time":"CURRENT 10:00","text":row},"group":{"heading":heading,"links":[url],"depth":3}}]}
+        result=validate(raw)
+        self.assertEqual(result["status"],"associated")
+        self.assertEqual(result["mappings"][0]["date"],"2026-12-13")
+        result=validate(raw | {"anchors":[]})
+        self.assertEqual(result["status"],"unresolved")
+        self.assertEqual(result["mappings"],[])
+        with self.assertRaises(ValueError):
+            validate(raw | {"pagination_controls":["next"]})
+        with self.assertRaises(ValueError):
+            validate(raw | {"visible_text":text.replace("2026-12-13","2027-12-13")})
+
 if __name__=="__main__":
     unittest.main()
