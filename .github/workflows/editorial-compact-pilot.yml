@@ -1,0 +1,61 @@
+name: One-shot compact editorial CPU pilot (NO EMAIL)
+on:
+  push:
+    branches:
+      - experiment/editorial-selection-pilot-20261212
+    paths:
+      - .github/workflows/editorial-compact-pilot.yml
+      - experiments/compact_editorial_pilot.py
+permissions:
+  contents: read
+jobs:
+  compact-editorial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Verify pinned selection and compact packet before inference
+        shell: bash
+        run: |
+          set -euo pipefail
+          for sha in 69992314bf30e5e05471782ccfd1a3157031accd 5af148e6056f0d02476da9878e705d85566038aa; do
+            git fetch --no-tags --depth=1 origin "$sha"
+            test "$(git rev-parse FETCH_HEAD)" = "$sha"
+          done
+          python3 experiments/evidence_selection_pilot.py
+          python3 experiments/compact_editorial_pilot.py
+      - name: Fetch identical checksummed CPU runtime and model
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/stockholm-cpu-runtime
+          curl --fail --location --retry 1 --max-time 180 -o /tmp/stockholm-cpu-runtime/llama.tar.gz \
+            https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-ubuntu-x64.tar.gz
+          echo '9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b  /tmp/stockholm-cpu-runtime/llama.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/stockholm-cpu-runtime/llama.tar.gz -C /tmp/stockholm-cpu-runtime
+          curl --fail --location --retry 1 --max-time 420 -o /tmp/stockholm-cpu-runtime/model.gguf \
+            https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf
+          echo '7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  /tmp/stockholm-cpu-runtime/model.gguf' | sha256sum -c -
+      - name: Test narrow editorial judgment on three compact candidates
+        shell: bash
+        run: |
+          set -euo pipefail
+          server="$(find /tmp/stockholm-cpu-runtime -type f -name llama-server -print -quit)"
+          test -n "$server"
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          "$server" --model /tmp/stockholm-cpu-runtime/model.gguf --host 127.0.0.1 --port 8080 -c 8192 -t 4 -np 1 --jinja >compact-results/server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          python3 experiments/compact_editorial_pilot.py --infer
+      - name: Preserve complete selection, provenance and model diagnostics
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: compact-editorial-pilot
+          path: |
+            selection-results/
+            compact-results/
+          retention-days: 7
+          if-no-files-found: warn
