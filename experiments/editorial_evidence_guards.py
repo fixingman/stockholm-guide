@@ -53,9 +53,11 @@ def occurrence_hours(page, occurrence):
         weekday,day,month,a,b=matched[0]
         require(weekday.casefold()==WEEKDAYS[date.weekday()].casefold(),"weekday/date conflict")
         h=clock_range(*header[0]); d=clock_range(a,b)
+        header_context=re.findall(r"(?m)^AGE:\n[^\n]+\nTIME:\n"+re.escape("-".join(header[0]))+r"$",text)
+        require(len(header_context)==1,"header context missing or ambiguous")
         return {"status":"conflict" if h!=d else "consistent","date":date.isoformat(),
                 "header_hours":h,"date_specific_hours":d,
-                "header_evidence":"TIME:\n"+"-".join(header[0]),
+                "header_evidence":header_context[0],
                 "date_evidence":f"{weekday} {day} {month} from {a} to {b}",
                 "exact_hours_confirmed":h==d}
     except (ValueError,TypeError) as exc:
