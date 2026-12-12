@@ -1,0 +1,34 @@
+name: One-shot evidence guards diagnostic (NO EMAIL, NO INFERENCE)
+on:
+  push:
+    branches:
+      - experiment/editorial-selection-pilot-20261212
+    paths:
+      - .github/workflows/editorial-evidence-guards-pilot.yml
+      - experiments/editorial_evidence_guards.py
+permissions:
+  contents: read
+jobs:
+  guards:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Fetch immutable public evidence
+        run: |
+          git fetch --no-tags --depth=1 origin 5af148e6056f0d02476da9878e705d85566038aa
+          test "$(git rev-parse FETCH_HEAD)" = 5af148e6056f0d02476da9878e705d85566038aa
+      - name: Verify time conflict and immutable evidence references
+        run: |
+          python3 experiments/editorial_evidence_guards.py --test
+          python3 experiments/editorial_evidence_guards.py
+      - name: Retain diagnostic output
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: editorial-evidence-guards-pilot
+          path: guard-results/
+          retention-days: 7
+          if-no-files-found: warn
