@@ -12,9 +12,9 @@
     "window_end": "2026-12-26",
     "stage": "REVIEW",
     "registry_count": 44,
-    "reviewed_count": 13,
+    "reviewed_count": 17,
     "blocked_count": 0,
-    "pending_count": 31,
+    "pending_count": 27,
     "historical_registry_count": 49,
     "policy_deferred_count": 5,
     "policy_deferred_sources": [
@@ -57,6 +57,10 @@
       "index",
       "lumen-project",
       "fallan",
+      "varmeverket",
+      "selam-music",
+      "cyklopen",
+      "ronnells-antikvariat",
       "filmform"
     ],
     "blocked_ids": [],
@@ -534,21 +538,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "varmeverket",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.varmeverket.com/",
-        "discovery_urls": [
-          "https://www.varmeverket.com/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/varmeverket.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -559,51 +548,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "selam-music",
-        "research_tier": "core",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/selam-music.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "cyklopen",
-        "research_tier": "core",
-        "official_calendar_url": "https://cyklopen.se/kalender/",
-        "discovery_urls": [
-          "https://cyklopen.se/kalender/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cyklopen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1556,21 +1500,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "varmeverket",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.varmeverket.com/",
-          "discovery_urls": [
-            "https://www.varmeverket.com/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/varmeverket.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1581,53 +1510,6 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/klubb-kaprifol.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
-          "source_id": "selam-music",
-          "research_tier": "core",
-          "official_calendar_url": "https://selam.se/events/",
-          "discovery_urls": [
-            "https://selam.se/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/selam-music.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "cyklopen",
-          "research_tier": "core",
-          "official_calendar_url": "https://cyklopen.se/kalender/",
-          "discovery_urls": [
-            "https://cyklopen.se/kalender/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/cyklopen.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "ronnells-antikvariat",
-          "research_tier": "core",
-          "official_calendar_url": "https://ronnells.se/?post_type=events",
-          "discovery_urls": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/ronnells-antikvariat.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1646,7 +1528,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "moderna-museet-stockholm",
           "research_tier": "core",
@@ -1676,9 +1560,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "cinemateket-stockholm",
           "research_tier": "core",
@@ -1738,7 +1620,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -1768,9 +1652,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "opi-lab",
           "research_tier": "fallback",
@@ -1788,7 +1670,7 @@
         }
       ]
     ],
-    "actionable_count": 31,
+    "actionable_count": 27,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -1811,11 +1693,7 @@
       "nattoga",
       "the-well-zone",
       "sthlm-baile",
-      "varmeverket",
       "klubb-kaprifol",
-      "selam-music",
-      "cyklopen",
-      "ronnells-antikvariat",
       "frim-stockholm",
       "moderna-museet-stockholm",
       "arkdes-events",
@@ -2298,21 +2176,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "varmeverket",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.varmeverket.com/",
-        "discovery_urls": [
-          "https://www.varmeverket.com/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/varmeverket.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -2323,51 +2186,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "selam-music",
-        "research_tier": "core",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/selam-music.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "cyklopen",
-        "research_tier": "core",
-        "official_calendar_url": "https://cyklopen.se/kalender/",
-        "discovery_urls": [
-          "https://cyklopen.se/kalender/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cyklopen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2526,17 +2344,22 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "ac7b6dbb1392df8c69d950fab46c2bd890c69cc06f31958428565b2d083b7648",
+  "draft_sha256": "94234ee74352e45689dd3c09fbc6ae2be16656b0f30c3fb5840f82d89b9c02e6",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-12T15:58:37.715940+00:00",
+  "generated_at": "2026-12-12T16:14:24.244165+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/cyklopen/20261212-171247-full-window.json",
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/ronnells-antikvariat/20261212-171247-full-window.json",
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/selam-music/20261212-171247-full-window.json",
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/varmeverket/20261212-171247-full-window.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
-  "closure_stalled": true,
-  "closure_since": "2026-12-11T23:29:57.319416+00:00",
-  "stalled": true
+  "closure_stalled": false,
+  "closure_since": "2026-12-12T16:14:24.244165+00:00",
+  "stalled": false
 }
