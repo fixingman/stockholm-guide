@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urljoin, unquote
 
 from source_browser_sweep import capture_page
+from cinema_screening_evidence import associate as associate_cinema, URL as CINEMA_PROGRAMME_URL
 from source_sweep import discover_links, safe_https
 from research_workpack import date_hint
 
@@ -172,7 +173,10 @@ def support_capture_ready(record, kind):
     # Old immutable records stay valid; only a bounded listing refresh adds the
     # new anchor-discovery metadata. Do not retry failed captures prematurely.
     return (kind != "listing" or record.get("status") != "captured"
-            or "support_links" in record)
+            or ("support_links" in record and
+                (record.get("source_id") != "bio-fagel-bla" or
+                 record.get("url") != CINEMA_PROGRAMME_URL or
+                 "screening_association" in record)))
 
 def category_url(url):
     p = urlsplit(url)
@@ -186,9 +190,18 @@ def category_targets(records, base_targets, hosts, cap=3):
     """Expand bounded, exact discovered public programme categories before details."""
     known = {category_key(u) for u, _ in base_targets}
     found = {}
+    exact_dates = {}
     for record in records:
         if record.get("status") != "captured" or record.get("kind") != "listing":
             continue
+        association=record.get("screening_association", {})
+        if (record.get("source_id")=="bio-fagel-bla" and record.get("url")==CINEMA_PROGRAMME_URL
+                and association.get("status")=="associated"):
+            for row in association.get("mappings",[]):
+                try:
+                    exact_dates.setdefault(row["url"],set()).add(date.fromisoformat(row["date"]))
+                except (KeyError,ValueError,TypeError):
+                    continue
         for link in record.get("candidate_links", []):
             url = link["url"]
             if allowed(url,hosts) and category_url(url) and category_key(url) not in known:
@@ -232,7 +245,12 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
                 found.setdefault(url, link.get("label", ""))
     def priority(item):
         url, label = item
-        hint = editorial_date_hint(url, label, start, end)
+        dates=exact_dates.get(url,set())
+        if len(dates)==1:
+            d=next(iter(dates))
+            hint="in_window_token" if start<=d<=end else "outside_window_token"
+        else:
+            hint = editorial_date_hint(url, label, start, end)
         return ({"in_window_token": 0, "unknown": 1, "outside_window_token": 2}[hint],
                 0 if re.search(r"/(?:events?|evenemang|program|forestallning|exhibitions?|konsert|utstallning)/[^/]+", urlsplit(url).path, re.I) else 1)
     ordered = sorted(found.items(), key=priority)
@@ -321,7 +339,17 @@ def preview(worktree,path,item):
                           "visible_text":body[:MAX_TEXT_PREVIEW],
                           "preview_truncated":len(body)>MAX_TEXT_PREVIEW})
     links=item.get("candidate_links",[])
-    return {k:v for k,v in item.items() if k not in ("snapshots","candidate_links")} | {
+    association=item.get("screening_association")
+    summary={}
+    if association is not None:
+        rows=association.get("mappings",[])
+        in_window=[r for r in rows if item["window_start"]<=r["date"]<=item["window_end"]]
+        summary["screening_association"]={k:v for k,v in association.items() if k not in ("mappings","errors")} | {
+            "in_window_count":len(in_window),
+            "in_window_preview":[{k:r[k] for k in ("url","date","title_time","heading")} for r in in_window[:MAX_LINK_PREVIEW]],
+            "mapping_preview_truncated":len(in_window)>MAX_LINK_PREVIEW,
+            "note":"Original DOM row associations in immutable raw record; verify event details, relevance, booking and price separately."}
+    return {k:v for k,v in item.items() if k not in ("snapshots","candidate_links","screening_association")} | summary | {
         "raw_path":str(path.relative_to(worktree)),
         "raw_record_sha256":digest(encode(item)),
         "snapshots":snapshots,
@@ -388,6 +416,8 @@ async def observe(browser, scope, sid, url, kind, hosts):
         record.update(status="captured",http_status=response.status,
                       snapshots=snapshots,candidate_links=discover_links(page.url,anchors),
                       support_links=discover_support_links(page.url,anchors,hosts))
+        if sid=="bio-fagel-bla" and kind=="listing" and url==CINEMA_PROGRAMME_URL:
+            record["screening_association"]=await associate_cinema(page,snapshots)
     except Exception as exc:
         record.update(status="failed",error=str(exc)[:300])
     finally:
