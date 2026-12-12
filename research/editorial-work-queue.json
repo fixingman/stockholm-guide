@@ -4,17 +4,17 @@
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "action": "RESUME",
   "queue": {
-    "publication_minimum_met": false,
+    "publication_minimum_met": true,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 44,
     "issue_number": "008",
     "window_start": "2026-12-13",
     "window_end": "2026-12-26",
-    "stage": "REVIEW",
+    "stage": "CURATE",
     "registry_count": 44,
-    "reviewed_count": 17,
+    "reviewed_count": 18,
     "blocked_count": 0,
-    "pending_count": 27,
+    "pending_count": 26,
     "historical_registry_count": 49,
     "policy_deferred_count": 5,
     "policy_deferred_sources": [
@@ -57,6 +57,7 @@
       "index",
       "lumen-project",
       "fallan",
+      "the-well-zone",
       "varmeverket",
       "selam-music",
       "cyklopen",
@@ -649,21 +650,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/nattoga.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "the-well-zone",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.thewellzone.se/events",
-        "discovery_urls": [
-          "https://www.thewellzone.se/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/the-well-zone.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1878,21 +1864,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "the-well-zone",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.thewellzone.se/events",
-          "discovery_urls": [
-            "https://www.thewellzone.se/events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/the-well-zone.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "sthlm-baile",
           "research_tier": "core",
           "official_calendar_url": "https://debaser.se/kalender",
@@ -1921,9 +1892,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "moderna-museet-stockholm",
           "research_tier": "core",
@@ -1938,7 +1907,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "arkdes-events",
           "research_tier": "core",
@@ -2013,9 +1984,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -2030,7 +1999,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "richter-holtermann",
           "research_tier": "fallback",
@@ -2063,7 +2034,7 @@
         }
       ]
     ],
-    "actionable_count": 27,
+    "actionable_count": 26,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "mdt",
@@ -2084,7 +2055,6 @@
       "bio-fagel-bla",
       "opi-lab",
       "nattoga",
-      "the-well-zone",
       "sthlm-baile",
       "klubb-kaprifol",
       "frim-stockholm",
@@ -2685,21 +2655,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "the-well-zone",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.thewellzone.se/events",
-        "discovery_urls": [
-          "https://www.thewellzone.se/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/the-well-zone.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "sthlm-baile",
         "research_tier": "core",
         "official_calendar_url": "https://debaser.se/kalender",
@@ -2868,17 +2823,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "e63e297b195b6883297977cbc709d27d37db4c5bf68eae99799c11ee39326aa0",
+  "draft_sha256": "2a24197892eef91e903cbf7288b48a2b788f8757d981c5d4747400b10e29065a",
   "registry_sha256": "06ff13755853d486dee713fcdd6f906e027420f44a62a54ceef4d0fb22b07c41",
-  "generated_at": "2026-12-12T16:17:46.712036+00:00",
+  "generated_at": "2026-12-12T16:26:03.671566+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/the-well-zone/20261212-172532-full-window.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-12T16:14:24.244165+00:00",
+  "closure_since": "2026-12-12T16:26:03.671566+00:00",
   "stalled": false
 }
