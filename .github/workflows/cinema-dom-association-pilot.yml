@@ -1,0 +1,31 @@
+name: One-shot cinema DOM association pilot (NO EMAIL)
+on:
+  push:
+    branches:
+      - experiment/editorial-selection-pilot-20261212
+    paths:
+      - .github/workflows/cinema-dom-association-pilot.yml
+permissions:
+  contents: read
+jobs:
+  association:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Install existing browser tooling
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Read public programme and verify DOM associations
+        run: python3 experiments/cinema_dom_association_pilot.py
+      - name: Preserve diagnostic evidence only
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: cinema-dom-association-pilot
+          path: cinema-dom-results/
+          retention-days: 7
+          if-no-files-found: warn
