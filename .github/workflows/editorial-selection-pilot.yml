@@ -1,0 +1,40 @@
+name: One-shot evidence selection pilot (NO EMAIL, NO INFERENCE)
+on:
+  push:
+    branches:
+      - experiment/editorial-selection-pilot-20261212
+    paths:
+      - .github/workflows/editorial-selection-pilot.yml
+      - experiments/evidence_selection_pilot.py
+permissions:
+  contents: read
+jobs:
+  selection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Fetch exact immutable public evidence revisions
+        id: evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          for sha in 69992314bf30e5e05471782ccfd1a3157031accd 5af148e6056f0d02476da9878e705d85566038aa; do
+            git fetch --no-tags --depth=1 origin "$sha"
+            test "$(git rev-parse FETCH_HEAD)" = "$sha"
+          done
+      - name: Verify conservative interval and failure handling
+        run: python3 experiments/evidence_selection_pilot.py --test
+      - name: Run real archived and held-out selection cases
+        if: always() && steps.evidence.outcome == 'success'
+        run: python3 experiments/evidence_selection_pilot.py
+      - name: Preserve selection accounting and diagnostic model packets
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: editorial-selection-pilot
+          path: selection-results/
+          retention-days: 7
+          if-no-files-found: warn
