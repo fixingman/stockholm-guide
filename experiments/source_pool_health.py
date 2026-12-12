@@ -102,7 +102,7 @@ def audit(main,evidence,as_of):
     reviewed={x["source_id"] for x in draft["research_coverage"]["source_scans"] if x["status"] in ("reviewed_leads","reviewed_no_fit")}
     if len(reviewed)!=dispatch["reviewed_count"]: raise ValueError("canonical review count mismatch")
     root=f"research/page-evidence/{expected[0]}-{expected[1]}-to-{expected[2]}"
-    paths=set(subprocess.check_output(["git","ls-tree","-r","--name-only",evidence,"--",root],text=True).splitlines())
+    paths=set(subprocess.check_output(["git","ls-tree","-r","-z","--name-only",evidence,"--",root]).decode("utf-8").split("\0"))
     rows=[]
     for source in active:
         sid=source["id"]
@@ -155,6 +155,17 @@ class Tests(unittest.TestCase):
              "snapshots":[{"visible_text":text,"text_truncated":False,"pagination_controls":[]}],"candidate_links":[],"support_links":[],"record_sha256":"test"}|kw
         preview={"raw_path":"test","snapshots":[{"preview_truncated":True}],"link_preview_truncated":True}
         return observe(raw,preview,stamp("2026-12-12T13:00:00+00:00"))
+    def test_unicode_paths_are_not_git_quoted(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as root:
+            subprocess.run(["git","init","-q",root],check=True)
+            p=Path(root)/"andētāg"
+            p.mkdir()
+            (p/"bundle.json").write_text("{}")
+            subprocess.run(["git","-C",root,"add","."],check=True)
+            tree=subprocess.check_output(["git","-C",root,"write-tree"],text=True).strip()
+            names=subprocess.check_output(["git","-C",root,"ls-tree","-r","-z","--name-only",tree]).decode("utf-8").split("\0")
+            self.assertIn("andētāg/bundle.json",names)
     def test_preview_not_raw(self):
         r=self.row("Complete text")
         self.assertIn("text_preview_clipped",r["flags"])
