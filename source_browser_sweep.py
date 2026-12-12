@@ -14,10 +14,11 @@ from urllib.parse import urlsplit
 from datetime import datetime, timezone
 
 from source_sweep import discover_links, safe_https
+from source_collection_guidance import count_gaps, structured_events, MAX_STRUCTURED_SCRIPT_CHARS, MAX_STRUCTURED_SCRIPTS
 
 
 
-PAGINATION_LABELS = r"^(load more|show more|visa fler|ladda fler|nästa sida|next page)$"
+PAGINATION_LABELS = r"^(load more|show more|visa fler|ladda fler|nästa sida|next page|more events|visa fler evenemang|visa fler filmer|show more films)$"
 MAX_DOM_CHARS = 24000
 
 
@@ -35,8 +36,23 @@ async def capture_page(page, max_pages=3):
         links = await page.locator("a[href]").evaluate_all(
             "(nodes) => nodes.map(n => [n.href, (n.innerText||n.getAttribute('aria-label')||'').trim().slice(0,140)])")
         controls = await page.locator("a, button").evaluate_all(
-            """nodes => nodes.filter(n => /^(load more|show more|visa fler|ladda fler|nästa sida|next page)$/i.test((n.innerText || n.getAttribute('aria-label') || '').trim())).map(n => ({text:(n.innerText||n.getAttribute('aria-label')||'').trim(),href:n.href||null}))""")
+            """nodes => nodes.filter(n => /^(load more|show more|visa fler|ladda fler|nästa sida|next page|more events|visa fler evenemang|visa fler filmer|show more films)$/i.test((n.innerText || n.getAttribute('aria-label') || '').trim())).map(n => ({text:(n.innerText||n.getAttribute('aria-label')||'').trim(),href:n.href||null}))""")
+        # Optional JSON-LD capture: only public script data, no additional
+        # network requests. Bound script count and bytes before returning.
+        structured = {"structured_events": [], "structured_extraction_incomplete": True}
+        try:
+            scripts = await page.locator('script[type="application/ld+json"]').evaluate_all(
+                """(nodes, bounds) => ({total:nodes.length, items:nodes.slice(0,bounds.count).map(n => {
+                  const value=n.textContent||'';
+                  return value.length<=bounds.chars ? value : null;
+                })})""", {"count":MAX_STRUCTURED_SCRIPTS,"chars":MAX_STRUCTURED_SCRIPT_CHARS})
+            structured = structured_events(scripts["items"], incomplete=scripts["total"]>MAX_STRUCTURED_SCRIPTS)
+        except Exception:
+            # Optional metadata failure cannot erase successful visible text.
+            pass
         snapshots.append({"url": page.url, "visible_text": text[:MAX_DOM_CHARS],
+                          "full_text_count_gaps":count_gaps(text),
+                          **structured,
                           "text_truncated": len(text)>MAX_DOM_CHARS,
                           "pagination_controls": controls,
                           "captured_at": datetime.now(timezone.utc).isoformat()})
@@ -108,7 +124,7 @@ async def enrich(report, concurrency=4, timeout=11000):
                             fetched = await page.locator("a[href]").evaluate_all(
                                 "(nodes) => nodes.map(n => [n.href, (n.innerText||n.getAttribute('aria-label')||'').trim().slice(0,140)])"
                             )
-                            more = await page.locator("a, button").evaluate_all("""nodes => nodes.filter(n => /^(load more|show more|visa fler|ladda fler|nästa sida|next page)$/i.test((n.innerText || n.getAttribute('aria-label') || '').trim())).map(n => ({text:(n.innerText||n.getAttribute('aria-label')||'').trim(),href:n.href||null}))""")
+                            more = await page.locator("a, button").evaluate_all("""nodes => nodes.filter(n => /^(load more|show more|visa fler|ladda fler|nästa sida|next page|more events|visa fler evenemang|visa fler filmer|show more films)$/i.test((n.innerText || n.getAttribute('aria-label') || '').trim())).map(n => ({text:(n.innerText||n.getAttribute('aria-label')||'').trim(),href:n.href||null}))""")
                             status = response.status if response else None
                             if status is None or status >= 400:
                                 # Chromium can successfully render an HTTP 403/404
