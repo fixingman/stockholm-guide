@@ -190,18 +190,9 @@ def category_targets(records, base_targets, hosts, cap=3):
     """Expand bounded, exact discovered public programme categories before details."""
     known = {category_key(u) for u, _ in base_targets}
     found = {}
-    exact_dates = {}
     for record in records:
         if record.get("status") != "captured" or record.get("kind") != "listing":
             continue
-        association=record.get("screening_association", {})
-        if (record.get("source_id")=="bio-fagel-bla" and record.get("url")==CINEMA_PROGRAMME_URL
-                and association.get("status")=="associated"):
-            for row in association.get("mappings",[]):
-                try:
-                    exact_dates.setdefault(row["url"],set()).add(date.fromisoformat(row["date"]))
-                except (KeyError,ValueError,TypeError):
-                    continue
         for link in record.get("candidate_links", []):
             url = link["url"]
             if allowed(url,hosts) and category_url(url) and category_key(url) not in known:
@@ -235,9 +226,18 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
     """Prioritize exact links, never claim that a bounded sample is exhaustive."""
     known = {url for url, _ in base_targets}
     found = {}
+    exact_dates = {}
     for record in records:
         if record.get("status") != "captured" or record.get("kind") != "listing":
             continue
+        association=record.get("screening_association", {})
+        if (record.get("source_id")=="bio-fagel-bla" and record.get("url")==CINEMA_PROGRAMME_URL
+                and association.get("status")=="associated"):
+            for row in association.get("mappings",[]):
+                try:
+                    exact_dates.setdefault(row["url"],set()).add(date.fromisoformat(row["date"]))
+                except (KeyError,ValueError,TypeError):
+                    continue
         for link in record.get("candidate_links", []):
             url = link["url"]
             if (url not in known and allowed(url, hosts) and
