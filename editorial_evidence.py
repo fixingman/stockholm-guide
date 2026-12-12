@@ -149,15 +149,30 @@ def discover_support_links(base, anchors, hosts):
                                    "unverified": True})
     return list(found.values())
 
+def associated_screening_urls(record):
+    """Only proven source-specific DOM mappings can redirect a ticket link."""
+    association = record.get("screening_association", {})
+    if (record.get("source_id") != "bio-fagel-bla"
+            or record.get("url") != CINEMA_PROGRAMME_URL
+            or association.get("status") != "associated"):
+        return set()
+    return {row["url"] for row in association.get("mappings", [])
+            if isinstance(row, dict) and isinstance(row.get("url"), str)}
+
+
 def support_targets(records, base_targets, hosts, cap=3):
     """Reserve a small separate budget for access/holiday evidence, not event guesses."""
     known = {category_key(u) for u, _ in base_targets}
     found = {}
+    screenings = set().union(*(associated_screening_urls(record)
+                               for record in records if record.get("status") == "captured"))
     for record in records:
         if record.get("status") != "captured":
             continue
         for link in record.get("support_links", []):
             url, label = link["url"], link.get("label", "")
+            if url in screenings:
+                continue
             if not allowed(url, hosts) or category_key(url) in known:
                 continue
             priority = visitor_priority(url, label)
@@ -339,6 +354,7 @@ def preview(worktree,path,item):
                           "visible_text":body[:MAX_TEXT_PREVIEW],
                           "preview_truncated":len(body)>MAX_TEXT_PREVIEW})
     links=item.get("candidate_links",[])
+    support_links=item.get("support_links",[])
     association=item.get("screening_association")
     summary={}
     if association is not None:
@@ -349,7 +365,10 @@ def preview(worktree,path,item):
             "in_window_preview":[{k:r[k] for k in ("url","date","title_time","heading")} for r in in_window[:MAX_LINK_PREVIEW]],
             "mapping_preview_truncated":len(in_window)>MAX_LINK_PREVIEW,
             "note":"Original DOM row associations in immutable raw record; verify event details, relevance, booking and price separately."}
-    return {k:v for k,v in item.items() if k not in ("snapshots","candidate_links","screening_association")} | summary | {
+    return {k:v for k,v in item.items() if k not in ("snapshots","candidate_links","screening_association","support_links")} | summary | {
+        **({"support_links":support_links[:MAX_LINK_PREVIEW],
+            "support_link_preview_truncated":len(support_links)>MAX_LINK_PREVIEW}
+           if "support_links" in item else {}),
         "raw_path":str(path.relative_to(worktree)),
         "raw_record_sha256":digest(encode(item)),
         "snapshots":snapshots,
@@ -418,6 +437,12 @@ async def observe(browser, scope, sid, url, kind, hosts):
                       support_links=discover_support_links(page.url,anchors,hosts))
         if sid=="bio-fagel-bla" and kind=="listing" and url==CINEMA_PROGRAMME_URL:
             record["screening_association"]=await associate_cinema(page,snapshots)
+            # Keep every candidate in the original event inventory. Only a
+            # proven mapping separates screening tickets from access pages.
+            mapped = associated_screening_urls(record)
+            if mapped:
+                record["support_links"]=[link for link in record["support_links"]
+                                         if link["url"] not in mapped]
     except Exception as exc:
         record.update(status="failed",error=str(exc)[:300])
     finally:

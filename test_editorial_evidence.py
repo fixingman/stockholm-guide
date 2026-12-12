@@ -237,5 +237,41 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(raw | {"visible_text":text.replace("2026-12-13","2027-12-13")})
 
+
+    def test_associated_screenings_do_not_consume_support_budget(self):
+        from cinema_screening_evidence import URL
+        old="https://biofagelbla.se/movie/old/?showtime=1"
+        current="https://biofagelbla.se/movie/current/?showtime=2"
+        tickets="https://biofagelbla.se/tickets"
+        record=self.record(url=URL)
+        record["source_id"]="bio-fagel-bla"
+        record["candidate_links"]=[{"url":u,"label":"Biljetter"} for u in (old,current)]
+        record["support_links"]=[{"url":u,"label":"Biljetter"} for u in (old,current,tickets)]
+        record["screening_association"]={"status":"associated","mappings":[
+            {"url":old,"date":"2026-12-12","title_time":"Old 10:00","heading":"Lördag, 12th December"},
+            {"url":current,"date":"2026-12-13","title_time":"Current 10:00","heading":"Söndag, 13th December"}]}
+        hosts={"biofagelbla.se"}
+        base=[(URL,"listing")]
+        self.assertEqual(support_targets([record],base,hosts,1), ([(tickets,"detail")],0))
+        selected,omitted=selected_candidates([record],base+[(tickets,"detail")],hosts,date(2026,12,13),date(2026,12,26),1)
+        self.assertEqual(selected,[(current,"detail")])
+        self.assertEqual(omitted,1)
+        record["screening_association"]["status"]="unresolved"
+        self.assertEqual(support_targets([record],base,hosts,3)[0],[(old,"detail"),(current,"detail"),(tickets,"detail")])
+        self.assertEqual(len(record["candidate_links"]),2)
+        record["source_id"]="fixture"
+        record["screening_association"]["status"]="associated"
+        self.assertEqual(len(support_targets([record],base,hosts,3)[0]),3)
+
+    def test_support_preview_bounded_without_editing_raw_observation(self):
+        record=self.record()
+        record["support_links"]=[{"url":f"https://example.com/visit/{i}","label":"Visit"} for i in range(68)]
+        path=persist(self.root,self.folder,SCOPE,"fixture",{},record,push=False)
+        row=read_json(self.folder/"bundle.json")["observations"][0]
+        self.assertEqual(len(row["support_links"]),35)
+        self.assertTrue(row["support_link_preview_truncated"])
+        self.assertEqual(len(read_record(path)["support_links"]),68)
+        self.assertTrue(support_capture_ready(row,"listing"))
+
 if __name__=="__main__":
     unittest.main()
