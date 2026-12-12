@@ -1,0 +1,91 @@
+{
+  "issue_number": "008",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-26",
+  "source_id": "cyklopen",
+  "checked_at": "2026-12-12T17:12:47+01:00",
+  "listing_pages": [
+    "https://cyklopen.se/kalender/",
+    "https://cyklopen.se/oppen-atelje/",
+    "https://cyklopen.se/kontakt-och-hitta-hit/"
+  ],
+  "finding": "Complete unfiltered organizer calendar lists one in-window event: the free open studio and library on 15 December. Recurrence expressly ends that day; no December 22 recurrence inferred.",
+  "leads": [
+    {
+      "url": "https://cyklopen.se/kalender/",
+      "finding": "Unfiltered list has only 12 December birthday celebration (outside window) and 15 December open studio/library; no subsequent dates or pagination links.",
+      "checked_at": "2026-12-12T17:12:47+01:00"
+    },
+    {
+      "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+      "finding": "Organizer event dated Tuesday 15 December 2026 18–21, weekly recurrence explicitly ends December 15; studio free with shared art supplies, library 18–20. All welcome.",
+      "checked_at": "2026-12-12T17:12:47+01:00"
+    },
+    {
+      "url": "https://cyklopen.se/oppen-atelje/",
+      "finding": "General studio page describes open shared project space with flexible drop-in participation, no prior experience required; embedded calendar confirms last session December 15.",
+      "checked_at": "2026-12-12T17:12:47+01:00"
+    },
+    {
+      "url": "https://cyklopen.se/kontakt-och-hitta-hit/",
+      "finding": "Organizer visitor information gives Magelungsvägen 170, Bandhagen, Högdalen metro; same two-item calendar.",
+      "checked_at": "2026-12-12T17:12:47+01:00"
+    }
+  ],
+  "resolved_urls": [
+    "https://cyklopen.se/kalender/",
+    "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+    "https://cyklopen.se/oppen-atelje/",
+    "https://cyklopen.se/kontakt-och-hitta-hit/"
+  ],
+  "unresolved_relevant_leads": [],
+  "events": [
+    {
+      "source_id": "cyklopen",
+      "url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+      "title": "Open studio + open library at Cyklopen",
+      "dates": "Tue 15 Dec · studio 18:00–21:00; library 18:00–20:00",
+      "venue": "Kulturhuset Cyklopen, Magelungsvägen 170, Bandhagen, Stockholm",
+      "price": "Free studio",
+      "description": "A community-run open art studio for self-directed making, including shared drawing, painting and printmaking materials; the library offers zines, literature and theory. The organizer's listed autumn series ends on this date.",
+      "booking": "Open drop-in project space; no reservation requirement stated; check organizer page for changes.",
+      "event_start": "2026-12-15T18:00:00+01:00",
+      "session_end": "2026-12-15T21:00:00+01:00",
+      "final_review": {
+        "organizer_source_url": "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+        "checked_at": "2026-12-12T17:12:47+01:00",
+        "event_status": "scheduled",
+        "booking_status": "not_required"
+      }
+    }
+  ],
+  "source_scan": {
+    "source_id": "cyklopen",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-12T17:12:47+01:00",
+    "checked_urls": [
+      "https://cyklopen.se/kalender/",
+      "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/",
+      "https://cyklopen.se/oppen-atelje/",
+      "https://cyklopen.se/kontakt-och-hitta-hit/"
+    ],
+    "candidate_urls": [
+      "https://cyklopen.se/events/oppen-atelje-oppet-bibliotek/2026-12-15/"
+    ],
+    "finding": "Complete unfiltered organizer calendar lists one in-window event: the free open studio and library on 15 December. Recurrence expressly ends that day; no December 22 recurrence inferred.",
+    "reviewer": "ChatGPT interactive editorial recovery",
+    "review_method": "public_original_pages",
+    "window_review": {
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-26",
+      "listing_pages": [
+        "https://cyklopen.se/kalender/",
+        "https://cyklopen.se/oppen-atelje/",
+        "https://cyklopen.se/kontakt-och-hitta-hit/"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Full unfiltered calendar and embedded copies on studio and visitor pages have the same two dated entries. Birthday party December 12 is out of window; exact original December 15 event page specifies recurrence end December 15. No further upcoming entries or pagination on the listing."
+    }
+  }
+}
