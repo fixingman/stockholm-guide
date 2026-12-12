@@ -238,8 +238,18 @@ def targets(job):
     return [(u, "listing" if u in listings or category_url(u) else "detail") for u in ordered if allowed(u, hosts)], hosts
 
 def selected_candidates(records, base_targets, hosts, start, end, cap):
-    """Prioritize exact links, never claim that a bounded sample is exhaustive."""
+    """Plan new detail attempts from reusable records; never infer closure.
+
+    The caller passes only observations inside their existing cache TTL.
+    A reusable detail attempt (including a failure still in retry cooldown)
+    remains visible in the bundle and must not consume the next detail budget.
+    Stale successes and failures become eligible for refresh or retry through
+    the existing TTL filter. Omitted counts only candidates with no reusable
+    attempt that were not selected for this bounded pass.
+    """
     known = {url for url, _ in base_targets}
+    known.update(record["url"] for record in records
+                 if record.get("kind") == "detail")
     found = {}
     exact_dates = {}
     for record in records:
