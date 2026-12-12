@@ -87,6 +87,60 @@ class EvidenceTests(unittest.TestCase):
         candidates,omitted=selected_candidates([record],base,hosts,date(2026,12,13),date(2026,12,26),1)
         self.assertEqual(candidates,[("https://example.com/event/2026-12-19","detail")])
         self.assertEqual(omitted,1)
+    def test_resume_nattljud_actual_saved_candidate_order(self):
+        # Minimal exact slice of immutable observation
+        # d03116a0142dc86037f8beb9607e8318667f79588405761c79fb02ea08db3394
+        # evidence commit 7d626c8d46ed1308010bfa5fc3a2cd7ea503bbde,
+        # 12 December 2026 16:02 UTC. First six were all captured.
+        rows = [
+            ("https://nattljud.se/en/event/eken-marknad-christmas-market-f-rbindelsehallen-2026-12-13", "Eken Marknad - Christmas Market FÖRBINDELSEHALLEN · SLAKTHUSOMRÅDET"),
+            ("https://nattljud.se/en/event/lucia-concert-with-vocalhouse-kungstr-dg-rden-2026-12-13", "KU Lucia Concert with VocalHouse KUNGSTRÄDGÅRDEN"),
+            ("https://nattljud.se/en/event/lucia-concert-feat-vocalhouse-kungstr-dg-rden-2026-12-13", "KU Lucia Concert feat. VocalHouse KUNGSTRÄDGÅRDEN"),
+            ("https://nattljud.se/en/event/folk-music-and-dance-skeppsholmens-folkh-gskola-f-reningen-folkmusikhuset-2026-12-13", "SF Folk Music and Dance SKEPPSHOLMENS FOLKHÖGSKOLA/FÖRENINGEN FOLKMUSIKHUSET"),
+            ("https://nattljud.se/en/event/the-organ-hangout-live-at-stampen-free-entry-doors-17-00-show-19-00-stampen-2026-12-13", "The Organ Hangout — Live at Stampen · Free Entry Doors 17:00 · Show 19:00 STAMPEN · GAMLA STAN fr. 0 kr"),
+            ("https://nattljud.se/en/event/lucia-berns-2026-12-13", "07:00 Lucia BERNS · NORRMALM"),
+            ("https://nattljud.se/en/event/advent-i-viken-vintervikens-tr-dg-rd-2026-12-13", "09:00 VT ADVENT i Viken VINTERVIKENS TRÄDGÅRD · ASPUDDEN"),
+            ("https://nattljud.se/en/event/a-christmas-carol-folkoperan-2026-12-13", "12:00 FO A Christmas Carol FOLKOPERAN · SÖDERMALM"),
+            ("https://nattljud.se/en/event/familjekonsert-jul-sing-along-konserthuset-2026-12-13", "14:00 CLASSICAL Familjekonsert – Jul-sing-along KONSERTHUSET · NORRMALM"),
+            ("https://nattljud.se/en/event/ritsch-ratsch-p-vasan-vasateatern-2026-12-13", "15:00 VA RITSCH RATSCH på Vasan VASATEATERN · NORRMALM"),
+            ("https://nattljud.se/en/event/luciakonsert-storkyrkans-kammark-r-storkyrkan-2026-12-13", "15:00 Luciakonsert (Storkyrkans Kammarkör) STORKYRKAN · GAMLA STAN"),
+            ("https://nattljud.se/en/event/luciakonsert-s-t-matteus-kyrka-2026-12-13", "15:30 SM Luciakonsert S:T MATTEUS KYRKA · VASASTAN"),
+        ]
+        listing = self.record(url="https://nattljud.se/en")
+        listing["source_id"] = "nattljud"
+        listing["candidate_links"] = [{"url":u, "label":label} for u,label in rows]
+        base = [(listing["url"], "listing")]
+        hosts = {"nattljud.se"}
+        start, end = date(2026,12,13), date(2026,12,26)
+        first, omitted = selected_candidates([listing], base, hosts, start, end, 6)
+        self.assertEqual(first, [(u, "detail") for u,_ in rows[:6]])
+        self.assertEqual(omitted, 6)
+        prior = [self.record(url=u) | {"kind":"detail", "source_id":"nattljud"} for u,_ in rows[:6]]
+        second, omitted = selected_candidates([listing, *prior], base, hosts, start, end, 6)
+        self.assertEqual(second, [(u, "detail") for u,_ in rows[6:]])
+        self.assertEqual(omitted, 0)
+        self.assertEqual(len(listing["candidate_links"]), 12)
+        self.assertTrue(all(not r["coverage_complete"] for r in prior))
+
+    def test_resume_detail_cache_and_retry_cooldown(self):
+        listing = self.record()
+        urls = [f"https://example.com/event/2026-12-{day}" for day in (13,14,15,16,17)]
+        listing["candidate_links"] = [{"url":u,"label":"Event"} for u in urls]
+        rows = [listing,
+                self.record(url=urls[0], at=AT-timedelta(hours=2)) | {"kind":"detail"},
+                self.record(url=urls[1], status="failed", at=AT-timedelta(minutes=30)) | {"kind":"detail"},
+                self.record(url=urls[2], at=AT-timedelta(hours=6)) | {"kind":"detail"},
+                self.record(url=urls[3], status="failed", at=AT-timedelta(hours=1)) | {"kind":"detail"}]
+        fresh = [r for r in rows if reusable(r, AT)]
+        base, hosts = targets(JOB)
+        selected, omitted = selected_candidates(fresh, base, hosts, date(2026,12,13),date(2026,12,26),2)
+        self.assertEqual(selected, [(urls[2],"detail"),(urls[3],"detail")])
+        self.assertEqual(omitted,1)
+        selected, omitted = selected_candidates(fresh, base, hosts,date(2026,12,13),date(2026,12,26),3)
+        self.assertEqual(selected, [(u,"detail") for u in urls[2:]])
+        self.assertEqual(omitted,0)
+        self.assertEqual(rows[2]["status"],"failed")
+
     def test_exclude_private_navigation_and_expand_programme_categories(self):
         record=self.record()
         record["candidate_links"]=[
