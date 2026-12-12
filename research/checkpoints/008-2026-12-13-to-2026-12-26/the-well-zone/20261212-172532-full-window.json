@@ -1,0 +1,54 @@
+{
+  "issue_number": "008",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-26",
+  "source_id": "the-well-zone",
+  "checked_at": "2026-12-12T17:25:32+01:00",
+  "listing_pages": [
+    "https://www.thewellzone.se/events",
+    "https://www.getmana.app/s/thewellzone/courses"
+  ],
+  "finding": "Official winter events page lists only November 17, 24 and 27, repeated in layout. November 27 is members-only. The linked organizer booking programme explicitly states there are no courses/events; no in-window public one-off or workshop found. Routine classes are not event candidates.",
+  "leads": [
+    {
+      "url": "https://www.thewellzone.se/events",
+      "checked_at": "2026-12-12T17:25:32+01:00",
+      "finding": "Full events page: only three distinct dates, November 17 HELD, November 24 lymphatic workshop, November 27 members AW; all outside window. The featured November workshop duplicates the dated November 24 entry."
+    },
+    {
+      "url": "https://www.getmana.app/s/thewellzone/courses",
+      "checked_at": "2026-12-12T17:25:32+01:00",
+      "finding": "Official All events link opens the public organizer's Mana Courses/Events page. It explicitly says 'There are no courses/events'. No event cards or pagination."
+    }
+  ],
+  "resolved_urls": [
+    "https://www.thewellzone.se/events",
+    "https://www.getmana.app/s/thewellzone/courses"
+  ],
+  "unresolved_relevant_leads": [],
+  "events": [],
+  "source_scan": {
+    "source_id": "the-well-zone",
+    "status": "reviewed_no_fit",
+    "checked_at": "2026-12-12T17:25:32+01:00",
+    "checked_urls": [
+      "https://www.thewellzone.se/events",
+      "https://www.getmana.app/s/thewellzone/courses"
+    ],
+    "candidate_urls": [],
+    "finding": "Official winter events page lists only November 17, 24 and 27, repeated in layout. November 27 is members-only. The linked organizer booking programme explicitly states there are no courses/events; no in-window public one-off or workshop found. Routine classes are not event candidates.",
+    "reviewer": "ChatGPT interactive editorial review",
+    "review_method": "public_original_pages",
+    "window_review": {
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-26",
+      "listing_pages": [
+        "https://www.thewellzone.se/events",
+        "https://www.getmana.app/s/thewellzone/courses"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Read full 324-line organizer events listing and its explicitly linked all-events booking page. All three dated workshop/community entries are in November 2026; booking page is explicitly empty, rather than merely missing or inaccessible. No relevant pagination or current public event candidate."
+    }
+  }
+}
