@@ -1,7 +1,7 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 008: 2026-12-13–2026-12-26**
-Public source probe: 2026-12-12T19:25:30.507377+00:00
-**49/49 sources in 7 batches; 1868 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-12T22:11:43.814706+00:00
+**49/49 sources in 7 batches; 1861 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
@@ -34,25 +34,25 @@ Do not release or describe these links as verified. Work from original organizer
 
 ## Batch 4
 - resident-advisor — 0 links (0 not in last issue); index_unavailable
-- evenemangstockholm — 134 links (134 not in last issue); index_reachable
+- evenemangstockholm — 135 links (135 not in last issue); index_reachable
 - slakthusguiden — 20 links (20 not in last issue); index_reachable
 - luma-stockholm — 4 links (4 not in last issue); index_reachable
 - meetup-stockholm — 45 links (44 not in last issue); index_reachable
 - tickster-stockholm — 68 links (68 not in last issue); index_reachable
-- stockholm-events-cross-index — 339 links (338 not in last issue); index_reachable
+- stockholm-events-cross-index — 337 links (336 not in last issue); index_reachable
 
 ## Batch 5
 - kollektivet-livet — 33 links (26 not in last issue); index_reachable
 - richter-holtermann — 1 links (1 not in last issue); index_reachable
 - stadsgardsterminalen — 26 links (26 not in last issue); index_reachable
-- bio-fagel-bla — 69 links (63 not in last issue); index_reachable
+- bio-fagel-bla — 65 links (60 not in last issue); index_reachable
 - opi-lab — 1 links (1 not in last issue); index_reachable
 - nattoga — 0 links (0 not in last issue); index_unavailable
 - the-well-zone — 4 links (4 not in last issue); index_reachable
 
 ## Batch 6
 - eken-marknad — 0 links (0 not in last issue); index_reachable
-- sthlm-baile — 81 links (81 not in last issue); index_reachable
+- sthlm-baile — 82 links (82 not in last issue); index_reachable
 - varmeverket — 9 links (9 not in last issue); index_reachable
 - klubb-kaprifol — 0 links (0 not in last issue); index_reachable
 - selam-music — 5 links (5 not in last issue); index_reachable
@@ -61,7 +61,7 @@ Do not release or describe these links as verified. Work from original organizer
 
 ## Batch 7
 - filmform — 5 links (5 not in last issue); index_reachable
-- frim-stockholm — 26 links (25 not in last issue); index_reachable
+- frim-stockholm — 23 links (22 not in last issue); index_reachable
 - moderna-museet-stockholm — 38 links (35 not in last issue); index_reachable
 - arkdes-events — 16 links (14 not in last issue); index_reachable
 - cinemateket-stockholm — 99 links (99 not in last issue); index_reachable
