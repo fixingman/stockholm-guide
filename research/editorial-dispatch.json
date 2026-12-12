@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-12T16:14:33.422010+00:00",
-  "draft_blob_sha": "81ad576103cf46c395192f4aea573f2b4cbcbce4",
+  "generated_at": "2026-12-12T16:17:39.028108+00:00",
+  "draft_blob_sha": "eab6c860cb4145583b810f78e589bb23124ebc3a",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
   "reviewed_count": 17,
@@ -43,30 +43,6 @@
   ],
   "jobs": [
     {
-      "source_id": "andētāg",
-      "official_url": "https://www.andetag.museum/en/stockholm/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
-      "discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-11T07:39:01.968298+00:00",
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 3,
-      "remaining_urls": [
-        "https://www.andetag.museum/en/stockholm/tickets/",
-        "https://www.andetag.museum/en/stockholm/event-stockholm/",
-        "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/"
-    },
-    {
       "source_id": "visit-stockholm",
       "official_url": "https://www.visitstockholm.com/events/",
       "job_type": "research",
@@ -89,31 +65,58 @@
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/visit-stockholm/"
     },
     {
-      "source_id": "mint",
-      "official_url": "https://m-i-n-t.se/en/programme/",
+      "source_id": "frim-stockholm",
+      "official_url": "https://frim-stockholm.se/en/events",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+      "first_page_url": "https://frim-stockholm.se/en/events/remnants",
       "discovery_urls": [
-        "https://m-i-n-t.se/en/programme/"
+        "https://frim-stockholm.se/en/events"
       ],
       "saved_lead": {
-        "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-        "checked_at": "2026-12-10T21:58:29.874196+00:00",
-        "finding": "Photography exhibition at Sveavägen 43 sixth floor, appointment only until December 18 via info@m-i-n-t.se; admission price not stated."
+        "url": "https://frim-stockholm.se/en/events/remnants",
+        "finding": "FRIM exhibition listing says September 18–January 10 2027; linked Tensta original page corrects opening to September 11.",
+        "checked_at": "2026-12-12T17:16:29+01:00"
       },
-      "saved_checked_at": "2026-12-11T14:51:26.017251+00:00",
+      "saved_checked_at": "2026-12-12T17:16:29+01:00",
       "unexamined_discovery_urls": [],
-      "last_obstacle": "Need admission and physical visit availability for both current exhibitions, particularly holiday opening for benefit sale.",
+      "last_obstacle": "Remnants holiday visitor schedule, Ensemble Hybrid original organizer page, Larry's Corner named event original, and Hellsten date-specific named lineup need confirmation. Do not duplicate the three existing Fylkingen events.",
       "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 2,
+      "editorial_instructions": "Check the FRIM calendar for dated Stockholm experimental live music and collaborations; resolve venue, performance date and artist identity on original event pages. Distinguish events held abroad and expired archive entries. Deduplicate festival partners Fylkingen, Sound of Stockholm and Rönnells.",
+      "unresolved_count": 5,
       "remaining_urls": [
-        "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-        "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
+        "https://frim-stockholm.se/en/events/remnants",
+        "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
+        "https://frim-stockholm.se/en/events/ensemble-hybrid",
+        "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+        "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/mint/"
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/frim-stockholm/"
+    },
+    {
+      "source_id": "andētāg",
+      "official_url": "https://www.andetag.museum/en/stockholm/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+      "discovery_urls": [
+        "https://www.andetag.museum/en/stockholm/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": "2026-12-11T07:39:01.968298+00:00",
+      "unexamined_discovery_urls": [],
+      "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
+      "priority_lane": "completion",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 3,
+      "remaining_urls": [
+        "https://www.andetag.museum/en/stockholm/tickets/",
+        "https://www.andetag.museum/en/stockholm/event-stockholm/",
+        "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/"
     }
   ],
   "publication_minimum_met": false,
@@ -121,7 +124,7 @@
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 32,
+    "pool_count": 34,
     "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",

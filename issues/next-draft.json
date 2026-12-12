@@ -703,6 +703,43 @@
         "event_status": "scheduled",
         "booking_status": "not_required"
       }
+    },
+    {
+      "source_id": "frim-stockholm",
+      "url": "https://frim-stockholm.se/en/events/frim-jam-10",
+      "title": "FRIM JAM #10 – Krematoriet",
+      "dates": "Wed 16 Dec · 20:00",
+      "venue": "Krematoriet, Tussemötevägen 191, Enskede, Stockholm",
+      "price": "Free",
+      "description": "A participatory free-improvisation jam: musicians put their names into a hat and play in newly drawn combinations. Listening is equally welcome. Seasonal closing gathering with glögg and gingerbread.",
+      "booking": "All welcome; no advance registration stated.",
+      "event_start": "2026-12-16T20:00:00+01:00",
+      "final_review": {
+        "organizer_source_url": "https://frim-stockholm.se/en/events/frim-jam-10",
+        "checked_at": "2026-12-12T17:16:29+01:00",
+        "event_status": "scheduled",
+        "booking_status": "not_required"
+      }
+    },
+    {
+      "source_id": "mint",
+      "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+      "title": "Indoors, Outdoors – Tbilisi",
+      "dates": "Until Fri 18 Dec · by appointment only",
+      "venue": "Mint office, Sveavägen 43, sixth floor, Stockholm",
+      "price": "Admission not published",
+      "description": "Guram Tsibakhashvili's documentary photographs of Tbilisi from 1987–2000 trace the movement of cultural life into private spaces during Georgia's political and economic upheaval.",
+      "booking": "Request an appointment via info@m-i-n-t.se; individual slots and admission price not confirmed.",
+      "calendar_mode": "flexible",
+      "calendar_note": "Appointment-only exhibition, no independently verified appointment dates/times. Closing date December 18; contact organizer before visiting.",
+      "experience_type": "exhibition",
+      "exhibition_close_date": "2026-12-18",
+      "final_review": {
+        "organizer_source_url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+        "checked_at": "2026-12-12T17:16:29+01:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
     }
   ],
   "unavailable": [],
@@ -1459,6 +1496,18 @@
         "title": "Psykonauterna – art, psychoanalysis and the unconscious",
         "url": "https://ronnells.se/?events=boksamtal-om-sinziana-ravinis-psykonauterna",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "title": "FRIM JAM #10 – Krematoriet",
+        "url": "https://frim-stockholm.se/en/events/frim-jam-10",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "mint",
+        "title": "Indoors, Outdoors – Tbilisi",
+        "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -1804,6 +1853,42 @@
           "https://www.varmeverket.com/evenemang/intension-2026-10-08"
         ],
         "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/varmeverket/20261212-171247-full-window.json"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-12T17:16:29+01:00",
+        "finding": "All eight overlapping FRIM calendar entries examined. Three Fylkingen duplicates reconciled and one directly organized free jam verified. Four other candidate identities/access remain unresolved; no full source closure claimed.",
+        "candidate_urls": [
+          "https://frim-stockholm.se/en/events",
+          "https://frim-stockholm.se/en/events/remnants",
+          "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
+          "https://www.tenstakonsthall.se/se",
+          "https://frim-stockholm.se/en/events/ensemble-hybrid",
+          "https://samtidamusik.se/",
+          "https://frim-stockholm.se/en/events/frim-jam-10",
+          "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+          "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
+          "https://hellsten.se/jazz-pa-hellsten/",
+          "https://frim-stockholm.se/en/events/vems-juleljud",
+          "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
+          "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
+          "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+          "https://frim-stockholm.se/en/events/simpleton",
+          "https://www.fylkingen.se/sv/events/simpleton"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/frim-stockholm/20261212-171629-followup.json"
+      },
+      {
+        "source_id": "mint",
+        "checked_at": "2026-12-12T17:16:29+01:00",
+        "finding": "Fresh original pages confirm the two current exhibitions. Indoors, Outdoors – Tbilisi offers appointment-only visits until December 18, with unpublished admission; benefit sale online from December 12, physical public visiting schedule unresolved.",
+        "candidate_urls": [
+          "https://m-i-n-t.se/en/programme/",
+          "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+          "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
+          "https://m-i-n-t.se/en/contact/"
+        ],
+        "checkpoint_id": "research/checkpoints/008-2026-12-13-to-2026-12-26/mint/20261212-171629-followup.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1998,6 +2083,22 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/frim-stockholm/20261212-171629-followup.json": {
+        "sha256": "5e2f145cf272ca0fd74374bb66c866cda95e365509481bed851a467d6fb62f37",
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-12T17:16:29+01:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
+      },
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/mint/20261212-171629-followup.json": {
+        "sha256": "04336ea7a17d73cd1a8d064d034617632e5b1c97ac6f953efcaca1ea39f6f42e",
+        "source_id": "mint",
+        "checked_at": "2026-12-12T17:16:29+01:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -2056,8 +2157,8 @@
         "last_obstacle": ""
       },
       "mint": {
-        "count": 1,
-        "last_obstacle": "Need admission and physical visit availability for both current exhibitions, particularly holiday opening for benefit sale."
+        "count": 2,
+        "last_obstacle": "Benefit sale physical public access remains unverified. Appointment-only Tbilisi exhibition is a confirmed public offering with exact closing date, but individual available slots and price are unknown; no dated appointment pin claimed."
       },
       "index": {
         "count": 1,
@@ -2086,6 +2187,10 @@
       "varmeverket": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "frim-stockholm": {
+        "count": 1,
+        "last_obstacle": "Remnants holiday visitor schedule, Ensemble Hybrid original organizer page, Larry's Corner named event original, and Hellsten date-specific named lineup need confirmation. Do not duplicate the three existing Fylkingen events."
       }
     },
     "index_checks": {
@@ -2740,7 +2845,7 @@
         "listing_pages": [
           "https://m-i-n-t.se/en/programme/"
         ],
-        "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.",
+        "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.\nFresh original pages confirm the two current exhibitions. Indoors, Outdoors – Tbilisi offers appointment-only visits until December 18, with unpublished admission; benefit sale online from December 12, physical public visiting schedule unresolved.",
         "leads": [
           {
             "url": "https://m-i-n-t.se/en/programme/",
@@ -2756,13 +2861,33 @@
             "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
             "checked_at": "2026-12-10T21:58:33.408242+00:00",
             "finding": "Benefit sale exhibition December 11 2026–January 23 2027, opening December 11, online from December 12; physical holiday access not stated."
+          },
+          {
+            "url": "https://m-i-n-t.se/en/programme/",
+            "finding": "Two current exhibitions before archive; latest archived exhibition ended November 21.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
+            "finding": "Organizer confirms 17 October–18 December 2026, appointment only through info@m-i-n-t.se until December 18, Sveavägen 43 sixth floor, documentary photographs from 1987–2000. Admission unpublished; appointment availability not guaranteed.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
+            "finding": "Current benefit sale December 11–January 23, opening December 11 outside window, complete online catalogue from December 12. Public physical visiting hours during issue not established.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://m-i-n-t.se/en/contact/",
+            "finding": "Contact page gives general gallery address Sveavägen 41 and email, no opening schedule. Tbilisi event-specific office address is Sveavägen 43 sixth floor.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
           }
         ],
         "unresolved_relevant_leads": [
           "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
           "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
         ],
-        "latest_followup_at": "2026-12-11T14:51:26.017251+00:00"
+        "latest_followup_at": "2026-12-12T17:16:29+01:00"
       },
       "index": {
         "checked_at": "2026-12-11T20:16:47+01:00",
@@ -3101,6 +3226,105 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-12T17:12:47+01:00"
+      },
+      "frim-stockholm": {
+        "checked_at": "2026-12-12T17:16:29+01:00",
+        "window_start": "2026-12-13",
+        "window_end": "2026-12-26",
+        "listing_pages": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "finding": "All eight overlapping FRIM calendar entries examined. Three Fylkingen duplicates reconciled and one directly organized free jam verified. Four other candidate identities/access remain unresolved; no full source closure claimed.",
+        "leads": [
+          {
+            "url": "https://frim-stockholm.se/en/events",
+            "finding": "Unpaginated FRIM public calendar lists eight overlapping candidates including one exhibition, December 13–26 dated concerts and jam; next event January 7. Three matches are already in Fylkingen pool.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/remnants",
+            "finding": "FRIM exhibition listing says September 18–January 10 2027; linked Tensta original page corrects opening to September 11.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
+            "finding": "Remnants runs September 11 2026–January 10 2027, regular Wednesday–Friday 11–17, weekend 12–17; exact holiday access not established.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://www.tenstakonsthall.se/se",
+            "finding": "Free admission at Taxingegränd 10, regular weekday/weekend hours; no explicit holiday schedule in retrieved homepage.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/ensemble-hybrid",
+            "finding": "FRIM lists December 13 at Ccap, doors 17:00, tickets 150 SEK or 100 members, Love Carbin and Emil Nilsson. Linked organizer URL malformed and inaccessible.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://samtidamusik.se/",
+            "finding": "Samtida Musik homepage accessible but current retrieved programme has no Ensemble Hybrid December 13 entry; original organizer confirmation remains outstanding.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/frim-jam-10",
+            "finding": "FRIM's own jam December 16 at 20:00 Krematoriet, Tussemötevägen 191 Enskede. Free, public; musicians draw names to form spontaneous improvising groups, listeners welcome.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+            "finding": "FRIM calendar detail December 19, doors 19:30, concert 20:00, 150 SEK Larry's Corner; limited places and Swish reservation instructions. Venue/artist original event page not established by alternative search.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
+            "finding": "FRIM detail December 26 20:00 Hotel Hellsten, piano/bass/drums trio, 120 SEK adults and 90 SEK students/seniors. Need original date-specific venue/artist confirmation.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://hellsten.se/jazz-pa-hellsten/",
+            "finding": "Hotel venue confirms general Thursday/Saturday 20:00 jazz, 120/90 SEK and no table reservations, but does not publish the named December 26 lineup in retrieved page.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/vems-juleljud",
+            "finding": "FRIM duplicate listing reconciled: December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
+            "finding": "December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
+            "finding": "FRIM duplicate listing reconciled: December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
+            "finding": "December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/simpleton",
+            "finding": "FRIM duplicate listing reconciled: December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          },
+          {
+            "url": "https://www.fylkingen.se/sv/events/simpleton",
+            "finding": "December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
+            "checked_at": "2026-12-12T17:16:29+01:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://frim-stockholm.se/en/events/remnants",
+          "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
+          "https://frim-stockholm.se/en/events/ensemble-hybrid",
+          "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
+          "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
+        ],
+        "latest_followup_at": "2026-12-12T17:16:29+01:00"
       }
     }
   },
