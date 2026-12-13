@@ -161,6 +161,51 @@ class EvidenceTests(unittest.TestCase):
         self.assertNotIn(("https://example.com/mina-favourite-events","detail"),selected)
         self.assertNotIn(("https://example.com/kalender","detail"),selected)
 
+    def test_cinemateket_stockholm_saved_navigation_does_not_consume_budgets(self):
+        # Actual candidate links in raw observation 209518740ab9416c7193fc384deb071b0c112196dff04977c75ddb4f73673229
+        # (13 December 2026 18:40 UTC); exact minimal subset in original order.
+        root = "https://www.filminstitutet.se"
+        path = "/sv/se-och-samtala-om-film/"
+        programme = root + path + "cinemateket-stockholm/program/"
+        other_cities = [root + path + "Cinemateket-Goteborg/program/",
+                        root + path + "Cinemateket-Malmo/program/"]
+        funding = root + "/sv/sok-stod/produktionsstod/ovriga-stod/publikrelaterat-stod-prs22/"
+        archive = root + "/sv/fa-kunskap-om-film/ta-del-av-filmsamlingarna/utstallningar/"
+        library = root + "/sv/fa-kunskap-om-film/biblioteket/besok-oss/"
+        film = root + path + "cinemateket-stockholm/filmer/?filmId=5741&cityId=1"
+        theme = root + path + "cinemateket-stockholm/cinemateket-ht-2026-stadens-ljus/"
+        tickets = root + path + "cinemateket-stockholm/biljetter-och-formanskort/"
+        unknown = root + path + "filmrummet/"
+        rows = [(funding, "Stöd till filmprojekt baserat på bruttobiljettintäkter - PRS"),
+                (archive, "Utställningar"), (tickets, "Biljetter och förmånskort"),
+                (theme, "Cinemateket HT 2026: Stadens ljus"),
+                (other_cities[0], "Program: Tema Stadens ljus"),
+                (other_cities[1], "Program: Hösten 2026"),
+                (unknown, "Filmrummet"),
+                (film, "Vallfarten till Kevlaar, Ivan Hedqvist tis 26/1 kl. 18:00 Filmhuset - Bio Victor …")]
+        listing = self.record(url=programme) | {"source_id": "cinemateket-stockholm",
+            "candidate_links": [{"url":u, "label":label} for u,label in rows],
+            "support_links": [{"url":library, "label":"Besök biblioteket"}]}
+        hosts = {"filminstitutet.se"}
+        base = [(programme,"listing")]
+        self.assertEqual(category_targets([listing],base,hosts), ([],0))
+        self.assertEqual(support_targets([listing],base,hosts), ([],0))
+        details, omitted = selected_candidates([listing],base,hosts,date(2026,12,13),date(2026,12,26),1)
+        self.assertEqual(details,[(film,"detail")])
+        self.assertEqual(omitted,3)
+        details, omitted = selected_candidates([listing],base,hosts,date(2026,12,13),date(2026,12,26),6)
+        self.assertEqual({u for u,_ in details},{film,theme,tickets,unknown})
+        self.assertEqual(omitted,0)
+        # Raw observations remain untouched; an explicit worker-requested page
+        # remains fetchable, and unrelated navigation for another source is unchanged.
+        self.assertEqual(len(listing["candidate_links"]),len(rows))
+        self.assertEqual(targets({"source_id":"cinemateket-stockholm",
+            "discovery_urls":[programme], "remaining_urls":[funding]})[0],
+            [(programme,"listing"),(funding,"detail")])
+        generic = listing | {"source_id":"different-source"}
+        self.assertEqual(len(category_targets([generic],base,hosts)[0]),3)
+        self.assertEqual(support_targets([generic],base,hosts)[0],[(library,"detail")])
+
     def test_month_name_dates_prioritize_not_exclude(self):
         start,end=date(2026,12,13),date(2026,12,26)
         self.assertEqual(editorial_date_hint("https://example.com/event/a","9 DEC - 13 DEC",start,end),"in_window_token")
