@@ -4,17 +4,17 @@
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "action": "RESUME",
   "queue": {
-    "publication_minimum_met": true,
+    "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
     "issue_number": "008",
     "window_start": "2026-12-13",
     "window_end": "2026-12-26",
-    "stage": "CURATE",
+    "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 18,
+    "reviewed_count": 17,
     "blocked_count": 0,
-    "pending_count": 25,
+    "pending_count": 26,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -50,7 +50,6 @@
       }
     ],
     "reviewed_ids": [
-      "reimersholme-hotel",
       "fylkingen",
       "fotografiska",
       "kontrar",
@@ -748,6 +747,92 @@
         "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "reimersholme-hotel",
+        "research_tier": "core",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
+        "discovery_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-10T15:49:20+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://reimersholmehotel.se/en/upcoming-events/",
+            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
+            "https://reimersholmehotel.se/evenemang/"
+          ],
+          "finding": "English organizer calendar lists five in-window events on December 13, 16, 17, 19 and 22; Tickster lists the first four with 2026 dates, then January 22 2027. Four organizer detail pages retrieved.\nAll three configured listings examined: saved Swedish and English browser snapshots list five eligible events in the window, then jump to 22 January; Tickster independently dates four of the five and omits the December 17 concert. Swedish and Tickster detail resolve the previously inaccessible brass-band English URL. MKT detail reused from accepted 15:49 checkpoint, current retrieval inaccessible.",
+          "leads": [
+            {
+              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
+              "finding": "December 16 release concert, doors 18:30, stage 20:00, SEK 150 including fee; Sleepwalker and Decibel Blonde.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/julkonsert-pa-reimers/",
+              "finding": "December 17 listing; Oskar Franzén and band with reggae and hip-hop guests, doors 18:30, approximate stage 20:00, SEK 120 plus fee.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/stand-up-yours-8/",
+              "finding": "December 19 at 19:30, comedy and drag kings with DJ Gabby; ticket link present but price not exposed in organizer text.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
+              "finding": "December 22 listing; MKT JUL 2026 poetry, music and improvised opera, mingling 18:30, live 19:00, SEK 75 at door.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
+              "finding": "Organizer event evidence: Swedish Moose Mob Brass Band, 13 December, 20:00, 230 SEK, includes CD. A New Orleans-influenced brass band's first album release concert; doors 18:30.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
+              "finding": "Organizer event evidence: Sleepwalker release show with Decibel Blonde, 16 December, 20:00, 150 SEK including fee. Malmö alternative rock band celebrates its first single with Stockholm punk band Decibel Blonde; doors 18:30.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
+              "finding": "Organizer event evidence: Julkonsert på Reimers, 17 December, 18:30, 120 SEK plus fee. Oskar Franzén and band perform with reggae and hip-hop guests and vinyl selectors; doors 18:30, concert approximately 20:00.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
+              "finding": "Organizer event evidence: Stand Up Yours, 19 December, 19:30, Price not published on organizer detail. Comedy, drag kings and DJ Gabby, hosted by Pernilla Hammargren.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
+              "finding": "Organizer event evidence: MKT JUL 2026, 22 December, 19:00, 75 SEK at the door. Poetry, music and improvised opera; mingling from 18:30, live programme at 19:00, per previously accepted organizer detail evidence.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://www.tickster.com/se/sv/events/kr9txzdfnp6xuv7/2026-12-13/swedish-moose-mob-brass-band",
+              "finding": "Official organizer Tickster detail confirms December 13 2026, doors 18:30, concert 20:00, price 230 SEK including CD, Reimersholme Hotel.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/",
+              "finding": "English event URL failed retrieval. Its exact same event is resolved by Swedish organizer detail at https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/ and official dated Tickster detail; both confirm 20:00 stage and 230 SEK including CD. Use Swedish original as canonical event.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-10T16:21:23+01:00"
+        },
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
+        "attempts": 2,
+        "last_obstacle": "",
         "priority_lane": "discovery"
       },
       {
@@ -1951,6 +2036,92 @@
           "priority_lane": "discovery"
         },
         {
+          "source_id": "reimersholme-hotel",
+          "research_tier": "core",
+          "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
+          "discovery_urls": [
+            "https://reimersholmehotel.se/evenemang/",
+            "https://reimersholmehotel.se/en/upcoming-events/",
+            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-10T15:49:20+01:00",
+            "window_start": "2026-12-13",
+            "window_end": "2026-12-26",
+            "listing_pages": [
+              "https://reimersholmehotel.se/en/upcoming-events/",
+              "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
+              "https://reimersholmehotel.se/evenemang/"
+            ],
+            "finding": "English organizer calendar lists five in-window events on December 13, 16, 17, 19 and 22; Tickster lists the first four with 2026 dates, then January 22 2027. Four organizer detail pages retrieved.\nAll three configured listings examined: saved Swedish and English browser snapshots list five eligible events in the window, then jump to 22 January; Tickster independently dates four of the five and omits the December 17 concert. Swedish and Tickster detail resolve the previously inaccessible brass-band English URL. MKT detail reused from accepted 15:49 checkpoint, current retrieval inaccessible.",
+            "leads": [
+              {
+                "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
+                "finding": "December 16 release concert, doors 18:30, stage 20:00, SEK 150 including fee; Sleepwalker and Decibel Blonde.",
+                "checked_at": "2026-12-10T15:49:20+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/en/event/julkonsert-pa-reimers/",
+                "finding": "December 17 listing; Oskar Franzén and band with reggae and hip-hop guests, doors 18:30, approximate stage 20:00, SEK 120 plus fee.",
+                "checked_at": "2026-12-10T15:49:20+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/en/event/stand-up-yours-8/",
+                "finding": "December 19 at 19:30, comedy and drag kings with DJ Gabby; ticket link present but price not exposed in organizer text.",
+                "checked_at": "2026-12-10T15:49:20+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
+                "finding": "December 22 listing; MKT JUL 2026 poetry, music and improvised opera, mingling 18:30, live 19:00, SEK 75 at door.",
+                "checked_at": "2026-12-10T15:49:20+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
+                "finding": "Organizer event evidence: Swedish Moose Mob Brass Band, 13 December, 20:00, 230 SEK, includes CD. A New Orleans-influenced brass band's first album release concert; doors 18:30.",
+                "checked_at": "2026-12-10T16:21:23+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
+                "finding": "Organizer event evidence: Sleepwalker release show with Decibel Blonde, 16 December, 20:00, 150 SEK including fee. Malmö alternative rock band celebrates its first single with Stockholm punk band Decibel Blonde; doors 18:30.",
+                "checked_at": "2026-12-10T16:21:23+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
+                "finding": "Organizer event evidence: Julkonsert på Reimers, 17 December, 18:30, 120 SEK plus fee. Oskar Franzén and band perform with reggae and hip-hop guests and vinyl selectors; doors 18:30, concert approximately 20:00.",
+                "checked_at": "2026-12-10T16:21:23+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
+                "finding": "Organizer event evidence: Stand Up Yours, 19 December, 19:30, Price not published on organizer detail. Comedy, drag kings and DJ Gabby, hosted by Pernilla Hammargren.",
+                "checked_at": "2026-12-10T16:21:23+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
+                "finding": "Organizer event evidence: MKT JUL 2026, 22 December, 19:00, 75 SEK at the door. Poetry, music and improvised opera; mingling from 18:30, live programme at 19:00, per previously accepted organizer detail evidence.",
+                "checked_at": "2026-12-10T15:49:20+01:00"
+              },
+              {
+                "url": "https://www.tickster.com/se/sv/events/kr9txzdfnp6xuv7/2026-12-13/swedish-moose-mob-brass-band",
+                "finding": "Official organizer Tickster detail confirms December 13 2026, doors 18:30, concert 20:00, price 230 SEK including CD, Reimersholme Hotel.",
+                "checked_at": "2026-12-10T16:21:23+01:00"
+              },
+              {
+                "url": "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/",
+                "finding": "English event URL failed retrieval. Its exact same event is resolved by Swedish organizer detail at https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/ and official dated Tickster detail; both confirm 20:00 stage and 230 SEK including CD. Use Swedish original as canonical event.",
+                "checked_at": "2026-12-10T16:21:23+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-10T16:21:23+01:00"
+          },
+          "source_packet": "research/source-packets/reimersholme-hotel.json",
+          "attempts": 2,
+          "last_obstacle": "",
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "mdt",
           "research_tier": "fallback",
           "official_calendar_url": "https://mdtsthlm.se/kalender",
@@ -1979,7 +2150,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "richter-holtermann",
           "research_tier": "fallback",
@@ -1994,9 +2167,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "opi-lab",
           "research_tier": "fallback",
@@ -2014,9 +2185,10 @@
         }
       ]
     ],
-    "actionable_count": 25,
+    "actionable_count": 26,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
+      "reimersholme-hotel",
       "mdt",
       "kulturhuset",
       "bonniers-konsthall",
@@ -2725,6 +2897,92 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "reimersholme-hotel",
+        "research_tier": "core",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
+        "discovery_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-10T15:49:20+01:00",
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-26",
+          "listing_pages": [
+            "https://reimersholmehotel.se/en/upcoming-events/",
+            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
+            "https://reimersholmehotel.se/evenemang/"
+          ],
+          "finding": "English organizer calendar lists five in-window events on December 13, 16, 17, 19 and 22; Tickster lists the first four with 2026 dates, then January 22 2027. Four organizer detail pages retrieved.\nAll three configured listings examined: saved Swedish and English browser snapshots list five eligible events in the window, then jump to 22 January; Tickster independently dates four of the five and omits the December 17 concert. Swedish and Tickster detail resolve the previously inaccessible brass-band English URL. MKT detail reused from accepted 15:49 checkpoint, current retrieval inaccessible.",
+          "leads": [
+            {
+              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
+              "finding": "December 16 release concert, doors 18:30, stage 20:00, SEK 150 including fee; Sleepwalker and Decibel Blonde.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/julkonsert-pa-reimers/",
+              "finding": "December 17 listing; Oskar Franzén and band with reggae and hip-hop guests, doors 18:30, approximate stage 20:00, SEK 120 plus fee.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/stand-up-yours-8/",
+              "finding": "December 19 at 19:30, comedy and drag kings with DJ Gabby; ticket link present but price not exposed in organizer text.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
+              "finding": "December 22 listing; MKT JUL 2026 poetry, music and improvised opera, mingling 18:30, live 19:00, SEK 75 at door.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
+              "finding": "Organizer event evidence: Swedish Moose Mob Brass Band, 13 December, 20:00, 230 SEK, includes CD. A New Orleans-influenced brass band's first album release concert; doors 18:30.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
+              "finding": "Organizer event evidence: Sleepwalker release show with Decibel Blonde, 16 December, 20:00, 150 SEK including fee. Malmö alternative rock band celebrates its first single with Stockholm punk band Decibel Blonde; doors 18:30.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
+              "finding": "Organizer event evidence: Julkonsert på Reimers, 17 December, 18:30, 120 SEK plus fee. Oskar Franzén and band perform with reggae and hip-hop guests and vinyl selectors; doors 18:30, concert approximately 20:00.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
+              "finding": "Organizer event evidence: Stand Up Yours, 19 December, 19:30, Price not published on organizer detail. Comedy, drag kings and DJ Gabby, hosted by Pernilla Hammargren.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
+              "finding": "Organizer event evidence: MKT JUL 2026, 22 December, 19:00, 75 SEK at the door. Poetry, music and improvised opera; mingling from 18:30, live programme at 19:00, per previously accepted organizer detail evidence.",
+              "checked_at": "2026-12-10T15:49:20+01:00"
+            },
+            {
+              "url": "https://www.tickster.com/se/sv/events/kr9txzdfnp6xuv7/2026-12-13/swedish-moose-mob-brass-band",
+              "finding": "Official organizer Tickster detail confirms December 13 2026, doors 18:30, concert 20:00, price 230 SEK including CD, Reimersholme Hotel.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            },
+            {
+              "url": "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/",
+              "finding": "English event URL failed retrieval. Its exact same event is resolved by Swedish organizer detail at https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/ and official dated Tickster detail; both confirm 20:00 stage and 230 SEK including CD. Use Swedish original as canonical event.",
+              "checked_at": "2026-12-10T16:21:23+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-10T16:21:23+01:00"
+        },
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
+        "attempts": 2,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "mdt",
         "research_tier": "fallback",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
@@ -2788,9 +3046,9 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "0893fe8f7a90bb1fb472b966b47660400e48074edb910f545840e77fae7174d8",
+  "draft_sha256": "719c1bba6630841c03af0195b602410719c24eb97a24445142ede335b6bdb1a6",
   "registry_sha256": "d63ccb56e3796d39cfa87bb3e343a218f6bfbb8b4bf4651c8815a76cb4c42d22",
-  "generated_at": "2026-12-13T06:52:03.825050+00:00",
+  "generated_at": "2026-12-13T18:29:46.729936+00:00",
   "checkpoint_inbox": {
     "accepted": [],
     "rejected": [],
@@ -2798,7 +3056,7 @@
     "closure_deferred": [],
     "new_rejected": []
   },
-  "closure_stalled": false,
+  "closure_stalled": true,
   "closure_since": "2026-12-13T06:52:03.825050+00:00",
   "stalled": false
 }
