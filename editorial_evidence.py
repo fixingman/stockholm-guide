@@ -271,6 +271,86 @@ def targets(job):
     ordered = list(dict.fromkeys(listings + extra))
     return [(u, "listing" if u in listings or category_url(u) else "detail") for u in ordered if allowed(u, hosts)], hosts
 
+def lumen_listing_selection(record, start):
+    """Conservative source-specific archive prioritization, not editorial closure.
+
+    Match every event card label to the complete visible year-grouped listing.
+    An incomplete/ambiguous listing gives no exclusions. Earlier-year archive
+    cards are deferred from automatic detail prefetch only; explicit requests
+    and raw inventory are preserved. Same-year unknowns and future leads stay.
+    """
+    if (record.get("source_id") != "lumen-project"
+            or record.get("url") != "https://lumenproject.se/events/"
+            or record.get("kind") != "listing" or record.get("status") != "captured"):
+        return None
+    snapshots = record.get("snapshots", [])
+    if len(snapshots) != 1:
+        return None
+    snap = snapshots[0]
+    if (snap.get("url") != record["url"] or snap.get("text_truncated") is not False
+            or snap.get("pagination_controls") != [] or snap.get("pagination_error")):
+        return None
+    lines = [line.strip() for line in snap.get("visible_text", "").splitlines() if line.strip()]
+    headers = [i for i,line in enumerate(lines) if line == "Events"]
+    roster = [i for i,line in enumerate(lines) if re.fullmatch(
+        r"\d+ musicians, composers and performers have shaped LUMEN PROJECT since \d{4}\.", line)]
+    if len(headers) != 1 or len(roster) != 1 or headers[0] >= roster[0]:
+        return None
+    normalize = lambda value: " ".join(value.split())
+    cards = {}
+    for link in record.get("candidate_links", []):
+        url = link["url"]
+        p = urlsplit(url)
+        if host(url) != "lumenproject.se" or not re.fullmatch(r"/events/[^/]+/?", p.path):
+            continue
+        label = normalize(link.get("label", ""))
+        if p.query or not label or label in cards or url in cards.values():
+            return None
+        cards[label] = url
+    if not cards:
+        return None
+    year = None
+    block = []
+    matched = {}
+    upcoming = []
+    for line in lines[headers[0]+1:roster[0]]:
+        if re.fullmatch(r"20\d{2}", line):
+            new_year = int(line)
+            if block or (year is not None and new_year >= year):
+                return None
+            year = new_year
+            continue
+        if year is None:
+            return None
+        block.append(line)
+        if re.search(r"\b\d{2}:\d{2}[-–]\d{2}:\d{2}\b", line):
+            label = normalize(" ".join(block))
+            url = cards.get(label)
+            if not url or url in matched or len(block) < 2:
+                return None
+            is_upcoming = "UPCOMING" in block
+            if is_upcoming:
+                upcoming.append(url)
+            matched[url] = year
+            block = []
+    if block or set(matched) != set(cards.values()):
+        return None
+    # This is an archive of individual performances, not ongoing exhibitions.
+    # Do not defer the immediately previous year in January (boundary risk).
+    archive = {u for u,y in matched.items()
+               if y < start.year and not (y == start.year-1 and start.month == 1)
+               and u not in upcoming}
+    counts = {}
+    for u in archive:
+        y = str(matched[u])
+        counts[y] = counts.get(y,0) + 1
+    return {"matched_event_count":len(matched),
+            "archive_deferred_urls":sorted(archive), "archive_year_counts":counts,
+            "retained_urls":[u for u in matched if u not in archive],
+            "upcoming_urls":upcoming,
+            "note":"Automatic detail budget only; all original links and dates remain in the raw listing. No event or source review inferred."}
+
+
 def selected_candidates(records, base_targets, hosts, start, end, cap):
     """Plan new detail attempts from reusable records; never infer closure.
 
@@ -287,10 +367,15 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
     found = {}
     exact_dates = {}
     stockholm_screenings = set()
+    lumen_upcoming = set()
     for record in records:
         if (record.get("status") != "captured" or record.get("kind") != "listing"
                 or not discovered_navigation_allowed(record, record["url"])):
             continue
+        selection = lumen_listing_selection(record, start)
+        archive = set(selection["archive_deferred_urls"]) if selection else set()
+        if selection:
+            lumen_upcoming.update(selection["upcoming_urls"])
         association=record.get("screening_association", {})
         if (record.get("source_id")=="bio-fagel-bla" and record.get("url")==CINEMA_PROGRAMME_URL
                 and association.get("status")=="associated"):
@@ -301,7 +386,7 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
                     continue
         for link in record.get("candidate_links", []):
             url = link["url"]
-            if (url not in known and allowed(url, hosts) and not category_url(url)
+            if (url not in known and url not in archive and allowed(url, hosts) and not category_url(url)
                     and discovered_navigation_allowed(record, url)):
                 found.setdefault(url, link.get("label", ""))
                 if stockholm_screening_link(record, url):
@@ -314,8 +399,9 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
             hint="in_window_token" if start<=d<=end else "outside_window_token"
         else:
             hint = editorial_date_hint(url, label, start, end)
-        return ({"in_window_token": 0, "unknown": 1, "outside_window_token": 2}[hint],
-                0 if url in stockholm_screenings else 1,
+        return ({"in_window_token": 0, "unknown": 1, "outside_window_token": 2}[hint]
+                if url not in lumen_upcoming else (0 if hint == "in_window_token" else 1),
+                0 if url in lumen_upcoming or url in stockholm_screenings else 1,
                 0 if re.search(r"/(?:events?|evenemang|program|forestallning|exhibitions?|konsert|utstallning)/[^/]+", urlsplit(url).path, re.I) else 1)
     ordered = sorted(found.items(), key=priority)
     return [(url,"detail") for url,_ in ordered[:cap]], max(0,len(ordered)-cap)
@@ -406,6 +492,12 @@ def preview(worktree,path,item):
     support_links=item.get("support_links",[])
     association=item.get("screening_association")
     summary={}
+    if item.get("source_id") == "lumen-project":
+        selection = lumen_listing_selection(item, date.fromisoformat(item["window_start"]))
+        if selection:
+            summary["lumen_listing_selection"] = {
+                k:v for k,v in selection.items() if k != "archive_deferred_urls"
+            } | {"archive_deferred_count":len(selection["archive_deferred_urls"])}
     if association is not None:
         rows=association.get("mappings",[])
         in_window=[r for r in rows if item["window_start"]<=r["date"]<=item["window_end"]]
