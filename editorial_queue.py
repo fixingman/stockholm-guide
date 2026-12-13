@@ -136,14 +136,21 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
     actionable = [p for p in pending if p["source_id"] not in attempted_this_run]
     waves = [actionable[i:i+6] for i in range(0, len(actionable), 6)]
     publication_coverage = audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
+    # Operational research milestone is distinct from the fail-closed release gate.
+    # Keep researching at 18 rather than treating it as the editorial finish line.
+    milestone = min(len(ids), 30) if (issue_index(draft) or 0) >= 9 else min(len(ids), MINIMUM_REVIEWED_SOURCES)
+    milestone_met = len(reviewed) >= milestone
     return {
+        "operational_review_milestone": milestone,
+        "operational_milestone_met": milestone_met,
+        "reviews_to_milestone": max(0, milestone - len(reviewed)),
         "publication_minimum_met": publication_coverage["ready_for_source_coverage"],
         "minimum_reviewed_count": MINIMUM_REVIEWED_SOURCES,
         "target_reviewed_count": len(ids),
         "issue_number": draft.get("issue_number"),
         "window_start": draft.get("window_start"),
         "window_end": draft.get("window_end"),
-        "stage": "CURATE" if publication_coverage["ready_for_source_coverage"] or complete else "REVIEW",
+        "stage": "CURATE" if (publication_coverage["ready_for_source_coverage"] and milestone_met) or complete else "REVIEW",
         "registry_count": len(ids),
         "reviewed_count": len(reviewed),
         "blocked_count": len(blocked),

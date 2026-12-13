@@ -7,6 +7,10 @@ all live registered sources (currently **49**). Missing, partial, stale, blocked
 and probe-only records never count. Report exact coverage and remaining IDs.
 Every event, image, freshness, privacy and duplicate-delivery gate still applies.
 
+## Issue 009 onward — research milestone, not a release gate
+
+The operational milestone is 30 genuinely completed fresh full-window source reviews (or all active sources if fewer than 30). The publication minimum stays 18, and every active source remains the research target. The generated queue and dispatch expose these separately. At 18, begin ranking in parallel but keep research the primary activity while below 30 and actionable work remains. Do not stop at 30; continue useful research toward full coverage. Aim to finish major source closures on Saturday, then prioritize mutable facts, final ranking, images, validation and explicit approval before Sunday 09:00. Do not miss a genuinely ready release solely for the soft milestone; disclose the shortfall. No gate or authorization is relaxed. Count actual accepted full-window reviews, not partial packets or public-page captures. After publication, current.json/history changes trigger the existing lifecycle to refresh scope; ALREADY_PUBLISHED is a terminal state for that edition.
+
 ## Stage-based continuation (Issue 008 onward)
 
 The scheduled worker uses `skills/stockholm-guide-worker/SKILL.md` as its concise

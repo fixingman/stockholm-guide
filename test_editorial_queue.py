@@ -68,6 +68,28 @@ class QueueTests(unittest.TestCase):
         self.assertEqual(p['pending_count'], 31)
         self.assertEqual(p['next_sources'][0]['source_id'], '18')
 
+    def test_issue009_research_milestone_is_not_publication_minimum(self):
+        self.draft.update(issue_number="009", window_start="2026-12-20", window_end="2027-01-02")
+        self.registry["sources"] = [
+            {"id": str(k), "official_calendar_url": f"https://{k}.example/events"}
+            for k in range(43)]
+        self.draft["research_coverage"]["source_scans"] = [self.row(str(k)) for k in range(18)]
+        q = plan(self.draft, self.registry, now=self.now)
+        self.assertTrue(q["publication_minimum_met"])
+        self.assertEqual(q["minimum_reviewed_count"], 18)
+        self.assertEqual(q["operational_review_milestone"], 30)
+        self.assertEqual(q["reviews_to_milestone"], 12)
+        self.assertFalse(q["operational_milestone_met"])
+        self.assertEqual(q["stage"], "REVIEW")
+        self.draft["research_coverage"]["source_scans"] += [self.row(str(k)) for k in range(18,30)]
+        q = plan(self.draft, self.registry, now=self.now)
+        self.assertTrue(q["operational_milestone_met"])
+        self.assertEqual(q["stage"], "CURATE")
+        self.assertEqual(q["target_reviewed_count"], 43)
+        self.assertEqual(q["pending_count"], 13)
+        self.assertEqual(q["actionable_count"], 13)
+        self.assertFalse(q["coverage_complete"])
+
     def test_all_rows_complete_only_enables_curation_not_release(self):
         self.draft["research_coverage"]["source_scans"] = [self.row(k) for k in ("a", "b", "c", "d")]
         p = plan(self.draft, self.registry, now=self.now)

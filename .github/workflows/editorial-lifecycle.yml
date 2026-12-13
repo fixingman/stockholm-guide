@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - issues/next-draft.json
+      - issues/current.json
+      - issues/production-delivery-history.json
       - issues/owner-rehearsal-history.json
       - 'research/checkpoints/**'
       # Independent scheduled worker/audit can wake this same lifecycle by push.
