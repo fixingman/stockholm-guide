@@ -4,17 +4,17 @@
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "action": "RESUME",
   "queue": {
-    "publication_minimum_met": false,
+    "publication_minimum_met": true,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
     "issue_number": "008",
     "window_start": "2026-12-13",
     "window_end": "2026-12-26",
-    "stage": "REVIEW",
+    "stage": "CURATE",
     "registry_count": 43,
-    "reviewed_count": 17,
+    "reviewed_count": 18,
     "blocked_count": 0,
-    "pending_count": 26,
+    "pending_count": 25,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -61,6 +61,7 @@
       "index",
       "lumen-project",
       "fallan",
+      "stadsgardsterminalen",
       "the-well-zone",
       "varmeverket",
       "selam-music",
@@ -610,21 +611,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "stadsgardsterminalen",
-        "research_tier": "core",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1899,21 +1885,6 @@
       ],
       [
         {
-          "source_id": "stadsgardsterminalen",
-          "research_tier": "core",
-          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-          "discovery_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/stadsgardsterminalen.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "bio-fagel-bla",
           "research_tier": "core",
           "official_calendar_url": "https://biofagelbla.se/program/",
@@ -1987,9 +1958,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "cinemateket-stockholm",
           "research_tier": "core",
@@ -2004,7 +1973,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -2150,9 +2121,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "richter-holtermann",
           "research_tier": "fallback",
@@ -2167,7 +2136,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "opi-lab",
           "research_tier": "fallback",
@@ -2185,7 +2156,7 @@
         }
       ]
     ],
-    "actionable_count": 26,
+    "actionable_count": 25,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
@@ -2203,7 +2174,6 @@
       "tickster-stockholm",
       "kollektivet-livet",
       "richter-holtermann",
-      "stadsgardsterminalen",
       "bio-fagel-bla",
       "opi-lab",
       "sthlm-baile",
@@ -2762,21 +2732,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "stadsgardsterminalen",
-        "research_tier": "core",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "bio-fagel-bla",
         "research_tier": "core",
         "official_calendar_url": "https://biofagelbla.se/program/",
@@ -3046,17 +3001,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "719c1bba6630841c03af0195b602410719c24eb97a24445142ede335b6bdb1a6",
+  "draft_sha256": "7fb3f8dca6ae60a87b2c42588bc3dcdab7312fb804516b4b5259ea9b77f401fa",
   "registry_sha256": "d63ccb56e3796d39cfa87bb3e343a218f6bfbb8b4bf4651c8815a76cb4c42d22",
-  "generated_at": "2026-12-13T18:29:46.729936+00:00",
+  "generated_at": "2026-12-13T18:30:56.588228+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/008-2026-12-13-to-2026-12-26/stadsgardsterminalen/20261213T192957-late-complete.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
-  "closure_stalled": true,
-  "closure_since": "2026-12-13T06:52:03.825050+00:00",
+  "closure_stalled": false,
+  "closure_since": "2026-12-13T18:30:56.588228+00:00",
   "stalled": false
 }

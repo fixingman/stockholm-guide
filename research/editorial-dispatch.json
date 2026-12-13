@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-13T09:00:00+01:00",
   "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-13T18:29:46.729936+00:00",
-  "draft_blob_sha": "0bb117aea52cbe258d3e38e3b6dc2bed37770307",
+  "generated_at": "2026-12-13T18:30:56.588228+00:00",
+  "draft_blob_sha": "19d781c155a405a88166ae1a09b35d6f1db85268",
   "current_window_start": "2026-12-06",
   "current_window_end": "2026-12-19",
-  "reviewed_count": 17,
+  "reviewed_count": 18,
   "registered_count": 43,
-  "pending_count": 26,
-  "actionable_count": 26,
+  "pending_count": 25,
+  "actionable_count": 25,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -124,13 +124,13 @@
       "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/"
     }
   ],
-  "publication_minimum_met": false,
+  "publication_minimum_met": true,
   "pool_audit_ok": true,
   "pool_audit_errors": [],
   "ranking": {
     "ranked_count": 25,
-    "pool_count": 25,
-    "ok": true
+    "pool_count": 30,
+    "ok": false
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",
   "note": "One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."
