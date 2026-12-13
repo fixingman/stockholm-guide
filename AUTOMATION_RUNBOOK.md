@@ -120,6 +120,10 @@ The Sunday production release remains paused until explicitly re-enabled;
 no paid scraping or external model services are introduced.
 
 
+### Explicit human approval blockers
+
+When the matching production candidate has actually passed strict validation and been sealed, report `AWAITING_OWNER_TEST_APPROVAL — ACTION REQUIRED` if exact-candidate owner staging approval is missing. Identify issue/window, pinned artifact commit, source SHA/digest and validation link, and ask the owner directly to authorize the owner-only [TEST] of that exact candidate. Do not report a technical failure, generic 'not ready', or 'no user action required' in this state. Once staging is independently verified from the actual owner Inbox and decoded HTML, report `AWAITING_SUBSCRIBER_APPROVAL — ACTION REQUIRED` if separate production authorization is missing, with the exact candidate and test verification status. Verify private evidence when available; when unavailable explicitly say authorization/receipt could not be verified and never assume it. Distinguish stale evidence or failed validation from these human gates. Surface a newly actionable blocker promptly in the existing worker/audit output, not a separate warning email/task. Continue appropriate research before sealing; do not silently replace an approved or staged candidate. Neither status is standing permission or authority to send. Preserve exact-artifact, freshness, recipient, duplicate and private-runtime gates, and never resend a verified test.
+
 ## Delivery completion and explicitly authorized owner revisions
 
 After a real send and matching provider read-back, finish the delivery checkpoint
