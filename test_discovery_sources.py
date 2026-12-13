@@ -83,6 +83,7 @@ class DiscoverySourceTests(unittest.TestCase):
             "https://bonnierskonsthall.se/en/calendar/",
             "https://bonnierskonsthall.se/en/showings/",
             "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/besok-oss/",
         ])
         self.assertEqual(self.by_id["nattoga"]["research_tier"], "retired")
         self.assertIn("historical", self.by_id["nattoga"]["editorial_instructions"])

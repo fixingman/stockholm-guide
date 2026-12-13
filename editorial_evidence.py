@@ -15,7 +15,7 @@ import re
 import subprocess
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlsplit, urljoin, unquote
+from urllib.parse import urlsplit, urljoin, unquote, parse_qs, urlencode
 
 from source_browser_sweep import capture_page
 from cinema_screening_evidence import associate as associate_cinema, URL as CINEMA_PROGRAMME_URL
@@ -264,8 +264,139 @@ def editorial_date_hint(url,label,start,end):
     actual={(d.month,d.day) for d in (start+timedelta(days=i) for i in range((end-start).days+1))}
     return "in_window_token" if any((MONTH_NAMES[m.lower()],int(d)) in actual for d,m in tokens) else "outside_window_token"
 
-def targets(job):
+TICKSTER_STOCKHOLM = "https://www.tickster.com/se/sv/events/in/stockholm"
+NATTLJUD_PROGRAMME = "https://nattljud.se/en"
+EVENEMANG_CALENDAR = "https://www.evenemangstockholm.se/kalender"
+EVENEMANG_30_DAYS = EVENEMANG_CALENDAR + "?period=30-dagar"
+
+
+def scoped_listing_urls(job, scope):
+    """Bounded public navigation, never evidence of a successful date filter.
+
+    Nattljud exposes from/to month links; use the same public parameters for
+    two exact seven-day slices of the live fortnight. Keep the configured root
+    as a fallback and audit the actual response. Evenemang's observed 30-day
+    calendar supplements the configured seven-day map.
+    """
+    if not scope:
+        return []
+    sid = job.get("source_id")
     listings = configured(job)
+    if sid == "nattljud" and NATTLJUD_PROGRAMME in listings:
+        start = date.fromisoformat(scope["window_start"])
+        end = date.fromisoformat(scope["window_end"])
+        if (end-start).days != 13:
+            raise ValueError("Expected fourteen-day listing scope")
+        return [NATTLJUD_PROGRAMME + "?" + urlencode({
+            "from": (start+timedelta(days=i)).isoformat(),
+            "to": (start+timedelta(days=i+6)).isoformat()}) for i in (0,7)]
+    if sid == "evenemangstockholm" and "https://www.evenemangstockholm.se/karta" in listings:
+        return [EVENEMANG_30_DAYS]
+    return []
+
+
+def listing_navigation(record, url):
+    """These exact source-specific index routes are never event details."""
+    sid = record.get("source_id")
+    p = urlsplit(url)
+    if sid == "tickster-stockholm":
+        return host(url) == "tickster.com" and re.fullmatch(r"/se/(?:sv|en|nb|da)/events/in/stockholm/?", p.path) is not None
+    if sid == "nattljud":
+        return host(url) == "nattljud.se" and p.path == "/en" and bool(p.query)
+    if sid == "evenemangstockholm":
+        return host(url) == "evenemangstockholm.se" and p.path == "/kalender" and bool(p.query)
+    return False
+
+
+def tickster_offset(url):
+    """Recognize only the observed ascending Stockholm index pagination."""
+    p = urlsplit(url)
+    if not safe_https(url) or p.netloc != "www.tickster.com" or p.path != urlsplit(TICKSTER_STOCKHOLM).path or p.fragment:
+        return None
+    if not p.query:
+        return 0
+    q = parse_qs(p.query, keep_blank_values=True)
+    if set(q) != {"skip","take","sort"} or q["take"] != ["16"] or q["sort"] != ["eventstart"]:
+        return None
+    if len(q["skip"]) != 1 or not q["skip"][0].isdigit():
+        return None
+    skip = int(q["skip"][0])
+    return skip if 0 <= skip <= 1600 and skip % 16 == 0 else None
+
+
+def tickster_frontier(records, hosts, end):
+    """Follow a genuine contiguous chain of observed next-page links.
+
+    Never synthesize offsets, infer closure from a cap, or jump over an
+    unobserved page. Reusable failed requests are kept in cooldown. Stop
+    automatic expansion once an intact chronologically sorted page has
+    moved wholly beyond the issue. This is a fetch boundary, not review.
+    """
+    if "tickster.com" not in hosts:
+        return None
+    snaps = {}
+    attempted = set()
+    for r in records:
+        if r.get("source_id") != "tickster-stockholm" or r.get("kind") != "listing":
+            continue
+        if r.get("status") != "captured":
+            attempted.add(r["url"])
+            continue
+        for snap in r.get("snapshots", []):
+            u = snap.get("url","")
+            if tickster_offset(u) is not None:
+                # The caller provides only reusable immutable observations.
+                snaps[u] = snap
+    url = TICKSTER_STOCKHOLM
+    visited = set()
+    previous_date = None
+    while url in snaps and url not in visited:
+        visited.add(url)
+        snap = snaps[url]
+        offset = tickster_offset(url)
+        days = []
+        if snap.get("text_truncated") is False:
+            for day,month,year in re.findall(r"(?m)^(\d{1,2}) ([a-zA-ZåäöÅÄÖ]+) (\d{4}),", snap.get("visible_text","")):
+                try:
+                    days.append(date(int(year), MONTH_NAMES[month.lower()], int(day)))
+                except (KeyError,ValueError):
+                    days = []
+                    break
+        # The observed page contains one row per displayed date and 16 results.
+        # Require a full page and ascending order before using a date boundary.
+        if (len(days) == 16 and days == sorted(days)
+                and (previous_date is None or previous_date <= days[0])):
+            if days[0] > end:
+                return None
+            previous_date = days[-1]
+        else:
+            previous_date = None
+        links = [c.get("href") for c in snap.get("pagination_controls",[])
+                 if c.get("text","").strip().lower() in {"nästa sida","next page"}]
+        links = [u for u in links if u and allowed(u,hosts) and tickster_offset(u) == offset+16]
+        if len(set(links)) != 1:
+            return None
+        url = links[0]
+    return url if url != TICKSTER_STOCKHOLM and url not in visited and url not in attempted else None
+
+
+def nattljud_listing_counts(record):
+    """Expose the site's actual count gap, not an inferred complete listing."""
+    if record.get("source_id") != "nattljud" or record.get("kind") != "listing" or record.get("status") != "captured":
+        return None
+    texts = [s.get("visible_text","") for s in record.get("snapshots",[])]
+    matches = re.findall(r"Showing\s+(\d+)\s+of\s+(\d+)\s+gigs", "\n".join(texts), re.I)
+    links = {l["url"] for l in record.get("candidate_links",[])
+             if host(l["url"]) == "nattljud.se" and urlsplit(l["url"]).path.startswith("/en/event/")}
+    if not matches:
+        return {"event_link_count":len(links),"site_count_gap":None,"count_status":"unconfirmed"}
+    shown,total = map(int,matches[-1])
+    return {"event_link_count":len(links),"site_reported_shown":shown,"site_reported_total":total,
+            "site_count_gap":max(0,total-shown),"count_status":"site_reported_only"}
+
+
+def targets(job, scope=None):
+    listings = configured(job) + scoped_listing_urls(job, scope)
     hosts = {host(u) for u in listings} - {None}
     extra = [job.get("first_page_url")] + job.get("remaining_urls", [])
     ordered = list(dict.fromkeys(listings + extra))
@@ -387,6 +518,7 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
         for link in record.get("candidate_links", []):
             url = link["url"]
             if (url not in known and url not in archive and allowed(url, hosts) and not category_url(url)
+                    and not listing_navigation(record, url)
                     and discovered_navigation_allowed(record, url)):
                 found.setdefault(url, link.get("label", ""))
                 if stockholm_screening_link(record, url):
@@ -425,9 +557,15 @@ def records_for(folder):
 def reusable(record, at):
     age = at-stamp(record["observed_at"])
     ttl = CAPTURED_TTL if record["status"]=="captured" else FAILED_TTL
+    # Repeated identical explicit access denials at this one organizer are
+    # not a reason to hammer four endpoints every hour. Use the existing
+    # editorial public-web fallback; retry the collector on a later day.
+    if (record.get("source_id") == "bonniers-konsthall"
+            and record.get("status") == "failed" and record.get("error") == "HTTP 403"):
+        ttl = timedelta(hours=24)
     return timedelta(0) <= age < ttl
 
-def choose_jobs(dispatch, queue, evidence_dir, at, limit):
+def choose_jobs(dispatch, queue, evidence_dir, at, limit, scope=None):
     reviewed = set(queue.get("reviewed_ids", []))
     by_id = {}
     repairs = {r["source_id"] for r in dispatch.get("jobs",[]) if r.get("job_type")=="repair_saved_closure"}
@@ -443,8 +581,19 @@ def choose_jobs(dispatch, queue, evidence_dir, at, limit):
             bundle = read_json(bundle_path)
             finished = bundle.get("prefetch_finished_at")
             available = {r["url"]:r for r in bundle.get("observations",[])}
-            desired, _ = targets(job)
-            if (finished and timedelta(0) <= at-stamp(finished) < SOURCE_TTL
+            desired, hosts = targets(job, scope)
+            # A complete recent bundle normally rotates away, but a known
+            # Tickster continuation should be serviced on the next pass.
+            frontier = None
+            if scope and sid == "tickster-stockholm":
+                rows = [r for _,r in records_for(folder).values() if reusable(r,at)]
+                frontier = tickster_frontier(rows, hosts, date.fromisoformat(scope["window_end"]))
+            denied = (sid == "bonniers-konsthall" and desired
+                      and all(url in available and available[url].get("error") == "HTTP 403"
+                              and reusable(available[url],at) for url,_ in desired))
+            if denied:
+                continue
+            if (not frontier and finished and timedelta(0) <= at-stamp(finished) < SOURCE_TTL
                     and all(url in available and reusable(available[url],at)
                             and support_capture_ready(available[url],kind) for url,kind in desired)):
                 continue
@@ -492,6 +641,9 @@ def preview(worktree,path,item):
     support_links=item.get("support_links",[])
     association=item.get("screening_association")
     summary={}
+    counts = nattljud_listing_counts(item)
+    if counts is not None:
+        summary["listing_counts"] = counts
     if item.get("source_id") == "lumen-project":
         selection = lumen_listing_selection(item, date.fromisoformat(item["window_start"]))
         if selection:
@@ -604,7 +756,7 @@ async def collect(scope,jobs,worktree,detail_limit):
                 sid=job["source_id"]
                 folder=base/sid
                 latest=records_for(folder)
-                initial,hosts=targets(job)
+                initial,hosts=targets(job,scope)
                 async def obtain(url,kind):
                     cached=latest.get(url)
                     if (cached and cached[1].get("kind")==kind and reusable(cached[1],now())
@@ -616,7 +768,14 @@ async def collect(scope,jobs,worktree,detail_limit):
                     print("PERSISTED",sid,record["status"],path.relative_to(worktree),flush=True)
                 for url,kind in initial:
                     await obtain(url,kind)
+                # One additional three-page segment per pass, anchored in the
+                # actual last public Next link, not a global crawl-cap increase.
                 records=[item for _,item in latest.values() if reusable(item,now())]
+                frontier=tickster_frontier(records,hosts,end) if sid=="tickster-stockholm" else None
+                if frontier:
+                    await obtain(frontier,"listing")
+                    initial.append((frontier,"listing"))
+                    records=[item for _,item in latest.values() if reusable(item,now())]
                 categories,_=category_targets(records,initial,hosts)
                 for url,kind in categories:
                     await obtain(url,kind)
@@ -651,7 +810,7 @@ def main():
         print("NO_ACTIVE_SCOPE")
         return
     scope,dispatch,queue=result
-    jobs=choose_jobs(dispatch,queue,worktree/scope_dir(scope),now(),args.sources)
+    jobs=choose_jobs(dispatch,queue,worktree/scope_dir(scope),now(),args.sources,scope=scope)
     if not jobs:
         print("NO_NEW_PREFETCH")
         return

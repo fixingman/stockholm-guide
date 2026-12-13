@@ -183,14 +183,15 @@
         "contemporary exhibitions",
         "artist talks"
       ],
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The official homepage works through public web retrieval even when automated GitHub browser requests receive HTTP 403. Use the linked official calendar, exhibitions and visit-information pages; inspect individual original event/exhibition pages and holiday exceptions. If the collector is blocked, the editor may use ordinary public web retrieval and the organizer-linked pressroom https://www.mynewsdesk.com/se/bonniers_konsthall for supplemental discovery and exhibition confirmation, not as a substitute for complete public programme/access evidence. Never bypass access restrictions or treat press-only invitations as public events.",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The official homepage works through public web retrieval even when automated GitHub browser requests receive HTTP 403. Use the linked official calendar, exhibitions and visit-information pages; inspect individual original event/exhibition pages and holiday exceptions. If the collector is blocked, the editor may use ordinary public web retrieval and the organizer-linked pressroom https://www.mynewsdesk.com/se/bonniers_konsthall for supplemental discovery and exhibition confirmation, not as a substitute for complete public programme/access evidence. Never bypass access restrictions or treat press-only invitations as public events. If the saved evidence shows explicit HTTP 403, do not repeat the same collector request. Use ordinary public web retrieval of the linked English calendar and exhibitions and Swedish visitor-information page https://bonnierskonsthall.se/besok-oss/; challenge pages are not successful retrievals. Check actual holiday access, not only standard hours. Pressroom remains supplemental and respect access restrictions.",
       "research_tier": "core",
       "alternate_public_research_urls": [
         "https://bonnierskonsthall.se/en/calendar/",
         "https://bonnierskonsthall.se/en/showings/",
-        "https://bonnierskonsthall.se/en/visit-us/"
+        "https://bonnierskonsthall.se/en/visit-us/",
+        "https://bonnierskonsthall.se/besok-oss/"
       ],
-      "source_access_note": "2026-12-12: official Swedish and English homepage, English calendar, exhibitions and visit pages retrieved through public web search/retrieval; anonymous GitHub browser homepage and previous English/detail requests returned HTTP 403. Alternate endpoints are verified public links, not yet proven accessible from GitHub."
+      "source_access_note": "2026-12-12: official Swedish and English homepage, English calendar, exhibitions and visit pages retrieved through public web search/retrieval; anonymous GitHub browser homepage and previous English/detail requests returned HTTP 403. Alternate endpoints are verified public links, not yet proven accessible from GitHub. 2026-12-13: all four automated listing endpoints again returned 403; ordinary public web retrieval of English calendar/exhibitions and Swedish /besok-oss/ succeeded, root and English visitor page showed verification challenges. Collector 403 cooldown 24h; not proof of GitHub retrieval recovery."
     },
     {
       "id": "fargfabriken",
@@ -353,7 +354,7 @@
         "cross-venue discovery",
         "undercovered event leads"
       ],
-      "editorial_instructions": "Discovery only: find lesser-known candidate events and organizer calendars, then click through and independently verify on the ORIGINAL organizer's official event page or ticket seller for times, venue, price, booking and photographs. Never treat aggregator listings as definitive live availability or image identity proof; deduplicate against other discovery sources.",
+      "editorial_instructions": "Discovery only: find lesser-known candidate events and organizer calendars, then click through and independently verify on the ORIGINAL organizer's official event page or ticket seller for times, venue, price, booking and photographs. Never treat aggregator listings as definitive live availability or image identity proof; deduplicate against other discovery sources. Check the two exact date-slice listing attempts in the evidence bundle. The default listing has a result cap; compare the actual site count, unique event links and date span. Do not equate 200 displayed results or a date query with exhaustive coverage. Resolve remaining relevant organizer leads.",
       "previous_calendar_url": "https://nattljud.se/en/",
       "source_access_note": "Current official English programme endpoint uses a canonical path WITHOUT trailing slash; /en/ returned HTTP 404.",
       "last_url_verified_date": "2026-11-22",
@@ -385,7 +386,7 @@
         "cross-venue discovery",
         "undercovered event leads"
       ],
-      "editorial_instructions": "Discovery only: find lesser-known candidate events and organizer calendars, then click through and independently verify on the ORIGINAL organizer's official event page or ticket seller for times, venue, price, booking and photographs. Never treat aggregator listings as definitive live availability or image identity proof; deduplicate against other discovery sources.",
+      "editorial_instructions": "Discovery only: find lesser-known candidate events and organizer calendars, then click through and independently verify on the ORIGINAL organizer's official event page or ticket seller for times, venue, price, booking and photographs. Never treat aggregator listings as definitive live availability or image identity proof; deduplicate against other discovery sources. The map defaults to seven days; inspect the linked 30-day calendar https://www.evenemangstockholm.se/kalender?period=30-dagar (and actual date filter if needed), reconcile the full issue window and visible counts. If the text is clipped or dates are missing, use smaller date sections or original pages; no assumed exhaustive scan.",
       "research_tier": "core"
     },
     {
@@ -455,7 +456,7 @@
         "one-off performances",
         "small venues"
       ],
-      "editorial_instructions": "Use the broad Stockholm event index rather than a single Reimersholme organizer's Tickster calendar. Discover uncommon concerts and venues, then independently verify the current original organizer listing; Tickster ticket page may supplement actual prices and booking status. Do not assume inventory just because a ticket purchase link is shown.",
+      "editorial_instructions": "Use the broad Stockholm event index rather than a single Reimersholme organizer's Tickster calendar. Discover uncommon concerts and venues, then independently verify the current original organizer listing; Tickster ticket page may supplement actual prices and booking status. Do not assume inventory just because a ticket purchase link is shown. Inspect the actual chronological pagination chain in saved listing snapshots. Continue from the exact observed Next link while relevant dates remain; never assume the initial 48 results exhaust the window. A gap or cap remains unresolved.",
       "research_tier": "core"
     },
     {
