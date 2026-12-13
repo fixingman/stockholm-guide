@@ -300,7 +300,7 @@ def listing_navigation(record, url):
     sid = record.get("source_id")
     p = urlsplit(url)
     if sid == "tickster-stockholm":
-        return host(url) == "tickster.com" and p.path == urlsplit(TICKSTER_STOCKHOLM).path
+        return host(url) == "tickster.com" and re.fullmatch(r"/se/(?:sv|en|nb|da)/events/in/stockholm/?", p.path) is not None
     if sid == "nattljud":
         return host(url) == "nattljud.se" and p.path == "/en" and bool(p.query)
     if sid == "evenemangstockholm":
