@@ -160,6 +160,36 @@ def associated_screening_urls(record):
             if isinstance(row, dict) and isinstance(row.get("url"), str)}
 
 
+def discovered_navigation_allowed(record, url):
+    """Suppress proven unrelated navigation in automatic expansion only.
+
+    The raw inventory and explicit configured/worker-requested targets remain
+    unchanged. Cinemateket Stockholm shares a site-wide menu with two other
+    cities and professional film funding, not part of its screening programme.
+    Unknown paths stay eligible. This is not a source-closure rule.
+    """
+    if record.get("source_id") != "cinemateket-stockholm" or host(url) != "filminstitutet.se":
+        return True
+    path = unquote(urlsplit(url).path).lower().rstrip("/") + "/"
+    unrelated = (
+        "/sv/sok-stod/",
+        "/sv/se-och-samtala-om-film/cinemateket-goteborg/",
+        "/sv/se-och-samtala-om-film/cinemateket-malmo/",
+        "/sv/fa-kunskap-om-film/ta-del-av-filmsamlingarna/utstallningar/",
+        "/sv/fa-kunskap-om-film/biblioteket/besok-oss/",
+    )
+    return not any(path.startswith(prefix) for prefix in unrelated)
+
+
+def stockholm_screening_link(record, url):
+    """Prioritize the observed Stockholm film detail route, not a date claim."""
+    p = urlsplit(url)
+    return (record.get("source_id") == "cinemateket-stockholm"
+            and host(url) == "filminstitutet.se"
+            and p.path.lower().rstrip("/") == "/sv/se-och-samtala-om-film/cinemateket-stockholm/filmer"
+            and re.search(r"(?:^|&)filmId=[0-9]+(?:&|$)", p.query, re.I) is not None)
+
+
 def support_targets(records, base_targets, hosts, cap=3):
     """Reserve a small separate budget for access/holiday evidence, not event guesses."""
     known = {category_key(u) for u, _ in base_targets}
@@ -167,13 +197,15 @@ def support_targets(records, base_targets, hosts, cap=3):
     screenings = set().union(*(associated_screening_urls(record)
                                for record in records if record.get("status") == "captured"))
     for record in records:
-        if record.get("status") != "captured":
+        if (record.get("status") != "captured"
+                or not discovered_navigation_allowed(record, record["url"])):
             continue
         for link in record.get("support_links", []):
             url, label = link["url"], link.get("label", "")
             if url in screenings:
                 continue
-            if not allowed(url, hosts) or category_key(url) in known:
+            if (not allowed(url, hosts) or category_key(url) in known
+                    or not discovered_navigation_allowed(record, url)):
                 continue
             priority = visitor_priority(url, label)
             if priority is not None:
@@ -206,11 +238,13 @@ def category_targets(records, base_targets, hosts, cap=3):
     known = {category_key(u) for u, _ in base_targets}
     found = {}
     for record in records:
-        if record.get("status") != "captured" or record.get("kind") != "listing":
+        if (record.get("status") != "captured" or record.get("kind") != "listing"
+                or not discovered_navigation_allowed(record, record["url"])):
             continue
         for link in record.get("candidate_links", []):
             url = link["url"]
-            if allowed(url,hosts) and category_url(url) and category_key(url) not in known:
+            if (allowed(url,hosts) and category_url(url) and category_key(url) not in known
+                    and discovered_navigation_allowed(record, url)):
                 found.setdefault(category_key(url),url)
     rows = list(found.values())
     return [(u,"listing") for u in rows[:cap]], max(0,len(rows)-cap)
@@ -252,8 +286,10 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
                  if record.get("kind") == "detail")
     found = {}
     exact_dates = {}
+    stockholm_screenings = set()
     for record in records:
-        if record.get("status") != "captured" or record.get("kind") != "listing":
+        if (record.get("status") != "captured" or record.get("kind") != "listing"
+                or not discovered_navigation_allowed(record, record["url"])):
             continue
         association=record.get("screening_association", {})
         if (record.get("source_id")=="bio-fagel-bla" and record.get("url")==CINEMA_PROGRAMME_URL
@@ -265,9 +301,11 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
                     continue
         for link in record.get("candidate_links", []):
             url = link["url"]
-            if (url not in known and allowed(url, hosts) and
-                    not category_url(url)):
+            if (url not in known and allowed(url, hosts) and not category_url(url)
+                    and discovered_navigation_allowed(record, url)):
                 found.setdefault(url, link.get("label", ""))
+                if stockholm_screening_link(record, url):
+                    stockholm_screenings.add(url)
     def priority(item):
         url, label = item
         dates=exact_dates.get(url,set())
@@ -277,6 +315,7 @@ def selected_candidates(records, base_targets, hosts, start, end, cap):
         else:
             hint = editorial_date_hint(url, label, start, end)
         return ({"in_window_token": 0, "unknown": 1, "outside_window_token": 2}[hint],
+                0 if url in stockholm_screenings else 1,
                 0 if re.search(r"/(?:events?|evenemang|program|forestallning|exhibitions?|konsert|utstallning)/[^/]+", urlsplit(url).path, re.I) else 1)
     ordered = sorted(found.items(), key=priority)
     return [(url,"detail") for url,_ in ordered[:cap]], max(0,len(ordered)-cap)
