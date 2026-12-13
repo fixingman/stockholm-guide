@@ -99,6 +99,11 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(d["pending_count"],4)
         self.assertEqual(d["active_until"],"2026-12-07T00:00:00+01:00")
         self.assertEqual(d["reviewed_count"],0)
+        self.assertEqual(d["operational_review_milestone"],4)
+        self.assertEqual(d["reviews_to_milestone"],4)
+        self.assertEqual(d["research_stage"],"REVIEW")
+        self.assertEqual(d["target_reviewed_count"],4)
+        self.assertFalse(d["publication_minimum_met"])
         self.assertFalse(d["pool_audit_ok"])
         self.assertEqual(len(d["draft_blob_sha"]),40)
 
