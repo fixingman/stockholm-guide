@@ -4,13 +4,93 @@ The full queue remains authoritative. Dispatch never marks a review complete.
 """
 import hashlib
 import json
+import re
+import subprocess
 from datetime import datetime, timedelta
 from pathlib import Path
 from editorial_pool_audit import audit as pool_audit
 from editorial_ranking import audit as ranking_audit
 from source_coverage import audit as source_audit, timestamp
 
-def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
+def evidence_hint(bundle, byte_count, entry, queue, now):
+    """Advisory bounded-page-set readiness, NEVER editorial closure.
+
+    Only intact, recent matching-scope captures with every configured listing
+    and known unresolved URL present qualify. Unknown links and full-window
+    eligibility still require editorial inspection.
+    """
+    scope = {k: queue[k] for k in ("issue_number", "window_start", "window_end")}
+    if (not isinstance(bundle, dict) or any(bundle.get(k) != v for k,v in scope.items())
+            or bundle.get("source_id") != entry["source_id"]
+            or bundle.get("classification") != "UNVERIFIED_PUBLIC_PAGE_EVIDENCE"
+            or bundle.get("editorial_review_complete") is not False
+            or bundle.get("additional_discovered_links_not_prefetched") != 0):
+        return None
+    finished = timestamp(bundle.get("prefetch_finished_at"))
+    if not finished or not timedelta(0) <= now-finished <= timedelta(hours=24):
+        return None
+    observations = bundle.get("observations")
+    if not isinstance(observations, list) or not observations:
+        return None
+    captured, listings, ages = set(), set(), []
+    for row in observations:
+        if (not isinstance(row, dict) or any(row.get(k) != v for k,v in scope.items())
+                or row.get("source_id") != entry["source_id"]
+                or row.get("status") != "captured"
+                or row.get("classification") != "UNVERIFIED_PUBLIC_PAGE_EVIDENCE"
+                or not row.get("raw_path") or not row.get("raw_record_sha256")):
+            return None
+        observed = timestamp(row.get("observed_at"))
+        if not observed or not timedelta(0) <= now-observed <= timedelta(hours=24):
+            return None
+        snapshots = row.get("snapshots")
+        if (not isinstance(snapshots, list) or not snapshots
+                or any(not isinstance(s, dict) or not s.get("visible_text")
+                       or s.get("text_truncated") is not False
+                       or s.get("preview_truncated") is not False
+                       or s.get("pagination_error") for s in snapshots)):
+            return None
+        url = row.get("url")
+        if not isinstance(url, str):
+            return None
+        captured.add(url)
+        ages.append(observed)
+        if row.get("kind") == "listing":
+            if (row.get("link_preview_truncated") is not False
+                    or any(s.get("pagination_controls") != [] for s in snapshots)):
+                return None
+            listings.add(url)
+    required = entry.get("discovery_urls") or [entry["official_calendar_url"]]
+    unresolved = (entry.get("resume_hint") or {}).get("unresolved_relevant_leads") or []
+    if not set(required) <= listings or not set(unresolved) <= captured:
+        return None
+    return {"bundle_bytes": byte_count, "captured_pages": len(captured),
+            "oldest_observed_at": min(ages).isoformat(),
+            "note": "Compact captured page set; editorial inspection required. No source or event verified."}
+
+
+def read_evidence_bundles(root, queue, ref):
+    """Read only matching-window bundles from the pinned fetched evidence commit."""
+    if not ref or not re.fullmatch(r"[0-9a-f]{40}", ref):
+        return {}
+    base = "research/page-evidence/" + queue["issue_number"] + "-" + queue["window_start"] + "-to-" + queue["window_end"]
+    bundles = {}
+    for entry in queue["pending_sources"]:
+        sid = entry["source_id"]
+        if not re.fullmatch(r"[\w-]+", sid):
+            continue
+        result = subprocess.run(["git", "-C", str(root), "show", ref + ":" + base + "/" + sid + "/bundle.json"],
+                                stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, check=False)
+        if result.returncode:
+            continue
+        try:
+            bundles[sid] = (json.loads(result.stdout), len(result.stdout))
+        except (ValueError, UnicodeError):
+            continue
+    return bundles
+
+
+def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evidence_bundles=None):
     q = result["queue"]
     release = datetime.fromisoformat(result["planned_publication"])
     end = (release + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
@@ -39,6 +119,25 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
             for lane in lanes:
                 if lane and len(ranked) < 3:
                     ranked.append(lane.pop(0))
+    # Reserve one of the three bounded dispatch slots for an actually captured,
+    # readable pending page set. Retain the original lanes and periodically
+    # keep their first slot. Never prioritize a fallback ahead of core work.
+    ready = {}
+    for i, entry in enumerate(pending):
+        sid = entry["source_id"]
+        bundle = (evidence_bundles or {}).get(sid)
+        if bundle and entry.get("research_tier") != "fallback":
+            hint = evidence_hint(*bundle, entry, q, now)
+            if hint:
+                ready[sid] = hint
+    if ready:
+        selected = min(((i, e) for i,e in enumerate(pending) if e["source_id"] in ready),
+                       key=lambda pair: (ready[pair[1]["source_id"]]["bundle_bytes"],
+                                         touched.get(pair[1]["source_id"], 0), pair[0]))
+        ranked = [pair for pair in ranked if pair[1]["source_id"] != selected[1]["source_id"]]
+        slot = 1 if len(receipts) % 3 == 2 and ranked and ranked[0][1].get("research_tier") != "fallback" else 0
+        ranked.insert(slot, selected)
+        ranked = ranked[:3]
     jobs = []
     for _, entry in ranked:
         sid = entry["source_id"]
@@ -78,6 +177,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
                      "repair_packet":repair,
                      "first_page_url":None if repair else candidate, "discovery_urls":entry.get("discovery_urls", []),
                      "saved_lead":known.get(candidate), "saved_checked_at":old.get("checked_at"),
+                     "public_evidence_hint":ready.get(sid),
                      "unexamined_discovery_urls":unexamined,
                      "last_obstacle":entry.get("last_obstacle"),
                      "priority_lane":entry.get("priority_lane", "discovery"),
@@ -107,12 +207,13 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None):
             "target_reviewed_count":q["target_reviewed_count"],
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
             "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
-            "dispatch_policy":"Core before fallback; reserve completion slots and rotate discovery after two receipts.",
+            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; retain completion/discovery rotation. This is planning only.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}
 
-def write_dispatch(root, result, now):
+def write_dispatch(root, result, now, *, evidence_ref=None):
     root=Path(root)
     raw=(root/"issues/next-draft.json").read_bytes()
     load=lambda path:json.loads((root/path).read_text(encoding="utf-8"))
-    dispatch=make_dispatch(result,json.loads(raw),raw,load("issues/current.json"),load("discovery_sources.json"),now,root=root)
+    bundles=read_evidence_bundles(root, result["queue"], evidence_ref)
+    dispatch=make_dispatch(result,json.loads(raw),raw,load("issues/current.json"),load("discovery_sources.json"),now,root=root,evidence_bundles=bundles)
     (root/"research/editorial-dispatch.json").write_text(json.dumps(dispatch,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
