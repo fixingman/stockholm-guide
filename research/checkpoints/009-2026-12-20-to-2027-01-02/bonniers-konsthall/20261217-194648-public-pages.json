@@ -1,0 +1,42 @@
+{
+  "issue_number": "009",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "source_id": "bonniers-konsthall",
+  "checked_at": "2026-12-17T19:46:48+01:00",
+  "listing_pages": [
+    "https://bonnierskonsthall.se/en/calendar/",
+    "https://bonnierskonsthall.se/besok-oss/",
+    "https://bonnierskonsthall.se/",
+    "https://bonnierskonsthall.se/en/visit-us/"
+  ],
+  "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.",
+  "leads": [
+    {
+      "url": "https://bonnierskonsthall.se/en/calendar/",
+      "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31."
+    },
+    {
+      "url": "https://bonnierskonsthall.se/besok-oss/",
+      "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking."
+    },
+    {
+      "url": "https://bonnierskonsthall.se/",
+      "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria."
+    },
+    {
+      "url": "https://bonnierskonsthall.se/en/visit-us/",
+      "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14."
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://bonnierskonsthall.se/en/showings/",
+    "https://bonnierskonsthall.se/"
+  ],
+  "resolved_urls": [
+    "https://bonnierskonsthall.se/en/calendar/",
+    "https://bonnierskonsthall.se/besok-oss/",
+    "https://bonnierskonsthall.se/en/visit-us/"
+  ],
+  "last_obstacle": "Need official exhibition detail URLs and guided-tour category reconciliation; English visitor page lacks holiday exceptions, use Swedish page. Saved collector bundle a0afa66c6abbd4dd31c3bb092baa5714bb43faf9 failed HTTP 403 on all five URLs; ordinary public web succeeded."
+}
