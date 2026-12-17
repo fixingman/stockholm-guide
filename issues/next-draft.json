@@ -336,6 +336,17 @@
           "https://fargfabriken.se/sv/lokal/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261217-2040-home-visit-project.json"
+      },
+      {
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-17T20:41:57.147313+00:00",
+        "finding": "Saved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.",
+        "candidate_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/en/on-going/",
+          "https://fargfabriken.se/sv/lokal/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261217-2247-programme.json"
       }
     ],
     "checkpoint_receipts": {
@@ -426,6 +437,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261217-2247-programme.json": {
+        "sha256": "61f010e5956d8f3248c8df0157dda5fd98f08f6562e9db66a0c092ace34d0568",
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-17T20:41:57.147313+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -468,8 +487,8 @@
         "last_obstacle": "Recurring tour schedule versus empty English category needs reconciliation; exhibition event objects not yet submitted."
       },
       "fargfabriken": {
-        "count": 1,
-        "last_obstacle": "Need full What's on listing and separate venue operator public programme; homepage alone does not establish full-window closure."
+        "count": 2,
+        "last_obstacle": "Separate operator market and flea-market dates still need reconciliation."
       }
     },
     "index_checks": {
@@ -780,9 +799,10 @@
         "window_start": "2026-12-20",
         "window_end": "2027-01-02",
         "listing_pages": [
-          "https://fargfabriken.se/"
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/en/on-going/"
         ],
-        "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.",
+        "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.\nSaved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.",
         "leads": [
           {
             "url": "https://fargfabriken.se/sv/besok/",
@@ -798,13 +818,27 @@
             "url": "https://fargfabriken.se/sv/lokal/",
             "finding": "Separate Färgfabriken Evenemang organization runs markets and other events; this page is a rental information page.",
             "checked_at": "2026-12-17T17:47:08.214678+00:00"
+          },
+          {
+            "url": "https://fargfabriken.se/",
+            "finding": "Next exhibition opens 30 January 2027.",
+            "checked_at": "2026-12-17T17:46:56.717992+00:00"
+          },
+          {
+            "url": "https://fargfabriken.se/en/on-going/",
+            "finding": "Untruncated current listing shows only two exhibitions, both starting in 2027; no pagination controls.",
+            "checked_at": "2026-12-17T20:41:57.147313+00:00"
+          },
+          {
+            "url": "https://fargfabriken.se/sv/lokal/",
+            "finding": "Separate operator organizes markets and flea markets.",
+            "checked_at": "2026-12-17T17:47:08.214678+00:00"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://fargfabriken.se/en/on-going/",
           "https://fargfabrikenevenemang.se/"
         ],
-        "latest_followup_at": "2026-12-17T17:46:56.717992+00:00"
+        "latest_followup_at": "2026-12-17T20:41:57.147313+00:00"
       }
     }
   },
