@@ -80,8 +80,16 @@ jobs:
           for attempt in 1 2 3 4 5; do
           git fetch origin main
           git reset --hard origin/main
+          # A read-only fetch supplies dispatch with compact readiness hints.
+          # Missing evidence must never prevent lifecycle/checkpoint ingestion.
+          evidence_ref=""
+          if git fetch --depth=1 origin editorial-evidence; then
+            evidence_ref=$(git rev-parse FETCH_HEAD)
+          else
+            echo "::warning::Public evidence ref unavailable; use ordinary dispatch rotation."
+          fi
           rc=0
-          python3 edition_lifecycle.py || rc=$?
+          python3 edition_lifecycle.py --evidence-ref "$evidence_ref" || rc=$?
           if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then exit "$rc"; fi
           action=$(python3 -c 'import json; print(json.load(open("research/editorial-work-queue.json"))["action"])')
           git add -- research/editorial-scope.json

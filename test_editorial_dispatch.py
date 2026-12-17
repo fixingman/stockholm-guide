@@ -1,7 +1,7 @@
 import json
 import unittest
 from datetime import datetime, timedelta
-from editorial_dispatch import make_dispatch
+from editorial_dispatch import make_dispatch, evidence_hint
 from editorial_queue import plan
 
 class DispatchTests(unittest.TestCase):
@@ -83,6 +83,48 @@ class DispatchTests(unittest.TestCase):
         check["checked_at"]=(now-timedelta(hours=73)).isoformat()
         self.assertEqual(job()["job_type"],"research")
         self.assertIsNone(job()["repair_packet"])
+
+    def test_ready_evidence_slot_is_advisory_and_preserves_rotation(self):
+        now=datetime.fromisoformat("2026-12-17T20:00:00+00:00")
+        registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d","e")]}
+        draft={"issue_number":"009","window_start":"2026-12-20","window_end":"2027-01-02",
+               "research_coverage":{"source_scans":[],"eligible_verified_events":[],"checkpoint_receipts":{}},
+               "calendar_only_events":[]}
+        scope={k:draft[k] for k in ("issue_number","window_start","window_end")}
+        url="https://e.example/events"
+        row=dict(scope,source_id="e",url=url,kind="listing",classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+                 status="captured",observed_at=now.isoformat(),raw_path="immutable.json",raw_record_sha256="a"*64,
+                 link_preview_truncated=False,snapshots=[{"visible_text":"Actual listing text fixture",
+                 "text_truncated":False,"preview_truncated":False,"pagination_controls":[]}])
+        bundle=dict(scope,source_id="e",classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+                    editorial_review_complete=False,additional_discovered_links_not_prefetched=0,
+                    prefetch_finished_at=now.isoformat(),observations=[row])
+        def dispatch():
+            q=plan(draft,registry,now=now)
+            r={"queue":q,"action":"RESUME","planned_publication":"2026-12-20T09:00:00+01:00"}
+            return make_dispatch(r,draft,json.dumps(draft).encode(),{},registry,now,
+                                 evidence_bundles={"e":(bundle,1200)})
+        d=dispatch()
+        self.assertEqual([x["source_id"] for x in d["jobs"]],["e","a","b"])
+        self.assertEqual(d["jobs"][0]["public_evidence_hint"]["bundle_bytes"],1200)
+        self.assertEqual(d["reviewed_count"],0)
+        self.assertEqual(d["pending_count"],5)
+        draft["research_coverage"]["checkpoint_receipts"]={"one":{"source_id":"c"},"two":{"source_id":"c"}}
+        self.assertEqual([x["source_id"] for x in dispatch()["jobs"]],["a","e","b"])
+        q=plan(draft,registry,now=now)
+        entry=next(x for x in q["pending_sources"] if x["source_id"]=="e")
+        for changed in (dict(bundle,window_end="2027-01-03"),dict(bundle,additional_discovered_links_not_prefetched=1),
+                        dict(bundle,editorial_review_complete=True),
+                        dict(bundle,prefetch_finished_at=(now-timedelta(hours=25)).isoformat()),
+                        dict(bundle,observations=[dict(row,status="failed")]),
+                        dict(bundle,observations=[dict(row,link_preview_truncated=True)]),
+                        dict(bundle,observations=[dict(row,observed_at=(now-timedelta(hours=25)).isoformat())]),
+                        dict(bundle,observations=[dict(row,snapshots=[dict(row["snapshots"][0],pagination_controls=[{"text":"Next"}])])])):
+            self.assertIsNone(evidence_hint(changed,1200,entry,q,now))
+        self.assertIsNone(evidence_hint(bundle,1200,dict(entry,discovery_urls=[url,"https://e.example/other"]),q,now))
+        self.assertIsNone(evidence_hint(bundle,1200,dict(entry,resume_hint={"unresolved_relevant_leads":["https://e.example/missing"]}),q,now))
+        bundle["additional_discovered_links_not_prefetched"]=1
+        self.assertNotIn("e",[x["source_id"] for x in dispatch()["jobs"]])
 
     def test_compact_job_and_rotation(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")

@@ -199,6 +199,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root",default=".")
     parser.add_argument("--now",help="Explicit ISO timestamp for tests")
+    parser.add_argument("--evidence-ref",help="Optional pinned public evidence commit for advisory dispatch")
     args=parser.parse_args()
     now=datetime.fromisoformat(args.now) if args.now else datetime.now(timezone.utc)
     prior_path=Path(args.root)/"research"/"editorial-work-queue.json"
@@ -213,7 +214,7 @@ def main():
         result["checkpoint_inbox"] = classify_rejections(inbox, prior, result)
     result["stalled"]=observe(args.root,result,now)
     if result["action"] in ("RESUME", "INITIALIZED"):
-        write_dispatch(args.root, result, now)
+        write_dispatch(args.root, result, now, evidence_ref=args.evidence_ref)
     write(Path(args.root)/"research"/"editorial-work-queue.json",result)
     write(Path(args.root)/"research"/"editorial-scope.json",scope_snapshot(args.root,result,now))
     print(json.dumps(result,ensure_ascii=False,indent=2))
