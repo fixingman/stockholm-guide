@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 23,
+    "reviews_to_milestone": 22,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 7,
+    "reviewed_count": 8,
     "blocked_count": 0,
-    "pending_count": 36,
+    "pending_count": 35,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -59,7 +59,8 @@
       "accelerator",
       "fargfabriken",
       "sound-of-stockholm",
-      "index"
+      "index",
+      "lumen-project"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -443,21 +444,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "lumen-project",
-        "research_tier": "core",
-        "official_calendar_url": "https://lumenproject.se/events/",
-        "discovery_urls": [
-          "https://lumenproject.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/lumen-project.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1574,21 +1560,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "lumen-project",
-          "research_tier": "core",
-          "official_calendar_url": "https://lumenproject.se/events/",
-          "discovery_urls": [
-            "https://lumenproject.se/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/lumen-project.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "fallan",
           "research_tier": "core",
           "official_calendar_url": "https://www.fallan.nu/whats-on",
@@ -1632,9 +1603,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "slakthusguiden",
           "research_tier": "core",
@@ -1649,7 +1618,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "luma-stockholm",
           "research_tier": "core",
@@ -1728,9 +1699,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "the-well-zone",
           "research_tier": "core",
@@ -1745,7 +1714,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "sthlm-baile",
           "research_tier": "core",
@@ -1820,9 +1791,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "ronnells-antikvariat",
           "research_tier": "core",
@@ -1837,7 +1806,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "filmform",
           "research_tier": "core",
@@ -1912,9 +1883,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -1929,7 +1898,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "startskott-stockholm",
           "research_tier": "core",
@@ -2007,7 +1978,7 @@
         }
       ]
     ],
-    "actionable_count": 36,
+    "actionable_count": 35,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
@@ -2020,7 +1991,6 @@
       "visit-stockholm",
       "konstrhall-c",
       "mint",
-      "lumen-project",
       "fallan",
       "nattljud",
       "evenemangstockholm",
@@ -2429,21 +2399,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "lumen-project",
-        "research_tier": "core",
-        "official_calendar_url": "https://lumenproject.se/events/",
-        "discovery_urls": [
-          "https://lumenproject.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/lumen-project.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2861,17 +2816,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "8e9585d82572deaaf17a4061f516cd859d3155e784dc3540f41a7910b5d093c3",
+  "draft_sha256": "8a1918c660b00b53e4d883d3c90c38a092da6c79697491014d9c935445e7d3cc",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-17T23:20:56.887514+00:00",
+  "generated_at": "2026-12-17T23:41:18.548066+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/lumen-project/20261218T004020-full-window.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-17T23:20:47.531941+00:00",
+  "closure_since": "2026-12-17T23:41:18.548066+00:00",
   "stalled": false
 }
