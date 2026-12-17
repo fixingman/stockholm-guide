@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 29,
+    "reviews_to_milestone": 28,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 1,
+    "reviewed_count": 2,
     "blocked_count": 0,
-    "pending_count": 42,
+    "pending_count": 41,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -53,7 +53,8 @@
       }
     ],
     "reviewed_ids": [
-      "fylkingen"
+      "fylkingen",
+      "kontrar"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -179,21 +180,6 @@
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "kontrar",
-        "research_tier": "core",
-        "official_calendar_url": "https://kontrar.se/",
-        "discovery_urls": [
-          "https://kontrar.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kontrar.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "weld",
@@ -917,21 +903,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kontrar",
-        "research_tier": "core",
-        "official_calendar_url": "https://kontrar.se/",
-        "discovery_urls": [
-          "https://kontrar.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kontrar.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "weld",
         "research_tier": "core",
         "official_calendar_url": "https://www.weld.se/",
@@ -975,6 +946,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "accelerator",
+        "research_tier": "core",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/accelerator.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1106,21 +1092,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "kontrar",
-          "research_tier": "core",
-          "official_calendar_url": "https://kontrar.se/",
-          "discovery_urls": [
-            "https://kontrar.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/kontrar.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "weld",
           "research_tier": "core",
           "official_calendar_url": "https://www.weld.se/",
@@ -1167,9 +1138,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "accelerator",
           "research_tier": "core",
@@ -1184,7 +1153,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "bonniers-konsthall",
           "research_tier": "core",
@@ -1263,9 +1234,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "index",
           "research_tier": "core",
@@ -1280,7 +1249,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "mint",
           "research_tier": "core",
@@ -1355,9 +1326,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "slakthusguiden",
           "research_tier": "core",
@@ -1372,7 +1341,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "luma-stockholm",
           "research_tier": "core",
@@ -1451,9 +1422,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "the-well-zone",
           "research_tier": "core",
@@ -1468,7 +1437,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "sthlm-baile",
           "research_tier": "core",
@@ -1543,9 +1514,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "ronnells-antikvariat",
           "research_tier": "core",
@@ -1560,7 +1529,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "filmform",
           "research_tier": "core",
@@ -1635,9 +1606,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -1652,7 +1621,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "startskott-stockholm",
           "research_tier": "core",
@@ -1730,13 +1701,12 @@
         }
       ]
     ],
-    "actionable_count": 42,
+    "actionable_count": 41,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
       "fotografiska",
       "mdt",
-      "kontrar",
       "weld",
       "dansens-hus",
       "kulturhuset",
@@ -1900,21 +1870,6 @@
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "kontrar",
-        "research_tier": "core",
-        "official_calendar_url": "https://kontrar.se/",
-        "discovery_urls": [
-          "https://kontrar.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kontrar.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "weld",
@@ -2516,12 +2471,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "1a6f391a9eb9978b308fd1b92aefe2c7c53ecb617d9d1d6871ea384e05bbf23e",
+  "draft_sha256": "9e2f5c11eb4c7bf79777ad0f6a574f046795235823e6b047fc04f9767a50e8ce",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-17T11:40:54.603071+00:00",
+  "generated_at": "2026-12-17T12:50:10.147309+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/fotografiska/20261217-1240-listings.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/kontrar/20261217T124905Z-full-review.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -2529,6 +2484,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-17T10:49:19.714175+00:00",
+  "closure_since": "2026-12-17T12:50:10.147309+00:00",
   "stalled": false
 }
