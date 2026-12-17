@@ -1,18 +1,18 @@
 {
-  "issue_number": "008",
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-26",
-  "action": "RESUME",
-  "planned_publication": "2026-12-13T09:00:00+01:00",
-  "active_until": "2026-12-14T00:00:00+01:00",
-  "generated_at": "2026-12-13T18:33:59.080083+00:00",
-  "draft_blob_sha": "89e2308028310398476e6438a73a90acb46abeb4",
-  "current_window_start": "2026-12-06",
-  "current_window_end": "2026-12-19",
-  "reviewed_count": 18,
+  "issue_number": "009",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "action": "INITIALIZED",
+  "planned_publication": "2026-12-20T09:00:00+01:00",
+  "active_until": "2026-12-21T00:00:00+01:00",
+  "generated_at": "2026-12-17T08:49:23.334806+00:00",
+  "draft_blob_sha": "0fbd44f331d83f90e9e1a9d893ebdae649a49a94",
+  "current_window_start": "2026-12-13",
+  "current_window_end": "2026-12-26",
+  "reviewed_count": 0,
   "registered_count": 43,
-  "pending_count": 25,
-  "actionable_count": 25,
+  "pending_count": 43,
+  "actionable_count": 43,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -48,88 +48,90 @@
   ],
   "jobs": [
     {
-      "source_id": "frim-stockholm",
-      "official_url": "https://frim-stockholm.se/en/events",
+      "source_id": "reimersholme-hotel",
+      "official_url": "https://reimersholmehotel.se/evenemang/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://frim-stockholm.se/en/events/remnants",
+      "first_page_url": "https://reimersholmehotel.se/evenemang/",
       "discovery_urls": [
-        "https://frim-stockholm.se/en/events"
-      ],
-      "saved_lead": {
-        "url": "https://frim-stockholm.se/en/events/remnants",
-        "finding": "FRIM exhibition listing says September 18–January 10 2027; linked Tensta original page corrects opening to September 11.",
-        "checked_at": "2026-12-12T17:16:29+01:00"
-      },
-      "saved_checked_at": "2026-12-12T17:16:29+01:00",
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "Remnants holiday visitor schedule, Ensemble Hybrid original organizer page, Larry's Corner named event original, and Hellsten date-specific named lineup need confirmation. Do not duplicate the three existing Fylkingen events.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Check the FRIM calendar for dated Stockholm experimental live music and collaborations; resolve venue, performance date and artist identity on original event pages. Distinguish events held abroad and expired archive entries. Deduplicate festival partners Fylkingen, Sound of Stockholm and Rönnells.",
-      "unresolved_count": 5,
-      "remaining_urls": [
-        "https://frim-stockholm.se/en/events/remnants",
-        "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-        "https://frim-stockholm.se/en/events/ensemble-hybrid",
-        "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-        "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/frim-stockholm/"
-    },
-    {
-      "source_id": "visit-stockholm",
-      "official_url": "https://www.visitstockholm.com/events/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.visitstockholm.com/events/",
-      "discovery_urls": [
-        "https://www.visitstockholm.com/events/"
+        "https://reimersholmehotel.se/evenemang/",
+        "https://reimersholmehotel.se/en/upcoming-events/",
+        "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "unexamined_discovery_urls": [
-        "https://www.visitstockholm.com/events/"
+        "https://reimersholmehotel.se/evenemang/",
+        "https://reimersholmehotel.se/en/upcoming-events/",
+        "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
+      "editorial_instructions": "Check at each weekly discovery cycle, across the full rolling 14-day window. Use the official event detail page for title, year, start/doors, venue, price and booking, and use Tickster as supplementary ticketing evidence. Do not assume listed tickets mean remaining stock. Avoid flooding a single issue with the same organizer; select distinctive relevant experiences. Do not recycle an event after its date passes.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/visit-stockholm/"
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/reimersholme-hotel/"
     },
     {
-      "source_id": "andētāg",
-      "official_url": "https://www.andetag.museum/en/stockholm/",
+      "source_id": "fylkingen",
+      "official_url": "https://www.fylkingen.se/en/events",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+      "first_page_url": "https://www.fylkingen.se/en/events",
       "discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
+        "https://www.fylkingen.se/en/events"
       ],
       "saved_lead": null,
-      "saved_checked_at": "2026-12-11T07:39:01.968298+00:00",
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 3,
-      "remaining_urls": [
-        "https://www.andetag.museum/en/stockholm/tickets/",
-        "https://www.andetag.museum/en/stockholm/event-stockholm/",
-        "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://www.fylkingen.se/en/events"
       ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/008-2026-12-13-to-2026-12-26/andētāg/"
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/fylkingen/"
+    },
+    {
+      "source_id": "fotografiska",
+      "official_url": "https://stockholm.fotografiska.com/en/events",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://stockholm.fotografiska.com/en/events",
+      "discovery_urls": [
+        "https://stockholm.fotografiska.com/en/events"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "unexamined_discovery_urls": [
+        "https://stockholm.fotografiska.com/en/events"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/fotografiska/"
     }
   ],
-  "publication_minimum_met": true,
-  "pool_audit_ok": true,
-  "pool_audit_errors": [],
+  "publication_minimum_met": false,
+  "minimum_reviewed_count": 18,
+  "operational_review_milestone": 30,
+  "operational_milestone_met": false,
+  "reviews_to_milestone": 30,
+  "research_stage": "REVIEW",
+  "target_reviewed_count": 43,
+  "pool_audit_ok": false,
+  "pool_audit_errors": [
+    "Missing nonempty research_coverage.eligible_verified_events: source scans alone are not an event pool"
+  ],
   "ranking": {
-    "ranked_count": 30,
-    "pool_count": 30,
+    "ranked_count": 0,
+    "pool_count": 0,
     "ok": true
   },
   "dispatch_policy": "Core before fallback; reserve completion slots and rotate discovery after two receipts.",

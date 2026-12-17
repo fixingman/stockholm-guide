@@ -1,20 +1,24 @@
 {
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-26",
-  "planned_publication": "2026-12-13T09:00:00+01:00",
-  "action": "RESUME",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "planned_publication": "2026-12-20T09:00:00+01:00",
+  "action": "INITIALIZED",
+  "archive": "issues/archive/issue-008-2026-12-13-to-2026-12-26.json",
   "queue": {
-    "publication_minimum_met": true,
+    "operational_review_milestone": 30,
+    "operational_milestone_met": false,
+    "reviews_to_milestone": 30,
+    "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
-    "issue_number": "008",
-    "window_start": "2026-12-13",
-    "window_end": "2026-12-26",
-    "stage": "CURATE",
+    "issue_number": "009",
+    "window_start": "2026-12-20",
+    "window_end": "2027-01-02",
+    "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 18,
+    "reviewed_count": 0,
     "blocked_count": 0,
-    "pending_count": 25,
+    "pending_count": 43,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -49,153 +53,133 @@
         "reason": "retired"
       }
     ],
-    "reviewed_ids": [
-      "fylkingen",
-      "fotografiska",
-      "kontrar",
-      "weld",
-      "dansens-hus",
-      "accelerator",
-      "fargfabriken",
-      "sound-of-stockholm",
-      "index",
-      "lumen-project",
-      "fallan",
-      "stadsgardsterminalen",
-      "the-well-zone",
-      "varmeverket",
-      "selam-music",
-      "cyklopen",
-      "ronnells-antikvariat",
-      "filmform"
-    ],
+    "reviewed_ids": [],
     "blocked_ids": [],
     "next_sources": [
       {
-        "source_id": "frim-stockholm",
+        "source_id": "reimersholme-hotel",
         "research_tier": "core",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
         "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-12T17:16:29+01:00",
-          "examined_listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events/remnants",
-            "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-            "https://frim-stockholm.se/en/events/ensemble-hybrid",
-            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-            "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-12T17:16:29+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "finding": "All eight overlapping FRIM calendar entries examined. Three Fylkingen duplicates reconciled and one directly organized free jam verified. Four other candidate identities/access remain unresolved; no full source closure claimed.",
-          "leads": [
-            {
-              "url": "https://frim-stockholm.se/en/events",
-              "finding": "Unpaginated FRIM public calendar lists eight overlapping candidates including one exhibition, December 13–26 dated concerts and jam; next event January 7. Three matches are already in Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/remnants",
-              "finding": "FRIM exhibition listing says September 18–January 10 2027; linked Tensta original page corrects opening to September 11.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-              "finding": "Remnants runs September 11 2026–January 10 2027, regular Wednesday–Friday 11–17, weekend 12–17; exact holiday access not established.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.tenstakonsthall.se/se",
-              "finding": "Free admission at Taxingegränd 10, regular weekday/weekend hours; no explicit holiday schedule in retrieved homepage.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/ensemble-hybrid",
-              "finding": "FRIM lists December 13 at Ccap, doors 17:00, tickets 150 SEK or 100 members, Love Carbin and Emil Nilsson. Linked organizer URL malformed and inaccessible.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://samtidamusik.se/",
-              "finding": "Samtida Musik homepage accessible but current retrieved programme has no Ensemble Hybrid December 13 entry; original organizer confirmation remains outstanding.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/frim-jam-10",
-              "finding": "FRIM's own jam December 16 at 20:00 Krematoriet, Tussemötevägen 191 Enskede. Free, public; musicians draw names to form spontaneous improvising groups, listeners welcome.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-              "finding": "FRIM calendar detail December 19, doors 19:30, concert 20:00, 150 SEK Larry's Corner; limited places and Swish reservation instructions. Venue/artist original event page not established by alternative search.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
-              "finding": "FRIM detail December 26 20:00 Hotel Hellsten, piano/bass/drums trio, 120 SEK adults and 90 SEK students/seniors. Need original date-specific venue/artist confirmation.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://hellsten.se/jazz-pa-hellsten/",
-              "finding": "Hotel venue confirms general Thursday/Saturday 20:00 jazz, 120/90 SEK and no table reservations, but does not publish the named December 26 lineup in retrieved page.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/vems-juleljud",
-              "finding": "FRIM duplicate listing reconciled: December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
-              "finding": "December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
-              "finding": "FRIM duplicate listing reconciled: December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
-              "finding": "December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/simpleton",
-              "finding": "FRIM duplicate listing reconciled: December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/sv/events/simpleton",
-              "finding": "December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events/remnants",
-            "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-            "https://frim-stockholm.se/en/events/ensemble-hybrid",
-            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-            "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-          ],
-          "latest_followup_at": "2026-12-12T17:16:29+01:00"
-        },
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Remnants holiday visitor schedule, Ensemble Hybrid original organizer page, Larry's Corner named event original, and Hellsten date-specific named lineup need confirmation. Do not duplicate the three existing Fylkingen events.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fylkingen",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fylkingen.se/en/events",
+        "discovery_urls": [
+          "https://www.fylkingen.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fylkingen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fotografiska",
+        "research_tier": "core",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "discovery_urls": [
+          "https://stockholm.fotografiska.com/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "dansens-hus",
+        "research_tier": "core",
+        "official_calendar_url": "https://dansenshus.se/",
+        "discovery_urls": [
+          "https://dansenshus.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "accelerator",
+        "research_tier": "core",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "bonniers-konsthall",
@@ -205,175 +189,61 @@
           "https://bonnierskonsthall.se/",
           "https://bonnierskonsthall.se/en/calendar/",
           "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/"
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/"
-          ],
-          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/",
-              "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/calendar/",
-              "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/visit-us/",
-              "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-              "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "latest_followup_at": "2026-12-11T23:29:00+00:00"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
-        "source_id": "mint",
+        "source_id": "fargfabriken",
         "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "official_calendar_url": "https://fargfabriken.se/",
         "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
+          "https://fargfabriken.se/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T14:51:26.017251+00:00",
-          "examined_listing_pages": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-            "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T14:51:26.017251+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.\nFresh original pages confirm the two current exhibitions. Indoors, Outdoors – Tbilisi offers appointment-only visits until December 18, with unpublished admission; benefit sale online from December 12, physical public visiting schedule unresolved.",
-          "leads": [
-            {
-              "url": "https://m-i-n-t.se/en/programme/",
-              "checked_at": "2026-12-11T14:51:26.017251+00:00",
-              "finding": "Two current exhibitions precede the archive, whose newest exhibition ended November 21."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-              "checked_at": "2026-12-10T21:58:29.874196+00:00",
-              "finding": "Photography exhibition at Sveavägen 43 sixth floor, appointment only until December 18 via info@m-i-n-t.se; admission price not stated."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-              "checked_at": "2026-12-10T21:58:33.408242+00:00",
-              "finding": "Benefit sale exhibition December 11 2026–January 23 2027, opening December 11, online from December 12; physical holiday access not stated."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/programme/",
-              "finding": "Two current exhibitions before archive; latest archived exhibition ended November 21.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
-              "finding": "Organizer confirms 17 October–18 December 2026, appointment only through info@m-i-n-t.se until December 18, Sveavägen 43 sixth floor, documentary photographs from 1987–2000. Admission unpublished; appointment availability not guaranteed.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-              "finding": "Current benefit sale December 11–January 23, opening December 11 outside window, complete online catalogue from December 12. Public physical visiting hours during issue not established.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/contact/",
-              "finding": "Contact page gives general gallery address Sveavägen 41 and email, no opening schedule. Tbilisi event-specific office address is Sveavägen 43 sixth floor.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-            "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-          ],
-          "latest_followup_at": "2026-12-12T17:16:29+01:00"
-        },
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 2,
-        "last_obstacle": "Benefit sale physical public access remains unverified. Appointment-only Tbilisi exhibition is a confirmed public offering with exact closing date, but individual available slots and price are unknown; no dated appointment pin claimed.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "visit-stockholm",
@@ -391,135 +261,64 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "andētāg",
+        "source_id": "index",
         "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "official_calendar_url": "https://indexfoundation.se/",
         "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
+          "https://indexfoundation.se/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T07:39:01.968298+00:00",
-          "examined_listing_pages": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T07:39:01.968298+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "finding": "Official homepage lists listening evenings on December 11 and January 15 and 22, outside the issue window. Art Yoga is advertised Wednesdays 17–18 at 320 SEK, but specific holiday sessions and exhibition opening hours need confirmation. Ticket page confirms timed entry and regular price 240 SEK.",
-          "leads": [
-            {
-              "url": "https://www.andetag.museum/en/stockholm/",
-              "checked_at": "2026-12-11T07:38:59.573766+00:00",
-              "finding": "Immersive textile, light and sound exhibition at Kungsgatan 39; recurring Wednesday Art Yoga and no listed listening evening between December 11 and January 15."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "checked_at": "2026-12-11T07:39:01.968298+00:00",
-              "finding": "Timed admission, 240 SEK regular or 190 SEK weekday daytime; Art Yoga 320 SEK; no dated slots visible in captured text."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/cf-day/",
-              "checked_at": "2026-12-10T21:51:52.251840+00:00",
-              "finding": "CF fundraising day took place November 21, outside issue."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
-              "checked_at": "2026-12-11T07:39:04.485028+00:00",
-              "finding": "Private group and corporate booking formats, not scheduled public events."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "latest_followup_at": "2026-12-11T07:39:01.968298+00:00"
-        },
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/index.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
-        "source_id": "kulturhuset",
+        "source_id": "mint",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
+          "https://m-i-n-t.se/en/programme/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-10T21:50:48.607345+00:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/utstallningar"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-            "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-            "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-            "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-            "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-10T21:50:48.607345+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/utstallningar"
-          ],
-          "finding": "Saved official exhibition listing and Saul Leiter detail establish a dated exhibition; full programme and holiday sessions remain unresolved.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar",
-              "checked_at": "2026-12-10T21:50:24.888117+00:00",
-              "finding": "Listing names OMFAMNAD, Saul Leiter, Leif Ericson, Klaraboxen, Rum för minnen and related tours."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "checked_at": "2026-12-10T21:50:48.607345+00:00",
-              "finding": "Assemblages runs 3 December 2026–7 March 2027, Galleri 3, floor 3, 0–150 SEK, approximately 180 works. Booking buttons shown for 13 Dec 11–17 and 14–15 Dec 11–19:30; 78 further sessions hidden. Photo walk 30 January and special tour 16 February outside scope."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-            "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-            "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-            "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-            "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-          ],
-          "latest_followup_at": "2026-12-10T21:50:48.607345+00:00"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 1,
-        "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "nattljud",
@@ -616,6 +415,21 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "stadsgardsterminalen",
+        "research_tier": "core",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "discovery_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "bio-fagel-bla",
         "research_tier": "core",
         "official_calendar_url": "https://biofagelbla.se/program/",
@@ -626,6 +440,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "the-well-zone",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.thewellzone.se/events",
+        "discovery_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/the-well-zone.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -646,6 +475,21 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "varmeverket",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.varmeverket.com/",
+        "discovery_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -656,6 +500,81 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cyklopen",
+        "research_tier": "core",
+        "official_calendar_url": "https://cyklopen.se/kalender/",
+        "discovery_urls": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cyklopen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -736,92 +655,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "reimersholme-hotel",
-        "research_tier": "core",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-10T15:49:20+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
-            "https://reimersholmehotel.se/evenemang/"
-          ],
-          "finding": "English organizer calendar lists five in-window events on December 13, 16, 17, 19 and 22; Tickster lists the first four with 2026 dates, then January 22 2027. Four organizer detail pages retrieved.\nAll three configured listings examined: saved Swedish and English browser snapshots list five eligible events in the window, then jump to 22 January; Tickster independently dates four of the five and omits the December 17 concert. Swedish and Tickster detail resolve the previously inaccessible brass-band English URL. MKT detail reused from accepted 15:49 checkpoint, current retrieval inaccessible.",
-          "leads": [
-            {
-              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
-              "finding": "December 16 release concert, doors 18:30, stage 20:00, SEK 150 including fee; Sleepwalker and Decibel Blonde.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/julkonsert-pa-reimers/",
-              "finding": "December 17 listing; Oskar Franzén and band with reggae and hip-hop guests, doors 18:30, approximate stage 20:00, SEK 120 plus fee.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/stand-up-yours-8/",
-              "finding": "December 19 at 19:30, comedy and drag kings with DJ Gabby; ticket link present but price not exposed in organizer text.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
-              "finding": "December 22 listing; MKT JUL 2026 poetry, music and improvised opera, mingling 18:30, live 19:00, SEK 75 at door.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-              "finding": "Organizer event evidence: Swedish Moose Mob Brass Band, 13 December, 20:00, 230 SEK, includes CD. A New Orleans-influenced brass band's first album release concert; doors 18:30.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
-              "finding": "Organizer event evidence: Sleepwalker release show with Decibel Blonde, 16 December, 20:00, 150 SEK including fee. Malmö alternative rock band celebrates its first single with Stockholm punk band Decibel Blonde; doors 18:30.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-              "finding": "Organizer event evidence: Julkonsert på Reimers, 17 December, 18:30, 120 SEK plus fee. Oskar Franzén and band perform with reggae and hip-hop guests and vinyl selectors; doors 18:30, concert approximately 20:00.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
-              "finding": "Organizer event evidence: Stand Up Yours, 19 December, 19:30, Price not published on organizer detail. Comedy, drag kings and DJ Gabby, hosted by Pernilla Hammargren.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
-              "finding": "Organizer event evidence: MKT JUL 2026, 22 December, 19:00, 75 SEK at the door. Poetry, music and improvised opera; mingling from 18:30, live programme at 19:00, per previously accepted organizer detail evidence.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://www.tickster.com/se/sv/events/kr9txzdfnp6xuv7/2026-12-13/swedish-moose-mob-brass-band",
-              "finding": "Official organizer Tickster detail confirms December 13 2026, doors 18:30, concert 20:00, price 230 SEK including CD, Reimersholme Hotel.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/",
-              "finding": "English event URL failed retrieval. Its exact same event is resolved by Swedish organizer detail at https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/ and official dated Tickster detail; both confirm 20:00 stage and 230 SEK including CD. Use Swedish original as canonical event.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-10T16:21:23+01:00"
-        },
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 2,
-        "last_obstacle": "",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "research_tier": "fallback",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
@@ -884,583 +717,226 @@
     ],
     "research_batch": [
       {
-        "source_id": "frim-stockholm",
+        "source_id": "reimersholme-hotel",
         "research_tier": "core",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
         "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-12T17:16:29+01:00",
-          "examined_listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events/remnants",
-            "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-            "https://frim-stockholm.se/en/events/ensemble-hybrid",
-            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-            "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-12T17:16:29+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "finding": "All eight overlapping FRIM calendar entries examined. Three Fylkingen duplicates reconciled and one directly organized free jam verified. Four other candidate identities/access remain unresolved; no full source closure claimed.",
-          "leads": [
-            {
-              "url": "https://frim-stockholm.se/en/events",
-              "finding": "Unpaginated FRIM public calendar lists eight overlapping candidates including one exhibition, December 13–26 dated concerts and jam; next event January 7. Three matches are already in Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/remnants",
-              "finding": "FRIM exhibition listing says September 18–January 10 2027; linked Tensta original page corrects opening to September 11.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-              "finding": "Remnants runs September 11 2026–January 10 2027, regular Wednesday–Friday 11–17, weekend 12–17; exact holiday access not established.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.tenstakonsthall.se/se",
-              "finding": "Free admission at Taxingegränd 10, regular weekday/weekend hours; no explicit holiday schedule in retrieved homepage.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/ensemble-hybrid",
-              "finding": "FRIM lists December 13 at Ccap, doors 17:00, tickets 150 SEK or 100 members, Love Carbin and Emil Nilsson. Linked organizer URL malformed and inaccessible.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://samtidamusik.se/",
-              "finding": "Samtida Musik homepage accessible but current retrieved programme has no Ensemble Hybrid December 13 entry; original organizer confirmation remains outstanding.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/frim-jam-10",
-              "finding": "FRIM's own jam December 16 at 20:00 Krematoriet, Tussemötevägen 191 Enskede. Free, public; musicians draw names to form spontaneous improvising groups, listeners welcome.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-              "finding": "FRIM calendar detail December 19, doors 19:30, concert 20:00, 150 SEK Larry's Corner; limited places and Swish reservation instructions. Venue/artist original event page not established by alternative search.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
-              "finding": "FRIM detail December 26 20:00 Hotel Hellsten, piano/bass/drums trio, 120 SEK adults and 90 SEK students/seniors. Need original date-specific venue/artist confirmation.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://hellsten.se/jazz-pa-hellsten/",
-              "finding": "Hotel venue confirms general Thursday/Saturday 20:00 jazz, 120/90 SEK and no table reservations, but does not publish the named December 26 lineup in retrieved page.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/vems-juleljud",
-              "finding": "FRIM duplicate listing reconciled: December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
-              "finding": "December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
-              "finding": "FRIM duplicate listing reconciled: December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
-              "finding": "December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/simpleton",
-              "finding": "FRIM duplicate listing reconciled: December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/sv/events/simpleton",
-              "finding": "December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events/remnants",
-            "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-            "https://frim-stockholm.se/en/events/ensemble-hybrid",
-            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-            "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-          ],
-          "latest_followup_at": "2026-12-12T17:16:29+01:00"
-        },
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Remnants holiday visitor schedule, Ensemble Hybrid original organizer page, Larry's Corner named event original, and Hellsten date-specific named lineup need confirmation. Do not duplicate the three existing Fylkingen events.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/",
-          "https://bonnierskonsthall.se/en/calendar/",
-          "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/"
-          ],
-          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/",
-              "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/calendar/",
-              "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/visit-us/",
-              "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-              "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "latest_followup_at": "2026-12-11T23:29:00+00:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "mint",
-        "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-        "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T14:51:26.017251+00:00",
-          "examined_listing_pages": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-            "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T14:51:26.017251+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.\nFresh original pages confirm the two current exhibitions. Indoors, Outdoors – Tbilisi offers appointment-only visits until December 18, with unpublished admission; benefit sale online from December 12, physical public visiting schedule unresolved.",
-          "leads": [
-            {
-              "url": "https://m-i-n-t.se/en/programme/",
-              "checked_at": "2026-12-11T14:51:26.017251+00:00",
-              "finding": "Two current exhibitions precede the archive, whose newest exhibition ended November 21."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-              "checked_at": "2026-12-10T21:58:29.874196+00:00",
-              "finding": "Photography exhibition at Sveavägen 43 sixth floor, appointment only until December 18 via info@m-i-n-t.se; admission price not stated."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-              "checked_at": "2026-12-10T21:58:33.408242+00:00",
-              "finding": "Benefit sale exhibition December 11 2026–January 23 2027, opening December 11, online from December 12; physical holiday access not stated."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/programme/",
-              "finding": "Two current exhibitions before archive; latest archived exhibition ended November 21.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
-              "finding": "Organizer confirms 17 October–18 December 2026, appointment only through info@m-i-n-t.se until December 18, Sveavägen 43 sixth floor, documentary photographs from 1987–2000. Admission unpublished; appointment availability not guaranteed.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-              "finding": "Current benefit sale December 11–January 23, opening December 11 outside window, complete online catalogue from December 12. Public physical visiting hours during issue not established.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/contact/",
-              "finding": "Contact page gives general gallery address Sveavägen 41 and email, no opening schedule. Tbilisi event-specific office address is Sveavägen 43 sixth floor.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-            "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-          ],
-          "latest_followup_at": "2026-12-12T17:16:29+01:00"
-        },
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 2,
-        "last_obstacle": "Benefit sale physical public access remains unverified. Appointment-only Tbilisi exhibition is a confirmed public offering with exact closing date, but individual available slots and price are unknown; no dated appointment pin claimed.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
       },
       {
-        "source_id": "andētāg",
+        "source_id": "fylkingen",
         "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "official_calendar_url": "https://www.fylkingen.se/en/events",
         "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
+          "https://www.fylkingen.se/en/events"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T07:39:01.968298+00:00",
-          "examined_listing_pages": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T07:39:01.968298+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "finding": "Official homepage lists listening evenings on December 11 and January 15 and 22, outside the issue window. Art Yoga is advertised Wednesdays 17–18 at 320 SEK, but specific holiday sessions and exhibition opening hours need confirmation. Ticket page confirms timed entry and regular price 240 SEK.",
-          "leads": [
-            {
-              "url": "https://www.andetag.museum/en/stockholm/",
-              "checked_at": "2026-12-11T07:38:59.573766+00:00",
-              "finding": "Immersive textile, light and sound exhibition at Kungsgatan 39; recurring Wednesday Art Yoga and no listed listening evening between December 11 and January 15."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "checked_at": "2026-12-11T07:39:01.968298+00:00",
-              "finding": "Timed admission, 240 SEK regular or 190 SEK weekday daytime; Art Yoga 320 SEK; no dated slots visible in captured text."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/cf-day/",
-              "checked_at": "2026-12-10T21:51:52.251840+00:00",
-              "finding": "CF fundraising day took place November 21, outside issue."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
-              "checked_at": "2026-12-11T07:39:04.485028+00:00",
-              "finding": "Private group and corporate booking formats, not scheduled public events."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "latest_followup_at": "2026-12-11T07:39:01.968298+00:00"
-        },
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fylkingen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
-        "source_id": "kulturhuset",
+        "source_id": "fotografiska",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
+          "https://stockholm.fotografiska.com/en/events"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-10T21:50:48.607345+00:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/utstallningar"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-            "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-            "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-            "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-            "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-10T21:50:48.607345+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/utstallningar"
-          ],
-          "finding": "Saved official exhibition listing and Saul Leiter detail establish a dated exhibition; full programme and holiday sessions remain unresolved.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar",
-              "checked_at": "2026-12-10T21:50:24.888117+00:00",
-              "finding": "Listing names OMFAMNAD, Saul Leiter, Leif Ericson, Klaraboxen, Rum för minnen and related tours."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "checked_at": "2026-12-10T21:50:48.607345+00:00",
-              "finding": "Assemblages runs 3 December 2026–7 March 2027, Galleri 3, floor 3, 0–150 SEK, approximately 180 works. Booking buttons shown for 13 Dec 11–17 and 14–15 Dec 11–19:30; 78 further sessions hidden. Photo walk 30 January and special tour 16 February outside scope."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-            "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-            "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-            "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-            "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-          ],
-          "latest_followup_at": "2026-12-10T21:50:48.607345+00:00"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 1,
-        "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "dansens-hus",
+        "research_tier": "core",
+        "official_calendar_url": "https://dansenshus.se/",
+        "discovery_urls": [
+          "https://dansenshus.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       }
     ],
     "research_waves": [
       [
         {
-          "source_id": "frim-stockholm",
+          "source_id": "reimersholme-hotel",
           "research_tier": "core",
-          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
           "discovery_urls": [
-            "https://frim-stockholm.se/en/events"
+            "https://reimersholmehotel.se/evenemang/",
+            "https://reimersholmehotel.se/en/upcoming-events/",
+            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-12T17:16:29+01:00",
-            "examined_listing_pages": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "unresolved_relevant_leads": [
-              "https://frim-stockholm.se/en/events/remnants",
-              "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-              "https://frim-stockholm.se/en/events/ensemble-hybrid",
-              "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-              "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-12T17:16:29+01:00",
-            "window_start": "2026-12-13",
-            "window_end": "2026-12-26",
-            "listing_pages": [
-              "https://frim-stockholm.se/en/events"
-            ],
-            "finding": "All eight overlapping FRIM calendar entries examined. Three Fylkingen duplicates reconciled and one directly organized free jam verified. Four other candidate identities/access remain unresolved; no full source closure claimed.",
-            "leads": [
-              {
-                "url": "https://frim-stockholm.se/en/events",
-                "finding": "Unpaginated FRIM public calendar lists eight overlapping candidates including one exhibition, December 13–26 dated concerts and jam; next event January 7. Three matches are already in Fylkingen pool.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/remnants",
-                "finding": "FRIM exhibition listing says September 18–January 10 2027; linked Tensta original page corrects opening to September 11.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-                "finding": "Remnants runs September 11 2026–January 10 2027, regular Wednesday–Friday 11–17, weekend 12–17; exact holiday access not established.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://www.tenstakonsthall.se/se",
-                "finding": "Free admission at Taxingegränd 10, regular weekday/weekend hours; no explicit holiday schedule in retrieved homepage.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/ensemble-hybrid",
-                "finding": "FRIM lists December 13 at Ccap, doors 17:00, tickets 150 SEK or 100 members, Love Carbin and Emil Nilsson. Linked organizer URL malformed and inaccessible.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://samtidamusik.se/",
-                "finding": "Samtida Musik homepage accessible but current retrieved programme has no Ensemble Hybrid December 13 entry; original organizer confirmation remains outstanding.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/frim-jam-10",
-                "finding": "FRIM's own jam December 16 at 20:00 Krematoriet, Tussemötevägen 191 Enskede. Free, public; musicians draw names to form spontaneous improvising groups, listeners welcome.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-                "finding": "FRIM calendar detail December 19, doors 19:30, concert 20:00, 150 SEK Larry's Corner; limited places and Swish reservation instructions. Venue/artist original event page not established by alternative search.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
-                "finding": "FRIM detail December 26 20:00 Hotel Hellsten, piano/bass/drums trio, 120 SEK adults and 90 SEK students/seniors. Need original date-specific venue/artist confirmation.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://hellsten.se/jazz-pa-hellsten/",
-                "finding": "Hotel venue confirms general Thursday/Saturday 20:00 jazz, 120/90 SEK and no table reservations, but does not publish the named December 26 lineup in retrieved page.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/vems-juleljud",
-                "finding": "FRIM duplicate listing reconciled: December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
-                "finding": "December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
-                "finding": "FRIM duplicate listing reconciled: December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
-                "finding": "December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://frim-stockholm.se/en/events/simpleton",
-                "finding": "FRIM duplicate listing reconciled: December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://www.fylkingen.se/sv/events/simpleton",
-                "finding": "December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://frim-stockholm.se/en/events/remnants",
-              "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-              "https://frim-stockholm.se/en/events/ensemble-hybrid",
-              "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-              "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-            ],
-            "latest_followup_at": "2026-12-12T17:16:29+01:00"
-          },
-          "source_packet": "research/source-packets/frim-stockholm.json",
-          "attempts": 1,
-          "last_obstacle": "Remnants holiday visitor schedule, Ensemble Hybrid original organizer page, Larry's Corner named event original, and Hellsten date-specific named lineup need confirmation. Do not duplicate the three existing Fylkingen events.",
-          "priority_lane": "completion"
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/reimersholme-hotel.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fylkingen",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.fylkingen.se/en/events",
+          "discovery_urls": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fylkingen.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fotografiska",
+          "research_tier": "core",
+          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+          "discovery_urls": [
+            "https://stockholm.fotografiska.com/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fotografiska.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "kontrar",
+          "research_tier": "core",
+          "official_calendar_url": "https://kontrar.se/",
+          "discovery_urls": [
+            "https://kontrar.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/kontrar.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "weld",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.weld.se/",
+          "discovery_urls": [
+            "https://www.weld.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/weld.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "dansens-hus",
+          "research_tier": "core",
+          "official_calendar_url": "https://dansenshus.se/",
+          "discovery_urls": [
+            "https://dansenshus.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/dansens-hus.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
+          "source_id": "kulturhuset",
+          "research_tier": "core",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "accelerator",
+          "research_tier": "core",
+          "official_calendar_url": "https://acceleratorsu.art/",
+          "discovery_urls": [
+            "https://acceleratorsu.art/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/accelerator.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
           "source_id": "bonniers-konsthall",
@@ -1470,176 +946,64 @@
             "https://bonnierskonsthall.se/",
             "https://bonnierskonsthall.se/en/calendar/",
             "https://bonnierskonsthall.se/en/showings/",
-            "https://bonnierskonsthall.se/en/visit-us/"
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/besok-oss/"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-11T15:47:43+01:00",
-            "examined_listing_pages": [
-              "https://bonnierskonsthall.se/en/",
-              "https://bonnierskonsthall.se/",
-              "https://bonnierskonsthall.se/en/calendar/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://bonnierskonsthall.se/",
-              "https://bonnierskonsthall.se/en/calendar/",
-              "https://bonnierskonsthall.se/en/visit-us/",
-              "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-              "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-11T15:47:43+01:00",
-            "window_start": "2026-12-13",
-            "window_end": "2026-12-26",
-            "listing_pages": [
-              "https://bonnierskonsthall.se/en/",
-              "https://bonnierskonsthall.se/",
-              "https://bonnierskonsthall.se/en/calendar/"
-            ],
-            "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
-            "leads": [
-              {
-                "url": "https://bonnierskonsthall.se/en/",
-                "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-                "checked_at": "2026-12-11T15:47:43+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-                "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-                "checked_at": "2026-12-11T15:47:43+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-                "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-                "checked_at": "2026-12-11T15:47:43+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/",
-                "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
-                "checked_at": "2026-12-11T23:29:00+00:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/",
-                "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
-                "checked_at": "2026-12-11T23:29:00+00:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/calendar/",
-                "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
-                "checked_at": "2026-12-11T23:29:00+00:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/visit-us/",
-                "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
-                "checked_at": "2026-12-11T23:29:00+00:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-                "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
-                "checked_at": "2026-12-11T23:29:00+00:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-                "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
-                "checked_at": "2026-12-11T23:29:00+00:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-                "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
-                "checked_at": "2026-12-11T23:29:00+00:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://bonnierskonsthall.se/",
-              "https://bonnierskonsthall.se/en/calendar/",
-              "https://bonnierskonsthall.se/en/visit-us/",
-              "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-              "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-            ],
-            "latest_followup_at": "2026-12-11T23:29:00+00:00"
-          },
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
           "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 2,
-          "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
-          "priority_lane": "completion"
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
-          "source_id": "mint",
+          "source_id": "fargfabriken",
           "research_tier": "core",
-          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+          "official_calendar_url": "https://fargfabriken.se/",
           "discovery_urls": [
-            "https://m-i-n-t.se/en/programme/"
+            "https://fargfabriken.se/"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-11T14:51:26.017251+00:00",
-            "examined_listing_pages": [
-              "https://m-i-n-t.se/en/programme/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-              "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-11T14:51:26.017251+00:00",
-            "window_start": "2026-12-13",
-            "window_end": "2026-12-26",
-            "listing_pages": [
-              "https://m-i-n-t.se/en/programme/"
-            ],
-            "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.\nFresh original pages confirm the two current exhibitions. Indoors, Outdoors – Tbilisi offers appointment-only visits until December 18, with unpublished admission; benefit sale online from December 12, physical public visiting schedule unresolved.",
-            "leads": [
-              {
-                "url": "https://m-i-n-t.se/en/programme/",
-                "checked_at": "2026-12-11T14:51:26.017251+00:00",
-                "finding": "Two current exhibitions precede the archive, whose newest exhibition ended November 21."
-              },
-              {
-                "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-                "checked_at": "2026-12-10T21:58:29.874196+00:00",
-                "finding": "Photography exhibition at Sveavägen 43 sixth floor, appointment only until December 18 via info@m-i-n-t.se; admission price not stated."
-              },
-              {
-                "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-                "checked_at": "2026-12-10T21:58:33.408242+00:00",
-                "finding": "Benefit sale exhibition December 11 2026–January 23 2027, opening December 11, online from December 12; physical holiday access not stated."
-              },
-              {
-                "url": "https://m-i-n-t.se/en/programme/",
-                "finding": "Two current exhibitions before archive; latest archived exhibition ended November 21.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
-                "finding": "Organizer confirms 17 October–18 December 2026, appointment only through info@m-i-n-t.se until December 18, Sveavägen 43 sixth floor, documentary photographs from 1987–2000. Admission unpublished; appointment availability not guaranteed.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-                "finding": "Current benefit sale December 11–January 23, opening December 11 outside window, complete online catalogue from December 12. Public physical visiting hours during issue not established.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              },
-              {
-                "url": "https://m-i-n-t.se/en/contact/",
-                "finding": "Contact page gives general gallery address Sveavägen 41 and email, no opening schedule. Tbilisi event-specific office address is Sveavägen 43 sixth floor.",
-                "checked_at": "2026-12-12T17:16:29+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-              "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-            ],
-            "latest_followup_at": "2026-12-12T17:16:29+01:00"
-          },
-          "source_packet": "research/source-packets/mint.json",
-          "attempts": 2,
-          "last_obstacle": "Benefit sale physical public access remains unverified. Appointment-only Tbilisi exhibition is a confirmed public offering with exact closing date, but individual available slots and price are unknown; no dated appointment pin claimed.",
-          "priority_lane": "completion"
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fargfabriken.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
+        {
+          "source_id": "sound-of-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://soundofstockholm.se/",
+          "discovery_urls": [
+            "https://soundofstockholm.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/sound-of-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "andētāg",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+          "discovery_urls": [
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/andētāg.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
         {
           "source_id": "visit-stockholm",
           "research_tier": "core",
@@ -1656,138 +1020,65 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "andētāg",
+          "source_id": "index",
           "research_tier": "core",
-          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+          "official_calendar_url": "https://indexfoundation.se/",
           "discovery_urls": [
-            "https://www.andetag.museum/en/stockholm/"
+            "https://indexfoundation.se/"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-11T07:39:01.968298+00:00",
-            "examined_listing_pages": [
-              "https://www.andetag.museum/en/stockholm/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/tickets/",
-              "https://www.andetag.museum/en/stockholm/event-stockholm/",
-              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-11T07:39:01.968298+00:00",
-            "window_start": "2026-12-13",
-            "window_end": "2026-12-26",
-            "listing_pages": [
-              "https://www.andetag.museum/en/stockholm/"
-            ],
-            "finding": "Official homepage lists listening evenings on December 11 and January 15 and 22, outside the issue window. Art Yoga is advertised Wednesdays 17–18 at 320 SEK, but specific holiday sessions and exhibition opening hours need confirmation. Ticket page confirms timed entry and regular price 240 SEK.",
-            "leads": [
-              {
-                "url": "https://www.andetag.museum/en/stockholm/",
-                "checked_at": "2026-12-11T07:38:59.573766+00:00",
-                "finding": "Immersive textile, light and sound exhibition at Kungsgatan 39; recurring Wednesday Art Yoga and no listed listening evening between December 11 and January 15."
-              },
-              {
-                "url": "https://www.andetag.museum/en/stockholm/tickets/",
-                "checked_at": "2026-12-11T07:39:01.968298+00:00",
-                "finding": "Timed admission, 240 SEK regular or 190 SEK weekday daytime; Art Yoga 320 SEK; no dated slots visible in captured text."
-              },
-              {
-                "url": "https://www.andetag.museum/en/stockholm/cf-day/",
-                "checked_at": "2026-12-10T21:51:52.251840+00:00",
-                "finding": "CF fundraising day took place November 21, outside issue."
-              },
-              {
-                "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
-                "checked_at": "2026-12-11T07:39:04.485028+00:00",
-                "finding": "Private group and corporate booking formats, not scheduled public events."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/tickets/",
-              "https://www.andetag.museum/en/stockholm/event-stockholm/",
-              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-            ],
-            "latest_followup_at": "2026-12-11T07:39:01.968298+00:00"
-          },
-          "source_packet": "research/source-packets/andētāg.json",
-          "attempts": 1,
-          "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-          "priority_lane": "completion"
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/index.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
-          "source_id": "kulturhuset",
+          "source_id": "mint",
           "research_tier": "core",
-          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
           "discovery_urls": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter"
+            "https://m-i-n-t.se/en/programme/"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-10T21:50:48.607345+00:00",
-            "examined_listing_pages": [
-              "https://kulturhusetstadsteatern.se/utstallningar"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/stadsteatern",
-              "https://kulturhusetstadsteatern.se/konserter",
-              "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-              "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-              "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-              "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-              "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-10T21:50:48.607345+00:00",
-            "window_start": "2026-12-13",
-            "window_end": "2026-12-26",
-            "listing_pages": [
-              "https://kulturhusetstadsteatern.se/utstallningar"
-            ],
-            "finding": "Saved official exhibition listing and Saul Leiter detail establish a dated exhibition; full programme and holiday sessions remain unresolved.",
-            "leads": [
-              {
-                "url": "https://kulturhusetstadsteatern.se/utstallningar",
-                "checked_at": "2026-12-10T21:50:24.888117+00:00",
-                "finding": "Listing names OMFAMNAD, Saul Leiter, Leif Ericson, Klaraboxen, Rum för minnen and related tours."
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-                "checked_at": "2026-12-10T21:50:48.607345+00:00",
-                "finding": "Assemblages runs 3 December 2026–7 March 2027, Galleri 3, floor 3, 0–150 SEK, approximately 180 works. Booking buttons shown for 13 Dec 11–17 and 14–15 Dec 11–19:30; 78 further sessions hidden. Photo walk 30 January and special tour 16 February outside scope."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/stadsteatern",
-              "https://kulturhusetstadsteatern.se/konserter",
-              "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-              "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-              "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-              "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-              "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-            ],
-            "latest_followup_at": "2026-12-10T21:50:48.607345+00:00"
-          },
-          "source_packet": "research/source-packets/kulturhuset.json",
-          "attempts": 1,
-          "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet.",
-          "priority_lane": "completion"
-        }
-      ],
-      [
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/mint.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "lumen-project",
+          "research_tier": "core",
+          "official_calendar_url": "https://lumenproject.se/events/",
+          "discovery_urls": [
+            "https://lumenproject.se/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/lumen-project.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fallan",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
+          "discovery_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fallan.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
         {
           "source_id": "nattljud",
           "research_tier": "core",
@@ -1802,7 +1093,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
@@ -1881,6 +1174,21 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "stadsgardsterminalen",
+          "research_tier": "core",
+          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+          "discovery_urls": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/stadsgardsterminalen.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         }
       ],
       [
@@ -1895,6 +1203,21 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/bio-fagel-bla.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "the-well-zone",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.thewellzone.se/events",
+          "discovery_urls": [
+            "https://www.thewellzone.se/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/the-well-zone.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1915,6 +1238,21 @@
           "priority_lane": "discovery"
         },
         {
+          "source_id": "varmeverket",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.varmeverket.com/",
+          "discovery_urls": [
+            "https://www.varmeverket.com/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/varmeverket.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1925,6 +1263,83 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/klubb-kaprifol.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "selam-music",
+          "research_tier": "core",
+          "official_calendar_url": "https://selam.se/events/",
+          "discovery_urls": [
+            "https://selam.se/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/selam-music.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
+          "source_id": "cyklopen",
+          "research_tier": "core",
+          "official_calendar_url": "https://cyklopen.se/kalender/",
+          "discovery_urls": [
+            "https://cyklopen.se/kalender/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/cyklopen.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "ronnells-antikvariat",
+          "research_tier": "core",
+          "official_calendar_url": "https://ronnells.se/?post_type=events",
+          "discovery_urls": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/ronnells-antikvariat.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "filmform",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+          "discovery_urls": [
+            "https://www.filmform.com/calendar-upcoming/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/filmform.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "frim-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "discovery_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/frim-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1958,7 +1373,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "cinemateket-stockholm",
           "research_tier": "core",
@@ -1973,9 +1390,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -2004,92 +1419,6 @@
           "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "reimersholme-hotel",
-          "research_tier": "core",
-          "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-          "discovery_urls": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-10T15:49:20+01:00",
-            "window_start": "2026-12-13",
-            "window_end": "2026-12-26",
-            "listing_pages": [
-              "https://reimersholmehotel.se/en/upcoming-events/",
-              "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
-              "https://reimersholmehotel.se/evenemang/"
-            ],
-            "finding": "English organizer calendar lists five in-window events on December 13, 16, 17, 19 and 22; Tickster lists the first four with 2026 dates, then January 22 2027. Four organizer detail pages retrieved.\nAll three configured listings examined: saved Swedish and English browser snapshots list five eligible events in the window, then jump to 22 January; Tickster independently dates four of the five and omits the December 17 concert. Swedish and Tickster detail resolve the previously inaccessible brass-band English URL. MKT detail reused from accepted 15:49 checkpoint, current retrieval inaccessible.",
-            "leads": [
-              {
-                "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
-                "finding": "December 16 release concert, doors 18:30, stage 20:00, SEK 150 including fee; Sleepwalker and Decibel Blonde.",
-                "checked_at": "2026-12-10T15:49:20+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/en/event/julkonsert-pa-reimers/",
-                "finding": "December 17 listing; Oskar Franzén and band with reggae and hip-hop guests, doors 18:30, approximate stage 20:00, SEK 120 plus fee.",
-                "checked_at": "2026-12-10T15:49:20+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/en/event/stand-up-yours-8/",
-                "finding": "December 19 at 19:30, comedy and drag kings with DJ Gabby; ticket link present but price not exposed in organizer text.",
-                "checked_at": "2026-12-10T15:49:20+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
-                "finding": "December 22 listing; MKT JUL 2026 poetry, music and improvised opera, mingling 18:30, live 19:00, SEK 75 at door.",
-                "checked_at": "2026-12-10T15:49:20+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-                "finding": "Organizer event evidence: Swedish Moose Mob Brass Band, 13 December, 20:00, 230 SEK, includes CD. A New Orleans-influenced brass band's first album release concert; doors 18:30.",
-                "checked_at": "2026-12-10T16:21:23+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
-                "finding": "Organizer event evidence: Sleepwalker release show with Decibel Blonde, 16 December, 20:00, 150 SEK including fee. Malmö alternative rock band celebrates its first single with Stockholm punk band Decibel Blonde; doors 18:30.",
-                "checked_at": "2026-12-10T16:21:23+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-                "finding": "Organizer event evidence: Julkonsert på Reimers, 17 December, 18:30, 120 SEK plus fee. Oskar Franzén and band perform with reggae and hip-hop guests and vinyl selectors; doors 18:30, concert approximately 20:00.",
-                "checked_at": "2026-12-10T16:21:23+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
-                "finding": "Organizer event evidence: Stand Up Yours, 19 December, 19:30, Price not published on organizer detail. Comedy, drag kings and DJ Gabby, hosted by Pernilla Hammargren.",
-                "checked_at": "2026-12-10T16:21:23+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
-                "finding": "Organizer event evidence: MKT JUL 2026, 22 December, 19:00, 75 SEK at the door. Poetry, music and improvised opera; mingling from 18:30, live programme at 19:00, per previously accepted organizer detail evidence.",
-                "checked_at": "2026-12-10T15:49:20+01:00"
-              },
-              {
-                "url": "https://www.tickster.com/se/sv/events/kr9txzdfnp6xuv7/2026-12-13/swedish-moose-mob-brass-band",
-                "finding": "Official organizer Tickster detail confirms December 13 2026, doors 18:30, concert 20:00, price 230 SEK including CD, Reimersholme Hotel.",
-                "checked_at": "2026-12-10T16:21:23+01:00"
-              },
-              {
-                "url": "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/",
-                "finding": "English event URL failed retrieval. Its exact same event is resolved by Swedish organizer detail at https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/ and official dated Tickster detail; both confirm 20:00 stage and 230 SEK including CD. Use Swedish original as canonical event.",
-                "checked_at": "2026-12-10T16:21:23+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [],
-            "latest_followup_at": "2026-12-10T16:21:23+01:00"
-          },
-          "source_packet": "research/source-packets/reimersholme-hotel.json",
-          "attempts": 2,
-          "last_obstacle": "",
           "priority_lane": "discovery"
         },
         {
@@ -2156,17 +1485,28 @@
         }
       ]
     ],
-    "actionable_count": 25,
+    "actionable_count": 43,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
+      "fylkingen",
+      "fotografiska",
       "mdt",
+      "kontrar",
+      "weld",
+      "dansens-hus",
       "kulturhuset",
+      "accelerator",
       "bonniers-konsthall",
+      "fargfabriken",
+      "sound-of-stockholm",
       "andētāg",
       "visit-stockholm",
       "konstrhall-c",
+      "index",
       "mint",
+      "lumen-project",
+      "fallan",
       "nattljud",
       "evenemangstockholm",
       "slakthusguiden",
@@ -2174,10 +1514,17 @@
       "tickster-stockholm",
       "kollektivet-livet",
       "richter-holtermann",
+      "stadsgardsterminalen",
       "bio-fagel-bla",
       "opi-lab",
+      "the-well-zone",
       "sthlm-baile",
+      "varmeverket",
       "klubb-kaprifol",
+      "selam-music",
+      "cyklopen",
+      "ronnells-antikvariat",
+      "filmform",
       "frim-stockholm",
       "moderna-museet-stockholm",
       "arkdes-events",
@@ -2188,130 +1535,129 @@
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
       {
-        "source_id": "frim-stockholm",
+        "source_id": "reimersholme-hotel",
         "research_tier": "core",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
         "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-12T17:16:29+01:00",
-          "examined_listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events/remnants",
-            "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-            "https://frim-stockholm.se/en/events/ensemble-hybrid",
-            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-            "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-12T17:16:29+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "finding": "All eight overlapping FRIM calendar entries examined. Three Fylkingen duplicates reconciled and one directly organized free jam verified. Four other candidate identities/access remain unresolved; no full source closure claimed.",
-          "leads": [
-            {
-              "url": "https://frim-stockholm.se/en/events",
-              "finding": "Unpaginated FRIM public calendar lists eight overlapping candidates including one exhibition, December 13–26 dated concerts and jam; next event January 7. Three matches are already in Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/remnants",
-              "finding": "FRIM exhibition listing says September 18–January 10 2027; linked Tensta original page corrects opening to September 11.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-              "finding": "Remnants runs September 11 2026–January 10 2027, regular Wednesday–Friday 11–17, weekend 12–17; exact holiday access not established.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.tenstakonsthall.se/se",
-              "finding": "Free admission at Taxingegränd 10, regular weekday/weekend hours; no explicit holiday schedule in retrieved homepage.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/ensemble-hybrid",
-              "finding": "FRIM lists December 13 at Ccap, doors 17:00, tickets 150 SEK or 100 members, Love Carbin and Emil Nilsson. Linked organizer URL malformed and inaccessible.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://samtidamusik.se/",
-              "finding": "Samtida Musik homepage accessible but current retrieved programme has no Ensemble Hybrid December 13 entry; original organizer confirmation remains outstanding.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/frim-jam-10",
-              "finding": "FRIM's own jam December 16 at 20:00 Krematoriet, Tussemötevägen 191 Enskede. Free, public; musicians draw names to form spontaneous improvising groups, listeners welcome.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-              "finding": "FRIM calendar detail December 19, doors 19:30, concert 20:00, 150 SEK Larry's Corner; limited places and Swish reservation instructions. Venue/artist original event page not established by alternative search.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
-              "finding": "FRIM detail December 26 20:00 Hotel Hellsten, piano/bass/drums trio, 120 SEK adults and 90 SEK students/seniors. Need original date-specific venue/artist confirmation.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://hellsten.se/jazz-pa-hellsten/",
-              "finding": "Hotel venue confirms general Thursday/Saturday 20:00 jazz, 120/90 SEK and no table reservations, but does not publish the named December 26 lineup in retrieved page.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/vems-juleljud",
-              "finding": "FRIM duplicate listing reconciled: December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/en/events/vems-juleljud-Rq8",
-              "finding": "December 16 19:00, free electroacoustic event, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/den-provisionella-ansambeln",
-              "finding": "FRIM duplicate listing reconciled: December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/en/events/den-provisionella-ansambeln-firar-dpa-balchunas-kiknadze",
-              "finding": "December 17 at 19:00; original venue confirms lineup and 150 SEK, already in canonical Fylkingen pool.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://frim-stockholm.se/en/events/simpleton",
-              "finding": "FRIM duplicate listing reconciled: December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://www.fylkingen.se/sv/events/simpleton",
-              "finding": "December 18, doors 18:30, free, original venue confirms four artists and existing canonical event.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://frim-stockholm.se/en/events/remnants",
-            "https://www.tenstakonsthall.se/se/hander-pa-konsthallen/remnants",
-            "https://frim-stockholm.se/en/events/ensemble-hybrid",
-            "https://frim-stockholm.se/en/events/pelle-westlin-and-tvarvagen",
-            "https://frim-stockholm.se/en/events/liam-elion-holiday-band"
-          ],
-          "latest_followup_at": "2026-12-12T17:16:29+01:00"
-        },
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "Remnants holiday visitor schedule, Ensemble Hybrid original organizer page, Larry's Corner named event original, and Hellsten date-specific named lineup need confirmation. Do not duplicate the three existing Fylkingen events.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fylkingen",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fylkingen.se/en/events",
+        "discovery_urls": [
+          "https://www.fylkingen.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fylkingen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fotografiska",
+        "research_tier": "core",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "discovery_urls": [
+          "https://stockholm.fotografiska.com/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "dansens-hus",
+        "research_tier": "core",
+        "official_calendar_url": "https://dansenshus.se/",
+        "discovery_urls": [
+          "https://dansenshus.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "accelerator",
+        "research_tier": "core",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "bonniers-konsthall",
@@ -2321,175 +1667,61 @@
           "https://bonnierskonsthall.se/",
           "https://bonnierskonsthall.se/en/calendar/",
           "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/"
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T15:47:43+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/en/",
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/"
-          ],
-          "finding": "English official homepage accessible despite Swedish homepage prefetch HTTP 403. Two exhibitions listed and December 13 guided tour followed by January events; full calendar and holiday hours still need review.\nOfficial Swedish and English homepages show December 13 One Hour Art followed by January events. English calendar retrieved older October/November listing; no full-window closure asserted. Official dated tour detail confirms one public session.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Homepage lists regular admission 130 SEK, free Fridays, regular Wed 12–20 and Thu–Sun 12–18; upcoming programme jumps from Dec 13 to Jan 7.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Grant recipients exhibition runs Dec 9 2026–Feb 14 2027, featuring Rakel and Tekla Bergman Fröberg and Henrik Jonsson, with found-object sculpture and art-historical reinterpretations.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "One Hour Art Swedish guided tour Dec 13 14:00–15:00, included in entrance ticket, limited admission without preregistration. Retrieved page cache marked four days old; refresh required before event verification.",
-              "checked_at": "2026-12-11T15:47:43+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/",
-              "finding": "Swedish homepage currently lists December 13 tour, then January 7 and later events.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/",
-              "finding": "Current homepage lists two exhibitions continuing to February 14, 2027 and the December 13 tour.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/calendar/",
-              "finding": "Retrieved calendar is stale October/November programme, not evidence that December programme is exhausted.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/visit-us/",
-              "finding": "Admission 130 SEK adult, 100 SEK student/senior; free Fridays. Regular hours Wed 12–20, Thu–Sun 12–18, Mon–Tue closed. Holiday exceptions not stated.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-              "finding": "Three grant recipients exhibition runs December 9, 2026 to February 14, 2027. Holiday access remains unresolved.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-              "finding": "Keith Haring / For Maria runs December 9, 2026 to February 14, 2027. Temporary holiday access is not the final closing date.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/en/event/en-timme-konst-122/",
-              "finding": "Dated One Hour Art on Sunday December 13, 14–15, Swedish, entrance included, no preregistration, limited admission.",
-              "checked_at": "2026-12-11T23:29:00+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "latest_followup_at": "2026-12-11T23:29:00+00:00"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Calendar response contains old dates and visitor page has regular hours only; holiday access and complete December programme unresolved. Do not treat successful English retrieval as full coverage.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
-        "source_id": "mint",
+        "source_id": "fargfabriken",
         "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "official_calendar_url": "https://fargfabriken.se/",
         "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
+          "https://fargfabriken.se/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T14:51:26.017251+00:00",
-          "examined_listing_pages": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-            "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T14:51:26.017251+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "finding": "Official programme separates two current exhibitions from the archive. Indoors, Outdoors – Tbilisi is appointment-only until December 18; Benefit Sale runs December 11–January 23 but its detail advertises online access from December 12 and does not specify holiday gallery hours or admission.\nFresh original pages confirm the two current exhibitions. Indoors, Outdoors – Tbilisi offers appointment-only visits until December 18, with unpublished admission; benefit sale online from December 12, physical public visiting schedule unresolved.",
-          "leads": [
-            {
-              "url": "https://m-i-n-t.se/en/programme/",
-              "checked_at": "2026-12-11T14:51:26.017251+00:00",
-              "finding": "Two current exhibitions precede the archive, whose newest exhibition ended November 21."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-              "checked_at": "2026-12-10T21:58:29.874196+00:00",
-              "finding": "Photography exhibition at Sveavägen 43 sixth floor, appointment only until December 18 via info@m-i-n-t.se; admission price not stated."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-              "checked_at": "2026-12-10T21:58:33.408242+00:00",
-              "finding": "Benefit sale exhibition December 11 2026–January 23 2027, opening December 11, online from December 12; physical holiday access not stated."
-            },
-            {
-              "url": "https://m-i-n-t.se/en/programme/",
-              "finding": "Two current exhibitions before archive; latest archived exhibition ended November 21.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/guram-tsibakhishvili-2/",
-              "finding": "Organizer confirms 17 October–18 December 2026, appointment only through info@m-i-n-t.se until December 18, Sveavägen 43 sixth floor, documentary photographs from 1987–2000. Admission unpublished; appointment availability not guaranteed.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/",
-              "finding": "Current benefit sale December 11–January 23, opening December 11 outside window, complete online catalogue from December 12. Public physical visiting hours during issue not established.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            },
-            {
-              "url": "https://m-i-n-t.se/en/contact/",
-              "finding": "Contact page gives general gallery address Sveavägen 41 and email, no opening schedule. Tbilisi event-specific office address is Sveavägen 43 sixth floor.",
-              "checked_at": "2026-12-12T17:16:29+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
-            "https://m-i-n-t.se/en/benefit-sale-for-mint-2026-2/"
-          ],
-          "latest_followup_at": "2026-12-12T17:16:29+01:00"
-        },
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 2,
-        "last_obstacle": "Benefit sale physical public access remains unverified. Appointment-only Tbilisi exhibition is a confirmed public offering with exact closing date, but individual available slots and price are unknown; no dated appointment pin claimed.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "visit-stockholm",
@@ -2507,135 +1739,64 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "andētāg",
+        "source_id": "index",
         "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "official_calendar_url": "https://indexfoundation.se/",
         "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
+          "https://indexfoundation.se/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-11T07:39:01.968298+00:00",
-          "examined_listing_pages": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-11T07:39:01.968298+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "finding": "Official homepage lists listening evenings on December 11 and January 15 and 22, outside the issue window. Art Yoga is advertised Wednesdays 17–18 at 320 SEK, but specific holiday sessions and exhibition opening hours need confirmation. Ticket page confirms timed entry and regular price 240 SEK.",
-          "leads": [
-            {
-              "url": "https://www.andetag.museum/en/stockholm/",
-              "checked_at": "2026-12-11T07:38:59.573766+00:00",
-              "finding": "Immersive textile, light and sound exhibition at Kungsgatan 39; recurring Wednesday Art Yoga and no listed listening evening between December 11 and January 15."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "checked_at": "2026-12-11T07:39:01.968298+00:00",
-              "finding": "Timed admission, 240 SEK regular or 190 SEK weekday daytime; Art Yoga 320 SEK; no dated slots visible in captured text."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/cf-day/",
-              "checked_at": "2026-12-10T21:51:52.251840+00:00",
-              "finding": "CF fundraising day took place November 21, outside issue."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
-              "checked_at": "2026-12-11T07:39:04.485028+00:00",
-              "finding": "Private group and corporate booking formats, not scheduled public events."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "latest_followup_at": "2026-12-11T07:39:01.968298+00:00"
-        },
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "Saved bundle lacks dated booking slots and holiday opening hours; nine discovered links not prefetched. No full-window closure or eligible event asserted.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/index.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
-        "source_id": "kulturhuset",
+        "source_id": "mint",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
+          "https://m-i-n-t.se/en/programme/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-10T21:50:48.607345+00:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/utstallningar"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-            "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-            "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-            "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-            "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-10T21:50:48.607345+00:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/utstallningar"
-          ],
-          "finding": "Saved official exhibition listing and Saul Leiter detail establish a dated exhibition; full programme and holiday sessions remain unresolved.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar",
-              "checked_at": "2026-12-10T21:50:24.888117+00:00",
-              "finding": "Listing names OMFAMNAD, Saul Leiter, Leif Ericson, Klaraboxen, Rum för minnen and related tours."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "checked_at": "2026-12-10T21:50:48.607345+00:00",
-              "finding": "Assemblages runs 3 December 2026–7 March 2027, Galleri 3, floor 3, 0–150 SEK, approximately 180 works. Booking buttons shown for 13 Dec 11–17 and 14–15 Dec 11–19:30; 78 further sessions hidden. Photo walk 30 January and special tour 16 February outside scope."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel",
-            "https://kulturhusetstadsteatern.se/utstallningar/klaraboxen",
-            "https://kulturhusetstadsteatern.se/utstallningar/rum-for-minnen",
-            "https://kulturhusetstadsteatern.se/utstallningar/insolitus",
-            "https://kulturhusetstadsteatern.se/utstallningar/juxta"
-          ],
-          "latest_followup_at": "2026-12-10T21:50:48.607345+00:00"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 1,
-        "last_obstacle": "Homepage and theatre saved captures show verification interstitial; date-filtered calendar and remaining categories/details and holiday opening slots need reconciliation. No event object asserted yet.",
-        "priority_lane": "completion"
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "nattljud",
@@ -2732,6 +1893,21 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "stadsgardsterminalen",
+        "research_tier": "core",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "discovery_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "bio-fagel-bla",
         "research_tier": "core",
         "official_calendar_url": "https://biofagelbla.se/program/",
@@ -2742,6 +1918,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "the-well-zone",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.thewellzone.se/events",
+        "discovery_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/the-well-zone.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2762,6 +1953,21 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "varmeverket",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.varmeverket.com/",
+        "discovery_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -2772,6 +1978,81 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cyklopen",
+        "research_tier": "core",
+        "official_calendar_url": "https://cyklopen.se/kalender/",
+        "discovery_urls": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cyklopen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2852,92 +2133,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "reimersholme-hotel",
-        "research_tier": "core",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-10T15:49:20+01:00",
-          "window_start": "2026-12-13",
-          "window_end": "2026-12-26",
-          "listing_pages": [
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
-            "https://reimersholmehotel.se/evenemang/"
-          ],
-          "finding": "English organizer calendar lists five in-window events on December 13, 16, 17, 19 and 22; Tickster lists the first four with 2026 dates, then January 22 2027. Four organizer detail pages retrieved.\nAll three configured listings examined: saved Swedish and English browser snapshots list five eligible events in the window, then jump to 22 January; Tickster independently dates four of the five and omits the December 17 concert. Swedish and Tickster detail resolve the previously inaccessible brass-band English URL. MKT detail reused from accepted 15:49 checkpoint, current retrieval inaccessible.",
-          "leads": [
-            {
-              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
-              "finding": "December 16 release concert, doors 18:30, stage 20:00, SEK 150 including fee; Sleepwalker and Decibel Blonde.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/julkonsert-pa-reimers/",
-              "finding": "December 17 listing; Oskar Franzén and band with reggae and hip-hop guests, doors 18:30, approximate stage 20:00, SEK 120 plus fee.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/stand-up-yours-8/",
-              "finding": "December 19 at 19:30, comedy and drag kings with DJ Gabby; ticket link present but price not exposed in organizer text.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
-              "finding": "December 22 listing; MKT JUL 2026 poetry, music and improvised opera, mingling 18:30, live 19:00, SEK 75 at door.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/",
-              "finding": "Organizer event evidence: Swedish Moose Mob Brass Band, 13 December, 20:00, 230 SEK, includes CD. A New Orleans-influenced brass band's first album release concert; doors 18:30.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/sleepwalker-releasefest-med-decibel-blonde/",
-              "finding": "Organizer event evidence: Sleepwalker release show with Decibel Blonde, 16 December, 20:00, 150 SEK including fee. Malmö alternative rock band celebrates its first single with Stockholm punk band Decibel Blonde; doors 18:30.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/julkonsert-pa-reimers/",
-              "finding": "Organizer event evidence: Julkonsert på Reimers, 17 December, 18:30, 120 SEK plus fee. Oskar Franzén and band perform with reggae and hip-hop guests and vinyl selectors; doors 18:30, concert approximately 20:00.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/event/stand-up-yours-8/",
-              "finding": "Organizer event evidence: Stand Up Yours, 19 December, 19:30, Price not published on organizer detail. Comedy, drag kings and DJ Gabby, hosted by Pernilla Hammargren.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/%E2%9C%A8mkt-jul-2026%E2%9C%A8/",
-              "finding": "Organizer event evidence: MKT JUL 2026, 22 December, 19:00, 75 SEK at the door. Poetry, music and improvised opera; mingling from 18:30, live programme at 19:00, per previously accepted organizer detail evidence.",
-              "checked_at": "2026-12-10T15:49:20+01:00"
-            },
-            {
-              "url": "https://www.tickster.com/se/sv/events/kr9txzdfnp6xuv7/2026-12-13/swedish-moose-mob-brass-band",
-              "finding": "Official organizer Tickster detail confirms December 13 2026, doors 18:30, concert 20:00, price 230 SEK including CD, Reimersholme Hotel.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            },
-            {
-              "url": "https://reimersholmehotel.se/en/event/swedish-moose-mob-brass-band/",
-              "finding": "English event URL failed retrieval. Its exact same event is resolved by Swedish organizer detail at https://reimersholmehotel.se/event/swedish-moose-mob-brass-band/ and official dated Tickster detail; both confirm 20:00 stage and 230 SEK including CD. Use Swedish original as canonical event.",
-              "checked_at": "2026-12-10T16:21:23+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-10T16:21:23+01:00"
-        },
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 2,
-        "last_obstacle": "",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mdt",
         "research_tier": "fallback",
         "official_calendar_url": "https://mdtsthlm.se/kalender",
@@ -3001,9 +2196,9 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "20f643db0c9a18bbece9d513a0a84faf57d70812c01cf4c958ff5d5151c605fa",
-  "registry_sha256": "d63ccb56e3796d39cfa87bb3e343a218f6bfbb8b4bf4651c8815a76cb4c42d22",
-  "generated_at": "2026-12-13T18:33:59.080083+00:00",
+  "draft_sha256": "00bd19fd424638b06ac530fb14591d31f5b6f8776587bb3143e2f402525e97ea",
+  "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
+  "generated_at": "2026-12-17T08:49:23.334806+00:00",
   "checkpoint_inbox": {
     "accepted": [],
     "rejected": [],
@@ -3012,6 +2207,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-13T18:30:56.588228+00:00",
+  "closure_since": "2026-12-17T08:49:23.334806+00:00",
   "stalled": false
 }
