@@ -129,6 +129,33 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Official homepage and complete programme list one performance in the window, KONTRÄR JULSHOW; next programme entry is January 18, followed by January 29–30 and February shows. No further upcoming entries or pagination on programme page."
         }
+      },
+      {
+        "source_id": "weld",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-17T08:51:56.205903+00:00",
+        "checked_urls": [
+          "https://www.weld.se/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+          "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+          "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/"
+        ],
+        "candidate_urls": [],
+        "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
+        "reviewer": "ChatGPT editorial review",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.weld.se/",
+            "https://www.weld.se/program/weld-autumn-2026/sv/"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Homepage shows page 1 of 1 and all upcoming entries; full autumn programme raw record is untruncated and ends 19 December. Next listed programme begins 8 January. No in-window candidates."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -191,6 +218,19 @@
           "https://kontrar.se/forestallning/kontrar-julshow-3/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/kontrar/20261217T124905Z-full-review.json"
+      },
+      {
+        "source_id": "weld",
+        "checked_at": "2026-12-17T08:51:56.205903+00:00",
+        "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
+        "candidate_urls": [
+          "https://www.weld.se/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/",
+          "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+          "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+          "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/weld/20261217-1447-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -225,6 +265,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/weld/20261217-1447-full-window.json": {
+        "sha256": "a4e97f9903166b3205078925a3b642e6dc85dee3ae3ad610c36111766eb8d2d7",
+        "source_id": "weld",
+        "checked_at": "2026-12-17T08:51:56.205903+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -243,6 +291,10 @@
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending."
       },
       "kontrar": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "weld": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -344,6 +396,40 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-17T13:49:05+01:00"
+      },
+      "weld": {
+        "checked_at": "2026-12-17T08:51:56.205903+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://www.weld.se/",
+          "https://www.weld.se/program/weld-autumn-2026/sv/"
+        ],
+        "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
+        "leads": [
+          {
+            "url": "https://www.weld.se/program/weld-autumn-2026/sv/",
+            "finding": "Full immutable autumn programme ends with Anna Pehrsson on 18–19 December; no later December entries.",
+            "checked_at": "2026-12-17T08:52:02.876035+00:00"
+          },
+          {
+            "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+            "finding": "Both performances at 19:00 on 18 and 19 December, explicitly the year's final premiere.",
+            "checked_at": "2026-12-17T08:52:09.622343+00:00"
+          },
+          {
+            "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+            "finding": "Installation opens 8 January and ends 10 January, outside window.",
+            "checked_at": "2026-12-17T08:52:12.917493+00:00"
+          },
+          {
+            "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
+            "finding": "First session 23 January; subsequent sessions May, July and October, all outside window.",
+            "checked_at": "2026-12-17T08:51:56.205903+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-17T08:51:56.205903+00:00"
       }
     }
   },
