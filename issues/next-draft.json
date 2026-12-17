@@ -14,17 +14,105 @@
   "top3": [],
   "new_discoveries": [],
   "worth_reconsidering": [],
-  "calendar_only_events": [],
+  "calendar_only_events": [
+    {
+      "source_id": "reimersholme-hotel",
+      "url": "https://reimersholmehotel.se/event/%e2%9c%a8mkt-jul-2026%e2%9c%a8/",
+      "title": "MKT JUL 2026",
+      "dates": "22 Dec 2026, 19:00 (doors 18:30)",
+      "venue": "Reimersholme Hotel, Reimersholmsgatan 5, Stockholm",
+      "price": "75 SEK at door",
+      "description": "A Christmas evening of poetry, open stage, improvised opera, live music and DJs.",
+      "booking": "Door admission advertised; remaining capacity unknown.",
+      "event_start": "2026-12-22T19:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-22T19:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://reimersholmehotel.se/event/%e2%9c%a8mkt-jul-2026%e2%9c%a8/",
+        "checked_at": "2026-12-17T08:50:40.648022+00:00",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Date corroborated by both hotel listings and organizer Tickster detail."
+      }
+    }
+  ],
   "unavailable": [],
   "research_coverage": {
     "source_scans": [],
-    "eligible_verified_events": [],
+    "eligible_verified_events": [
+      {
+        "source_id": "reimersholme-hotel",
+        "title": "MKT JUL 2026",
+        "url": "https://reimersholmehotel.se/event/%e2%9c%a8mkt-jul-2026%e2%9c%a8/",
+        "verification_status": "verified_eligible"
+      }
+    ],
     "registry_count": 49,
-    "partial_reviews": []
+    "partial_reviews": [
+      {
+        "source_id": "reimersholme-hotel",
+        "checked_at": "2026-12-17T08:50:40.648022+00:00",
+        "finding": "Both hotel listings show only MKT JUL on 22 December within the window; preceding events 17 and 19 December and subsequent 22 January and 29 May are outside. Tickster additionally lists Julbord starting 25 November, whose end date needs checking.",
+        "candidate_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
+          "https://reimersholmehotel.se/event/%e2%9c%a8mkt-jul-2026%e2%9c%a8/",
+          "https://www.tickster.com/se/sv/events/lp84cnr97h58upc/2026-12-22/mkt-jul-2026"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/reimersholme-hotel/20261217-1050-prefetch-review.json"
+      }
+    ],
+    "checkpoint_receipts": {
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/reimersholme-hotel/20261217-1050-prefetch-review.json": {
+        "sha256": "725341d9b82a567a1bfb220d831717f975e52deac95ac329f2c25762e17aec36",
+        "source_id": "reimersholme-hotel",
+        "checked_at": "2026-12-17T08:50:40.648022+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
+      }
+    }
   },
   "review_progress": {
-    "attempts": {},
-    "index_checks": {}
+    "attempts": {
+      "reimersholme-hotel": {
+        "count": 1,
+        "last_obstacle": "Julbord listing starts before window but duration is not shown; check detail before closure."
+      }
+    },
+    "index_checks": {
+      "reimersholme-hotel": {
+        "checked_at": "2026-12-17T08:50:40.648022+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "finding": "Both hotel listings show only MKT JUL on 22 December within the window; preceding events 17 and 19 December and subsequent 22 January and 29 May are outside. Tickster additionally lists Julbord starting 25 November, whose end date needs checking.",
+        "leads": [
+          {
+            "url": "https://reimersholmehotel.se/event/%e2%9c%a8mkt-jul-2026%e2%9c%a8/",
+            "finding": "Hotel detail confirms 75 SEK door admission, mingling 18:30, live start 19:00, poetry, improvised opera, music and open stage.",
+            "checked_at": "2026-12-17T08:50:40.648022+00:00"
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/lp84cnr97h58upc/2026-12-22/mkt-jul-2026",
+            "finding": "Organizer-authored Tickster detail confirms Tuesday 22 December 2026, Reimersholme Hotel, doors 18:30, start 19:00, 75 SEK at door; ticket link does not prove stock.",
+            "checked_at": "2026-12-17T08:50:23.120756+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.tickster.com/se/sv/events/7x5tl5k6711kwnj/2026-11-25/julbord"
+        ],
+        "latest_followup_at": "2026-12-17T08:50:40.648022+00:00"
+      }
+    }
   },
   "draft_notes": [
     "Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks."
