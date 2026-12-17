@@ -61,6 +61,76 @@
     "blocked_ids": [],
     "next_sources": [
       {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/"
+          ],
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/"
+          ],
+          "latest_followup_at": "2026-12-17T19:46:48+01:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 1,
+        "last_obstacle": "Need official exhibition detail URLs and guided-tour category reconciliation; English visitor page lacks holiday exceptions, use Swedish page. Saved collector bundle a0afa66c6abbd4dd31c3bb092baa5714bb43faf9 failed HTTP 403 on all five URLs; ordinary public web succeeded.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -167,6 +237,36 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -236,40 +336,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/",
-          "https://bonnierskonsthall.se/en/calendar/",
-          "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/",
-          "https://bonnierskonsthall.se/besok-oss/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -326,21 +392,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "sound-of-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://soundofstockholm.se/",
-        "discovery_urls": [
-          "https://soundofstockholm.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sound-of-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "andētāg",
@@ -829,6 +880,76 @@
     ],
     "research_batch": [
       {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/"
+          ],
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/"
+          ],
+          "latest_followup_at": "2026-12-17T19:46:48+01:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 1,
+        "last_obstacle": "Need official exhibition detail URLs and guided-tour category reconciliation; English visitor page lacks holiday exceptions, use Swedish page. Saved collector bundle a0afa66c6abbd4dd31c3bb092baa5714bb43faf9 failed HTTP 403 on all five URLs; ordinary public web succeeded.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -935,6 +1056,36 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -1002,102 +1153,80 @@
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/",
-          "https://bonnierskonsthall.se/en/calendar/",
-          "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/",
-          "https://bonnierskonsthall.se/besok-oss/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kulturhuset",
-        "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
-        "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
-          ],
-          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
-              "checked_at": "2026-12-17T09:52:19.212629+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
-          ],
-          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 1,
-        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
-        "priority_lane": "completion"
       }
     ],
     "research_waves": [
       [
+        {
+          "source_id": "bonniers-konsthall",
+          "research_tier": "core",
+          "official_calendar_url": "https://bonnierskonsthall.se/",
+          "discovery_urls": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/besok-oss/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-17T19:46:48+01:00",
+            "examined_listing_pages": [
+              "https://bonnierskonsthall.se/en/calendar/",
+              "https://bonnierskonsthall.se/besok-oss/",
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/en/visit-us/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://bonnierskonsthall.se/en/showings/",
+              "https://bonnierskonsthall.se/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-17T19:46:48+01:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://bonnierskonsthall.se/en/calendar/",
+              "https://bonnierskonsthall.se/besok-oss/",
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/en/visit-us/"
+            ],
+            "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.",
+            "leads": [
+              {
+                "url": "https://bonnierskonsthall.se/en/calendar/",
+                "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/besok-oss/",
+                "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/",
+                "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/visit-us/",
+                "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://bonnierskonsthall.se/en/showings/",
+              "https://bonnierskonsthall.se/"
+            ],
+            "latest_followup_at": "2026-12-17T19:46:48+01:00"
+          },
+          "source_packet": "research/source-packets/bonniers-konsthall.json",
+          "attempts": 1,
+          "last_obstacle": "Need official exhibition detail URLs and guided-tour category reconciliation; English visitor page lacks holiday exceptions, use Swedish page. Saved collector bundle a0afa66c6abbd4dd31c3bb092baa5714bb43faf9 failed HTTP 403 on all five URLs; ordinary public web succeeded.",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "reimersholme-hotel",
           "research_tier": "core",
@@ -1205,6 +1334,36 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "fargfabriken",
+          "research_tier": "core",
+          "official_calendar_url": "https://fargfabriken.se/",
+          "discovery_urls": [
+            "https://fargfabriken.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fargfabriken.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "sound-of-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://soundofstockholm.se/",
+          "discovery_urls": [
+            "https://soundofstockholm.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/sound-of-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "fotografiska",
           "research_tier": "core",
           "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -1272,41 +1431,9 @@
           "attempts": 1,
           "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "bonniers-konsthall",
-          "research_tier": "core",
-          "official_calendar_url": "https://bonnierskonsthall.se/",
-          "discovery_urls": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/showings/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "fargfabriken",
-          "research_tier": "core",
-          "official_calendar_url": "https://fargfabriken.se/",
-          "discovery_urls": [
-            "https://fargfabriken.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fargfabriken.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -1364,23 +1491,6 @@
           "attempts": 1,
           "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
           "priority_lane": "completion"
-        }
-      ],
-      [
-        {
-          "source_id": "sound-of-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://soundofstockholm.se/",
-          "discovery_urls": [
-            "https://soundofstockholm.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/sound-of-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "andētāg",
@@ -1924,6 +2034,76 @@
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
       {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "examined_listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/"
+          ],
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/"
+          ],
+          "latest_followup_at": "2026-12-17T19:46:48+01:00"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 1,
+        "last_obstacle": "Need official exhibition detail URLs and guided-tour category reconciliation; English visitor page lacks holiday exceptions, use Swedish page. Saved collector bundle a0afa66c6abbd4dd31c3bb092baa5714bb43faf9 failed HTTP 403 on all five URLs; ordinary public web succeeded.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -2030,6 +2210,36 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -2099,40 +2309,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/",
-          "https://bonnierskonsthall.se/en/calendar/",
-          "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/",
-          "https://bonnierskonsthall.se/besok-oss/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -2189,21 +2365,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "sound-of-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://soundofstockholm.se/",
-        "discovery_urls": [
-          "https://soundofstockholm.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sound-of-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "andētāg",
@@ -2693,11 +2854,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "51dab5754af797828349cb9cf46006ae0ddcae47692eaf207270b51b8633c2a4",
+  "draft_sha256": "98c1babd9e6991f773742f02c8a24b21b96e6e0c753da160558cb686cebf82d7",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-17T18:26:59.207533+00:00",
+  "generated_at": "2026-12-17T18:47:27.104841+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/bonniers-konsthall/20261217-194648-public-pages.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
