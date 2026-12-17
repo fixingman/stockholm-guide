@@ -186,6 +186,28 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings."
         }
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-17T17:47:16.970949+00:00",
+        "checked_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "candidate_urls": [],
+        "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
+        "reviewer": "editorial-worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://soundofstockholm.se/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -347,6 +369,15 @@
           "https://fargfabriken.se/sv/lokal/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261217-2247-programme.json"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "checked_at": "2026-12-17T17:47:16.970949+00:00",
+        "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
+        "candidate_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/sound-of-stockholm/20261217T224611Z-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -445,6 +476,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/sound-of-stockholm/20261217T224611Z-full-window.json": {
+        "sha256": "746308478de8a85d61cbabf5c4feff5b50f31716235b6190d3388b9968ca0874",
+        "source_id": "sound-of-stockholm",
+        "checked_at": "2026-12-17T17:47:16.970949+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -489,6 +528,10 @@
       "fargfabriken": {
         "count": 2,
         "last_obstacle": "Separate operator market and flea-market dates still need reconciliation."
+      },
+      "sound-of-stockholm": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -839,6 +882,24 @@
           "https://fargfabrikenevenemang.se/"
         ],
         "latest_followup_at": "2026-12-17T20:41:57.147313+00:00"
+      },
+      "sound-of-stockholm": {
+        "checked_at": "2026-12-17T17:47:16.970949+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://soundofstockholm.se/"
+        ],
+        "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
+        "leads": [
+          {
+            "url": "https://soundofstockholm.se/",
+            "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
+            "checked_at": "2026-12-17T17:47:16.970949+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-17T17:47:16.970949+00:00"
       }
     }
   },
