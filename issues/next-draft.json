@@ -243,6 +243,17 @@
           "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/dansens-hus/20261217-1541-page-set.json"
+      },
+      {
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-17T09:52:19.212629+00:00",
+        "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+        "candidate_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/utstallningar/omfamnad"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/kulturhuset/20261217-1649-initial.json"
       }
     ],
     "checkpoint_receipts": {
@@ -293,6 +304,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/kulturhuset/20261217-1649-initial.json": {
+        "sha256": "a51081b04e440298c2d79444f58a1ae50190a2e7d7d68423c035ffa6072ed5d5",
+        "source_id": "kulturhuset",
+        "checked_at": "2026-12-17T09:52:19.212629+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -321,6 +340,10 @@
       "dansens-hus": {
         "count": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation."
+      },
+      "kulturhuset": {
+        "count": 1,
+        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved."
       }
     },
     "index_checks": {
@@ -481,6 +504,32 @@
           "https://dansenshus.se/program/"
         ],
         "latest_followup_at": "2026-12-17T08:52:25.815673+00:00"
+      },
+      "kulturhuset": {
+        "checked_at": "2026-12-17T09:52:19.212629+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/stadsteatern"
+        ],
+        "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+        "leads": [
+          {
+            "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+            "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
+            "checked_at": "2026-12-17T09:52:19.212629+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/konserter",
+          "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+          "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
+          "https://kulturhusetstadsteatern.se/stadsteatern"
+        ],
+        "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
       }
     }
   },
