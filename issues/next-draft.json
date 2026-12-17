@@ -208,6 +208,65 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window."
         }
+      },
+      {
+        "source_id": "index",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-17T17:48:51.635813+00:00",
+        "checked_urls": [
+          "https://indexfoundation.se/",
+          "https://indexfoundation.se/exhibitions",
+          "https://indexfoundation.se/talks-and-events",
+          "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+          "https://indexfoundation.se/visit",
+          "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+          "https://indexfoundation.se/exhibitions/pontus-pettersson-air"
+        ],
+        "candidate_urls": [],
+        "finding": "Index's dated official winter-break notice states that the gallery is closed from 19 December 2026 through at least 6 January 2027, covering every day from 20 December to 2 January. The current Ellis exhibition and Pontus Pettersson residency nominally extend beyond this window, but are not publicly visitable during the closure. The separate talks/events index advertises no in-window special event.",
+        "reviewer": "editorial-worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://indexfoundation.se/",
+            "https://indexfoundation.se/exhibitions",
+            "https://indexfoundation.se/talks-and-events",
+            "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Actual saved untruncated official pages cover the homepage, exhibitions, talks/events, visitor details and dated winter-closure notice. Explicit closure starts 19 Dec and extends past 2 Jan, overriding nominal ongoing exhibition dates. No individually dated exceptions or off-site events are present in the official talks/events page. Observation timestamps belong to the immutable editorial-evidence snapshot, not an invented new retrieval."
+        }
+      },
+      {
+        "source_id": "fargfabriken",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-18T00:19:54+01:00",
+        "checked_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/en/on-going/",
+          "https://fargfabrikenevenemang.se/",
+          "https://fargfabrikenevenemang.se/aktuellt/"
+        ],
+        "candidate_urls": [],
+        "finding": "Complete official current exhibitions/events listing advertises next exhibition 30 January 2027, after the 20 December–2 January issue. Separate venue operator confirms Christmas craft market has already finished and its first next flea market is 31 January, also beyond the issue. No publicly scheduled cultural event within the 14-day window on these examined official public programmes; venue rental and café advertising are not public dated cultural events.",
+        "reviewer": "editorial-worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://fargfabriken.se/",
+            "https://fargfabriken.se/en/on-going/",
+            "https://fargfabrikenevenemang.se/",
+            "https://fargfabrikenevenemang.se/aktuellt/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Actual complete official exhibitions/events index contains only future openings (earliest 30 January 2027), with no load-more link in the visible listing. Separately checked venue-operator homepage and current-news listings; Christmas market explicitly concluded and next flea market stated as 31 January. This fully reconciles the only outstanding separate operator URL. No public eligible entries intersect the 20 December 2026–2 January 2027 window. Older original source notes remain intact."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -378,6 +437,31 @@
           "https://soundofstockholm.se/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/sound-of-stockholm/20261217T224611Z-full-window.json"
+      },
+      {
+        "source_id": "index",
+        "checked_at": "2026-12-17T17:48:51.635813+00:00",
+        "finding": "Index's dated official winter-break notice states that the gallery is closed from 19 December 2026 through at least 6 January 2027, covering every day from 20 December to 2 January. The current Ellis exhibition and Pontus Pettersson residency nominally extend beyond this window, but are not publicly visitable during the closure. The separate talks/events index advertises no in-window special event.",
+        "candidate_urls": [
+          "https://indexfoundation.se/",
+          "https://indexfoundation.se/exhibitions",
+          "https://indexfoundation.se/talks-and-events",
+          "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+          "https://indexfoundation.se/exhibitions/pontus-pettersson-air"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/index/20261218T002000-0100-full-window.json"
+      },
+      {
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-18T00:19:54+01:00",
+        "finding": "Complete official current exhibitions/events listing advertises next exhibition 30 January 2027, after the 20 December–2 January issue. Separate venue operator confirms Christmas craft market has already finished and its first next flea market is 31 January, also beyond the issue. No publicly scheduled cultural event within the 14-day window on these examined official public programmes; venue rental and café advertising are not public dated cultural events.",
+        "candidate_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/en/on-going/",
+          "https://fargfabrikenevenemang.se/",
+          "https://fargfabrikenevenemang.se/aktuellt/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261218T001954-0100-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -484,6 +568,22 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/index/20261218T002000-0100-full-window.json": {
+        "sha256": "6c496e439d41c27c1de2147ed72f434a78efcae64604e0d29a223d6dd26b590f",
+        "source_id": "index",
+        "checked_at": "2026-12-17T17:48:51.635813+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261218T001954-0100-full-window.json": {
+        "sha256": "c77fc28fa136c04393b107f60bbe935b0db57b3b1491d55b03cfb446cc1c9a2d",
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-18T00:19:54+01:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -526,10 +626,14 @@
         "last_obstacle": "Recurring tour schedule versus empty English category needs reconciliation; exhibition event objects not yet submitted."
       },
       "fargfabriken": {
-        "count": 2,
-        "last_obstacle": "Separate operator market and flea-market dates still need reconciliation."
+        "count": 3,
+        "last_obstacle": ""
       },
       "sound-of-stockholm": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "index": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -843,9 +947,11 @@
         "window_end": "2027-01-02",
         "listing_pages": [
           "https://fargfabriken.se/",
-          "https://fargfabriken.se/en/on-going/"
+          "https://fargfabriken.se/en/on-going/",
+          "https://fargfabrikenevenemang.se/",
+          "https://fargfabrikenevenemang.se/aktuellt/"
         ],
-        "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.\nSaved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.",
+        "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.\nSaved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.\nComplete official current exhibitions/events listing advertises next exhibition 30 January 2027, after the 20 December–2 January issue. Separate venue operator confirms Christmas craft market has already finished and its first next flea market is 31 January, also beyond the issue. No publicly scheduled cultural event within the 14-day window on these examined official public programmes; venue rental and café advertising are not public dated cultural events.",
         "leads": [
           {
             "url": "https://fargfabriken.se/sv/besok/",
@@ -876,12 +982,25 @@
             "url": "https://fargfabriken.se/sv/lokal/",
             "finding": "Separate operator organizes markets and flea markets.",
             "checked_at": "2026-12-17T17:47:08.214678+00:00"
+          },
+          {
+            "url": "https://fargfabriken.se/en/on-going/",
+            "finding": "Unpaginated current exhibition and events page lists Vinícius dos Santos from 30 January–14 March 2027 and Meira Ahmemulić from September 2027; no entries within 20 December–2 January.",
+            "checked_at": "2026-12-18T00:19:54+01:00"
+          },
+          {
+            "url": "https://fargfabrikenevenemang.se/",
+            "finding": "Venue operator homepage thanks visitors to the concluded Christmas craft market; next flea market is advertised for 31 January and next market for 26–27 September; venue rental and holiday party offers are not public scheduled cultural programmes.",
+            "checked_at": "2026-12-18T00:19:54+01:00"
+          },
+          {
+            "url": "https://fargfabrikenevenemang.se/aktuellt/",
+            "finding": "Separate current news confirms previous Christmas market completed and next flea market 31 January, 11:00–16:00; no dated public in-window listings.",
+            "checked_at": "2026-12-18T00:19:54+01:00"
           }
         ],
-        "unresolved_relevant_leads": [
-          "https://fargfabrikenevenemang.se/"
-        ],
-        "latest_followup_at": "2026-12-17T20:41:57.147313+00:00"
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-18T00:19:54+01:00"
       },
       "sound-of-stockholm": {
         "checked_at": "2026-12-17T17:47:16.970949+00:00",
@@ -900,6 +1019,42 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-17T17:47:16.970949+00:00"
+      },
+      "index": {
+        "checked_at": "2026-12-17T17:48:51.635813+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://indexfoundation.se/",
+          "https://indexfoundation.se/exhibitions",
+          "https://indexfoundation.se/talks-and-events",
+          "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027"
+        ],
+        "finding": "Index's dated official winter-break notice states that the gallery is closed from 19 December 2026 through at least 6 January 2027, covering every day from 20 December to 2 January. The current Ellis exhibition and Pontus Pettersson residency nominally extend beyond this window, but are not publicly visitable during the closure. The separate talks/events index advertises no in-window special event.",
+        "leads": [
+          {
+            "url": "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+            "finding": "Official dated winter-break announcement says Index closes from 19 December 2026 until at least 6 January 2027, entirely covering the editorial window; body says through Thursday 7 January, a minor end-date inconsistency irrelevant to this window.",
+            "checked_at": "2026-12-17T17:48:30.245156+00:00"
+          },
+          {
+            "url": "https://indexfoundation.se/exhibitions",
+            "finding": "Current Ellis exhibition nominally runs 20 November–14 February, but the explicit complete-window visitor closure supersedes its calendar date as an opportunity to visit.",
+            "checked_at": "2026-12-17T17:48:26.730288+00:00"
+          },
+          {
+            "url": "https://indexfoundation.se/talks-and-events",
+            "finding": "Separate talks/events page offers no dated in-window event; saved untruncated calendar content examined.",
+            "checked_at": "2026-12-17T17:48:51.635813+00:00"
+          },
+          {
+            "url": "https://indexfoundation.se/exhibitions/pontus-pettersson-air",
+            "finding": "Long-running AIR residency dates overlap window, but winter closure prevents an ordinary visitor event during the issue.",
+            "checked_at": "2026-12-17T17:48:40.759497+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-17T17:48:51.635813+00:00"
       }
     }
   },

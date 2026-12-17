@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 25,
+    "reviews_to_milestone": 23,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 5,
+    "reviewed_count": 7,
     "blocked_count": 0,
-    "pending_count": 38,
+    "pending_count": 36,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -57,7 +57,9 @@
       "kontrar",
       "weld",
       "accelerator",
-      "sound-of-stockholm"
+      "fargfabriken",
+      "sound-of-stockholm",
+      "index"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -168,76 +170,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T17:46:56.717992+00:00",
-          "examined_listing_pages": [
-            "https://fargfabriken.se/",
-            "https://fargfabriken.se/en/on-going/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://fargfabrikenevenemang.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T17:46:56.717992+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://fargfabriken.se/",
-            "https://fargfabriken.se/en/on-going/"
-          ],
-          "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.\nSaved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.",
-          "leads": [
-            {
-              "url": "https://fargfabriken.se/sv/besok/",
-              "finding": "Regular admission 80 SEK; opening hours Tuesday–Sunday 11–16 during exhibition periods only.",
-              "checked_at": "2026-12-17T17:47:00.807396+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
-              "finding": "Triennial 17 April–20 June 2027, opening programme 15–16 April; listed preparatory workshops end 9 December.",
-              "checked_at": "2026-12-17T17:47:12.171645+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/lokal/",
-              "finding": "Separate Färgfabriken Evenemang organization runs markets and other events; this page is a rental information page.",
-              "checked_at": "2026-12-17T17:47:08.214678+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/",
-              "finding": "Next exhibition opens 30 January 2027.",
-              "checked_at": "2026-12-17T17:46:56.717992+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/en/on-going/",
-              "finding": "Untruncated current listing shows only two exhibitions, both starting in 2027; no pagination controls.",
-              "checked_at": "2026-12-17T20:41:57.147313+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/lokal/",
-              "finding": "Separate operator organizes markets and flea markets.",
-              "checked_at": "2026-12-17T17:47:08.214678+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://fargfabrikenevenemang.se/"
-          ],
-          "latest_followup_at": "2026-12-17T20:41:57.147313+00:00"
-        },
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 2,
-        "last_obstacle": "Separate operator market and flea-market dates still need reconciliation.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -292,36 +224,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -372,6 +274,36 @@
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -499,21 +431,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "index",
-        "research_tier": "core",
-        "official_calendar_url": "https://indexfoundation.se/",
-        "discovery_urls": [
-          "https://indexfoundation.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "mint",
@@ -1063,76 +980,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T17:46:56.717992+00:00",
-          "examined_listing_pages": [
-            "https://fargfabriken.se/",
-            "https://fargfabriken.se/en/on-going/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://fargfabrikenevenemang.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T17:46:56.717992+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://fargfabriken.se/",
-            "https://fargfabriken.se/en/on-going/"
-          ],
-          "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.\nSaved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.",
-          "leads": [
-            {
-              "url": "https://fargfabriken.se/sv/besok/",
-              "finding": "Regular admission 80 SEK; opening hours Tuesday–Sunday 11–16 during exhibition periods only.",
-              "checked_at": "2026-12-17T17:47:00.807396+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
-              "finding": "Triennial 17 April–20 June 2027, opening programme 15–16 April; listed preparatory workshops end 9 December.",
-              "checked_at": "2026-12-17T17:47:12.171645+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/lokal/",
-              "finding": "Separate Färgfabriken Evenemang organization runs markets and other events; this page is a rental information page.",
-              "checked_at": "2026-12-17T17:47:08.214678+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/",
-              "finding": "Next exhibition opens 30 January 2027.",
-              "checked_at": "2026-12-17T17:46:56.717992+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/en/on-going/",
-              "finding": "Untruncated current listing shows only two exhibitions, both starting in 2027; no pagination controls.",
-              "checked_at": "2026-12-17T20:41:57.147313+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/lokal/",
-              "finding": "Separate operator organizes markets and flea markets.",
-              "checked_at": "2026-12-17T17:47:08.214678+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://fargfabrikenevenemang.se/"
-          ],
-          "latest_followup_at": "2026-12-17T20:41:57.147313+00:00"
-        },
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 2,
-        "last_obstacle": "Separate operator market and flea-market dates still need reconciliation.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1187,36 +1034,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -1266,6 +1083,105 @@
         "source_packet": "research/source-packets/dansens-hus.json",
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fotografiska",
+        "research_tier": "core",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "discovery_urls": [
+          "https://stockholm.fotografiska.com/en/events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T08:51:19.329486+00:00",
+          "examined_listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://stockholm.fotografiska.com/sv/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T08:51:19.329486+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://stockholm.fotografiska.com/sv/events"
+          ],
+          "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
+          "leads": [
+            {
+              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "checked_at": "2026-12-17T08:51:44.351705+00:00",
+              "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy"
+          ],
+          "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
+        },
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 1,
+        "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "completion"
       }
     ],
@@ -1378,76 +1294,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "fargfabriken",
-          "research_tier": "core",
-          "official_calendar_url": "https://fargfabriken.se/",
-          "discovery_urls": [
-            "https://fargfabriken.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-17T17:46:56.717992+00:00",
-            "examined_listing_pages": [
-              "https://fargfabriken.se/",
-              "https://fargfabriken.se/en/on-going/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://fargfabrikenevenemang.se/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-17T17:46:56.717992+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://fargfabriken.se/",
-              "https://fargfabriken.se/en/on-going/"
-            ],
-            "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.\nSaved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.",
-            "leads": [
-              {
-                "url": "https://fargfabriken.se/sv/besok/",
-                "finding": "Regular admission 80 SEK; opening hours Tuesday–Sunday 11–16 during exhibition periods only.",
-                "checked_at": "2026-12-17T17:47:00.807396+00:00"
-              },
-              {
-                "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
-                "finding": "Triennial 17 April–20 June 2027, opening programme 15–16 April; listed preparatory workshops end 9 December.",
-                "checked_at": "2026-12-17T17:47:12.171645+00:00"
-              },
-              {
-                "url": "https://fargfabriken.se/sv/lokal/",
-                "finding": "Separate Färgfabriken Evenemang organization runs markets and other events; this page is a rental information page.",
-                "checked_at": "2026-12-17T17:47:08.214678+00:00"
-              },
-              {
-                "url": "https://fargfabriken.se/",
-                "finding": "Next exhibition opens 30 January 2027.",
-                "checked_at": "2026-12-17T17:46:56.717992+00:00"
-              },
-              {
-                "url": "https://fargfabriken.se/en/on-going/",
-                "finding": "Untruncated current listing shows only two exhibitions, both starting in 2027; no pagination controls.",
-                "checked_at": "2026-12-17T20:41:57.147313+00:00"
-              },
-              {
-                "url": "https://fargfabriken.se/sv/lokal/",
-                "finding": "Separate operator organizes markets and flea markets.",
-                "checked_at": "2026-12-17T17:47:08.214678+00:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://fargfabrikenevenemang.se/"
-            ],
-            "latest_followup_at": "2026-12-17T20:41:57.147313+00:00"
-          },
-          "source_packet": "research/source-packets/fargfabriken.json",
-          "attempts": 2,
-          "last_obstacle": "Separate operator market and flea-market dates still need reconciliation.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "reimersholme-hotel",
           "research_tier": "core",
           "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1502,36 +1348,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "andētāg",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-          "discovery_urls": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/andētāg.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "visit-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.visitstockholm.com/events/",
-          "discovery_urls": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/visit-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "dansens-hus",
           "research_tier": "core",
           "official_calendar_url": "https://dansenshus.se/",
@@ -1582,9 +1398,37 @@
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
+        {
+          "source_id": "andētāg",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+          "discovery_urls": [
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/andētāg.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "visit-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.visitstockholm.com/events/",
+          "discovery_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/visit-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
         {
           "source_id": "fotografiska",
           "research_tier": "core",
@@ -1653,7 +1497,9 @@
           "attempts": 1,
           "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -1713,21 +1559,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "index",
-          "research_tier": "core",
-          "official_calendar_url": "https://indexfoundation.se/",
-          "discovery_urls": [
-            "https://indexfoundation.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/index.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "mint",
           "research_tier": "core",
           "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -1771,9 +1602,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "nattljud",
           "research_tier": "core",
@@ -1803,7 +1632,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "slakthusguiden",
           "research_tier": "core",
@@ -1867,9 +1698,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "stadsgardsterminalen",
           "research_tier": "core",
@@ -1899,7 +1728,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "the-well-zone",
           "research_tier": "core",
@@ -1959,9 +1790,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "selam-music",
           "research_tier": "core",
@@ -1991,7 +1820,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "ronnells-antikvariat",
           "research_tier": "core",
@@ -2051,9 +1882,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "arkdes-events",
           "research_tier": "core",
@@ -2083,7 +1912,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -2143,9 +1974,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "richter-holtermann",
           "research_tier": "fallback",
@@ -2178,7 +2007,7 @@
         }
       ]
     ],
-    "actionable_count": 38,
+    "actionable_count": 36,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
@@ -2187,11 +2016,9 @@
       "dansens-hus",
       "kulturhuset",
       "bonniers-konsthall",
-      "fargfabriken",
       "andētāg",
       "visit-stockholm",
       "konstrhall-c",
-      "index",
       "mint",
       "lumen-project",
       "fallan",
@@ -2329,76 +2156,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T17:46:56.717992+00:00",
-          "examined_listing_pages": [
-            "https://fargfabriken.se/",
-            "https://fargfabriken.se/en/on-going/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://fargfabrikenevenemang.se/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T17:46:56.717992+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://fargfabriken.se/",
-            "https://fargfabriken.se/en/on-going/"
-          ],
-          "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.\nSaved complete current exhibitions and events listing shows only openings on 30 January and 4 September 2027; no current in-window programme. Separate venue operator remains to reconcile.",
-          "leads": [
-            {
-              "url": "https://fargfabriken.se/sv/besok/",
-              "finding": "Regular admission 80 SEK; opening hours Tuesday–Sunday 11–16 during exhibition periods only.",
-              "checked_at": "2026-12-17T17:47:00.807396+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
-              "finding": "Triennial 17 April–20 June 2027, opening programme 15–16 April; listed preparatory workshops end 9 December.",
-              "checked_at": "2026-12-17T17:47:12.171645+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/lokal/",
-              "finding": "Separate Färgfabriken Evenemang organization runs markets and other events; this page is a rental information page.",
-              "checked_at": "2026-12-17T17:47:08.214678+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/",
-              "finding": "Next exhibition opens 30 January 2027.",
-              "checked_at": "2026-12-17T17:46:56.717992+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/en/on-going/",
-              "finding": "Untruncated current listing shows only two exhibitions, both starting in 2027; no pagination controls.",
-              "checked_at": "2026-12-17T20:41:57.147313+00:00"
-            },
-            {
-              "url": "https://fargfabriken.se/sv/lokal/",
-              "finding": "Separate operator organizes markets and flea markets.",
-              "checked_at": "2026-12-17T17:47:08.214678+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://fargfabrikenevenemang.se/"
-          ],
-          "latest_followup_at": "2026-12-17T20:41:57.147313+00:00"
-        },
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 2,
-        "last_obstacle": "Separate operator market and flea-market dates still need reconciliation.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -2453,36 +2210,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -2533,6 +2260,36 @@
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -2660,21 +2417,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "index",
-        "research_tier": "core",
-        "official_calendar_url": "https://indexfoundation.se/",
-        "discovery_urls": [
-          "https://indexfoundation.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/index.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "mint",
@@ -3119,17 +2861,20 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "926aa5ec14ac87b1c6ee62a1684109517a15d634c9f7611449dc8ced1d597acd",
+  "draft_sha256": "8e9585d82572deaaf17a4061f516cd859d3155e784dc3540f41a7910b5d093c3",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-17T22:49:13.889865+00:00",
+  "generated_at": "2026-12-17T23:20:47.531941+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/index/20261218T002000-0100-full-window.json",
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261218T001954-0100-full-window.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-17T22:47:06.064193+00:00",
+  "closure_since": "2026-12-17T23:20:47.531941+00:00",
   "stalled": false
 }
