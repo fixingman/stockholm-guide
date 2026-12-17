@@ -324,6 +324,18 @@
           "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/bonniers-konsthall/20261217-2040-exhibition-details.json"
+      },
+      {
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-17T17:46:56.717992+00:00",
+        "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.",
+        "candidate_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/sv/besok/",
+          "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
+          "https://fargfabriken.se/sv/lokal/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261217-2040-home-visit-project.json"
       }
     ],
     "checkpoint_receipts": {
@@ -406,6 +418,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/fargfabriken/20261217-2040-home-visit-project.json": {
+        "sha256": "7fadee3c54295d1ff9a70a26d973e5577665fbee6527e6331c224f6e86613098",
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-17T17:46:56.717992+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -446,6 +466,10 @@
       "bonniers-konsthall": {
         "count": 2,
         "last_obstacle": "Recurring tour schedule versus empty English category needs reconciliation; exhibition event objects not yet submitted."
+      },
+      "fargfabriken": {
+        "count": 1,
+        "last_obstacle": "Need full What's on listing and separate venue operator public programme; homepage alone does not establish full-window closure."
       }
     },
     "index_checks": {
@@ -750,6 +774,37 @@
           "https://bonnierskonsthall.se/vara-fasta-visningar/"
         ],
         "latest_followup_at": "2026-12-17T19:40:47.044Z"
+      },
+      "fargfabriken": {
+        "checked_at": "2026-12-17T17:46:56.717992+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://fargfabriken.se/"
+        ],
+        "finding": "Homepage lists next exhibitions beginning 30 January and 4 September 2027; opening hours apply during exhibition periods. Architecture triennial starts 17 April 2027. Separate public programme and venue operator still require review.",
+        "leads": [
+          {
+            "url": "https://fargfabriken.se/sv/besok/",
+            "finding": "Regular admission 80 SEK; opening hours Tuesday–Sunday 11–16 during exhibition periods only.",
+            "checked_at": "2026-12-17T17:47:00.807396+00:00"
+          },
+          {
+            "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
+            "finding": "Triennial 17 April–20 June 2027, opening programme 15–16 April; listed preparatory workshops end 9 December.",
+            "checked_at": "2026-12-17T17:47:12.171645+00:00"
+          },
+          {
+            "url": "https://fargfabriken.se/sv/lokal/",
+            "finding": "Separate Färgfabriken Evenemang organization runs markets and other events; this page is a rental information page.",
+            "checked_at": "2026-12-17T17:47:08.214678+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://fargfabriken.se/en/on-going/",
+          "https://fargfabrikenevenemang.se/"
+        ],
+        "latest_followup_at": "2026-12-17T17:46:56.717992+00:00"
       }
     }
   },
