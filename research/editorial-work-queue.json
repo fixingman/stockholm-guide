@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 27,
+    "reviews_to_milestone": 26,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 3,
+    "reviewed_count": 4,
     "blocked_count": 0,
-    "pending_count": 40,
+    "pending_count": 39,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -55,7 +55,8 @@
     "reviewed_ids": [
       "fylkingen",
       "kontrar",
-      "weld"
+      "weld",
+      "accelerator"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -235,21 +236,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "accelerator",
-        "research_tier": "core",
-        "official_calendar_url": "https://acceleratorsu.art/",
-        "discovery_urls": [
-          "https://acceleratorsu.art/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/accelerator.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "bonniers-konsthall",
         "research_tier": "core",
         "official_calendar_url": "https://bonnierskonsthall.se/",
@@ -264,6 +250,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -325,21 +326,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "sound-of-stockholm",
@@ -1018,21 +1004,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "accelerator",
-        "research_tier": "core",
-        "official_calendar_url": "https://acceleratorsu.art/",
-        "discovery_urls": [
-          "https://acceleratorsu.art/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/accelerator.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "bonniers-konsthall",
         "research_tier": "core",
         "official_calendar_url": "https://bonnierskonsthall.se/",
@@ -1047,6 +1018,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1288,21 +1274,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "accelerator",
-          "research_tier": "core",
-          "official_calendar_url": "https://acceleratorsu.art/",
-          "discovery_urls": [
-            "https://acceleratorsu.art/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/accelerator.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "bonniers-konsthall",
           "research_tier": "core",
           "official_calendar_url": "https://bonnierskonsthall.se/",
@@ -1317,6 +1288,21 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/bonniers-konsthall.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fargfabriken",
+          "research_tier": "core",
+          "official_calendar_url": "https://fargfabriken.se/",
+          "discovery_urls": [
+            "https://fargfabriken.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fargfabriken.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1381,21 +1367,6 @@
         }
       ],
       [
-        {
-          "source_id": "fargfabriken",
-          "research_tier": "core",
-          "official_calendar_url": "https://fargfabriken.se/",
-          "discovery_urls": [
-            "https://fargfabriken.se/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fargfabriken.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
         {
           "source_id": "sound-of-stockholm",
           "research_tier": "core",
@@ -1470,9 +1441,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "lumen-project",
           "research_tier": "core",
@@ -1487,7 +1456,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "fallan",
           "research_tier": "core",
@@ -1565,9 +1536,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "tickster-stockholm",
           "research_tier": "core",
@@ -1582,7 +1551,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kollektivet-livet",
           "research_tier": "core",
@@ -1658,9 +1629,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "varmeverket",
           "research_tier": "core",
@@ -1675,7 +1644,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
@@ -1750,9 +1721,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "frim-stockholm",
           "research_tier": "core",
@@ -1767,7 +1736,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "moderna-museet-stockholm",
           "research_tier": "core",
@@ -1842,9 +1813,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -1859,7 +1828,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -1907,7 +1878,7 @@
         }
       ]
     ],
-    "actionable_count": 40,
+    "actionable_count": 39,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
@@ -1915,7 +1886,6 @@
       "mdt",
       "dansens-hus",
       "kulturhuset",
-      "accelerator",
       "bonniers-konsthall",
       "fargfabriken",
       "sound-of-stockholm",
@@ -2129,21 +2099,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "accelerator",
-        "research_tier": "core",
-        "official_calendar_url": "https://acceleratorsu.art/",
-        "discovery_urls": [
-          "https://acceleratorsu.art/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/accelerator.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "bonniers-konsthall",
         "research_tier": "core",
         "official_calendar_url": "https://bonnierskonsthall.se/",
@@ -2158,6 +2113,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2219,21 +2189,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fargfabriken",
-        "research_tier": "core",
-        "official_calendar_url": "https://fargfabriken.se/",
-        "discovery_urls": [
-          "https://fargfabriken.se/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fargfabriken.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "sound-of-stockholm",
@@ -2738,12 +2693,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "5c702dd3616623e22fec6b088cd3563d2141660b76fddcd238a9a3db8fe0d9fd",
+  "draft_sha256": "51dab5754af797828349cb9cf46006ae0ddcae47692eaf207270b51b8633c2a4",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-17T15:50:22.494217+00:00",
+  "generated_at": "2026-12-17T17:46:23.061463+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/kulturhuset/20261217-1649-initial.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/accelerator/20261217-184540-holiday-closure.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -2751,6 +2706,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-17T13:47:49.396639+00:00",
+  "closure_since": "2026-12-17T17:46:23.061463+00:00",
   "stalled": false
 }

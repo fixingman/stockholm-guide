@@ -156,6 +156,36 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Homepage shows page 1 of 1 and all upcoming entries; full autumn programme raw record is untruncated and ends 19 December. Next listed programme begins 8 January. No in-window candidates."
         }
+      },
+      {
+        "source_id": "accelerator",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-17T09:52:30.001602+00:00",
+        "checked_urls": [
+          "https://acceleratorsu.art/",
+          "https://acceleratorsu.art/utstallning/",
+          "https://acceleratorsu.art/evenemang/",
+          "https://acceleratorsu.art/besok-oss/",
+          "https://acceleratorsu.art/en/visit/",
+          "https://acceleratorsu.art/en/utstallning/"
+        ],
+        "candidate_urls": [],
+        "finding": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings.",
+        "reviewer": "editorial-worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://acceleratorsu.art/",
+            "https://acceleratorsu.art/utstallning/",
+            "https://acceleratorsu.art/evenemang/",
+            "https://acceleratorsu.art/en/utstallning/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -254,6 +284,20 @@
           "https://kulturhusetstadsteatern.se/utstallningar/omfamnad"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/kulturhuset/20261217-1649-initial.json"
+      },
+      {
+        "source_id": "accelerator",
+        "checked_at": "2026-12-17T09:52:30.001602+00:00",
+        "finding": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings.",
+        "candidate_urls": [
+          "https://acceleratorsu.art/",
+          "https://acceleratorsu.art/utstallning/",
+          "https://acceleratorsu.art/evenemang/",
+          "https://acceleratorsu.art/en/utstallning/",
+          "https://acceleratorsu.art/besok-oss/",
+          "https://acceleratorsu.art/en/visit/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/accelerator/20261217-184540-holiday-closure.json"
       }
     ],
     "checkpoint_receipts": {
@@ -312,6 +356,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/accelerator/20261217-184540-holiday-closure.json": {
+        "sha256": "76a964b57b934cf4c1c58954152f8fbe293e86fa31dd3dea60a097e06035a6ae",
+        "source_id": "accelerator",
+        "checked_at": "2026-12-17T09:52:30.001602+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -344,6 +396,10 @@
       "kulturhuset": {
         "count": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved."
+      },
+      "accelerator": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -530,6 +586,52 @@
           "https://kulturhusetstadsteatern.se/stadsteatern"
         ],
         "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+      },
+      "accelerator": {
+        "checked_at": "2026-12-17T09:52:30.001602+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://acceleratorsu.art/",
+          "https://acceleratorsu.art/utstallning/",
+          "https://acceleratorsu.art/evenemang/",
+          "https://acceleratorsu.art/en/utstallning/"
+        ],
+        "finding": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings.",
+        "leads": [
+          {
+            "url": "https://acceleratorsu.art/",
+            "checked_at": "2026-12-17T09:52:30.001602+00:00",
+            "finding": "Homepage lists two current exhibitions and next event 16 January."
+          },
+          {
+            "url": "https://acceleratorsu.art/utstallning/",
+            "checked_at": "2026-12-17T09:52:34.052492+00:00",
+            "finding": "Two current exhibitions end 14 February 2027."
+          },
+          {
+            "url": "https://acceleratorsu.art/evenemang/",
+            "checked_at": "2026-12-17T09:52:37.705802+00:00",
+            "finding": "All-category current calendar lists six events, all 16 January or later; no pagination."
+          },
+          {
+            "url": "https://acceleratorsu.art/besok-oss/",
+            "checked_at": "2026-12-17T09:52:41.637412+00:00",
+            "finding": "Gallery closed 14 December–12 January, café closed 17 December–10 January."
+          },
+          {
+            "url": "https://acceleratorsu.art/en/visit/",
+            "checked_at": "2026-12-17T14:43:48.872492+00:00",
+            "finding": "English visitor page confirms same holiday closure."
+          },
+          {
+            "url": "https://acceleratorsu.art/en/utstallning/",
+            "checked_at": "2026-12-17T14:43:45.359655+00:00",
+            "finding": "Two current exhibitions and future exhibitions starting 13 March and 17 April."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-17T09:52:30.001602+00:00"
       }
     }
   },
