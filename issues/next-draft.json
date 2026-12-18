@@ -646,6 +646,16 @@
           "https://luma.com/i4orhix3"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T181228Z-direct-organizer-followup.json"
+      },
+      {
+        "source_id": "selam-music",
+        "checked_at": "2026-12-18T19:47:36+01:00",
+        "finding": "Separate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.",
+        "candidate_urls": [
+          "https://selamstockholm.com/",
+          "https://selam.se/venues/selam-stockholm-i-marievik/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T184736-marievik-followup.json"
       }
     ],
     "checkpoint_receipts": {
@@ -848,6 +858,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T184736-marievik-followup.json": {
+        "sha256": "ef19be5f23e6517c9eec328812a30b2851e1b4e0882e3eadf1028705e0db3da9",
+        "source_id": "selam-music",
+        "checked_at": "2026-12-18T19:47:36+01:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -918,8 +936,8 @@
         "last_obstacle": ""
       },
       "selam-music": {
-        "count": 1,
-        "last_obstacle": "January calendar and separate current announcements not yet reconciled."
+        "count": 2,
+        "last_obstacle": "Parent organizer January calendar and separate current announcements still require direct reconciliation; new venue programme begins March."
       },
       "visit-stockholm": {
         "count": 1,
@@ -1462,9 +1480,11 @@
         "window_end": "2027-01-02",
         "listing_pages": [
           "https://selam.se/events/",
-          "https://selam.se/eng/events"
+          "https://selam.se/eng/events",
+          "https://selamstockholm.com/",
+          "https://selam.se/venues/selam-stockholm-i-marievik/"
         ],
-        "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
+        "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.\nSeparate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.",
         "leads": [
           {
             "url": "https://selam.se/events/selam-stockholms-oppningshelg",
@@ -1475,12 +1495,22 @@
             "url": "https://selam.se/eng/events",
             "checked_at": "2026-12-18T12:45:07.565957+00:00",
             "finding": "December calendar empty; only March opening weekend listed."
+          },
+          {
+            "url": "https://selamstockholm.com/",
+            "finding": "Opening weekend March 5–7; Los Van Van and ZENA March 5, Tensta Gospel House Party March 6, DUR-DUR BAND March 7; later concerts March 11, 17 and 19.",
+            "checked_at": "2026-12-18T19:47:36+01:00"
+          },
+          {
+            "url": "https://selam.se/venues/selam-stockholm-i-marievik/",
+            "finding": "Venue listing identifies one upcoming event, March 5–7 opening weekend.",
+            "checked_at": "2026-12-18T19:47:36+01:00"
           }
         ],
         "unresolved_relevant_leads": [
           "https://selam.se/events/"
         ],
-        "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
+        "latest_followup_at": "2026-12-18T19:47:36+01:00"
       },
       "visit-stockholm": {
         "checked_at": "2026-12-18T13:42:11.316911+00:00",

@@ -267,6 +267,85 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "examined_listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selamstockholm.com/",
+            "https://selam.se/venues/selam-stockholm-i-marievik/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selamstockholm.com/",
+            "https://selam.se/venues/selam-stockholm-i-marievik/"
+          ],
+          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.\nSeparate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.",
+          "leads": [
+            {
+              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+              "checked_at": "2026-12-18T12:45:12.124186+00:00",
+              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+            },
+            {
+              "url": "https://selam.se/eng/events",
+              "checked_at": "2026-12-18T12:45:07.565957+00:00",
+              "finding": "December calendar empty; only March opening weekend listed."
+            },
+            {
+              "url": "https://selamstockholm.com/",
+              "finding": "Opening weekend March 5–7; Los Van Van and ZENA March 5, Tensta Gospel House Party March 6, DUR-DUR BAND March 7; later concerts March 11, 17 and 19.",
+              "checked_at": "2026-12-18T19:47:36+01:00"
+            },
+            {
+              "url": "https://selam.se/venues/selam-stockholm-i-marievik/",
+              "finding": "Venue listing identifies one upcoming event, March 5–7 opening weekend.",
+              "checked_at": "2026-12-18T19:47:36+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "latest_followup_at": "2026-12-18T19:47:36+01:00"
+        },
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 2,
+        "last_obstacle": "Parent organizer January calendar and separate current announcements still require direct reconciliation; new venue programme begins March.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -327,21 +406,6 @@
         "attempts": 1,
         "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "reimersholme-hotel",
@@ -450,6 +514,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "research_tier": "core",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -499,101 +608,6 @@
         "source_packet": "research/source-packets/mint.json",
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "slakthusguiden",
-        "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "selam-music",
-        "research_tier": "core",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-18T12:45:02.395194+00:00",
-          "examined_listing_pages": [
-            "https://selam.se/events/",
-            "https://selam.se/eng/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://selam.se/events/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-18T12:45:02.395194+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://selam.se/events/",
-            "https://selam.se/eng/events"
-          ],
-          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
-          "leads": [
-            {
-              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
-              "checked_at": "2026-12-18T12:45:12.124186+00:00",
-              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
-            },
-            {
-              "url": "https://selam.se/eng/events",
-              "checked_at": "2026-12-18T12:45:07.565957+00:00",
-              "finding": "December calendar empty; only March opening weekend listed."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://selam.se/events/"
-          ],
-          "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
-        },
-        "source_packet": "research/source-packets/selam-music.json",
-        "attempts": 1,
-        "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
         "priority_lane": "completion"
       },
       {
@@ -1283,6 +1297,85 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "examined_listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selamstockholm.com/",
+            "https://selam.se/venues/selam-stockholm-i-marievik/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selamstockholm.com/",
+            "https://selam.se/venues/selam-stockholm-i-marievik/"
+          ],
+          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.\nSeparate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.",
+          "leads": [
+            {
+              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+              "checked_at": "2026-12-18T12:45:12.124186+00:00",
+              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+            },
+            {
+              "url": "https://selam.se/eng/events",
+              "checked_at": "2026-12-18T12:45:07.565957+00:00",
+              "finding": "December calendar empty; only March opening weekend listed."
+            },
+            {
+              "url": "https://selamstockholm.com/",
+              "finding": "Opening weekend March 5–7; Los Van Van and ZENA March 5, Tensta Gospel House Party March 6, DUR-DUR BAND March 7; later concerts March 11, 17 and 19.",
+              "checked_at": "2026-12-18T19:47:36+01:00"
+            },
+            {
+              "url": "https://selam.se/venues/selam-stockholm-i-marievik/",
+              "finding": "Venue listing identifies one upcoming event, March 5–7 opening weekend.",
+              "checked_at": "2026-12-18T19:47:36+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "latest_followup_at": "2026-12-18T19:47:36+01:00"
+        },
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 2,
+        "last_obstacle": "Parent organizer January calendar and separate current announcements still require direct reconciliation; new venue programme begins March.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -1345,21 +1438,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1411,58 +1489,6 @@
         "source_packet": "research/source-packets/reimersholme-hotel.json",
         "attempts": 1,
         "last_obstacle": "Julbord listing starts before window but duration is not shown; check detail before closure.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "dansens-hus",
-        "research_tier": "core",
-        "official_calendar_url": "https://dansenshus.se/",
-        "discovery_urls": [
-          "https://dansenshus.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T08:52:25.815673+00:00",
-          "examined_listing_pages": [
-            "https://dansenshus.se/",
-            "https://dansenshus.se/program/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
-            "https://dansenshus.se/program/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T08:52:25.815673+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://dansenshus.se/",
-            "https://dansenshus.se/program/"
-          ],
-          "finding": "Homepage promotes spring 2027; calendar first page includes Romeo & Julia and holiday workshops, plus February entries. VISA FLER remains visible and ordering is not chronological; full window not exhausted.",
-          "leads": [
-            {
-              "url": "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
-              "checked_at": "2026-12-17T08:52:39.266367+00:00",
-              "finding": "Romeo & Julia – Death of love, Stora scen, 80 minutes, age 7+. In-window sessions Dec 20 15:00, 26 15:00, 27 15:00 and 19:00, 28 19:00, 29 19:00, 30 15:00, Jan 2 15:00 and 19:00. Price and stock not shown."
-            },
-            {
-              "url": "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
-              "checked_at": "2026-12-17T08:52:42.326982+00:00",
-              "finding": "Ivan Monrad workshops, Studioscen, 60 minutes, 50 SEK; Dec 20 13:00 age 12–14, 27 13:00 age 7–8, 28 14:00 age 9–11 and 15:15 age 15+ advanced, 29 15:00 age 12–14, 30 11:00 age 7–8. Tickets advertised, stock unknown."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
-            "https://dansenshus.se/program/"
-          ],
-          "latest_followup_at": "2026-12-17T08:52:25.815673+00:00"
-        },
-        "source_packet": "research/source-packets/dansens-hus.json",
-        "attempts": 1,
-        "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
         "priority_lane": "completion"
       }
     ],
@@ -1669,6 +1695,85 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "selam-music",
+          "research_tier": "core",
+          "official_calendar_url": "https://selam.se/events/",
+          "discovery_urls": [
+            "https://selam.se/events/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-18T12:45:02.395194+00:00",
+            "examined_listing_pages": [
+              "https://selam.se/events/",
+              "https://selam.se/eng/events",
+              "https://selamstockholm.com/",
+              "https://selam.se/venues/selam-stockholm-i-marievik/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://selam.se/events/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-18T12:45:02.395194+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://selam.se/events/",
+              "https://selam.se/eng/events",
+              "https://selamstockholm.com/",
+              "https://selam.se/venues/selam-stockholm-i-marievik/"
+            ],
+            "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.\nSeparate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.",
+            "leads": [
+              {
+                "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+                "checked_at": "2026-12-18T12:45:12.124186+00:00",
+                "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+              },
+              {
+                "url": "https://selam.se/eng/events",
+                "checked_at": "2026-12-18T12:45:07.565957+00:00",
+                "finding": "December calendar empty; only March opening weekend listed."
+              },
+              {
+                "url": "https://selamstockholm.com/",
+                "finding": "Opening weekend March 5–7; Los Van Van and ZENA March 5, Tensta Gospel House Party March 6, DUR-DUR BAND March 7; later concerts March 11, 17 and 19.",
+                "checked_at": "2026-12-18T19:47:36+01:00"
+              },
+              {
+                "url": "https://selam.se/venues/selam-stockholm-i-marievik/",
+                "finding": "Venue listing identifies one upcoming event, March 5–7 opening weekend.",
+                "checked_at": "2026-12-18T19:47:36+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://selam.se/events/"
+            ],
+            "latest_followup_at": "2026-12-18T19:47:36+01:00"
+          },
+          "source_packet": "research/source-packets/selam-music.json",
+          "attempts": 2,
+          "last_obstacle": "Parent organizer January calendar and separate current announcements still require direct reconciliation; new venue programme begins March.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "fallan",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
+          "discovery_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fallan.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "andētāg",
           "research_tier": "core",
           "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -1731,21 +1836,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "fallan",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.fallan.nu/whats-on",
-          "discovery_urls": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fallan.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "reimersholme-hotel",
           "research_tier": "core",
           "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1798,7 +1888,9 @@
           "attempts": 1,
           "last_obstacle": "Julbord listing starts before window but duration is not shown; check detail before closure.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "dansens-hus",
           "research_tier": "core",
@@ -1850,9 +1942,52 @@
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
+        {
+          "source_id": "nattljud",
+          "research_tier": "core",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "evenemangstockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+          "discovery_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/evenemangstockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "slakthusguiden",
+          "research_tier": "core",
+          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+          "discovery_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/slakthusguiden.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
         {
           "source_id": "mint",
           "research_tier": "core",
@@ -1903,101 +2038,6 @@
           "source_packet": "research/source-packets/mint.json",
           "attempts": 1,
           "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "nattljud",
-          "research_tier": "core",
-          "official_calendar_url": "https://nattljud.se/en",
-          "discovery_urls": [
-            "https://nattljud.se/en"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/nattljud.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "evenemangstockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-          "discovery_urls": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/evenemangstockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "slakthusguiden",
-          "research_tier": "core",
-          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-          "discovery_urls": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/slakthusguiden.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "selam-music",
-          "research_tier": "core",
-          "official_calendar_url": "https://selam.se/events/",
-          "discovery_urls": [
-            "https://selam.se/events/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-18T12:45:02.395194+00:00",
-            "examined_listing_pages": [
-              "https://selam.se/events/",
-              "https://selam.se/eng/events"
-            ],
-            "unresolved_relevant_leads": [
-              "https://selam.se/events/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-18T12:45:02.395194+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://selam.se/events/",
-              "https://selam.se/eng/events"
-            ],
-            "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
-            "leads": [
-              {
-                "url": "https://selam.se/events/selam-stockholms-oppningshelg",
-                "checked_at": "2026-12-18T12:45:12.124186+00:00",
-                "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
-              },
-              {
-                "url": "https://selam.se/eng/events",
-                "checked_at": "2026-12-18T12:45:07.565957+00:00",
-                "finding": "December calendar empty; only March opening weekend listed."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://selam.se/events/"
-            ],
-            "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
-          },
-          "source_packet": "research/source-packets/selam-music.json",
-          "attempts": 1,
-          "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
           "priority_lane": "completion"
         },
         {
@@ -2734,6 +2774,85 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "examined_listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selamstockholm.com/",
+            "https://selam.se/venues/selam-stockholm-i-marievik/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selamstockholm.com/",
+            "https://selam.se/venues/selam-stockholm-i-marievik/"
+          ],
+          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.\nSeparate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.",
+          "leads": [
+            {
+              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+              "checked_at": "2026-12-18T12:45:12.124186+00:00",
+              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+            },
+            {
+              "url": "https://selam.se/eng/events",
+              "checked_at": "2026-12-18T12:45:07.565957+00:00",
+              "finding": "December calendar empty; only March opening weekend listed."
+            },
+            {
+              "url": "https://selamstockholm.com/",
+              "finding": "Opening weekend March 5–7; Los Van Van and ZENA March 5, Tensta Gospel House Party March 6, DUR-DUR BAND March 7; later concerts March 11, 17 and 19.",
+              "checked_at": "2026-12-18T19:47:36+01:00"
+            },
+            {
+              "url": "https://selam.se/venues/selam-stockholm-i-marievik/",
+              "finding": "Venue listing identifies one upcoming event, March 5–7 opening weekend.",
+              "checked_at": "2026-12-18T19:47:36+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "latest_followup_at": "2026-12-18T19:47:36+01:00"
+        },
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 2,
+        "last_obstacle": "Parent organizer January calendar and separate current announcements still require direct reconciliation; new venue programme begins March.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -2794,21 +2913,6 @@
         "attempts": 1,
         "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "reimersholme-hotel",
@@ -2917,6 +3021,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "research_tier": "core",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -2966,101 +3115,6 @@
         "source_packet": "research/source-packets/mint.json",
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "slakthusguiden",
-        "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "selam-music",
-        "research_tier": "core",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-18T12:45:02.395194+00:00",
-          "examined_listing_pages": [
-            "https://selam.se/events/",
-            "https://selam.se/eng/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://selam.se/events/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-18T12:45:02.395194+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://selam.se/events/",
-            "https://selam.se/eng/events"
-          ],
-          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
-          "leads": [
-            {
-              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
-              "checked_at": "2026-12-18T12:45:12.124186+00:00",
-              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
-            },
-            {
-              "url": "https://selam.se/eng/events",
-              "checked_at": "2026-12-18T12:45:07.565957+00:00",
-              "finding": "December calendar empty; only March opening weekend listed."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://selam.se/events/"
-          ],
-          "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
-        },
-        "source_packet": "research/source-packets/selam-music.json",
-        "attempts": 1,
-        "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
         "priority_lane": "completion"
       },
       {
@@ -3551,12 +3605,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "8a8a7a9538fdd5f95ceb18d6feb0b18336726c498ddbf74a691664041fd34c6d",
+  "draft_sha256": "915b19d5d471a4e0c0481fb63b740cfc988d04171182eca72b9e096971fd7a8c",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-18T18:12:57.707453+00:00",
+  "generated_at": "2026-12-18T18:48:37.549599+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T181228Z-direct-organizer-followup.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T184736-marievik-followup.json"
     ],
     "rejected": [],
     "normalized": [],
