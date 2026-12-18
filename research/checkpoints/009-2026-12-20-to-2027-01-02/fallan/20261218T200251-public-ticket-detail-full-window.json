@@ -1,0 +1,109 @@
+{
+  "issue_number": "009",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "source_id": "fallan",
+  "checked_at": "2026-12-18T20:02:51.009Z",
+  "listing_pages": [
+    "https://www.fallan.nu/whats-on",
+    "https://www.distriktfem.com/program",
+    "https://www.tickster.com/se/sv/events/by/cxbnlv8dt1uakpb/fallan"
+  ],
+  "finding": "Fållan's full visible all-category calendar lists one in-window event (Dec 31) then Jan 22 and later through September. The Distriktfem programme independently agrees; its preceding events are Dec 17. Tickster's organizer index has Dec 31 and then March 20; its public event detail confirms date, venue address, age limit, time and advertised ticket route. The direct secure checkout is inaccessible; the alternate official checkout returns a session-cookie error. Specific price and live ticket stock are unknown, not confirmed; the event and booking route are independently verified, with no outstanding unidentified event leads.",
+  "leads": [
+    {
+      "url": "https://www.fallan.nu/whats-on",
+      "finding": "All visible categories combined: Dec 31 NYE is the only listed date in Dec 20–Jan 2; next date Jan 22, later listings extend through Sep 18, no further pagination shown."
+    },
+    {
+      "url": "https://www.distriktfem.com/program",
+      "finding": "Distriktfem all-category programme lists Dec 17, then Dec 31 NYE at 22–05 (20+), then Jan 22 and later. No additional event date in window."
+    },
+    {
+      "url": "https://www.tickster.com/se/sv/events/by/cxbnlv8dt1uakpb/fallan",
+      "finding": "Tickster organizer index lists NYE Dec 31 and oskar med k March 20, with a ticket purchase link for NYE."
+    },
+    {
+      "url": "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick",
+      "finding": "Original venue detail confirms 31 Dec 22:00–05:00, Districtfem Hallgränd 19, 20+, three underground collectives, multiple dance floors, tickets advertised; no numeric price or stock stated."
+    },
+    {
+      "url": "https://www.tickster.com/se/sv/events/dn0e45kuvz7jgth/2026-12-31/nye-at-d5-6femnoll-blockula-augenblick",
+      "finding": "Public official Tickster event detail confirms organizer Fållan, exact Dec 31 22:00 start, overnight end 05:00, Hallgränd 19, age 20+, advertised ticket link; no numeric price or live stock."
+    },
+    {
+      "url": "https://secure.tickster.com/sv/dn0e45kuvz7jgth/products",
+      "finding": "Direct checkout retrieval failed; exact event and booking link reconciled through public Tickster detail for the same event ID dn0e45kuvz7jgth. Numeric price/live inventory unknown, not essential to event identification."
+    },
+    {
+      "url": "https://tickets.distriktfem.com/sv/dn0e45kuvz7jgth/products",
+      "finding": "Venue-linked alternate official checkout resolves to the same event title but returns a session-cookie error. No live price or stock established."
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick",
+    "https://www.tickster.com/se/sv/events/dn0e45kuvz7jgth/2026-12-31/nye-at-d5-6femnoll-blockula-augenblick",
+    "https://secure.tickster.com/sv/dn0e45kuvz7jgth/products",
+    "https://tickets.distriktfem.com/sv/dn0e45kuvz7jgth/products"
+  ],
+  "last_obstacle": "Price and live stock remain explicitly unknown; official public ticket detail verified, no unresolved event leads.",
+  "events": [
+    {
+      "source_id": "fallan",
+      "url": "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick",
+      "title": "NYE Fest — 6FEMNOLL, Blockula & Augenblick",
+      "dates": "31 December 2026, 22:00–05:00 (1 January)",
+      "venue": "Distriktfem, Hallgränd 19, Stockholm",
+      "price": "Price not verified; check official ticket page",
+      "description": "Three Stockholm underground music collectives collaborate across multiple dance floors for a New Year celebration. Age 20+.",
+      "booking": "Tickets advertised by organizer; current stock unknown. Check official ticket link.",
+      "event_start": "2026-12-31T22:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-31T22:00:00+01:00",
+          "session_end": "2027-01-01T05:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick",
+        "checked_at": "2026-12-18T20:02:51.009Z",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Official ticket detail https://www.tickster.com/se/sv/events/dn0e45kuvz7jgth/2026-12-31/nye-at-d5-6femnoll-blockula-augenblick corroborates time/address and booking link; checkout session error, price and inventory unknown."
+      }
+    }
+  ],
+  "source_scan": {
+    "source_id": "fallan",
+    "status": "reviewed_leads",
+    "checked_at": "2026-12-18T20:02:51.009Z",
+    "checked_urls": [
+      "https://www.fallan.nu/whats-on",
+      "https://www.distriktfem.com/program",
+      "https://www.tickster.com/se/sv/events/by/cxbnlv8dt1uakpb/fallan",
+      "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick",
+      "https://www.tickster.com/se/sv/events/dn0e45kuvz7jgth/2026-12-31/nye-at-d5-6femnoll-blockula-augenblick",
+      "https://secure.tickster.com/sv/dn0e45kuvz7jgth/products",
+      "https://tickets.distriktfem.com/sv/dn0e45kuvz7jgth/products"
+    ],
+    "candidate_urls": [
+      "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick"
+    ],
+    "finding": "Fållan's full visible all-category calendar lists one in-window event (Dec 31) then Jan 22 and later through September. The Distriktfem programme independently agrees; its preceding events are Dec 17. Tickster's organizer index has Dec 31 and then March 20; its public event detail confirms date, venue address, age limit, time and advertised ticket route. The direct secure checkout is inaccessible; the alternate official checkout returns a session-cookie error. Specific price and live ticket stock are unknown, not confirmed; the event and booking route are independently verified, with no outstanding unidentified event leads.",
+    "reviewer": "editorial-audit",
+    "review_method": "public_original_pages",
+    "window_review": {
+      "window_start": "2026-12-20",
+      "window_end": "2027-01-02",
+      "listing_pages": [
+        "https://www.fallan.nu/whats-on",
+        "https://www.distriktfem.com/program",
+        "https://www.tickster.com/se/sv/events/by/cxbnlv8dt1uakpb/fallan"
+      ],
+      "pagination_status": "window_exhausted",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Fållan's full visible all-category calendar lists one in-window event (Dec 31) then Jan 22 and later through September. The Distriktfem programme independently agrees; its preceding events are Dec 17. Tickster's organizer index has Dec 31 and then March 20; its public event detail confirms date, venue address, age limit, time and advertised ticket route. The direct secure checkout is inaccessible; the alternate official checkout returns a session-cookie error. Specific price and live ticket stock are unknown, not confirmed; the event and booking route are independently verified, with no outstanding unidentified event leads."
+    }
+  }
+}
