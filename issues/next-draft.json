@@ -632,6 +632,20 @@
           "https://m-i-n-t.se/benefit-sale-for-mint-2026/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/mint/20261218T155044-programme.json"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-18T18:12:28.431Z",
+        "finding": "Recovered direct organizer pages for all three named leads in the earlier rendered packet and checked a separate December 31 lead. Good Neighbor requires approval and withholds its address; Kalle Anka is open to everyone with registration; the founder retreat is described as a week in Morocco, not a local event, despite its Stockholm-Arlanda label; MALANKA is sold out. This is a partial checkpoint: full-window Luma listing reconciliation and any eligible final event records remain pending.",
+        "candidate_urls": [
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/2so4uaht",
+          "https://luma.com/wsko4xcw",
+          "https://luma.com/an31lv7s",
+          "https://luma.com/i4orhix3"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T181228Z-direct-organizer-followup.json"
       }
     ],
     "checkpoint_receipts": {
@@ -826,6 +840,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T181228Z-direct-organizer-followup.json": {
+        "sha256": "99d3120c060e40190c3ca4e8db3cda37ec12a070815f7aa1dc0457efdb7cbd99",
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-18T18:12:28.431Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -908,8 +930,8 @@
         "last_obstacle": ""
       },
       "luma-stockholm": {
-        "count": 1,
-        "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation."
+        "count": 2,
+        "last_obstacle": "Unresolved URLs remain"
       },
       "mint": {
         "count": 1,
@@ -1519,7 +1541,7 @@
           "https://luma.com/discover/stockholm/tech",
           "https://luma.com/stockholmdesign"
         ],
-        "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.",
+        "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.\nRecovered direct organizer pages for all three named leads in the earlier rendered packet and checked a separate December 31 lead. Good Neighbor requires approval and withholds its address; Kalle Anka is open to everyone with registration; the founder retreat is described as a week in Morocco, not a local event, despite its Stockholm-Arlanda label; MALANKA is sold out. This is a partial checkpoint: full-window Luma listing reconciliation and any eligible final event records remain pending.",
         "leads": [
           {
             "url": "https://luma.com/stockholm",
@@ -1545,13 +1567,33 @@
             "url": "https://luma.com/techarena2027?k=c",
             "checked_at": "2026-12-18T15:50:08.656011+00:00",
             "finding": "Official side-event calendar visible events begin February 2, outside window."
+          },
+          {
+            "url": "https://luma.com/2so4uaht",
+            "finding": "Host Firel Shaao lists 200 SEK including materials and alcohol-free refreshments. Exact address withheld until registration; host approval required. Prior arts card dates the event Dec 20 at 13:30 Stockholm. Do not treat as drop-in.",
+            "checked_at": "2026-12-18T18:12:28.431Z"
+          },
+          {
+            "url": "https://luma.com/wsko4xcw",
+            "finding": "Host Raphaela Mak explicitly welcomes everyone to the Christmas Eve screening at Norrsken House, Birger Jarlsgatan 57C, with registration. Prior arts card lists Dec 24 at 14:30 Stockholm. Dinner location and cost unconfirmed; verify exact event details and price independently before final curation.",
+            "checked_at": "2026-12-18T18:12:28.431Z"
+          },
+          {
+            "url": "https://luma.com/an31lv7s",
+            "finding": "The direct tech lead by Ahmad Mudhar and Lozd says the program takes place in a private villa in Morocco for one week. The Stockholm-Arlanda label is not evidence of an activity in Stockholm. Host approval required. Exclude from the local Guide.",
+            "checked_at": "2026-12-18T18:12:28.431Z"
+          },
+          {
+            "url": "https://luma.com/i4orhix3",
+            "finding": "The organizer page explicitly says Sold Out and no longer accepting registrations. Ukrainian holiday theater with songs and characters next to A.B.Café in Hägersten at noon; not an available or unregistered drop-in listing.",
+            "checked_at": "2026-12-18T18:12:28.431Z"
           }
         ],
         "unresolved_relevant_leads": [
           "https://luma.com/discover/stockholm/arts",
           "https://luma.com/discover/stockholm/tech"
         ],
-        "latest_followup_at": "2026-12-18T15:49:42.732689+00:00"
+        "latest_followup_at": "2026-12-18T18:12:28.431Z"
       },
       "mint": {
         "checked_at": "2026-12-18T15:50:44.780976+00:00",

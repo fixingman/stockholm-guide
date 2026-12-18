@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-18T17:47:24.145116+00:00",
-  "draft_blob_sha": "37b83d3d94d80a96ce6030b0b16bcea32d92cd2f",
+  "generated_at": "2026-12-18T18:12:57.707453+00:00",
+  "draft_blob_sha": "1341f8dbefebcc9d5eaee3f0299dce40b0a746fc",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
   "reviewed_count": 10,
@@ -76,40 +76,31 @@
       "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/"
     },
     {
-      "source_id": "luma-stockholm",
-      "official_url": "https://luma.com/stockholm",
+      "source_id": "andētāg",
+      "official_url": "https://www.andetag.museum/en/stockholm/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://luma.com/discover/stockholm/arts",
+      "first_page_url": "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
       "discovery_urls": [
-        "https://luma.com/stockholm",
-        "https://luma.com/discover/stockholm/arts",
-        "https://luma.com/discover/stockholm/tech",
-        "https://luma.com/stockholmdesign"
+        "https://www.andetag.museum/en/stockholm/"
       ],
-      "saved_lead": {
-        "url": "https://luma.com/discover/stockholm/arts",
-        "checked_at": "2026-12-18T15:49:46.688183+00:00",
-        "finding": "Dec 20 13:30 Good Neighbor Sip & Paint, Firel Shaao, Hagalund, SEK 200; Dec 24 14:30 Kalle Anka watching party, Raphaela Mak, Norrsken House. Individual links absent."
-      },
-      "saved_checked_at": "2026-12-18T15:49:42.732689+00:00",
-      "public_evidence_hint": {
-        "bundle_bytes": 27749,
-        "captured_pages": 8,
-        "oldest_observed_at": "2026-12-18T15:49:42.732689+00:00",
-        "note": "Compact captured page set; editorial inspection required. No source or event verified."
-      },
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation.",
+      "saved_lead": null,
+      "saved_checked_at": "2026-12-18T09:38:52.519736+00:00",
+      "public_evidence_hint": null,
+      "unexamined_discovery_urls": [
+        "https://www.andetag.museum/en/stockholm/"
+      ],
+      "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
       "priority_lane": "completion",
-      "editorial_instructions": "Public Stockholm city and category pages are readable without signing in. Scan event leads in creative, social, arts, design and tech categories; inspect PUBLIC individual event pages for host identity, full date, venue, price and booking status. Some events are private/member-only, have approval/waitlist or hide exact address: DO NOT attempt login, bypass access restrictions or claim private inventory/confirmed attendance. Report gated/uncertain details; prioritize novelty over routine networking. Direct Luma event page can be the original host page when host actually organizes on Luma; otherwise follow through to official organizer. CAUTION: raw HTML-anchor extraction of Luma public city/category pages can reveal few event links despite many event cards; use a rendered public browser or search indexing to discover event details, including organizer-specific Luma calendars, rather than treating a low anchor count as no upcoming events.",
-      "unresolved_count": 2,
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 3,
       "remaining_urls": [
-        "https://luma.com/discover/stockholm/arts",
-        "https://luma.com/discover/stockholm/tech"
+        "https://www.andetag.museum/en/stockholm/tickets/",
+        "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+        "https://www.andetag.museum/en/stockholm/"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/"
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/andētāg/"
     },
     {
       "source_id": "fallan",
