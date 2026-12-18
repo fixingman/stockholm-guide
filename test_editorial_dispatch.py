@@ -123,6 +123,30 @@ class DispatchTests(unittest.TestCase):
             self.assertIsNone(evidence_hint(changed,1200,entry,q,now))
         self.assertIsNone(evidence_hint(bundle,1200,dict(entry,discovery_urls=[url,"https://e.example/other"]),q,now))
         self.assertIsNone(evidence_hint(bundle,1200,dict(entry,resume_hint={"unresolved_relevant_leads":["https://e.example/missing"]}),q,now))
+        # Replaying the Issue009 Kaprifol pattern: all captured URLs are
+        # already examined and a fresh capture of an undated homepage
+        # cannot establish that the saved obstacle is resolved.
+        prior = {"listing_pages":[url], "leads":[]}
+        blocked = dict(entry, last_obstacle="No independently dated current programme",
+                       prior_index_check=prior,
+                       resume_hint={"unresolved_relevant_leads":[]})
+        self.assertIsNone(evidence_hint(bundle,1200,blocked,q,now))
+        # A newly captured, previously unexamined relevant detail is still
+        # eligible for priority, even for an existing partial.
+        detail = "https://e.example/new-event"
+        detail_row = dict(row, url=detail, kind="detail")
+        self.assertIsNotNone(evidence_hint(dict(bundle,observations=[row,detail_row]),
+                                           1500,blocked,q,now))
+        # A skipped priority hint must not remove the pending source.
+        draft["review_progress"] = {"index_checks":{"e":dict(scope,
+            checked_at=now.isoformat(),listing_pages=[url],leads=[],
+            unresolved_relevant_leads=[])},
+            "attempts":{"e":{"count":1,"last_obstacle":"No independently dated current programme"}}}
+        q=plan(draft,registry,now=now)
+        self.assertIn("e",q["remaining_review_ids"])
+        self.assertFalse(any(j["source_id"]=="e" and j.get("public_evidence_hint")
+                             for j in dispatch()["jobs"]))
+        del draft["review_progress"]
         bundle["additional_discovered_links_not_prefetched"]=1
         self.assertNotIn("e",[x["source_id"] for x in dispatch()["jobs"]])
 
