@@ -64,6 +64,18 @@ def evidence_hint(bundle, byte_count, entry, queue, now):
     unresolved = (entry.get("resume_hint") or {}).get("unresolved_relevant_leads") or []
     if not set(required) <= listings or not set(unresolved) <= captured:
         return None
+    # A tiny bundle can remain technically intact after the editor has
+    # already found it insufficient (for example an undated homepage).
+    # A newer capture of only those same URLs is not a new unexamined page
+    # set. Keep the source in normal completion rotation, but don't allow
+    # that unchanged URL inventory to monopolize the fast-evidence slot.
+    prior = entry.get("prior_index_check") or {}
+    if entry.get("last_obstacle") and entry.get("resume_hint"):
+        examined = set(prior.get("listing_pages") or [])
+        examined.update(lead.get("url") for lead in prior.get("leads", [])
+                        if isinstance(lead, dict) and lead.get("url"))
+        if captured <= examined:
+            return None
     return {"bundle_bytes": byte_count, "captured_pages": len(captured),
             "oldest_observed_at": min(ages).isoformat(),
             "note": "Compact captured page set; editorial inspection required. No source or event verified."}
@@ -132,8 +144,8 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                 ready[sid] = hint
     if ready:
         selected = min(((i, e) for i,e in enumerate(pending) if e["source_id"] in ready),
-                       key=lambda pair: (ready[pair[1]["source_id"]]["bundle_bytes"],
-                                         touched.get(pair[1]["source_id"], 0), pair[0]))
+                       key=lambda pair: (touched.get(pair[1]["source_id"], 0),
+                                         ready[pair[1]["source_id"]]["bundle_bytes"], pair[0]))
         ranked = [pair for pair in ranked if pair[1]["source_id"] != selected[1]["source_id"]]
         slot = 1 if len(receipts) % 3 == 2 and ranked and ranked[0][1].get("research_tier") != "fallback" else 0
         ranked.insert(slot, selected)
@@ -207,7 +219,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
             "target_reviewed_count":q["target_reviewed_count"],
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
             "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
-            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; retain completion/discovery rotation. This is planning only.",
+            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. This is planning only.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}
 
 def write_dispatch(root, result, now, *, evidence_ref=None):
