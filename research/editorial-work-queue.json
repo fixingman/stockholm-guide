@@ -173,6 +173,80 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "luma-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://luma.com/stockholm",
+        "discovery_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T15:49:42.732689+00:00",
+          "examined_listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T15:49:42.732689+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.",
+          "leads": [
+            {
+              "url": "https://luma.com/stockholm",
+              "checked_at": "2026-12-18T15:49:42.732689+00:00",
+              "finding": "City listing shows only December 18–19 events, but category listings contain later events."
+            },
+            {
+              "url": "https://luma.com/discover/stockholm/arts",
+              "checked_at": "2026-12-18T15:49:46.688183+00:00",
+              "finding": "Dec 20 13:30 Good Neighbor Sip & Paint, Firel Shaao, Hagalund, SEK 200; Dec 24 14:30 Kalle Anka watching party, Raphaela Mak, Norrsken House. Individual links absent."
+            },
+            {
+              "url": "https://luma.com/discover/stockholm/tech",
+              "checked_at": "2026-12-18T15:49:50.173898+00:00",
+              "finding": "Dec 20 11:00 Seed to System Founder Retreat by Ahmad Mudhar & Lozd, Stockholm-Arlanda; next listings Jan 12 and 13."
+            },
+            {
+              "url": "https://luma.com/stockholmdesign",
+              "checked_at": "2026-12-18T15:49:54.051569+00:00",
+              "finding": "IxDF community calendar next Designer Games Night Jan 5 and Feb 3, outside window."
+            },
+            {
+              "url": "https://luma.com/techarena2027?k=c",
+              "checked_at": "2026-12-18T15:50:08.656011+00:00",
+              "finding": "Official side-event calendar visible events begin February 2, outside window."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech"
+          ],
+          "latest_followup_at": "2026-12-18T15:49:42.732689+00:00"
+        },
+        "source_packet": "research/source-packets/luma-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -235,6 +309,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -287,21 +376,6 @@
         "attempts": 1,
         "last_obstacle": "Julbord listing starts before window but duration is not shown; check detail before closure.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mint",
-        "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-        "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "dansens-hus",
@@ -406,6 +480,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -473,51 +592,6 @@
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "kulturhuset",
@@ -631,39 +705,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "slakthusguiden",
         "research_tier": "core",
         "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
@@ -674,24 +715,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "luma-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://luma.com/stockholm",
-        "discovery_urls": [
-          "https://luma.com/stockholm",
-          "https://luma.com/discover/stockholm/arts",
-          "https://luma.com/discover/stockholm/tech",
-          "https://luma.com/stockholmdesign"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/luma-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -726,6 +749,39 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "stadsgardsterminalen",
@@ -1076,6 +1132,80 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "luma-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://luma.com/stockholm",
+        "discovery_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T15:49:42.732689+00:00",
+          "examined_listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T15:49:42.732689+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.",
+          "leads": [
+            {
+              "url": "https://luma.com/stockholm",
+              "checked_at": "2026-12-18T15:49:42.732689+00:00",
+              "finding": "City listing shows only December 18–19 events, but category listings contain later events."
+            },
+            {
+              "url": "https://luma.com/discover/stockholm/arts",
+              "checked_at": "2026-12-18T15:49:46.688183+00:00",
+              "finding": "Dec 20 13:30 Good Neighbor Sip & Paint, Firel Shaao, Hagalund, SEK 200; Dec 24 14:30 Kalle Anka watching party, Raphaela Mak, Norrsken House. Individual links absent."
+            },
+            {
+              "url": "https://luma.com/discover/stockholm/tech",
+              "checked_at": "2026-12-18T15:49:50.173898+00:00",
+              "finding": "Dec 20 11:00 Seed to System Founder Retreat by Ahmad Mudhar & Lozd, Stockholm-Arlanda; next listings Jan 12 and 13."
+            },
+            {
+              "url": "https://luma.com/stockholmdesign",
+              "checked_at": "2026-12-18T15:49:54.051569+00:00",
+              "finding": "IxDF community calendar next Designer Games Night Jan 5 and Feb 3, outside window."
+            },
+            {
+              "url": "https://luma.com/techarena2027?k=c",
+              "checked_at": "2026-12-18T15:50:08.656011+00:00",
+              "finding": "Official side-event calendar visible events begin February 2, outside window."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech"
+          ],
+          "latest_followup_at": "2026-12-18T15:49:42.732689+00:00"
+        },
+        "source_packet": "research/source-packets/luma-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -1138,6 +1268,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1192,21 +1337,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "mint",
-        "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-        "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -1256,56 +1386,6 @@
         "source_packet": "research/source-packets/dansens-hus.json",
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "selam-music",
-        "research_tier": "core",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-18T12:45:02.395194+00:00",
-          "examined_listing_pages": [
-            "https://selam.se/events/",
-            "https://selam.se/eng/events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://selam.se/events/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-18T12:45:02.395194+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://selam.se/events/",
-            "https://selam.se/eng/events"
-          ],
-          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
-          "leads": [
-            {
-              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
-              "checked_at": "2026-12-18T12:45:12.124186+00:00",
-              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
-            },
-            {
-              "url": "https://selam.se/eng/events",
-              "checked_at": "2026-12-18T12:45:07.565957+00:00",
-              "finding": "December calendar empty; only March opening weekend listed."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://selam.se/events/"
-          ],
-          "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
-        },
-        "source_packet": "research/source-packets/selam-music.json",
-        "attempts": 1,
-        "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
         "priority_lane": "completion"
       }
     ],
@@ -1418,6 +1498,80 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "luma-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://luma.com/stockholm",
+          "discovery_urls": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-18T15:49:42.732689+00:00",
+            "examined_listing_pages": [
+              "https://luma.com/stockholm",
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech",
+              "https://luma.com/stockholmdesign"
+            ],
+            "unresolved_relevant_leads": [
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-18T15:49:42.732689+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://luma.com/stockholm",
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech",
+              "https://luma.com/stockholmdesign"
+            ],
+            "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.",
+            "leads": [
+              {
+                "url": "https://luma.com/stockholm",
+                "checked_at": "2026-12-18T15:49:42.732689+00:00",
+                "finding": "City listing shows only December 18–19 events, but category listings contain later events."
+              },
+              {
+                "url": "https://luma.com/discover/stockholm/arts",
+                "checked_at": "2026-12-18T15:49:46.688183+00:00",
+                "finding": "Dec 20 13:30 Good Neighbor Sip & Paint, Firel Shaao, Hagalund, SEK 200; Dec 24 14:30 Kalle Anka watching party, Raphaela Mak, Norrsken House. Individual links absent."
+              },
+              {
+                "url": "https://luma.com/discover/stockholm/tech",
+                "checked_at": "2026-12-18T15:49:50.173898+00:00",
+                "finding": "Dec 20 11:00 Seed to System Founder Retreat by Ahmad Mudhar & Lozd, Stockholm-Arlanda; next listings Jan 12 and 13."
+              },
+              {
+                "url": "https://luma.com/stockholmdesign",
+                "checked_at": "2026-12-18T15:49:54.051569+00:00",
+                "finding": "IxDF community calendar next Designer Games Night Jan 5 and Feb 3, outside window."
+              },
+              {
+                "url": "https://luma.com/techarena2027?k=c",
+                "checked_at": "2026-12-18T15:50:08.656011+00:00",
+                "finding": "Official side-event calendar visible events begin February 2, outside window."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://luma.com/discover/stockholm/arts",
+              "https://luma.com/discover/stockholm/tech"
+            ],
+            "latest_followup_at": "2026-12-18T15:49:42.732689+00:00"
+          },
+          "source_packet": "research/source-packets/luma-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "andētāg",
           "research_tier": "core",
           "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -1480,6 +1634,21 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "mint",
+          "research_tier": "core",
+          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+          "discovery_urls": [
+            "https://m-i-n-t.se/en/programme/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/mint.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "reimersholme-hotel",
           "research_tier": "core",
           "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1534,21 +1703,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "mint",
-          "research_tier": "core",
-          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-          "discovery_urls": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/mint.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "dansens-hus",
           "research_tier": "core",
           "official_calendar_url": "https://dansenshus.se/",
@@ -1599,7 +1753,9 @@
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "selam-music",
           "research_tier": "core",
@@ -1649,9 +1805,52 @@
           "attempts": 1,
           "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
+        {
+          "source_id": "fallan",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
+          "discovery_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fallan.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "nattljud",
+          "research_tier": "core",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "evenemangstockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+          "discovery_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/evenemangstockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
         {
           "source_id": "fotografiska",
           "research_tier": "core",
@@ -1722,51 +1921,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "fallan",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.fallan.nu/whats-on",
-          "discovery_urls": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fallan.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "nattljud",
-          "research_tier": "core",
-          "official_calendar_url": "https://nattljud.se/en",
-          "discovery_urls": [
-            "https://nattljud.se/en"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/nattljud.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "evenemangstockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-          "discovery_urls": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/evenemangstockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "kulturhuset",
           "research_tier": "core",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -1823,7 +1977,9 @@
           "attempts": 1,
           "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "visit-stockholm",
           "research_tier": "core",
@@ -1876,41 +2032,6 @@
           "attempts": 1,
           "last_obstacle": "Bounded English index capture, 17 additional discovered links not prefetched; Swedish and full-window filters and organizer details remain.",
           "priority_lane": "completion"
-        }
-      ],
-      [
-        {
-          "source_id": "klubb-kaprifol",
-          "research_tier": "core",
-          "official_calendar_url": "https://klubb-kaprifol.se/",
-          "discovery_urls": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "examined_listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "unresolved_relevant_leads": [],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-            "leads": [],
-            "unresolved_relevant_leads": [],
-            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-          },
-          "source_packet": "research/source-packets/klubb-kaprifol.json",
-          "attempts": 1,
-          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-          "priority_lane": "completion"
         },
         {
           "source_id": "slakthusguiden",
@@ -1923,24 +2044,6 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/slakthusguiden.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "luma-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://luma.com/stockholm",
-          "discovery_urls": [
-            "https://luma.com/stockholm",
-            "https://luma.com/discover/stockholm/arts",
-            "https://luma.com/discover/stockholm/tech",
-            "https://luma.com/stockholmdesign"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/luma-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1975,6 +2078,39 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "klubb-kaprifol",
+          "research_tier": "core",
+          "official_calendar_url": "https://klubb-kaprifol.se/",
+          "discovery_urls": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "examined_listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "unresolved_relevant_leads": [],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+            "leads": [],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+          },
+          "source_packet": "research/source-packets/klubb-kaprifol.json",
+          "attempts": 1,
+          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+          "priority_lane": "completion"
         },
         {
           "source_id": "stadsgardsterminalen",
@@ -2370,6 +2506,80 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "luma-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://luma.com/stockholm",
+        "discovery_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T15:49:42.732689+00:00",
+          "examined_listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T15:49:42.732689+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://luma.com/stockholm",
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech",
+            "https://luma.com/stockholmdesign"
+          ],
+          "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.",
+          "leads": [
+            {
+              "url": "https://luma.com/stockholm",
+              "checked_at": "2026-12-18T15:49:42.732689+00:00",
+              "finding": "City listing shows only December 18–19 events, but category listings contain later events."
+            },
+            {
+              "url": "https://luma.com/discover/stockholm/arts",
+              "checked_at": "2026-12-18T15:49:46.688183+00:00",
+              "finding": "Dec 20 13:30 Good Neighbor Sip & Paint, Firel Shaao, Hagalund, SEK 200; Dec 24 14:30 Kalle Anka watching party, Raphaela Mak, Norrsken House. Individual links absent."
+            },
+            {
+              "url": "https://luma.com/discover/stockholm/tech",
+              "checked_at": "2026-12-18T15:49:50.173898+00:00",
+              "finding": "Dec 20 11:00 Seed to System Founder Retreat by Ahmad Mudhar & Lozd, Stockholm-Arlanda; next listings Jan 12 and 13."
+            },
+            {
+              "url": "https://luma.com/stockholmdesign",
+              "checked_at": "2026-12-18T15:49:54.051569+00:00",
+              "finding": "IxDF community calendar next Designer Games Night Jan 5 and Feb 3, outside window."
+            },
+            {
+              "url": "https://luma.com/techarena2027?k=c",
+              "checked_at": "2026-12-18T15:50:08.656011+00:00",
+              "finding": "Official side-event calendar visible events begin February 2, outside window."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://luma.com/discover/stockholm/arts",
+            "https://luma.com/discover/stockholm/tech"
+          ],
+          "latest_followup_at": "2026-12-18T15:49:42.732689+00:00"
+        },
+        "source_packet": "research/source-packets/luma-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "andētāg",
         "research_tier": "core",
         "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
@@ -2432,6 +2642,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -2484,21 +2709,6 @@
         "attempts": 1,
         "last_obstacle": "Julbord listing starts before window but duration is not shown; check detail before closure.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mint",
-        "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-        "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "dansens-hus",
@@ -2603,6 +2813,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -2670,51 +2925,6 @@
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "kulturhuset",
@@ -2828,39 +3038,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "slakthusguiden",
         "research_tier": "core",
         "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
@@ -2871,24 +3048,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "luma-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://luma.com/stockholm",
-        "discovery_urls": [
-          "https://luma.com/stockholm",
-          "https://luma.com/discover/stockholm/arts",
-          "https://luma.com/discover/stockholm/tech",
-          "https://luma.com/stockholmdesign"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/luma-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2923,6 +3082,39 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "stadsgardsterminalen",
@@ -3168,11 +3360,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "d2f30fe14f942b1c42e95d4278356d79496177a6bfcce4942a840ad207967f35",
+  "draft_sha256": "008e9cf6ef48d142f36a838fdc57bbe80b965f121f6b5035c856d4a7569b40cb",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-18T16:15:45.024391+00:00",
+  "generated_at": "2026-12-18T16:43:47.706977+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T155010-prefetch.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],

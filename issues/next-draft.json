@@ -607,6 +607,19 @@
           "https://luma.com/ThirdPlaceSTHLM/map?k=c"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/thirdplace-stockholm/20261218T134219-full-window.json"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-18T15:49:42.732689+00:00",
+        "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.",
+        "candidate_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign",
+          "https://luma.com/techarena2027?k=c"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T155010-prefetch.json"
       }
     ],
     "checkpoint_receipts": {
@@ -785,6 +798,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T155010-prefetch.json": {
+        "sha256": "51847184178abae573dd36a79ad5c98fad686cf1ed02a48876e475a3f849ad2e",
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-18T15:49:42.732689+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -865,6 +886,10 @@
       "thirdplace-stockholm": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "luma-stockholm": {
+        "count": 1,
+        "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation."
       }
     },
     "index_checks": {
@@ -1459,6 +1484,50 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-18T13:42:19.946764+00:00"
+      },
+      "luma-stockholm": {
+        "checked_at": "2026-12-18T15:49:42.732689+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.",
+        "leads": [
+          {
+            "url": "https://luma.com/stockholm",
+            "checked_at": "2026-12-18T15:49:42.732689+00:00",
+            "finding": "City listing shows only December 18–19 events, but category listings contain later events."
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/arts",
+            "checked_at": "2026-12-18T15:49:46.688183+00:00",
+            "finding": "Dec 20 13:30 Good Neighbor Sip & Paint, Firel Shaao, Hagalund, SEK 200; Dec 24 14:30 Kalle Anka watching party, Raphaela Mak, Norrsken House. Individual links absent."
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/tech",
+            "checked_at": "2026-12-18T15:49:50.173898+00:00",
+            "finding": "Dec 20 11:00 Seed to System Founder Retreat by Ahmad Mudhar & Lozd, Stockholm-Arlanda; next listings Jan 12 and 13."
+          },
+          {
+            "url": "https://luma.com/stockholmdesign",
+            "checked_at": "2026-12-18T15:49:54.051569+00:00",
+            "finding": "IxDF community calendar next Designer Games Night Jan 5 and Feb 3, outside window."
+          },
+          {
+            "url": "https://luma.com/techarena2027?k=c",
+            "checked_at": "2026-12-18T15:50:08.656011+00:00",
+            "finding": "Official side-event calendar visible events begin February 2, outside window."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech"
+        ],
+        "latest_followup_at": "2026-12-18T15:49:42.732689+00:00"
       }
     }
   },
