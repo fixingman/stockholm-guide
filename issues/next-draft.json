@@ -564,6 +564,15 @@
           "https://selam.se/events/selam-stockholms-oppningshelg"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T124502Z-calendar.json"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-18T13:42:11.316911+00:00",
+        "finding": "Captured English index shows Nutcracker Dec 20–Jan 9, Folkoperan Christmas Carol through Dec 20, ArkDes gingerbread through Jan 10, and advent calendar through Dec 24. Discovery only; organizer confirmation and full date/category filtering outstanding.",
+        "candidate_urls": [
+          "https://www.visitstockholm.com/events/?passed=true"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/visit-stockholm/20261218T154932-discovery.json"
       }
     ],
     "checkpoint_receipts": {
@@ -726,6 +735,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/visit-stockholm/20261218T154932-discovery.json": {
+        "sha256": "38bfee8a164181ae2890e0dfbcc1c1c4e7a0f732f0eca8558b70e7eec212395a",
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-18T13:42:11.316911+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -798,6 +815,10 @@
       "selam-music": {
         "count": 1,
         "last_obstacle": "January calendar and separate current announcements not yet reconciled."
+      },
+      "visit-stockholm": {
+        "count": 1,
+        "last_obstacle": "Bounded English index capture, 17 additional discovered links not prefetched; Swedish and full-window filters and organizer details remain."
       }
     },
     "index_checks": {
@@ -1343,6 +1364,31 @@
           "https://selam.se/events/"
         ],
         "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
+      },
+      "visit-stockholm": {
+        "checked_at": "2026-12-18T13:42:11.316911+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://www.visitstockholm.com/events/?passed=true"
+        ],
+        "finding": "Captured English index shows Nutcracker Dec 20–Jan 9, Folkoperan Christmas Carol through Dec 20, ArkDes gingerbread through Jan 10, and advent calendar through Dec 24. Discovery only; organizer confirmation and full date/category filtering outstanding.",
+        "leads": [
+          {
+            "url": "https://www.visitstockholm.com/events/?passed=true",
+            "finding": "Index advertises date and category filters; visible highlights are not a complete filtered window.",
+            "checked_at": "2026-12-18T13:42:11.316911+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.visitstockholm.com/events/",
+          "https://www.visitstockholm.se/event/",
+          "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+          "https://www.visitstockholm.com/events/a-christmas-carol-at-folkoperan/next/",
+          "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
+          "https://www.visitstockholm.com/events/stockholms-biggest-advent-calendar-on-sodermalm/next/"
+        ],
+        "latest_followup_at": "2026-12-18T13:42:11.316911+00:00"
       }
     }
   },
