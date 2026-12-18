@@ -510,6 +510,18 @@
           "https://klubb-kaprifol.se/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/klubb-kaprifol/20261218-prefetch-review.json"
+      },
+      {
+        "source_id": "andētāg",
+        "checked_at": "2026-12-18T09:38:52.519736+00:00",
+        "finding": "Listening evenings spring programme begins January 15 outside scope. Timed exhibition and Art Yoga remain unresolved for holiday dates.",
+        "candidate_urls": [
+          "https://www.andetag.museum/en/stockholm/event-stockholm/",
+          "https://www.andetag.museum/en/stockholm/opening-hours/",
+          "https://www.andetag.museum/en/stockholm/tickets/",
+          "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/andētāg/20261218-0938-prefetch.json"
       }
     ],
     "checkpoint_receipts": {
@@ -648,6 +660,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/andētāg/20261218-0938-prefetch.json": {
+        "sha256": "928218263fc9406f57a14d02530bbc9d566d366eb28dffe0e9cabcb7921f7e24",
+        "source_id": "andētāg",
+        "checked_at": "2026-12-18T09:38:52.519736+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -708,6 +728,10 @@
       "klubb-kaprifol": {
         "count": 1,
         "last_obstacle": "No independently dated current programme; historical March listing excluded."
+      },
+      "andētāg": {
+        "count": 1,
+        "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed."
       }
     },
     "index_checks": {
@@ -1172,6 +1196,43 @@
         "leads": [],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+      },
+      "andētāg": {
+        "checked_at": "2026-12-18T09:38:52.519736+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://www.andetag.museum/en/stockholm/event-stockholm/"
+        ],
+        "finding": "Listening evenings spring programme begins January 15 outside scope. Timed exhibition and Art Yoga remain unresolved for holiday dates.",
+        "leads": [
+          {
+            "url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "finding": "Timed exhibition at Kungsgatan 39; regular 240 SEK, weekday daytime 190 SEK.",
+            "checked_at": "2026-12-18T09:38:52.519736+00:00"
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/opening-hours/",
+            "finding": "Monday closed; Tuesday–Saturday 12–20, Sunday 12–17; holiday hours explicitly delegated to booking calendar.",
+            "checked_at": "2026-12-18T09:38:35.276246+00:00"
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/tickets/",
+            "finding": "Art Yoga listed Wednesdays 17–18 at 320 SEK; selected times only, actual holiday dates not shown in captured text.",
+            "checked_at": "2026-12-18T09:38:41.079476+00:00"
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+            "finding": "First spring listening evening January 15 2027 at 20:00; all ten spring dates outside scope.",
+            "checked_at": "2026-12-18T09:38:47.015413+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.andetag.museum/en/stockholm/tickets/",
+          "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "latest_followup_at": "2026-12-18T09:38:52.519736+00:00"
       }
     }
   },

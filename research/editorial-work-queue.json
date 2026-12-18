@@ -171,6 +171,68 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T09:38:52.519736+00:00",
+          "examined_listing_pages": [
+            "https://www.andetag.museum/en/stockholm/event-stockholm/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T09:38:52.519736+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.andetag.museum/en/stockholm/event-stockholm/"
+          ],
+          "finding": "Listening evenings spring programme begins January 15 outside scope. Timed exhibition and Art Yoga remain unresolved for holiday dates.",
+          "leads": [
+            {
+              "url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+              "finding": "Timed exhibition at Kungsgatan 39; regular 240 SEK, weekday daytime 190 SEK.",
+              "checked_at": "2026-12-18T09:38:52.519736+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/opening-hours/",
+              "finding": "Monday closed; Tuesday–Saturday 12–20, Sunday 12–17; holiday hours explicitly delegated to booking calendar.",
+              "checked_at": "2026-12-18T09:38:35.276246+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/tickets/",
+              "finding": "Art Yoga listed Wednesdays 17–18 at 320 SEK; selected times only, actual holiday dates not shown in captured text.",
+              "checked_at": "2026-12-18T09:38:41.079476+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+              "finding": "First spring listening evening January 15 2027 at 20:00; all ten spring dates outside scope.",
+              "checked_at": "2026-12-18T09:38:47.015413+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "latest_followup_at": "2026-12-18T09:38:52.519736+00:00"
+        },
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 1,
+        "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -225,6 +287,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "visit-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -275,36 +352,6 @@
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -434,39 +481,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -510,6 +524,39 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "evenemangstockholm",
@@ -984,6 +1031,68 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T09:38:52.519736+00:00",
+          "examined_listing_pages": [
+            "https://www.andetag.museum/en/stockholm/event-stockholm/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T09:38:52.519736+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.andetag.museum/en/stockholm/event-stockholm/"
+          ],
+          "finding": "Listening evenings spring programme begins January 15 outside scope. Timed exhibition and Art Yoga remain unresolved for holiday dates.",
+          "leads": [
+            {
+              "url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+              "finding": "Timed exhibition at Kungsgatan 39; regular 240 SEK, weekday daytime 190 SEK.",
+              "checked_at": "2026-12-18T09:38:52.519736+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/opening-hours/",
+              "finding": "Monday closed; Tuesday–Saturday 12–20, Sunday 12–17; holiday hours explicitly delegated to booking calendar.",
+              "checked_at": "2026-12-18T09:38:35.276246+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/tickets/",
+              "finding": "Art Yoga listed Wednesdays 17–18 at 320 SEK; selected times only, actual holiday dates not shown in captured text.",
+              "checked_at": "2026-12-18T09:38:41.079476+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+              "finding": "First spring listening evening January 15 2027 at 20:00; all ten spring dates outside scope.",
+              "checked_at": "2026-12-18T09:38:47.015413+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "latest_followup_at": "2026-12-18T09:38:52.519736+00:00"
+        },
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 1,
+        "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1038,6 +1147,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "visit-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -1088,36 +1212,6 @@
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -1298,6 +1392,68 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "andētāg",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+          "discovery_urls": [
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-18T09:38:52.519736+00:00",
+            "examined_listing_pages": [
+              "https://www.andetag.museum/en/stockholm/event-stockholm/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.andetag.museum/en/stockholm/tickets/",
+              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+              "https://www.andetag.museum/en/stockholm/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-18T09:38:52.519736+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://www.andetag.museum/en/stockholm/event-stockholm/"
+            ],
+            "finding": "Listening evenings spring programme begins January 15 outside scope. Timed exhibition and Art Yoga remain unresolved for holiday dates.",
+            "leads": [
+              {
+                "url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+                "finding": "Timed exhibition at Kungsgatan 39; regular 240 SEK, weekday daytime 190 SEK.",
+                "checked_at": "2026-12-18T09:38:52.519736+00:00"
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/opening-hours/",
+                "finding": "Monday closed; Tuesday–Saturday 12–20, Sunday 12–17; holiday hours explicitly delegated to booking calendar.",
+                "checked_at": "2026-12-18T09:38:35.276246+00:00"
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/tickets/",
+                "finding": "Art Yoga listed Wednesdays 17–18 at 320 SEK; selected times only, actual holiday dates not shown in captured text.",
+                "checked_at": "2026-12-18T09:38:41.079476+00:00"
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+                "finding": "First spring listening evening January 15 2027 at 20:00; all ten spring dates outside scope.",
+                "checked_at": "2026-12-18T09:38:47.015413+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.andetag.museum/en/stockholm/tickets/",
+              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+              "https://www.andetag.museum/en/stockholm/"
+            ],
+            "latest_followup_at": "2026-12-18T09:38:52.519736+00:00"
+          },
+          "source_packet": "research/source-packets/andētāg.json",
+          "attempts": 1,
+          "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "reimersholme-hotel",
           "research_tier": "core",
           "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -1352,6 +1508,21 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "visit-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.visitstockholm.com/events/",
+          "discovery_urls": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/visit-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "dansens-hus",
           "research_tier": "core",
           "official_calendar_url": "https://dansenshus.se/",
@@ -1402,36 +1573,6 @@
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "andētāg",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-          "discovery_urls": [
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/andētāg.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "visit-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.visitstockholm.com/events/",
-          "discovery_urls": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/visit-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "fotografiska",
@@ -1563,39 +1704,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "klubb-kaprifol",
-          "research_tier": "core",
-          "official_calendar_url": "https://klubb-kaprifol.se/",
-          "discovery_urls": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "examined_listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "unresolved_relevant_leads": [],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-            "leads": [],
-            "unresolved_relevant_leads": [],
-            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-          },
-          "source_packet": "research/source-packets/klubb-kaprifol.json",
-          "attempts": 1,
-          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-          "priority_lane": "completion"
-        },
-        {
           "source_id": "mint",
           "research_tier": "core",
           "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -1639,6 +1747,39 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "klubb-kaprifol",
+          "research_tier": "core",
+          "official_calendar_url": "https://klubb-kaprifol.se/",
+          "discovery_urls": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "examined_listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "unresolved_relevant_leads": [],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+            "leads": [],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+          },
+          "source_packet": "research/source-packets/klubb-kaprifol.json",
+          "attempts": 1,
+          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+          "priority_lane": "completion"
         },
         {
           "source_id": "evenemangstockholm",
@@ -2162,6 +2303,68 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "andētāg",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
+        "discovery_urls": [
+          "https://www.andetag.museum/en/stockholm/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T09:38:52.519736+00:00",
+          "examined_listing_pages": [
+            "https://www.andetag.museum/en/stockholm/event-stockholm/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T09:38:52.519736+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.andetag.museum/en/stockholm/event-stockholm/"
+          ],
+          "finding": "Listening evenings spring programme begins January 15 outside scope. Timed exhibition and Art Yoga remain unresolved for holiday dates.",
+          "leads": [
+            {
+              "url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+              "finding": "Timed exhibition at Kungsgatan 39; regular 240 SEK, weekday daytime 190 SEK.",
+              "checked_at": "2026-12-18T09:38:52.519736+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/opening-hours/",
+              "finding": "Monday closed; Tuesday–Saturday 12–20, Sunday 12–17; holiday hours explicitly delegated to booking calendar.",
+              "checked_at": "2026-12-18T09:38:35.276246+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/tickets/",
+              "finding": "Art Yoga listed Wednesdays 17–18 at 320 SEK; selected times only, actual holiday dates not shown in captured text.",
+              "checked_at": "2026-12-18T09:38:41.079476+00:00"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+              "finding": "First spring listening evening January 15 2027 at 20:00; all ten spring dates outside scope.",
+              "checked_at": "2026-12-18T09:38:47.015413+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+            "https://www.andetag.museum/en/stockholm/"
+          ],
+          "latest_followup_at": "2026-12-18T09:38:52.519736+00:00"
+        },
+        "source_packet": "research/source-packets/andētāg.json",
+        "attempts": 1,
+        "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -2216,6 +2419,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "visit-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.visitstockholm.com/events/",
+        "discovery_urls": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/visit-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -2266,36 +2484,6 @@
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -2425,39 +2613,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -2501,6 +2656,39 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "evenemangstockholm",
@@ -2870,11 +3058,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "c1ccac07066b4bbee8b2fda9e8ad69eb550a6c8d94b9b86a080ae96a42702705",
+  "draft_sha256": "97139553b25bb06ab05b61c8eafa1cc92920181f207fab7bde7f096c379e7c66",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-18T09:37:50.603947+00:00",
+  "generated_at": "2026-12-18T09:41:10.535356+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/andētāg/20261218-0938-prefetch.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
