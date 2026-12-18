@@ -620,6 +620,18 @@
           "https://luma.com/techarena2027?k=c"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T155010-prefetch.json"
+      },
+      {
+        "source_id": "mint",
+        "checked_at": "2026-12-18T15:50:44.780976+00:00",
+        "finding": "Both programme previews list two current exhibitions; Tbilisi ends December 18, and Benefit Sale runs December 11–January 23 but explicitly closes during Christmas and New Year. English raw archive is untruncated; exact holiday closure bounds and Swedish raw archive remain to reconcile.",
+        "candidate_urls": [
+          "https://m-i-n-t.se/en/programme/",
+          "https://m-i-n-t.se/program/",
+          "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+          "https://m-i-n-t.se/benefit-sale-for-mint-2026/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/mint/20261218T155044-programme.json"
       }
     ],
     "checkpoint_receipts": {
@@ -806,6 +818,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/mint/20261218T155044-programme.json": {
+        "sha256": "c64047219c180ee659da384609d487158938dd13755d67d722bf3e703a554866",
+        "source_id": "mint",
+        "checked_at": "2026-12-18T15:50:44.780976+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -890,6 +910,10 @@
       "luma-stockholm": {
         "count": 1,
         "last_obstacle": "Rendered cards lack individual event URLs; search indexing or public host pages needed for three leads and full-window reconciliation."
+      },
+      "mint": {
+        "count": 1,
+        "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped."
       }
     },
     "index_checks": {
@@ -1528,6 +1552,33 @@
           "https://luma.com/discover/stockholm/tech"
         ],
         "latest_followup_at": "2026-12-18T15:49:42.732689+00:00"
+      },
+      "mint": {
+        "checked_at": "2026-12-18T15:50:44.780976+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://m-i-n-t.se/en/programme/",
+          "https://m-i-n-t.se/program/"
+        ],
+        "finding": "Both programme previews list two current exhibitions; Tbilisi ends December 18, and Benefit Sale runs December 11–January 23 but explicitly closes during Christmas and New Year. English raw archive is untruncated; exact holiday closure bounds and Swedish raw archive remain to reconcile.",
+        "leads": [
+          {
+            "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+            "finding": "Appointment-only exhibition ends December 18, 2026.",
+            "checked_at": "2026-12-17T10:51:54.291244+00:00"
+          },
+          {
+            "url": "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+            "finding": "Thursday–Friday 13–16 or appointment; closed during Christmas and New Year, exact closure bounds unspecified.",
+            "checked_at": "2026-12-18T15:50:56.035639+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+          "https://m-i-n-t.se/program/"
+        ],
+        "latest_followup_at": "2026-12-18T15:50:44.780976+00:00"
       }
     }
   },

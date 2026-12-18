@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-18T16:43:47.706977+00:00",
-  "draft_blob_sha": "c27edb3c5b035871f050a5a5c4cf6db6ea690a3d",
+  "generated_at": "2026-12-18T17:47:24.145116+00:00",
+  "draft_blob_sha": "37b83d3d94d80a96ce6030b0b16bcea32d92cd2f",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
   "reviewed_count": 10,
@@ -47,29 +47,6 @@
     }
   ],
   "jobs": [
-    {
-      "source_id": "mint",
-      "official_url": "https://m-i-n-t.se/en/programme/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://m-i-n-t.se/en/programme/",
-      "discovery_urls": [
-        "https://m-i-n-t.se/en/programme/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "unexamined_discovery_urls": [
-        "https://m-i-n-t.se/en/programme/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/mint/"
-    },
     {
       "source_id": "selam-music",
       "official_url": "https://selam.se/events/",
@@ -133,6 +110,29 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/"
+    },
+    {
+      "source_id": "fallan",
+      "official_url": "https://www.fallan.nu/whats-on",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.fallan.nu/whats-on",
+      "discovery_urls": [
+        "https://www.fallan.nu/whats-on"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": null,
+      "unexamined_discovery_urls": [
+        "https://www.fallan.nu/whats-on"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Inspect its official What's on calendar each week; include Fållan, BAR15 and other Distriktfem-affiliated stages only when relevant. Confirm venue-specific room, age limits, date, prices and tickets directly on each organizer event listing. Fållan REPLACES Slakthusen as a tracked venue.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/fallan/"
     }
   ],
   "publication_minimum_met": false,

@@ -309,16 +309,16 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "mint",
+        "source_id": "fallan",
         "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
+          "https://www.fallan.nu/whats-on"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
+        "source_packet": "research/source-packets/fallan.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -430,6 +430,103 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T15:50:44.780976+00:00",
+          "examined_listing_pages": [
+            "https://m-i-n-t.se/en/programme/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T15:50:44.780976+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://m-i-n-t.se/en/programme/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "finding": "Both programme previews list two current exhibitions; Tbilisi ends December 18, and Benefit Sale runs December 11–January 23 but explicitly closes during Christmas and New Year. English raw archive is untruncated; exact holiday closure bounds and Swedish raw archive remain to reconcile.",
+          "leads": [
+            {
+              "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+              "finding": "Appointment-only exhibition ends December 18, 2026.",
+              "checked_at": "2026-12-17T10:51:54.291244+00:00"
+            },
+            {
+              "url": "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+              "finding": "Thursday–Friday 13–16 or appointment; closed during Christmas and New Year, exact closure bounds unspecified.",
+              "checked_at": "2026-12-18T15:50:56.035639+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "latest_followup_at": "2026-12-18T15:50:44.780976+00:00"
+        },
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 1,
+        "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "research_tier": "core",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "selam-music",
         "research_tier": "core",
         "official_calendar_url": "https://selam.se/events/",
@@ -478,51 +575,6 @@
         "attempts": 1,
         "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -652,6 +704,37 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "tickster-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -703,52 +786,6 @@
         "attempts": 1,
         "last_obstacle": "Bounded English index capture, 17 additional discovered links not prefetched; Swedish and full-window filters and organizer details remain.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "slakthusguiden",
-        "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "tickster-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "research_tier": "core",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "klubb-kaprifol",
@@ -1268,16 +1305,16 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "mint",
+        "source_id": "fallan",
         "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
+          "https://www.fallan.nu/whats-on"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
+        "source_packet": "research/source-packets/fallan.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1634,16 +1671,16 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "mint",
+          "source_id": "fallan",
           "research_tier": "core",
-          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
           "discovery_urls": [
-            "https://m-i-n-t.se/en/programme/"
+            "https://www.fallan.nu/whats-on"
           ],
           "reason": "unreviewed",
           "resume_hint": null,
           "prior_index_check": null,
-          "source_packet": "research/source-packets/mint.json",
+          "source_packet": "research/source-packets/fallan.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1757,6 +1794,103 @@
       ],
       [
         {
+          "source_id": "mint",
+          "research_tier": "core",
+          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+          "discovery_urls": [
+            "https://m-i-n-t.se/en/programme/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-18T15:50:44.780976+00:00",
+            "examined_listing_pages": [
+              "https://m-i-n-t.se/en/programme/",
+              "https://m-i-n-t.se/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+              "https://m-i-n-t.se/program/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-18T15:50:44.780976+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://m-i-n-t.se/en/programme/",
+              "https://m-i-n-t.se/program/"
+            ],
+            "finding": "Both programme previews list two current exhibitions; Tbilisi ends December 18, and Benefit Sale runs December 11–January 23 but explicitly closes during Christmas and New Year. English raw archive is untruncated; exact holiday closure bounds and Swedish raw archive remain to reconcile.",
+            "leads": [
+              {
+                "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+                "finding": "Appointment-only exhibition ends December 18, 2026.",
+                "checked_at": "2026-12-17T10:51:54.291244+00:00"
+              },
+              {
+                "url": "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+                "finding": "Thursday–Friday 13–16 or appointment; closed during Christmas and New Year, exact closure bounds unspecified.",
+                "checked_at": "2026-12-18T15:50:56.035639+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+              "https://m-i-n-t.se/program/"
+            ],
+            "latest_followup_at": "2026-12-18T15:50:44.780976+00:00"
+          },
+          "source_packet": "research/source-packets/mint.json",
+          "attempts": 1,
+          "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "nattljud",
+          "research_tier": "core",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "evenemangstockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+          "discovery_urls": [
+            "https://www.evenemangstockholm.se/karta"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/evenemangstockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "slakthusguiden",
+          "research_tier": "core",
+          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+          "discovery_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/slakthusguiden.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "selam-music",
           "research_tier": "core",
           "official_calendar_url": "https://selam.se/events/",
@@ -1805,51 +1939,6 @@
           "attempts": 1,
           "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "fallan",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.fallan.nu/whats-on",
-          "discovery_urls": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fallan.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "nattljud",
-          "research_tier": "core",
-          "official_calendar_url": "https://nattljud.se/en",
-          "discovery_urls": [
-            "https://nattljud.se/en"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/nattljud.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "evenemangstockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-          "discovery_urls": [
-            "https://www.evenemangstockholm.se/karta"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/evenemangstockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "fotografiska",
@@ -1919,7 +2008,9 @@
           "attempts": 1,
           "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -1977,9 +2068,38 @@
           "attempts": 1,
           "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
+        {
+          "source_id": "tickster-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+          "discovery_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/tickster-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "kollektivet-livet",
+          "research_tier": "core",
+          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+          "discovery_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/kollektivet-livet.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
         {
           "source_id": "visit-stockholm",
           "research_tier": "core",
@@ -2032,52 +2152,6 @@
           "attempts": 1,
           "last_obstacle": "Bounded English index capture, 17 additional discovered links not prefetched; Swedish and full-window filters and organizer details remain.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "slakthusguiden",
-          "research_tier": "core",
-          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-          "discovery_urls": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/slakthusguiden.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "tickster-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-          "discovery_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/tickster-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "kollektivet-livet",
-          "research_tier": "core",
-          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-          "discovery_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/kollektivet-livet.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "klubb-kaprifol",
@@ -2642,16 +2716,16 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "mint",
+        "source_id": "fallan",
         "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
         "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
+          "https://www.fallan.nu/whats-on"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
+        "source_packet": "research/source-packets/fallan.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2763,6 +2837,103 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T15:50:44.780976+00:00",
+          "examined_listing_pages": [
+            "https://m-i-n-t.se/en/programme/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T15:50:44.780976+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://m-i-n-t.se/en/programme/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "finding": "Both programme previews list two current exhibitions; Tbilisi ends December 18, and Benefit Sale runs December 11–January 23 but explicitly closes during Christmas and New Year. English raw archive is untruncated; exact holiday closure bounds and Swedish raw archive remain to reconcile.",
+          "leads": [
+            {
+              "url": "https://m-i-n-t.se/en/guram-tsibakhashvili-2/",
+              "finding": "Appointment-only exhibition ends December 18, 2026.",
+              "checked_at": "2026-12-17T10:51:54.291244+00:00"
+            },
+            {
+              "url": "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+              "finding": "Thursday–Friday 13–16 or appointment; closed during Christmas and New Year, exact closure bounds unspecified.",
+              "checked_at": "2026-12-18T15:50:56.035639+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://m-i-n-t.se/benefit-sale-for-mint-2026/",
+            "https://m-i-n-t.se/program/"
+          ],
+          "latest_followup_at": "2026-12-18T15:50:44.780976+00:00"
+        },
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 1,
+        "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "evenemangstockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "discovery_urls": [
+          "https://www.evenemangstockholm.se/karta"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "slakthusguiden",
+        "research_tier": "core",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "selam-music",
         "research_tier": "core",
         "official_calendar_url": "https://selam.se/events/",
@@ -2811,51 +2982,6 @@
         "attempts": 1,
         "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "evenemangstockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
-        "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/evenemangstockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -2985,6 +3111,37 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "tickster-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -3036,52 +3193,6 @@
         "attempts": 1,
         "last_obstacle": "Bounded English index capture, 17 additional discovered links not prefetched; Swedish and full-window filters and organizer details remain.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "slakthusguiden",
-        "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "tickster-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "research_tier": "core",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "klubb-kaprifol",
@@ -3360,12 +3471,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "008e9cf6ef48d142f36a838fdc57bbe80b965f121f6b5035c856d4a7569b40cb",
+  "draft_sha256": "129c66f6269dcf123b089bd2ec5e29b8073624040d1b6855fa3202afcb4cdfba",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-18T16:43:47.706977+00:00",
+  "generated_at": "2026-12-18T17:47:24.145116+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261218T155010-prefetch.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/mint/20261218T155044-programme.json"
     ],
     "rejected": [],
     "normalized": [],
