@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-18T14:50:21.399346+00:00",
-  "draft_blob_sha": "139be2a2a6fd82b32dcf53f2b4ac1c84116d06e3",
+  "generated_at": "2026-12-18T15:49:00.684256+00:00",
+  "draft_blob_sha": "f8ffff2ede4fd9787f324f025e4b8b1b9ca771f1",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
-  "reviewed_count": 9,
+  "reviewed_count": 10,
   "registered_count": 43,
-  "pending_count": 34,
-  "actionable_count": 34,
+  "pending_count": 33,
+  "actionable_count": 33,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -48,32 +48,38 @@
   ],
   "jobs": [
     {
-      "source_id": "thirdplace-stockholm",
-      "official_url": "https://luma.com/ThirdPlaceSTHLM",
+      "source_id": "luma-stockholm",
+      "official_url": "https://luma.com/stockholm",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://luma.com/ThirdPlaceSTHLM",
+      "first_page_url": "https://luma.com/stockholm",
       "discovery_urls": [
-        "https://luma.com/ThirdPlaceSTHLM"
+        "https://luma.com/stockholm",
+        "https://luma.com/discover/stockholm/arts",
+        "https://luma.com/discover/stockholm/tech",
+        "https://luma.com/stockholmdesign"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": {
-        "bundle_bytes": 15879,
-        "captured_pages": 3,
-        "oldest_observed_at": "2026-12-18T13:42:19.946764+00:00",
+        "bundle_bytes": 27681,
+        "captured_pages": 8,
+        "oldest_observed_at": "2026-12-18T09:43:49.041866+00:00",
         "note": "Compact captured page set; editorial inspection required. No source or event verified."
       },
       "unexamined_discovery_urls": [
-        "https://luma.com/ThirdPlaceSTHLM"
+        "https://luma.com/stockholm",
+        "https://luma.com/discover/stockholm/arts",
+        "https://luma.com/discover/stockholm/tech",
+        "https://luma.com/stockholmdesign"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Scan organizer's own public Luma calendar and individual current events, including hands-on croquis and participatory art. The actual individual Luma page may be organizer-original; verify date, venue, costs and registration, and never infer member-only attendance. Deduplicate with city-level Luma aggregator.",
+      "editorial_instructions": "Public Stockholm city and category pages are readable without signing in. Scan event leads in creative, social, arts, design and tech categories; inspect PUBLIC individual event pages for host identity, full date, venue, price and booking status. Some events are private/member-only, have approval/waitlist or hide exact address: DO NOT attempt login, bypass access restrictions or claim private inventory/confirmed attendance. Report gated/uncertain details; prioritize novelty over routine networking. Direct Luma event page can be the original host page when host actually organizes on Luma; otherwise follow through to official organizer. CAUTION: raw HTML-anchor extraction of Luma public city/category pages can reveal few event links despite many event cards; use a rendered public browser or search indexing to discover event details, including organizer-specific Luma calendars, rather than treating a low anchor count as no upcoming events.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/thirdplace-stockholm/"
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/"
     },
     {
       "source_id": "andētāg",
@@ -130,7 +136,7 @@
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 21,
+  "reviews_to_milestone": 20,
   "research_stage": "REVIEW",
   "target_reviewed_count": 43,
   "pool_audit_ok": true,

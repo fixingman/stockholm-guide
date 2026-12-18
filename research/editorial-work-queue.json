@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 21,
+    "reviews_to_milestone": 20,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 9,
+    "reviewed_count": 10,
     "blocked_count": 0,
-    "pending_count": 34,
+    "pending_count": 33,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -61,7 +61,8 @@
       "sound-of-stockholm",
       "index",
       "lumen-project",
-      "cyklopen"
+      "cyklopen",
+      "thirdplace-stockholm"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -887,21 +888,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "thirdplace-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2160,21 +2146,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "thirdplace-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-          "discovery_urls": [
-            "https://luma.com/ThirdPlaceSTHLM"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/thirdplace-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "startskott-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -2188,9 +2159,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -2205,7 +2174,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -2253,7 +2224,7 @@
         }
       ]
     ],
-    "actionable_count": 34,
+    "actionable_count": 33,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
@@ -2288,7 +2259,6 @@
       "moderna-museet-stockholm",
       "arkdes-events",
       "cinemateket-stockholm",
-      "thirdplace-stockholm",
       "startskott-stockholm"
     ],
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
@@ -3120,21 +3090,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "thirdplace-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://luma.com/ThirdPlaceSTHLM",
-        "discovery_urls": [
-          "https://luma.com/ThirdPlaceSTHLM"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/thirdplace-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "startskott-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -3213,12 +3168,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "712a08262a6dccb0aed2b1f32a283bb2e6e2db342019cbfc076111ccc07c47c1",
+  "draft_sha256": "d2f30fe14f942b1c42e95d4278356d79496177a6bfcce4942a840ad207967f35",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-18T14:50:21.399346+00:00",
+  "generated_at": "2026-12-18T15:49:00.684256+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/visit-stockholm/20261218T154932-discovery.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/thirdplace-stockholm/20261218T134219-full-window.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -3226,6 +3181,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-18T12:43:41.733389+00:00",
+  "closure_since": "2026-12-18T15:49:00.684256+00:00",
   "stalled": false
 }

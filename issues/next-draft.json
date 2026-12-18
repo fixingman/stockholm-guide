@@ -315,6 +315,30 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Complete untruncated official calendar explicitly states no scheduled events matching its criteria; no pagination controls, support links or event detail links; archive month list ends November 2026. No advertised events in the target window. Matching bundle de739e42bbbe3560e8fc69c9d21de801ac965658; original timestamp preserved."
         }
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-18T13:42:19.946764+00:00",
+        "checked_urls": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://luma.com/ThirdPlaceSTHLM/map?k=c"
+        ],
+        "candidate_urls": [],
+        "finding": "Organizer calendar explicitly says No Upcoming Events; latest past event December 3, Thursday salon. Organizer map likewise lists only past events, latest December 3, followed by November and earlier. No in-window event or upcoming candidate link; no pagination controls on either complete visible listing. Global Luma discovery navigation is not an organizer programme.",
+        "reviewer": "editorial-worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://luma.com/ThirdPlaceSTHLM",
+            "https://luma.com/ThirdPlaceSTHLM/map?k=c"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Organizer calendar explicitly says No Upcoming Events; latest past event December 3, Thursday salon. Organizer map likewise lists only past events, latest December 3, followed by November and earlier. No in-window event or upcoming candidate link; no pagination controls on either complete visible listing. Global Luma discovery navigation is not an organizer programme. Matching bundle 8ae2847cbc5f91e21019f87d7a8347ec532a623d; original observation times preserved."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -573,6 +597,16 @@
           "https://www.visitstockholm.com/events/?passed=true"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/visit-stockholm/20261218T154932-discovery.json"
+      },
+      {
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-18T13:42:19.946764+00:00",
+        "finding": "Organizer calendar explicitly says No Upcoming Events; latest past event December 3, Thursday salon. Organizer map likewise lists only past events, latest December 3, followed by November and earlier. No in-window event or upcoming candidate link; no pagination controls on either complete visible listing. Global Luma discovery navigation is not an organizer programme.",
+        "candidate_urls": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://luma.com/ThirdPlaceSTHLM/map?k=c"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/thirdplace-stockholm/20261218T134219-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -743,6 +777,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/thirdplace-stockholm/20261218T134219-full-window.json": {
+        "sha256": "da5c8c13dbac7d430f97f3912c5532a737544120e8533addbc50e5ee1354cc2e",
+        "source_id": "thirdplace-stockholm",
+        "checked_at": "2026-12-18T13:42:19.946764+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -819,6 +861,10 @@
       "visit-stockholm": {
         "count": 1,
         "last_obstacle": "Bounded English index capture, 17 additional discovered links not prefetched; Swedish and full-window filters and organizer details remain."
+      },
+      "thirdplace-stockholm": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -1389,6 +1435,30 @@
           "https://www.visitstockholm.com/events/stockholms-biggest-advent-calendar-on-sodermalm/next/"
         ],
         "latest_followup_at": "2026-12-18T13:42:11.316911+00:00"
+      },
+      "thirdplace-stockholm": {
+        "checked_at": "2026-12-18T13:42:19.946764+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://luma.com/ThirdPlaceSTHLM",
+          "https://luma.com/ThirdPlaceSTHLM/map?k=c"
+        ],
+        "finding": "Organizer calendar explicitly says No Upcoming Events; latest past event December 3, Thursday salon. Organizer map likewise lists only past events, latest December 3, followed by November and earlier. No in-window event or upcoming candidate link; no pagination controls on either complete visible listing. Global Luma discovery navigation is not an organizer programme.",
+        "leads": [
+          {
+            "url": "https://luma.com/ThirdPlaceSTHLM",
+            "finding": "No Upcoming Events; latest past salon December 3.",
+            "checked_at": "2026-12-18T13:42:19.946764+00:00"
+          },
+          {
+            "url": "https://luma.com/ThirdPlaceSTHLM/map?k=c",
+            "finding": "All Events map shows Past only, December 3 followed by November and earlier.",
+            "checked_at": "2026-12-18T13:42:26.817014+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-18T13:42:19.946764+00:00"
       }
     }
   },
