@@ -355,6 +355,56 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "examined_listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events"
+          ],
+          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
+          "leads": [
+            {
+              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+              "checked_at": "2026-12-18T12:45:12.124186+00:00",
+              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+            },
+            {
+              "url": "https://selam.se/eng/events",
+              "checked_at": "2026-12-18T12:45:07.565957+00:00",
+              "finding": "December calendar empty; only March opening weekend listed."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
+        },
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 1,
+        "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -424,6 +474,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -480,51 +575,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mint",
-        "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-        "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "klubb-kaprifol",
@@ -709,21 +759,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/varmeverket.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "selam-music",
-        "research_tier": "core",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/selam-music.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1200,72 +1235,53 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fotografiska",
+        "source_id": "selam-music",
         "research_tier": "core",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "official_calendar_url": "https://selam.se/events/",
         "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
+          "https://selam.se/events/"
         ],
         "reason": "partial review",
         "resume_hint": {
-          "checked_at": "2026-12-17T08:51:19.329486+00:00",
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
           "examined_listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://stockholm.fotografiska.com/sv/events"
+            "https://selam.se/events/",
+            "https://selam.se/eng/events"
           ],
           "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
-            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
-            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
-            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
-            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy"
+            "https://selam.se/events/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
         "prior_index_check": {
-          "checked_at": "2026-12-17T08:51:19.329486+00:00",
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
           "window_start": "2026-12-20",
           "window_end": "2027-01-02",
           "listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://stockholm.fotografiska.com/sv/events"
+            "https://selam.se/events/",
+            "https://selam.se/eng/events"
           ],
-          "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
+          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
           "leads": [
             {
-              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-              "checked_at": "2026-12-17T08:51:44.351705+00:00",
-              "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
+              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+              "checked_at": "2026-12-18T12:45:12.124186+00:00",
+              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+            },
+            {
+              "url": "https://selam.se/eng/events",
+              "checked_at": "2026-12-18T12:45:07.565957+00:00",
+              "finding": "December calendar empty; only March opening weekend listed."
             }
           ],
           "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
-            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
-            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
-            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
-            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy"
+            "https://selam.se/events/"
           ],
-          "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
+          "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
         },
-        "source_packet": "research/source-packets/fotografiska.json",
+        "source_packet": "research/source-packets/selam-music.json",
         "attempts": 1,
-        "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
+        "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
         "priority_lane": "completion"
       }
     ],
@@ -1561,6 +1577,58 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "selam-music",
+          "research_tier": "core",
+          "official_calendar_url": "https://selam.se/events/",
+          "discovery_urls": [
+            "https://selam.se/events/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-18T12:45:02.395194+00:00",
+            "examined_listing_pages": [
+              "https://selam.se/events/",
+              "https://selam.se/eng/events"
+            ],
+            "unresolved_relevant_leads": [
+              "https://selam.se/events/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-18T12:45:02.395194+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://selam.se/events/",
+              "https://selam.se/eng/events"
+            ],
+            "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
+            "leads": [
+              {
+                "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+                "checked_at": "2026-12-18T12:45:12.124186+00:00",
+                "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+              },
+              {
+                "url": "https://selam.se/eng/events",
+                "checked_at": "2026-12-18T12:45:07.565957+00:00",
+                "finding": "December calendar empty; only March opening weekend listed."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://selam.se/events/"
+            ],
+            "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
+          },
+          "source_packet": "research/source-packets/selam-music.json",
+          "attempts": 1,
+          "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
+          "priority_lane": "completion"
+        }
+      ],
+      [
+        {
           "source_id": "fotografiska",
           "research_tier": "core",
           "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -1628,9 +1696,52 @@
           "attempts": 1,
           "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
+        {
+          "source_id": "mint",
+          "research_tier": "core",
+          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+          "discovery_urls": [
+            "https://m-i-n-t.se/en/programme/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/mint.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fallan",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
+          "discovery_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fallan.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "nattljud",
+          "research_tier": "core",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -1690,51 +1801,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "mint",
-          "research_tier": "core",
-          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-          "discovery_urls": [
-            "https://m-i-n-t.se/en/programme/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/mint.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "fallan",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.fallan.nu/whats-on",
-          "discovery_urls": [
-            "https://www.fallan.nu/whats-on"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fallan.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "nattljud",
-          "research_tier": "core",
-          "official_calendar_url": "https://nattljud.se/en",
-          "discovery_urls": [
-            "https://nattljud.se/en"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/nattljud.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1766,7 +1832,9 @@
           "attempts": 1,
           "last_obstacle": "No independently dated current programme; historical March listing excluded.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
@@ -1781,9 +1849,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "slakthusguiden",
           "research_tier": "core",
@@ -1862,7 +1928,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "bio-fagel-bla",
           "research_tier": "core",
@@ -1877,9 +1945,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "the-well-zone",
           "research_tier": "core",
@@ -1921,21 +1987,6 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/varmeverket.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "selam-music",
-          "research_tier": "core",
-          "official_calendar_url": "https://selam.se/events/",
-          "discovery_urls": [
-            "https://selam.se/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/selam-music.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -2456,6 +2507,56 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "examined_listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-18T12:45:02.395194+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events"
+          ],
+          "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
+          "leads": [
+            {
+              "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+              "checked_at": "2026-12-18T12:45:12.124186+00:00",
+              "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+            },
+            {
+              "url": "https://selam.se/eng/events",
+              "checked_at": "2026-12-18T12:45:07.565957+00:00",
+              "finding": "December calendar empty; only March opening weekend listed."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://selam.se/events/"
+          ],
+          "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
+        },
+        "source_packet": "research/source-packets/selam-music.json",
+        "attempts": 1,
+        "last_obstacle": "January calendar and separate current announcements not yet reconciled.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -2525,6 +2626,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -2581,51 +2727,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "mint",
-        "research_tier": "core",
-        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
-        "discovery_urls": [
-          "https://m-i-n-t.se/en/programme/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "fallan",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fallan.nu/whats-on",
-        "discovery_urls": [
-          "https://www.fallan.nu/whats-on"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fallan.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "klubb-kaprifol",
@@ -2815,21 +2916,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "selam-music",
-        "research_tier": "core",
-        "official_calendar_url": "https://selam.se/events/",
-        "discovery_urls": [
-          "https://selam.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/selam-music.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "ronnells-antikvariat",
         "research_tier": "core",
         "official_calendar_url": "https://ronnells.se/?post_type=events",
@@ -3013,12 +3099,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "ffa778b76d07f8bfa3050919afa58db082636afe25f610624c4dd2e28795d3e9",
+  "draft_sha256": "7c329a2045234082f199d1998124722ce7115f990a69321e1cb74ad0efb72b36",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-18T12:43:41.733389+00:00",
+  "generated_at": "2026-12-18T13:40:57.616558+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/cyklopen/20261218T113840-full-window.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T124502Z-calendar.json"
     ],
     "rejected": [],
     "normalized": [],

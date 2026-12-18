@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-18T12:43:41.733389+00:00",
-  "draft_blob_sha": "b67bcf68ad7a284475746ba366d07fb6cdb56f1b",
+  "generated_at": "2026-12-18T13:40:57.616558+00:00",
+  "draft_blob_sha": "968abdd161ccc0019524a85b7eae8d68e15dee41",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
   "reviewed_count": 9,
@@ -48,32 +48,55 @@
   ],
   "jobs": [
     {
-      "source_id": "selam-music",
-      "official_url": "https://selam.se/events/",
+      "source_id": "visit-stockholm",
+      "official_url": "https://www.visitstockholm.com/events/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://selam.se/events/",
+      "first_page_url": "https://www.visitstockholm.com/events/",
       "discovery_urls": [
-        "https://selam.se/events/"
+        "https://www.visitstockholm.com/events/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": null,
+      "unexamined_discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/visit-stockholm/"
+    },
+    {
+      "source_id": "thirdplace-stockholm",
+      "official_url": "https://luma.com/ThirdPlaceSTHLM",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://luma.com/ThirdPlaceSTHLM",
+      "discovery_urls": [
+        "https://luma.com/ThirdPlaceSTHLM"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": {
-        "bundle_bytes": 12631,
-        "captured_pages": 4,
-        "oldest_observed_at": "2026-12-17T23:21:39.818140+00:00",
+        "bundle_bytes": 16515,
+        "captured_pages": 3,
+        "oldest_observed_at": "2026-12-17T23:26:17.884436+00:00",
         "note": "Compact captured page set; editorial inspection required. No source or event verified."
       },
       "unexamined_discovery_urls": [
-        "https://selam.se/events/"
+        "https://luma.com/ThirdPlaceSTHLM"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Check Selam's official event calendar and current announcements on both Saturday preparation and Sunday discovery. Prioritize confirmed Stockholm-area dates and newly announced Selam Stockholm / Marievik performances; note significant future dates beyond the 14-day issue window as advance-booking leads when editorially useful. Selam produces events in other cities and abroad: verify the actual city and venue of each listing, and exclude non-Stockholm performances from the Stockholm edition unless explicitly relevant. Verify year, time, lineup, pricing, ticket status and actual organizer/venue listing, especially when an old event remains indexed. Cross-check partner venue calendars, deduplicate overlap with other sources and avoid treating a festival announcement without a confirmed date as a current bookable event. Select for musical and cultural distinctiveness, not routine concert volume.",
+      "editorial_instructions": "Scan organizer's own public Luma calendar and individual current events, including hands-on croquis and participatory art. The actual individual Luma page may be organizer-original; verify date, venue, costs and registration, and never infer member-only attendance. Deduplicate with city-level Luma aggregator.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/"
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/thirdplace-stockholm/"
     },
     {
       "source_id": "andētāg",
@@ -101,29 +124,6 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/andētāg/"
-    },
-    {
-      "source_id": "visit-stockholm",
-      "official_url": "https://www.visitstockholm.com/events/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.visitstockholm.com/events/",
-      "discovery_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "unexamined_discovery_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/visit-stockholm/"
     }
   ],
   "publication_minimum_met": false,

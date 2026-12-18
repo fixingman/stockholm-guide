@@ -553,6 +553,17 @@
           "https://cyklopen.se/kalender/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/cyklopen/20261218T113840-full-window.json"
+      },
+      {
+        "source_id": "selam-music",
+        "checked_at": "2026-12-18T12:45:02.395194+00:00",
+        "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
+        "candidate_urls": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events",
+          "https://selam.se/events/selam-stockholms-oppningshelg"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T124502Z-calendar.json"
       }
     ],
     "checkpoint_receipts": {
@@ -707,6 +718,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T124502Z-calendar.json": {
+        "sha256": "c35d31ee3a4bfbd8507e2acf7d97148d051fb711458f8c02081a007bcf9ceb4d",
+        "source_id": "selam-music",
+        "checked_at": "2026-12-18T12:45:02.395194+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -775,6 +794,10 @@
       "cyklopen": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "selam-music": {
+        "count": 1,
+        "last_obstacle": "January calendar and separate current announcements not yet reconciled."
       }
     },
     "index_checks": {
@@ -1294,6 +1317,32 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-18T11:38:40.871744+00:00"
+      },
+      "selam-music": {
+        "checked_at": "2026-12-18T12:45:02.395194+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events"
+        ],
+        "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.",
+        "leads": [
+          {
+            "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+            "checked_at": "2026-12-18T12:45:12.124186+00:00",
+            "finding": "Advance lead: March 5–7 2027 opening weekend in Marievik, Cuban salsa, Ethiopian jazz, house-gospel and Somali funk; tickets advertised via new venue website, stock and price not checked."
+          },
+          {
+            "url": "https://selam.se/eng/events",
+            "checked_at": "2026-12-18T12:45:07.565957+00:00",
+            "finding": "December calendar empty; only March opening weekend listed."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://selam.se/events/"
+        ],
+        "latest_followup_at": "2026-12-18T12:45:02.395194+00:00"
       }
     }
   },
