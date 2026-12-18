@@ -656,6 +656,16 @@
           "https://selam.se/venues/selam-stockholm-i-marievik/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261218T184736-marievik-followup.json"
+      },
+      {
+        "source_id": "fallan",
+        "checked_at": "2026-12-18T15:51:17.922795+00:00",
+        "finding": "Complete visible chronological all-category calendar begins December 31 with NYE Fest and next event January 22; subsequent dates extend to September. Only NYE Fest intersects the window. Official detail confirms Distriktfem, 22:00–05:00, 20+, Hallgränd 19. Official ticket checkout inaccessible in public retrieval; current price and stock not established.",
+        "candidate_urls": [
+          "https://www.fallan.nu/whats-on",
+          "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/fallan/20261218T155117-nye-review.json"
       }
     ],
     "checkpoint_receipts": {
@@ -866,6 +876,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/fallan/20261218T155117-nye-review.json": {
+        "sha256": "aec693a7fb8aa4f0b2031c00f275393ca0c5e8e89a90b395df5fb5056827027a",
+        "source_id": "fallan",
+        "checked_at": "2026-12-18T15:51:17.922795+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -954,6 +972,10 @@
       "mint": {
         "count": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped."
+      },
+      "fallan": {
+        "count": 1,
+        "last_obstacle": "Official ticket checkout inaccessible via web retrieval; third-party price ranges conflict and current stock unverified."
       }
     },
     "index_checks": {
@@ -1651,6 +1673,26 @@
           "https://m-i-n-t.se/program/"
         ],
         "latest_followup_at": "2026-12-18T15:50:44.780976+00:00"
+      },
+      "fallan": {
+        "checked_at": "2026-12-18T15:51:17.922795+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "finding": "Complete visible chronological all-category calendar begins December 31 with NYE Fest and next event January 22; subsequent dates extend to September. Only NYE Fest intersects the window. Official detail confirms Distriktfem, 22:00–05:00, 20+, Hallgränd 19. Official ticket checkout inaccessible in public retrieval; current price and stock not established.",
+        "leads": [
+          {
+            "url": "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick",
+            "checked_at": "2026-12-18T15:51:20.992443+00:00",
+            "finding": "Three underground collectives 6FEMNOLL, Blockula and Augenblick host a multi-floor New Year event at Distriktfem, December 31 22:00 to January 1 05:00, age 20+. Tickets advertised; price not stated on venue page."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://secure.tickster.com/sv/dn0e45kuvz7jgth/products"
+        ],
+        "latest_followup_at": "2026-12-18T15:51:17.922795+00:00"
       }
     }
   },

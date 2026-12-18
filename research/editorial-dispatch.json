@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-18T18:48:37.549599+00:00",
-  "draft_blob_sha": "f366982e21c8d4229ee22c42ef02448a1f9d9700",
+  "generated_at": "2026-12-18T19:49:42.067696+00:00",
+  "draft_blob_sha": "df46f6de0c2d482a03d388452a89e7608294122f",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
   "reviewed_count": 10,
@@ -48,29 +48,6 @@
   ],
   "jobs": [
     {
-      "source_id": "fallan",
-      "official_url": "https://www.fallan.nu/whats-on",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.fallan.nu/whats-on",
-      "discovery_urls": [
-        "https://www.fallan.nu/whats-on"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "unexamined_discovery_urls": [
-        "https://www.fallan.nu/whats-on"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Inspect its official What's on calendar each week; include Fållan, BAR15 and other Distriktfem-affiliated stages only when relevant. Confirm venue-specific room, age limits, date, prices and tickets directly on each organizer event listing. Fållan REPLACES Slakthusen as a tracked venue.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/fallan/"
-    },
-    {
       "source_id": "selam-music",
       "official_url": "https://selam.se/events/",
       "job_type": "research",
@@ -84,7 +61,7 @@
       "public_evidence_hint": {
         "bundle_bytes": 12631,
         "captured_pages": 4,
-        "oldest_observed_at": "2026-12-18T12:45:02.395194+00:00",
+        "oldest_observed_at": "2026-12-18T18:49:51.715116+00:00",
         "note": "Compact captured page set; editorial inspection required. No source or event verified."
       },
       "unexamined_discovery_urls": [],
@@ -124,6 +101,29 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
       "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/andētāg/"
+    },
+    {
+      "source_id": "nattljud",
+      "official_url": "https://nattljud.se/en",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://nattljud.se/en",
+      "discovery_urls": [
+        "https://nattljud.se/en"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": null,
+      "unexamined_discovery_urls": [
+        "https://nattljud.se/en"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Discovery only: find lesser-known candidate events and organizer calendars, then click through and independently verify on the ORIGINAL organizer's official event page or ticket seller for times, venue, price, booking and photographs. Never treat aggregator listings as definitive live availability or image identity proof; deduplicate against other discovery sources. Check the two exact date-slice listing attempts in the evidence bundle. The default listing has a result cap; compare the actual site count, unique event links and date span. Do not equate 200 displayed results or a date query with exhaustive coverage. Resolve remaining relevant organizer leads.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research.",
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/nattljud/"
     }
   ],
   "publication_minimum_met": false,
