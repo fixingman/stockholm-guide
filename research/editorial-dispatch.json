@@ -5,14 +5,14 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-18T11:38:00.699050+00:00",
-  "draft_blob_sha": "f1ec2aadd5e09ea8f1aba1fb3ae14a6bdcf6ea90",
+  "generated_at": "2026-12-18T12:43:41.733389+00:00",
+  "draft_blob_sha": "b67bcf68ad7a284475746ba366d07fb6cdb56f1b",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
-  "reviewed_count": 8,
+  "reviewed_count": 9,
   "registered_count": 43,
-  "pending_count": 35,
-  "actionable_count": 35,
+  "pending_count": 34,
+  "actionable_count": 34,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -48,32 +48,32 @@
   ],
   "jobs": [
     {
-      "source_id": "cyklopen",
-      "official_url": "https://cyklopen.se/kalender/",
+      "source_id": "selam-music",
+      "official_url": "https://selam.se/events/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://cyklopen.se/kalender/",
+      "first_page_url": "https://selam.se/events/",
       "discovery_urls": [
-        "https://cyklopen.se/kalender/"
+        "https://selam.se/events/"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": {
-        "bundle_bytes": 5747,
-        "captured_pages": 1,
-        "oldest_observed_at": "2026-12-17T23:21:57.741365+00:00",
+        "bundle_bytes": 12631,
+        "captured_pages": 4,
+        "oldest_observed_at": "2026-12-17T23:21:39.818140+00:00",
         "note": "Compact captured page set; editorial inspection required. No source or event verified."
       },
       "unexamined_discovery_urls": [
-        "https://cyklopen.se/kalender/"
+        "https://selam.se/events/"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Check Cyklopen's public calendar for dated Stockholm events, especially open studio, upcycling and interdisciplinary performances. Distinguish routine recurring sessions from special one-offs, choose by real engagement value, check latest dates and practical accessibility, and link the original event page.",
+      "editorial_instructions": "Check Selam's official event calendar and current announcements on both Saturday preparation and Sunday discovery. Prioritize confirmed Stockholm-area dates and newly announced Selam Stockholm / Marievik performances; note significant future dates beyond the 14-day issue window as advance-booking leads when editorially useful. Selam produces events in other cities and abroad: verify the actual city and venue of each listing, and exclude non-Stockholm performances from the Stockholm edition unless explicitly relevant. Verify year, time, lineup, pricing, ticket status and actual organizer/venue listing, especially when an old event remains indexed. Cross-check partner venue calendars, deduplicate overlap with other sources and avoid treating a festival announcement without a confirmed date as a current bookable event. Select for musical and cultural distinctiveness, not routine concert volume.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/cyklopen/"
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/"
     },
     {
       "source_id": "andētāg",
@@ -130,7 +130,7 @@
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 22,
+  "reviews_to_milestone": 21,
   "research_stage": "REVIEW",
   "target_reviewed_count": 43,
   "pool_audit_ok": true,

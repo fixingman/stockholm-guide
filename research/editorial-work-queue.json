@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 22,
+    "reviews_to_milestone": 21,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 8,
+    "reviewed_count": 9,
     "blocked_count": 0,
-    "pending_count": 35,
+    "pending_count": 34,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -60,7 +60,8 @@
       "fargfabriken",
       "sound-of-stockholm",
       "index",
-      "lumen-project"
+      "lumen-project",
+      "cyklopen"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -723,21 +724,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/selam-music.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "cyklopen",
-        "research_tier": "core",
-        "official_calendar_url": "https://cyklopen.se/kalender/",
-        "discovery_urls": [
-          "https://cyklopen.se/kalender/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cyklopen.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1955,21 +1941,6 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "cyklopen",
-          "research_tier": "core",
-          "official_calendar_url": "https://cyklopen.se/kalender/",
-          "discovery_urls": [
-            "https://cyklopen.se/kalender/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/cyklopen.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "ronnells-antikvariat",
           "research_tier": "core",
           "official_calendar_url": "https://ronnells.se/?post_type=events",
@@ -1983,9 +1954,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "filmform",
           "research_tier": "core",
@@ -2000,7 +1969,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "frim-stockholm",
           "research_tier": "core",
@@ -2075,9 +2046,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "startskott-stockholm",
           "research_tier": "core",
@@ -2092,7 +2061,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -2155,7 +2126,7 @@
         }
       ]
     ],
-    "actionable_count": 35,
+    "actionable_count": 34,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
@@ -2184,7 +2155,6 @@
       "varmeverket",
       "klubb-kaprifol",
       "selam-music",
-      "cyklopen",
       "ronnells-antikvariat",
       "filmform",
       "frim-stockholm",
@@ -2860,21 +2830,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "cyklopen",
-        "research_tier": "core",
-        "official_calendar_url": "https://cyklopen.se/kalender/",
-        "discovery_urls": [
-          "https://cyklopen.se/kalender/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cyklopen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "ronnells-antikvariat",
         "research_tier": "core",
         "official_calendar_url": "https://ronnells.se/?post_type=events",
@@ -3058,17 +3013,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "97139553b25bb06ab05b61c8eafa1cc92920181f207fab7bde7f096c379e7c66",
+  "draft_sha256": "ffa778b76d07f8bfa3050919afa58db082636afe25f610624c4dd2e28795d3e9",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-18T11:38:00.699050+00:00",
+  "generated_at": "2026-12-18T12:43:41.733389+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/cyklopen/20261218T113840-full-window.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
-  "closure_stalled": true,
-  "closure_since": "2026-12-17T23:41:18.548066+00:00",
+  "closure_stalled": false,
+  "closure_since": "2026-12-18T12:43:41.733389+00:00",
   "stalled": false
 }

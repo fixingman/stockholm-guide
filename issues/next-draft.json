@@ -293,6 +293,28 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Actual complete untruncated official events listing, no pagination controls, all 33 cards reconciled by visible year groups; all four 2026/2027 detail pages inspected with explicit dates. 29 archive cards are prior-year individual events, not ongoing exhibitions; no relevant unreviewed dates. Matching-scope bundle blob 8f814532610d6c6b69088e5cfc33089fed809359; original observation timestamps retained. This is a Friday review, not the required weekend recheck."
         }
+      },
+      {
+        "source_id": "cyklopen",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-18T11:38:40.871744+00:00",
+        "checked_urls": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "candidate_urls": [],
+        "finding": "Complete untruncated official calendar explicitly states no scheduled events matching its criteria; no pagination controls, support links or event detail links; archive month list ends November 2026. No advertised events in the target window.",
+        "reviewer": "editorial-worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://cyklopen.se/kalender/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Complete untruncated official calendar explicitly states no scheduled events matching its criteria; no pagination controls, support links or event detail links; archive month list ends November 2026. No advertised events in the target window. Matching bundle de739e42bbbe3560e8fc69c9d21de801ac965658; original timestamp preserved."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -522,6 +544,15 @@
           "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/andētāg/20261218-0938-prefetch.json"
+      },
+      {
+        "source_id": "cyklopen",
+        "checked_at": "2026-12-18T11:38:40.871744+00:00",
+        "finding": "Complete untruncated official calendar explicitly states no scheduled events matching its criteria; no pagination controls, support links or event detail links; archive month list ends November 2026. No advertised events in the target window.",
+        "candidate_urls": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/cyklopen/20261218T113840-full-window.json"
       }
     ],
     "checkpoint_receipts": {
@@ -668,6 +699,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/cyklopen/20261218T113840-full-window.json": {
+        "sha256": "5f7f0d0b5a02e508c9af0fd677f71522712335b0ce0f197a30dc67f39ee4529e",
+        "source_id": "cyklopen",
+        "checked_at": "2026-12-18T11:38:40.871744+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -732,6 +771,10 @@
       "andētāg": {
         "count": 1,
         "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed."
+      },
+      "cyklopen": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -1233,6 +1276,24 @@
           "https://www.andetag.museum/en/stockholm/"
         ],
         "latest_followup_at": "2026-12-18T09:38:52.519736+00:00"
+      },
+      "cyklopen": {
+        "checked_at": "2026-12-18T11:38:40.871744+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://cyklopen.se/kalender/"
+        ],
+        "finding": "Complete untruncated official calendar explicitly states no scheduled events matching its criteria; no pagination controls, support links or event detail links; archive month list ends November 2026. No advertised events in the target window.",
+        "leads": [
+          {
+            "url": "https://cyklopen.se/kalender/",
+            "finding": "Complete untruncated official calendar explicitly states no scheduled events matching its criteria; no pagination controls, support links or event detail links; archive month list ends November 2026. No advertised events in the target window.",
+            "checked_at": "2026-12-18T11:38:40.871744+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-18T11:38:40.871744+00:00"
       }
     }
   },
