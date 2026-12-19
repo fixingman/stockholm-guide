@@ -831,6 +831,18 @@
           "https://selam.se/eng/events/selam-stockholms-oppningshelg"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261219T061404-parent-calendar.json"
+      },
+      {
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-19T07:42:10.123911+00:00",
+        "finding": "Saturday capture now shows December 20 and 26 on city listing; arts additionally shows December 24 and 31, with MALANKA marked sold out at capture. Design calendar starts January 5.",
+        "candidate_urls": [
+          "https://luma.com/stockholm",
+          "https://luma.com/discover/stockholm/arts",
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholmdesign"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261219T074210-category-refresh.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1081,6 +1093,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261219T074210-category-refresh.json": {
+        "sha256": "4d003d4e722ae611d147ba15124c16b5ddda7a9c61cb59b41e7fcbd505cbe46e",
+        "source_id": "luma-stockholm",
+        "checked_at": "2026-12-19T07:42:10.123911+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1163,8 +1183,8 @@
         "last_obstacle": ""
       },
       "luma-stockholm": {
-        "count": 2,
-        "last_obstacle": "Unresolved URLs remain"
+        "count": 3,
+        "last_obstacle": "Individual host URLs absent from captured city/category links; organizer reconciliation and completeness remain pending."
       },
       "mint": {
         "count": 1,
@@ -1822,7 +1842,7 @@
           "https://luma.com/discover/stockholm/tech",
           "https://luma.com/stockholmdesign"
         ],
-        "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.\nRecovered direct organizer pages for all three named leads in the earlier rendered packet and checked a separate December 31 lead. Good Neighbor requires approval and withholds its address; Kalle Anka is open to everyone with registration; the founder retreat is described as a week in Morocco, not a local event, despite its Stockholm-Arlanda label; MALANKA is sold out. This is a partial checkpoint: full-window Luma listing reconciliation and any eligible final event records remain pending.",
+        "finding": "Matching rendered public bundle shows three in-window category leads despite city listing ending Dec 19. Design and Techarena calendars begin after window.\nRecovered direct organizer pages for all three named leads in the earlier rendered packet and checked a separate December 31 lead. Good Neighbor requires approval and withholds its address; Kalle Anka is open to everyone with registration; the founder retreat is described as a week in Morocco, not a local event, despite its Stockholm-Arlanda label; MALANKA is sold out. This is a partial checkpoint: full-window Luma listing reconciliation and any eligible final event records remain pending.\nSaturday capture now shows December 20 and 26 on city listing; arts additionally shows December 24 and 31, with MALANKA marked sold out at capture. Design calendar starts January 5.",
         "leads": [
           {
             "url": "https://luma.com/stockholm",
@@ -1868,13 +1888,34 @@
             "url": "https://luma.com/i4orhix3",
             "finding": "The organizer page explicitly says Sold Out and no longer accepting registrations. Ukrainian holiday theater with songs and characters next to A.B.Café in Hägersten at noon; not an available or unregistered drop-in listing.",
             "checked_at": "2026-12-18T18:12:28.431Z"
+          },
+          {
+            "url": "https://luma.com/stockholm",
+            "checked_at": "2026-12-19T07:42:03.189256+00:00",
+            "finding": "Dec 20 13:30 Sip & Paint Hagalund SEK 200; Dec 26 10:00 Underdog Annandagssparring Åsögatan 117."
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/arts",
+            "checked_at": "2026-12-19T07:42:06.656967+00:00",
+            "finding": "Dec 24 14:30 Kalle Anka watching party Norrsken House; Dec 31 noon MALANKA at A.B.Café marked sold out."
+          },
+          {
+            "url": "https://luma.com/discover/stockholm/tech",
+            "checked_at": "2026-12-19T07:42:10.123911+00:00",
+            "finding": "Dec 20 11:00 Founder Retreat listed at Stockholm-Arlanda; next visible event Jan 12."
+          },
+          {
+            "url": "https://luma.com/stockholmdesign",
+            "checked_at": "2026-12-19T07:42:13.698908+00:00",
+            "finding": "Upcoming Designer Games Night Jan 5 and Feb 3, outside window."
           }
         ],
         "unresolved_relevant_leads": [
           "https://luma.com/discover/stockholm/arts",
-          "https://luma.com/discover/stockholm/tech"
+          "https://luma.com/discover/stockholm/tech",
+          "https://luma.com/stockholm"
         ],
-        "latest_followup_at": "2026-12-18T18:12:28.431Z"
+        "latest_followup_at": "2026-12-19T07:42:10.123911+00:00"
       },
       "mint": {
         "checked_at": "2026-12-18T15:50:44.780976+00:00",
