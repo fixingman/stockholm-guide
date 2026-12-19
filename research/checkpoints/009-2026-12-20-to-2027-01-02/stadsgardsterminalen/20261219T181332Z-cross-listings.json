@@ -1,0 +1,48 @@
+{
+  "issue_number": "009",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "checked_at": "2026-12-19T18:13:32.106Z",
+  "source_id": "stadsgardsterminalen",
+  "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+  "listing_pages": [
+    "https://stadsgardsterminalen.com/program/"
+  ],
+  "leads": [
+    {
+      "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+      "checked_at": "2026-12-19T18:13:32.106Z",
+      "finding": "Dec 25 doors 19:00, billed through 23:00, 295–345 SEK, 20+ or 18+ with advance ticket. Lilla Scen is corroborated by the terminal and seller's actual date/venue field; seller's Stora Scen tag contradicts the field. The free large-stage indie afterparty is separate."
+    },
+    {
+      "url": "https://kollektivetlivet.se/event/diskopunk/",
+      "checked_at": "2026-12-19T18:13:32.106Z",
+      "finding": "Presenter cross-listing routes to the same Nortic event 365039."
+    },
+    {
+      "url": "https://tickets.nortic.se/ticket/show/365039",
+      "checked_at": "2026-12-19T18:13:32.106Z",
+      "finding": "Seller's specific Dec 25 performance/venue field identifies Lilla Scen. Ticket stock not verified."
+    },
+    {
+      "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+      "checked_at": "2026-12-19T18:13:32.106Z",
+      "finding": "Dec 31 at Stora Scen; early ticket entry from 22:00 includes the terrace, regular entry starts midnight without terrace. 195–370 SEK advertised. Summary lists end 02:00, detailed timetable lists activities until 05:00; do not state a definite closing time."
+    },
+    {
+      "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+      "checked_at": "2026-12-19T18:13:32.106Z",
+      "finding": "Presenter cross-listing routes to the same Nortic event 367611."
+    },
+    {
+      "url": "https://tickets.nortic.se/ticket/show/367611",
+      "checked_at": "2026-12-19T18:13:32.106Z",
+      "finding": "Seller corroborates staggered admission and advertises some programming until 05:00; does not resolve summary conflict. Ticket stock not verified."
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://stadsgardsterminalen.com/event/diskopunk/",
+    "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+  ],
+  "resolved_urls": []
+}
