@@ -1013,6 +1013,69 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "bio-fagel-bla",
+        "research_tier": "core",
+        "official_calendar_url": "https://biofagelbla.se/program/",
+        "discovery_urls": [
+          "https://biofagelbla.se/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T18:14:45.231893+00:00",
+          "examined_listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/movie/love-actually/?showtime=61198",
+            "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+            "https://biofagelbla.se/movie/farskt-vatten-till-blommorna/?showtime=61698",
+            "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61320",
+            "https://biofagelbla.se/movie/werwulf/?showtime=61866",
+            "https://biofagelbla.se/movie/werwulf/?showtime=62377"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T18:14:45.231893+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "finding": "Inspected complete captured programme and raw DOM mapping: 64 sessions across 26 dates, 41 within window. Listing extends beyond Jan 2 to March 19. Special formats include breakfast screenings Dec 20 Love Actually, Dec 27 Färskt vatten till blommorna, Jan 2 Breakfast at Tiffany’s and Jan 2 Werwulf preview at 18:00. Routine showtimes deprioritized. Original detail evidence for three older captures inspected but stale for final event review.",
+          "leads": [
+            {
+              "url": "https://biofagelbla.se/movie/love-actually/?showtime=61684",
+              "finding": "Detail lists Dec 20 10:30 and Dec 23 15:00; English with Swedish subtitles, booking cookie-gated; price and stock unknown.",
+              "checked_at": "2026-12-18T17:49:47.219268+00:00"
+            },
+            {
+              "url": "https://biofagelbla.se/movie/top-gun/?showtime=61676",
+              "finding": "Dec 22 17:30 ordinary repertory screening, no special format established.",
+              "checked_at": "2026-12-18T17:49:37.425998+00:00"
+            },
+            {
+              "url": "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+              "finding": "Dec 23 17:45 holiday classic, English with English subtitles; booking cookie-gated, price and stock unknown.",
+              "checked_at": "2026-12-17T23:45:41.947496+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/movie/love-actually/?showtime=61198",
+            "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+            "https://biofagelbla.se/movie/farskt-vatten-till-blommorna/?showtime=61698",
+            "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61320",
+            "https://biofagelbla.se/movie/werwulf/?showtime=61866",
+            "https://biofagelbla.se/movie/werwulf/?showtime=62377"
+          ],
+          "latest_followup_at": "2026-12-19T18:14:45.231893+00:00"
+        },
+        "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 1,
+        "last_obstacle": "Special screening details and exact session ticket routes require fresh verification; no closure claimed.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -1065,6 +1128,36 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "the-well-zone",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.thewellzone.se/events",
+        "discovery_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/the-well-zone.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "research_tier": "core",
+        "official_calendar_url": "https://debaser.se/kalender",
+        "discovery_urls": [
+          "https://debaser.se/kalender"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -1115,36 +1208,6 @@
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "bio-fagel-bla",
-        "research_tier": "core",
-        "official_calendar_url": "https://biofagelbla.se/program/",
-        "discovery_urls": [
-          "https://biofagelbla.se/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bio-fagel-bla.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "the-well-zone",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.thewellzone.se/events",
-        "discovery_urls": [
-          "https://www.thewellzone.se/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/the-well-zone.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -1274,6 +1337,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "varmeverket",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.varmeverket.com/",
+        "discovery_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -1327,51 +1435,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "sthlm-baile",
-        "research_tier": "core",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "varmeverket",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.varmeverket.com/",
-        "discovery_urls": [
-          "https://www.varmeverket.com/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/varmeverket.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1403,21 +1466,6 @@
         "attempts": 1,
         "last_obstacle": "No independently dated current programme; historical March listing excluded.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "frim-stockholm",
@@ -3302,6 +3350,69 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "bio-fagel-bla",
+          "research_tier": "core",
+          "official_calendar_url": "https://biofagelbla.se/program/",
+          "discovery_urls": [
+            "https://biofagelbla.se/program/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-19T18:14:45.231893+00:00",
+            "examined_listing_pages": [
+              "https://biofagelbla.se/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://biofagelbla.se/movie/love-actually/?showtime=61198",
+              "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+              "https://biofagelbla.se/movie/farskt-vatten-till-blommorna/?showtime=61698",
+              "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61320",
+              "https://biofagelbla.se/movie/werwulf/?showtime=61866",
+              "https://biofagelbla.se/movie/werwulf/?showtime=62377"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-19T18:14:45.231893+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://biofagelbla.se/program/"
+            ],
+            "finding": "Inspected complete captured programme and raw DOM mapping: 64 sessions across 26 dates, 41 within window. Listing extends beyond Jan 2 to March 19. Special formats include breakfast screenings Dec 20 Love Actually, Dec 27 Färskt vatten till blommorna, Jan 2 Breakfast at Tiffany’s and Jan 2 Werwulf preview at 18:00. Routine showtimes deprioritized. Original detail evidence for three older captures inspected but stale for final event review.",
+            "leads": [
+              {
+                "url": "https://biofagelbla.se/movie/love-actually/?showtime=61684",
+                "finding": "Detail lists Dec 20 10:30 and Dec 23 15:00; English with Swedish subtitles, booking cookie-gated; price and stock unknown.",
+                "checked_at": "2026-12-18T17:49:47.219268+00:00"
+              },
+              {
+                "url": "https://biofagelbla.se/movie/top-gun/?showtime=61676",
+                "finding": "Dec 22 17:30 ordinary repertory screening, no special format established.",
+                "checked_at": "2026-12-18T17:49:37.425998+00:00"
+              },
+              {
+                "url": "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+                "finding": "Dec 23 17:45 holiday classic, English with English subtitles; booking cookie-gated, price and stock unknown.",
+                "checked_at": "2026-12-17T23:45:41.947496+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://biofagelbla.se/movie/love-actually/?showtime=61198",
+              "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+              "https://biofagelbla.se/movie/farskt-vatten-till-blommorna/?showtime=61698",
+              "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61320",
+              "https://biofagelbla.se/movie/werwulf/?showtime=61866",
+              "https://biofagelbla.se/movie/werwulf/?showtime=62377"
+            ],
+            "latest_followup_at": "2026-12-19T18:14:45.231893+00:00"
+          },
+          "source_packet": "research/source-packets/bio-fagel-bla.json",
+          "attempts": 1,
+          "last_obstacle": "Special screening details and exact session ticket routes require fresh verification; no closure claimed.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "dansens-hus",
           "research_tier": "core",
           "official_calendar_url": "https://dansenshus.se/",
@@ -3352,6 +3463,38 @@
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
           "priority_lane": "completion"
+        }
+      ],
+      [
+        {
+          "source_id": "the-well-zone",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.thewellzone.se/events",
+          "discovery_urls": [
+            "https://www.thewellzone.se/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/the-well-zone.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "sthlm-baile",
+          "research_tier": "core",
+          "official_calendar_url": "https://debaser.se/kalender",
+          "discovery_urls": [
+            "https://debaser.se/kalender"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/sthlm-baile.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
           "source_id": "mint",
@@ -3404,38 +3547,6 @@
           "attempts": 1,
           "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
           "priority_lane": "completion"
-        }
-      ],
-      [
-        {
-          "source_id": "bio-fagel-bla",
-          "research_tier": "core",
-          "official_calendar_url": "https://biofagelbla.se/program/",
-          "discovery_urls": [
-            "https://biofagelbla.se/program/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/bio-fagel-bla.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "the-well-zone",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.thewellzone.se/events",
-          "discovery_urls": [
-            "https://www.thewellzone.se/events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/the-well-zone.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "fotografiska",
@@ -3565,6 +3676,53 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "varmeverket",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.varmeverket.com/",
+          "discovery_urls": [
+            "https://www.varmeverket.com/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/varmeverket.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
+          "source_id": "ronnells-antikvariat",
+          "research_tier": "core",
+          "official_calendar_url": "https://ronnells.se/?post_type=events",
+          "discovery_urls": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/ronnells-antikvariat.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "filmform",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+          "discovery_urls": [
+            "https://www.filmform.com/calendar-upcoming/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/filmform.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "visit-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -3618,53 +3776,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "sthlm-baile",
-          "research_tier": "core",
-          "official_calendar_url": "https://debaser.se/kalender",
-          "discovery_urls": [
-            "https://debaser.se/kalender"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/sthlm-baile.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
-          "source_id": "varmeverket",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.varmeverket.com/",
-          "discovery_urls": [
-            "https://www.varmeverket.com/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/varmeverket.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "ronnells-antikvariat",
-          "research_tier": "core",
-          "official_calendar_url": "https://ronnells.se/?post_type=events",
-          "discovery_urls": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/ronnells-antikvariat.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -3696,21 +3807,6 @@
           "attempts": 1,
           "last_obstacle": "No independently dated current programme; historical March listing excluded.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "filmform",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-          "discovery_urls": [
-            "https://www.filmform.com/calendar-upcoming/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/filmform.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "frim-stockholm",
@@ -4835,6 +4931,69 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "bio-fagel-bla",
+        "research_tier": "core",
+        "official_calendar_url": "https://biofagelbla.se/program/",
+        "discovery_urls": [
+          "https://biofagelbla.se/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T18:14:45.231893+00:00",
+          "examined_listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/movie/love-actually/?showtime=61198",
+            "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+            "https://biofagelbla.se/movie/farskt-vatten-till-blommorna/?showtime=61698",
+            "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61320",
+            "https://biofagelbla.se/movie/werwulf/?showtime=61866",
+            "https://biofagelbla.se/movie/werwulf/?showtime=62377"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T18:14:45.231893+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://biofagelbla.se/program/"
+          ],
+          "finding": "Inspected complete captured programme and raw DOM mapping: 64 sessions across 26 dates, 41 within window. Listing extends beyond Jan 2 to March 19. Special formats include breakfast screenings Dec 20 Love Actually, Dec 27 Färskt vatten till blommorna, Jan 2 Breakfast at Tiffany’s and Jan 2 Werwulf preview at 18:00. Routine showtimes deprioritized. Original detail evidence for three older captures inspected but stale for final event review.",
+          "leads": [
+            {
+              "url": "https://biofagelbla.se/movie/love-actually/?showtime=61684",
+              "finding": "Detail lists Dec 20 10:30 and Dec 23 15:00; English with Swedish subtitles, booking cookie-gated; price and stock unknown.",
+              "checked_at": "2026-12-18T17:49:47.219268+00:00"
+            },
+            {
+              "url": "https://biofagelbla.se/movie/top-gun/?showtime=61676",
+              "finding": "Dec 22 17:30 ordinary repertory screening, no special format established.",
+              "checked_at": "2026-12-18T17:49:37.425998+00:00"
+            },
+            {
+              "url": "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+              "finding": "Dec 23 17:45 holiday classic, English with English subtitles; booking cookie-gated, price and stock unknown.",
+              "checked_at": "2026-12-17T23:45:41.947496+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://biofagelbla.se/movie/love-actually/?showtime=61198",
+            "https://biofagelbla.se/movie/its-a-wonderful-life/?showtime=60392",
+            "https://biofagelbla.se/movie/farskt-vatten-till-blommorna/?showtime=61698",
+            "https://biofagelbla.se/movie/breakfast-at-tiffanys/?showtime=61320",
+            "https://biofagelbla.se/movie/werwulf/?showtime=61866",
+            "https://biofagelbla.se/movie/werwulf/?showtime=62377"
+          ],
+          "latest_followup_at": "2026-12-19T18:14:45.231893+00:00"
+        },
+        "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 1,
+        "last_obstacle": "Special screening details and exact session ticket routes require fresh verification; no closure claimed.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -4887,6 +5046,36 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "the-well-zone",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.thewellzone.se/events",
+        "discovery_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/the-well-zone.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "research_tier": "core",
+        "official_calendar_url": "https://debaser.se/kalender",
+        "discovery_urls": [
+          "https://debaser.se/kalender"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -4937,36 +5126,6 @@
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "bio-fagel-bla",
-        "research_tier": "core",
-        "official_calendar_url": "https://biofagelbla.se/program/",
-        "discovery_urls": [
-          "https://biofagelbla.se/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bio-fagel-bla.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "the-well-zone",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.thewellzone.se/events",
-        "discovery_urls": [
-          "https://www.thewellzone.se/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/the-well-zone.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -5096,6 +5255,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "varmeverket",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.varmeverket.com/",
+        "discovery_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -5149,51 +5353,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "sthlm-baile",
-        "research_tier": "core",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "varmeverket",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.varmeverket.com/",
-        "discovery_urls": [
-          "https://www.varmeverket.com/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/varmeverket.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -5225,21 +5384,6 @@
         "attempts": 1,
         "last_obstacle": "No independently dated current programme; historical March listing excluded.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "frim-stockholm",
@@ -5380,11 +5524,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "83ddab1590ee9366c933bca1a617c3c0e5bccf7510084a65c5a80ad9e5384314",
+  "draft_sha256": "713ce3dbadc43c048ce16d02b4809b113e014d73250cd7a72818f379517d5e1e",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-19T20:17:03.565937+00:00",
+  "generated_at": "2026-12-19T21:44:33.001127+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/bio-fagel-bla/2026-12-19-listing-screenings-2243.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
