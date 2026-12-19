@@ -150,6 +150,33 @@ class DispatchTests(unittest.TestCase):
         bundle["additional_discovered_links_not_prefetched"]=1
         self.assertNotIn("e",[x["source_id"] for x in dispatch()["jobs"]])
 
+    def test_all_aggregator_dispatch_preserves_organizer_closure_opportunity(self):
+        now=datetime.fromisoformat("2026-12-19T12:00:00+00:00")
+        registry={"sources":[dict(id=k, official_calendar_url=f"https://{k}.example/events",
+                                  source_type="aggregator" if k.startswith("agg") else "organizer")
+                             for k in ("agg1","agg2","agg3","venue","fallback")]}
+        registry["sources"][-1]["research_tier"]="fallback"
+        draft={"issue_number":"009","window_start":"2026-12-20","window_end":"2027-01-02",
+               "research_coverage":{"source_scans":[],"eligible_verified_events":[]},
+               "calendar_only_events":[]}
+        q=plan(draft,registry,now=now)
+        r={"queue":q,"action":"RESUME","planned_publication":"2026-12-20T09:00:00+01:00"}
+        def dispatch():
+            return make_dispatch(r,draft,json.dumps(draft).encode(),{},registry,now)
+        d=dispatch()
+        self.assertEqual([x["source_id"] for x in d["jobs"]],["venue","agg1","agg2"])
+        self.assertEqual(d["reviewed_count"],0)
+        self.assertEqual(d["pending_count"],5)
+        self.assertEqual(set(q["remaining_review_ids"]),{"agg1","agg2","agg3","venue","fallback"})
+        # The organizer slot must not be used to retry a known conflict.
+        venue=next(x for x in q["pending_sources"] if x["source_id"]=="venue")
+        venue["last_obstacle"]="Unresolved official facts"
+        self.assertEqual([x["source_id"] for x in dispatch()["jobs"]],["agg1","agg2","agg3"])
+        venue["last_obstacle"]=None
+        # Above the operational milestone, ordinary rotation resumes.
+        q["operational_milestone_met"]=True
+        self.assertEqual([x["source_id"] for x in dispatch()["jobs"]],["agg1","agg2","agg3"])
+
     def test_compact_job_and_rotation(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")
         registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d")]}

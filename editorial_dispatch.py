@@ -150,6 +150,32 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
         slot = 1 if len(receipts) % 3 == 2 and ranked and ranked[0][1].get("research_tier") != "fallback" else 0
         ranked.insert(slot, selected)
         ranked = ranked[:3]
+    # A compact aggregator bundle is still a discovery index, not a short
+    # organizer review. Avoid an all-aggregator dispatch while the operational
+    # milestone is unmet and a promising core organizer remains pending.
+    # This is a scheduling preference only: keep the other discovery jobs and
+    # the complete authoritative queue, with no change to closure gates.
+    def is_aggregator(entry):
+        return by_id[entry["source_id"]].get("source_type") == "aggregator"
+    if (ranked and not q["operational_milestone_met"]
+            and all(is_aggregator(entry) for _, entry in ranked)):
+        organizer_candidates = [
+            (i, entry) for i, entry in enumerate(pending)
+            if entry.get("research_tier") != "fallback"
+            and not is_aggregator(entry)
+            and (entry["source_id"] in ready or (
+                not entry.get("last_obstacle")
+                and not (entry.get("resume_hint") or {}).get("unresolved_relevant_leads")))
+        ]
+        if organizer_candidates:
+            selected = min(organizer_candidates, key=lambda pair: (
+                pair[1]["source_id"] not in ready,
+                touched.get(pair[1]["source_id"], 0),
+                pair[1].get("attempts", 0),
+                ready.get(pair[1]["source_id"], {}).get("bundle_bytes", 0),
+                len(pair[1].get("discovery_urls") or []),
+                pair[0]))
+            ranked = [selected] + ranked[:2]
     jobs = []
     for _, entry in ranked:
         sid = entry["source_id"]
@@ -219,7 +245,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
             "target_reviewed_count":q["target_reviewed_count"],
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
             "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
-            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. This is planning only.",
+            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. This is planning only.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}
 
 def write_dispatch(root, result, now, *, evidence_ref=None):
