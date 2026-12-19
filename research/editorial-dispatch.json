@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-19T06:12:56.143583+00:00",
-  "draft_blob_sha": "74f4bd185dc0a88984df390ba08e2dc877c82d19",
+  "generated_at": "2026-12-19T07:41:22.273268+00:00",
+  "draft_blob_sha": "a9d544444e1e78473679891b59ddcb01e4a62428",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
   "reviewed_count": 12,
@@ -48,32 +48,40 @@
   ],
   "jobs": [
     {
-      "source_id": "selam-music",
-      "official_url": "https://selam.se/events/",
+      "source_id": "luma-stockholm",
+      "official_url": "https://luma.com/stockholm",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://selam.se/events/",
+      "first_page_url": "https://luma.com/discover/stockholm/arts",
       "discovery_urls": [
-        "https://selam.se/events/"
+        "https://luma.com/stockholm",
+        "https://luma.com/discover/stockholm/arts",
+        "https://luma.com/discover/stockholm/tech",
+        "https://luma.com/stockholmdesign"
       ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-18T12:45:02.395194+00:00",
+      "saved_lead": {
+        "url": "https://luma.com/discover/stockholm/arts",
+        "checked_at": "2026-12-18T15:49:46.688183+00:00",
+        "finding": "Dec 20 13:30 Good Neighbor Sip & Paint, Firel Shaao, Hagalund, SEK 200; Dec 24 14:30 Kalle Anka watching party, Raphaela Mak, Norrsken House. Individual links absent."
+      },
+      "saved_checked_at": "2026-12-18T15:49:42.732689+00:00",
       "public_evidence_hint": {
-        "bundle_bytes": 12631,
-        "captured_pages": 4,
-        "oldest_observed_at": "2026-12-18T18:49:51.715116+00:00",
+        "bundle_bytes": 27409,
+        "captured_pages": 8,
+        "oldest_observed_at": "2026-12-19T00:33:54.431699+00:00",
         "note": "Compact captured page set; editorial inspection required. No source or event verified."
       },
       "unexamined_discovery_urls": [],
-      "last_obstacle": "Parent organizer January calendar and separate current announcements still require direct reconciliation; new venue programme begins March.",
+      "last_obstacle": "Unresolved URLs remain",
       "priority_lane": "completion",
-      "editorial_instructions": "Check Selam's official event calendar and current announcements on both Saturday preparation and Sunday discovery. Prioritize confirmed Stockholm-area dates and newly announced Selam Stockholm / Marievik performances; note significant future dates beyond the 14-day issue window as advance-booking leads when editorially useful. Selam produces events in other cities and abroad: verify the actual city and venue of each listing, and exclude non-Stockholm performances from the Stockholm edition unless explicitly relevant. Verify year, time, lineup, pricing, ticket status and actual organizer/venue listing, especially when an old event remains indexed. Cross-check partner venue calendars, deduplicate overlap with other sources and avoid treating a festival announcement without a confirmed date as a current bookable event. Select for musical and cultural distinctiveness, not routine concert volume.",
-      "unresolved_count": 1,
+      "editorial_instructions": "Public Stockholm city and category pages are readable without signing in. Scan event leads in creative, social, arts, design and tech categories; inspect PUBLIC individual event pages for host identity, full date, venue, price and booking status. Some events are private/member-only, have approval/waitlist or hide exact address: DO NOT attempt login, bypass access restrictions or claim private inventory/confirmed attendance. Report gated/uncertain details; prioritize novelty over routine networking. Direct Luma event page can be the original host page when host actually organizes on Luma; otherwise follow through to official organizer. CAUTION: raw HTML-anchor extraction of Luma public city/category pages can reveal few event links despite many event cards; use a rendered public browser or search indexing to discover event details, including organizer-specific Luma calendars, rather than treating a low anchor count as no upcoming events.",
+      "unresolved_count": 2,
       "remaining_urls": [
-        "https://selam.se/events/"
+        "https://luma.com/discover/stockholm/arts",
+        "https://luma.com/discover/stockholm/tech"
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research.",
-      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/"
+      "packet_directory": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/"
     },
     {
       "source_id": "nattljud",

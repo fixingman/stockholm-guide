@@ -819,6 +819,18 @@
           "https://nattljud.se/en/event/julkonsert-rsta-kyrka-2026-12-20"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/nattljud/20261218T155151-date-slices.json"
+      },
+      {
+        "source_id": "selam-music",
+        "checked_at": "2026-12-19T06:14:04.867386+00:00",
+        "finding": "Saturday captured Swedish and English parent listings both show an empty December calendar and only the March 5–7 2027 opening weekend. January calendar not exposed in captured text.",
+        "candidate_urls": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events",
+          "https://selam.se/events/selam-stockholms-oppningshelg",
+          "https://selam.se/eng/events/selam-stockholms-oppningshelg"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261219T061404-parent-calendar.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1061,6 +1073,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/selam-music/20261219T061404-parent-calendar.json": {
+        "sha256": "e15c8c2d0053d48c260b040470668f00e9f3cf9d7b3d368a47c31b54363bc7a8",
+        "source_id": "selam-music",
+        "checked_at": "2026-12-19T06:14:04.867386+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1131,8 +1151,8 @@
         "last_obstacle": ""
       },
       "selam-music": {
-        "count": 2,
-        "last_obstacle": "Parent organizer January calendar and separate current announcements still require direct reconciliation; new venue programme begins March."
+        "count": 3,
+        "last_obstacle": "January month not exposed; no full closure. Parent homepage search result corroborates March opening but does not independently establish January calendar exhaustion."
       },
       "visit-stockholm": {
         "count": 1,
@@ -1705,7 +1725,7 @@
           "https://selamstockholm.com/",
           "https://selam.se/venues/selam-stockholm-i-marievik/"
         ],
-        "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.\nSeparate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.",
+        "finding": "Both complete Swedish and English event listings show an empty December calendar and only the March 5–7 2027 Marievik opening weekend. January coverage and separate current announcements still need reconciliation.\nSeparate official Marievik programme confirms venue opens March 5–7 2027, with further concerts March 11, 17 and 19; no December or January programme at the new venue. Parent organizer January calendar still not directly examined.\nSaturday captured Swedish and English parent listings both show an empty December calendar and only the March 5–7 2027 opening weekend. January calendar not exposed in captured text.",
         "leads": [
           {
             "url": "https://selam.se/events/selam-stockholms-oppningshelg",
@@ -1726,12 +1746,22 @@
             "url": "https://selam.se/venues/selam-stockholm-i-marievik/",
             "finding": "Venue listing identifies one upcoming event, March 5–7 opening weekend.",
             "checked_at": "2026-12-18T19:47:36+01:00"
+          },
+          {
+            "url": "https://selam.se/events/selam-stockholms-oppningshelg",
+            "finding": "Marievik opening March 5–7 2027, outside issue window.",
+            "checked_at": "2026-12-19T06:14:15.502050+00:00"
+          },
+          {
+            "url": "https://selam.se/eng/events/selam-stockholms-oppningshelg",
+            "finding": "English detail corroborates March 5–7 2027 and venue.",
+            "checked_at": "2026-12-19T06:14:20.679869+00:00"
           }
         ],
         "unresolved_relevant_leads": [
           "https://selam.se/events/"
         ],
-        "latest_followup_at": "2026-12-18T19:47:36+01:00"
+        "latest_followup_at": "2026-12-19T06:14:04.867386+00:00"
       },
       "visit-stockholm": {
         "checked_at": "2026-12-18T13:42:11.316911+00:00",
