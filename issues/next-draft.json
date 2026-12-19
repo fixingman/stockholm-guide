@@ -100,6 +100,31 @@
         "booking_status": "unknown",
         "notes": "Official ticket detail https://www.tickster.com/se/sv/events/dn0e45kuvz7jgth/2026-12-31/nye-at-d5-6femnoll-blockula-augenblick corroborates time/address and booking link; checkout session error, price and inventory unknown."
       }
+    },
+    {
+      "source_id": "kollektivet-livet",
+      "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+      "title": "PowerPoints & Långburk",
+      "dates": "29 Dec 2026, 19:00–20:30 (bar opens 16:00)",
+      "venue": "Hallen, Kollektivet Livet, Stadsgårdshamnen 6, Stockholm",
+      "price": "Free entry",
+      "description": "A series of five- to eight-minute talks on unexpected subjects. You can come just to listen.",
+      "booking": "Free entry; no audience signup listed, capacity unknown. Hallen normally 18+, or 13+ with a legal guardian.",
+      "event_start": "2026-12-29T19:00:00+01:00",
+      "event_end": "2026-12-29T20:30:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-29T19:00:00+01:00",
+          "event_end": "2026-12-29T20:30:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+        "checked_at": "2026-12-19T18:13:32.106Z",
+        "event_status": "scheduled",
+        "booking_status": "unknown",
+        "notes": "Organizer timetable confirms 19:00 start rather than the 16:00 bar opening; free entry advertised without an audience booking link. No capacity or publicity image rights verified."
+      }
     }
   ],
   "unavailable": [],
@@ -446,6 +471,12 @@
         "source_id": "fallan",
         "title": "NYE Fest — 6FEMNOLL, Blockula & Augenblick",
         "url": "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "title": "PowerPoints & Långburk",
+        "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
         "verification_status": "verified_eligible"
       }
     ],
@@ -843,6 +874,33 @@
           "https://luma.com/stockholmdesign"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/luma-stockholm/20261219T074210-category-refresh.json"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "checked_at": "2026-12-19T18:13:32.106Z",
+        "finding": "Kollektivet Livet's programme and exact organizer detail substantiate PowerPoints & Långburk, a separate event not in the terminal's short index. This checkpoint verifies this event only; it does not close either source.",
+        "candidate_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+          "https://kollektivetlivet.se/hitta-hit/",
+          "https://kollektivetlivet.se/faq-3/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/kollektivet-livet/20261219T181332Z-talks.json"
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "checked_at": "2026-12-19T18:13:32.106Z",
+        "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+        "candidate_urls": [
+          "https://stadsgardsterminalen.com/program/",
+          "https://stadsgardsterminalen.com/event/diskopunk/",
+          "https://kollektivetlivet.se/event/diskopunk/",
+          "https://tickets.nortic.se/ticket/show/365039",
+          "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+          "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+          "https://tickets.nortic.se/ticket/show/367611"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/stadsgardsterminalen/20261219T181332Z-cross-listings.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1101,6 +1159,22 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/kollektivet-livet/20261219T181332Z-talks.json": {
+        "sha256": "fcefbcca361553b0da4cbd630aa040b56bb7f7ede51cdc071b898273034cf767",
+        "source_id": "kollektivet-livet",
+        "checked_at": "2026-12-19T18:13:32.106Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/stadsgardsterminalen/20261219T181332Z-cross-listings.json": {
+        "sha256": "85d765be7ec4d89060031d837fb65135dddea45416ee0dffe62ca8abd881d376",
+        "source_id": "stadsgardsterminalen",
+        "checked_at": "2026-12-19T18:13:32.106Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1197,6 +1271,14 @@
       "nattljud": {
         "count": 1,
         "last_obstacle": "Date slices improve discovery but independent completeness and original organizer verification remain unresolved; aggregator detail links are not final evidence."
+      },
+      "kollektivet-livet": {
+        "count": 1,
+        "last_obstacle": "Unresolved URLs remain"
+      },
+      "stadsgardsterminalen": {
+        "count": 1,
+        "last_obstacle": "Unresolved URLs remain"
       }
     },
     "index_checks": {
@@ -2254,6 +2336,83 @@
           "https://nattljud.se/en/event/bangers-i-slottet-kollektivet-livet-hallen-2027-01-02"
         ],
         "latest_followup_at": "2026-12-18T15:51:51.787831+00:00"
+      },
+      "kollektivet-livet": {
+        "checked_at": "2026-12-19T18:13:32.106Z",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://kollektivetlivet.se/evenemang-biljetter/"
+        ],
+        "finding": "Kollektivet Livet's programme and exact organizer detail substantiate PowerPoints & Långburk, a separate event not in the terminal's short index. This checkpoint verifies this event only; it does not close either source.",
+        "leads": [
+          {
+            "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Organizer confirms Tuesday December 29 at Hallen, talks 19:00–20:30 Stockholm (venue doors 16:00), free entry; 5–8 minute talks on eclectic subjects with optional presenting. No audience booking link stated, capacity unknown."
+          },
+          {
+            "url": "https://kollektivetlivet.se/hitta-hit/",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Organizer gives Stadsgårdshamnen 6, near Slussen."
+          },
+          {
+            "url": "https://kollektivetlivet.se/faq-3/",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Venue's normal Tuesday–Thursday Hallen policy is 18+, or 13+ with a legal guardian."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "latest_followup_at": "2026-12-19T18:13:32.106Z"
+      },
+      "stadsgardsterminalen": {
+        "checked_at": "2026-12-19T18:13:32.106Z",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+        "leads": [
+          {
+            "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Dec 25 doors 19:00, billed through 23:00, 295–345 SEK, 20+ or 18+ with advance ticket. Lilla Scen is corroborated by the terminal and seller's actual date/venue field; seller's Stora Scen tag contradicts the field. The free large-stage indie afterparty is separate."
+          },
+          {
+            "url": "https://kollektivetlivet.se/event/diskopunk/",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Presenter cross-listing routes to the same Nortic event 365039."
+          },
+          {
+            "url": "https://tickets.nortic.se/ticket/show/365039",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Seller's specific Dec 25 performance/venue field identifies Lilla Scen. Ticket stock not verified."
+          },
+          {
+            "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Dec 31 at Stora Scen; early ticket entry from 22:00 includes the terrace, regular entry starts midnight without terrace. 195–370 SEK advertised. Summary lists end 02:00, detailed timetable lists activities until 05:00; do not state a definite closing time."
+          },
+          {
+            "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Presenter cross-listing routes to the same Nortic event 367611."
+          },
+          {
+            "url": "https://tickets.nortic.se/ticket/show/367611",
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "finding": "Seller corroborates staggered admission and advertises some programming until 05:00; does not resolve summary conflict. Ticket stock not verified."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://stadsgardsterminalen.com/event/diskopunk/",
+          "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+        ],
+        "latest_followup_at": "2026-12-19T18:13:32.106Z"
       }
     }
   },

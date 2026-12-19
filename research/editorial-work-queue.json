@@ -721,6 +721,76 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "stadsgardsterminalen",
+        "research_tier": "core",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "discovery_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "examined_listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/event/diskopunk/",
+            "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+          "leads": [
+            {
+              "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Dec 25 doors 19:00, billed through 23:00, 295–345 SEK, 20+ or 18+ with advance ticket. Lilla Scen is corroborated by the terminal and seller's actual date/venue field; seller's Stora Scen tag contradicts the field. The free large-stage indie afterparty is separate."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/diskopunk/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Presenter cross-listing routes to the same Nortic event 365039."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/365039",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Seller's specific Dec 25 performance/venue field identifies Lilla Scen. Ticket stock not verified."
+            },
+            {
+              "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Dec 31 at Stora Scen; early ticket entry from 22:00 includes the terrace, regular entry starts midnight without terrace. 195–370 SEK advertised. Summary lists end 02:00, detailed timetable lists activities until 05:00; do not state a definite closing time."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Presenter cross-listing routes to the same Nortic event 367611."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/367611",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Seller corroborates staggered admission and advertises some programming until 05:00; does not resolve summary conflict. Ticket stock not verified."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/event/diskopunk/",
+            "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+          ],
+          "latest_followup_at": "2026-12-19T18:13:32.106Z"
+        },
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 1,
+        "last_obstacle": "Unresolved URLs remain",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "selam-music",
         "research_tier": "core",
         "official_calendar_url": "https://selam.se/events/",
@@ -857,6 +927,92 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "slakthusguiden",
+        "research_tier": "core",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "finding": "Kollektivet Livet's programme and exact organizer detail substantiate PowerPoints & Långburk, a separate event not in the terminal's short index. This checkpoint verifies this event only; it does not close either source.",
+          "leads": [
+            {
+              "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Organizer confirms Tuesday December 29 at Hallen, talks 19:00–20:30 Stockholm (venue doors 16:00), free entry; 5–8 minute talks on eclectic subjects with optional presenting. No audience booking link stated, capacity unknown."
+            },
+            {
+              "url": "https://kollektivetlivet.se/hitta-hit/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Organizer gives Stadsgårdshamnen 6, near Slussen."
+            },
+            {
+              "url": "https://kollektivetlivet.se/faq-3/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Venue's normal Tuesday–Thursday Hallen policy is 18+, or 13+ with a legal guardian."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "latest_followup_at": "2026-12-19T18:13:32.106Z"
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 1,
+        "last_obstacle": "Unresolved URLs remain",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -909,52 +1065,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "slakthusguiden",
-        "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "tickster-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "research_tier": "core",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -1005,6 +1115,36 @@
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "bio-fagel-bla",
+        "research_tier": "core",
+        "official_calendar_url": "https://biofagelbla.se/program/",
+        "discovery_urls": [
+          "https://biofagelbla.se/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "the-well-zone",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.thewellzone.se/events",
+        "discovery_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/the-well-zone.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -1134,36 +1274,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "stadsgardsterminalen",
-        "research_tier": "core",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "bio-fagel-bla",
-        "research_tier": "core",
-        "official_calendar_url": "https://biofagelbla.se/program/",
-        "discovery_urls": [
-          "https://biofagelbla.se/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bio-fagel-bla.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -1217,54 +1327,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "the-well-zone",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.thewellzone.se/events",
-        "discovery_urls": [
-          "https://www.thewellzone.se/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/the-well-zone.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "sthlm-baile",
         "research_tier": "core",
         "official_calendar_url": "https://debaser.se/kalender",
@@ -1308,6 +1370,39 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "filmform",
@@ -2114,6 +2209,76 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "stadsgardsterminalen",
+        "research_tier": "core",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "discovery_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "examined_listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/event/diskopunk/",
+            "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+          "leads": [
+            {
+              "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Dec 25 doors 19:00, billed through 23:00, 295–345 SEK, 20+ or 18+ with advance ticket. Lilla Scen is corroborated by the terminal and seller's actual date/venue field; seller's Stora Scen tag contradicts the field. The free large-stage indie afterparty is separate."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/diskopunk/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Presenter cross-listing routes to the same Nortic event 365039."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/365039",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Seller's specific Dec 25 performance/venue field identifies Lilla Scen. Ticket stock not verified."
+            },
+            {
+              "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Dec 31 at Stora Scen; early ticket entry from 22:00 includes the terrace, regular entry starts midnight without terrace. 195–370 SEK advertised. Summary lists end 02:00, detailed timetable lists activities until 05:00; do not state a definite closing time."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Presenter cross-listing routes to the same Nortic event 367611."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/367611",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Seller corroborates staggered admission and advertises some programming until 05:00; does not resolve summary conflict. Ticket stock not verified."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/event/diskopunk/",
+            "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+          ],
+          "latest_followup_at": "2026-12-19T18:13:32.106Z"
+        },
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 1,
+        "last_obstacle": "Unresolved URLs remain",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "selam-music",
         "research_tier": "core",
         "official_calendar_url": "https://selam.se/events/",
@@ -2185,68 +2350,6 @@
         "source_packet": "research/source-packets/selam-music.json",
         "attempts": 3,
         "last_obstacle": "January month not exposed; no full closure. Parent homepage search result corroborates March opening but does not independently establish January calendar exhaustion.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-18T09:38:52.519736+00:00",
-          "examined_listing_pages": [
-            "https://www.andetag.museum/en/stockholm/event-stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-18T09:38:52.519736+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://www.andetag.museum/en/stockholm/event-stockholm/"
-          ],
-          "finding": "Listening evenings spring programme begins January 15 outside scope. Timed exhibition and Art Yoga remain unresolved for holiday dates.",
-          "leads": [
-            {
-              "url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
-              "finding": "Timed exhibition at Kungsgatan 39; regular 240 SEK, weekday daytime 190 SEK.",
-              "checked_at": "2026-12-18T09:38:52.519736+00:00"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/opening-hours/",
-              "finding": "Monday closed; Tuesday–Saturday 12–20, Sunday 12–17; holiday hours explicitly delegated to booking calendar.",
-              "checked_at": "2026-12-18T09:38:35.276246+00:00"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "finding": "Art Yoga listed Wednesdays 17–18 at 320 SEK; selected times only, actual holiday dates not shown in captured text.",
-              "checked_at": "2026-12-18T09:38:41.079476+00:00"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-              "finding": "First spring listening evening January 15 2027 at 20:00; all ten spring dates outside scope.",
-              "checked_at": "2026-12-18T09:38:47.015413+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
-            "https://www.andetag.museum/en/stockholm/"
-          ],
-          "latest_followup_at": "2026-12-18T09:38:52.519736+00:00"
-        },
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
         "priority_lane": "completion"
       }
     ],
@@ -2905,6 +3008,76 @@
           "priority_lane": "discovery"
         },
         {
+          "source_id": "stadsgardsterminalen",
+          "research_tier": "core",
+          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+          "discovery_urls": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "examined_listing_pages": [
+              "https://stadsgardsterminalen.com/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://stadsgardsterminalen.com/event/diskopunk/",
+              "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://stadsgardsterminalen.com/program/"
+            ],
+            "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+            "leads": [
+              {
+                "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Dec 25 doors 19:00, billed through 23:00, 295–345 SEK, 20+ or 18+ with advance ticket. Lilla Scen is corroborated by the terminal and seller's actual date/venue field; seller's Stora Scen tag contradicts the field. The free large-stage indie afterparty is separate."
+              },
+              {
+                "url": "https://kollektivetlivet.se/event/diskopunk/",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Presenter cross-listing routes to the same Nortic event 365039."
+              },
+              {
+                "url": "https://tickets.nortic.se/ticket/show/365039",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Seller's specific Dec 25 performance/venue field identifies Lilla Scen. Ticket stock not verified."
+              },
+              {
+                "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Dec 31 at Stora Scen; early ticket entry from 22:00 includes the terrace, regular entry starts midnight without terrace. 195–370 SEK advertised. Summary lists end 02:00, detailed timetable lists activities until 05:00; do not state a definite closing time."
+              },
+              {
+                "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Presenter cross-listing routes to the same Nortic event 367611."
+              },
+              {
+                "url": "https://tickets.nortic.se/ticket/show/367611",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Seller corroborates staggered admission and advertises some programming until 05:00; does not resolve summary conflict. Ticket stock not verified."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://stadsgardsterminalen.com/event/diskopunk/",
+              "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+            ],
+            "latest_followup_at": "2026-12-19T18:13:32.106Z"
+          },
+          "source_packet": "research/source-packets/stadsgardsterminalen.json",
+          "attempts": 1,
+          "last_obstacle": "Unresolved URLs remain",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "selam-music",
           "research_tier": "core",
           "official_calendar_url": "https://selam.se/events/",
@@ -2977,7 +3150,9 @@
           "attempts": 3,
           "last_obstacle": "January month not exposed; no full closure. Parent homepage search result corroborates March opening but does not independently establish January calendar exhaustion.",
           "priority_lane": "completion"
-        },
+        }
+      ],
+      [
         {
           "source_id": "andētāg",
           "research_tier": "core",
@@ -3039,9 +3214,93 @@
           "attempts": 1,
           "last_obstacle": "Holiday booking calendar not present in captured visible text; no exact in-window yoga sessions or holiday opening dates confirmed.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
+        {
+          "source_id": "slakthusguiden",
+          "research_tier": "core",
+          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+          "discovery_urls": [
+            "https://slakthusguiden.se/en/evenemang"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/slakthusguiden.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "tickster-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+          "discovery_urls": [
+            "https://www.tickster.com/se/sv/events/in/stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/tickster-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "kollektivet-livet",
+          "research_tier": "core",
+          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+          "discovery_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "examined_listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-19T18:13:32.106Z",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/"
+            ],
+            "finding": "Kollektivet Livet's programme and exact organizer detail substantiate PowerPoints & Långburk, a separate event not in the terminal's short index. This checkpoint verifies this event only; it does not close either source.",
+            "leads": [
+              {
+                "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Organizer confirms Tuesday December 29 at Hallen, talks 19:00–20:30 Stockholm (venue doors 16:00), free entry; 5–8 minute talks on eclectic subjects with optional presenting. No audience booking link stated, capacity unknown."
+              },
+              {
+                "url": "https://kollektivetlivet.se/hitta-hit/",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Organizer gives Stadsgårdshamnen 6, near Slussen."
+              },
+              {
+                "url": "https://kollektivetlivet.se/faq-3/",
+                "checked_at": "2026-12-19T18:13:32.106Z",
+                "finding": "Venue's normal Tuesday–Thursday Hallen policy is 18+, or 13+ with a legal guardian."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+            ],
+            "latest_followup_at": "2026-12-19T18:13:32.106Z"
+          },
+          "source_packet": "research/source-packets/kollektivet-livet.json",
+          "attempts": 1,
+          "last_obstacle": "Unresolved URLs remain",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "dansens-hus",
           "research_tier": "core",
@@ -3095,52 +3354,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "slakthusguiden",
-          "research_tier": "core",
-          "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-          "discovery_urls": [
-            "https://slakthusguiden.se/en/evenemang"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/slakthusguiden.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "tickster-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-          "discovery_urls": [
-            "https://www.tickster.com/se/sv/events/in/stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/tickster-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "kollektivet-livet",
-          "research_tier": "core",
-          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-          "discovery_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/kollektivet-livet.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "mint",
           "research_tier": "core",
           "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -3191,6 +3404,38 @@
           "attempts": 1,
           "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
           "priority_lane": "completion"
+        }
+      ],
+      [
+        {
+          "source_id": "bio-fagel-bla",
+          "research_tier": "core",
+          "official_calendar_url": "https://biofagelbla.se/program/",
+          "discovery_urls": [
+            "https://biofagelbla.se/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/bio-fagel-bla.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "the-well-zone",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.thewellzone.se/events",
+          "discovery_urls": [
+            "https://www.thewellzone.se/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/the-well-zone.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
           "source_id": "fotografiska",
@@ -3260,9 +3505,7 @@
           "attempts": 1,
           "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
           "priority_lane": "completion"
-        }
-      ],
-      [
+        },
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -3322,36 +3565,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "stadsgardsterminalen",
-          "research_tier": "core",
-          "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-          "discovery_urls": [
-            "https://stadsgardsterminalen.com/program/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/stadsgardsterminalen.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "bio-fagel-bla",
-          "research_tier": "core",
-          "official_calendar_url": "https://biofagelbla.se/program/",
-          "discovery_urls": [
-            "https://biofagelbla.se/program/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/bio-fagel-bla.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "visit-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -3405,6 +3618,53 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "sthlm-baile",
+          "research_tier": "core",
+          "official_calendar_url": "https://debaser.se/kalender",
+          "discovery_urls": [
+            "https://debaser.se/kalender"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/sthlm-baile.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
+          "source_id": "varmeverket",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.varmeverket.com/",
+          "discovery_urls": [
+            "https://www.varmeverket.com/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/varmeverket.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "ronnells-antikvariat",
+          "research_tier": "core",
+          "official_calendar_url": "https://ronnells.se/?post_type=events",
+          "discovery_urls": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/ronnells-antikvariat.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -3436,68 +3696,6 @@
           "attempts": 1,
           "last_obstacle": "No independently dated current programme; historical March listing excluded.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "the-well-zone",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.thewellzone.se/events",
-          "discovery_urls": [
-            "https://www.thewellzone.se/events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/the-well-zone.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
-          "source_id": "sthlm-baile",
-          "research_tier": "core",
-          "official_calendar_url": "https://debaser.se/kalender",
-          "discovery_urls": [
-            "https://debaser.se/kalender"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/sthlm-baile.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "varmeverket",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.varmeverket.com/",
-          "discovery_urls": [
-            "https://www.varmeverket.com/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/varmeverket.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "ronnells-antikvariat",
-          "research_tier": "core",
-          "official_calendar_url": "https://ronnells.se/?post_type=events",
-          "discovery_urls": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/ronnells-antikvariat.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "filmform",
@@ -4345,6 +4543,76 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "stadsgardsterminalen",
+        "research_tier": "core",
+        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
+        "discovery_urls": [
+          "https://stadsgardsterminalen.com/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "examined_listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/event/diskopunk/",
+            "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://stadsgardsterminalen.com/program/"
+          ],
+          "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+          "leads": [
+            {
+              "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Dec 25 doors 19:00, billed through 23:00, 295–345 SEK, 20+ or 18+ with advance ticket. Lilla Scen is corroborated by the terminal and seller's actual date/venue field; seller's Stora Scen tag contradicts the field. The free large-stage indie afterparty is separate."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/diskopunk/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Presenter cross-listing routes to the same Nortic event 365039."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/365039",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Seller's specific Dec 25 performance/venue field identifies Lilla Scen. Ticket stock not verified."
+            },
+            {
+              "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Dec 31 at Stora Scen; early ticket entry from 22:00 includes the terrace, regular entry starts midnight without terrace. 195–370 SEK advertised. Summary lists end 02:00, detailed timetable lists activities until 05:00; do not state a definite closing time."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Presenter cross-listing routes to the same Nortic event 367611."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/367611",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Seller corroborates staggered admission and advertises some programming until 05:00; does not resolve summary conflict. Ticket stock not verified."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://stadsgardsterminalen.com/event/diskopunk/",
+            "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+          ],
+          "latest_followup_at": "2026-12-19T18:13:32.106Z"
+        },
+        "source_packet": "research/source-packets/stadsgardsterminalen.json",
+        "attempts": 1,
+        "last_obstacle": "Unresolved URLs remain",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "selam-music",
         "research_tier": "core",
         "official_calendar_url": "https://selam.se/events/",
@@ -4481,6 +4749,92 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "slakthusguiden",
+        "research_tier": "core",
+        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "discovery_urls": [
+          "https://slakthusguiden.se/en/evenemang"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/slakthusguiden.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "tickster-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
+        "discovery_urls": [
+          "https://www.tickster.com/se/sv/events/in/stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/tickster-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T18:13:32.106Z",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/"
+          ],
+          "finding": "Kollektivet Livet's programme and exact organizer detail substantiate PowerPoints & Långburk, a separate event not in the terminal's short index. This checkpoint verifies this event only; it does not close either source.",
+          "leads": [
+            {
+              "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Organizer confirms Tuesday December 29 at Hallen, talks 19:00–20:30 Stockholm (venue doors 16:00), free entry; 5–8 minute talks on eclectic subjects with optional presenting. No audience booking link stated, capacity unknown."
+            },
+            {
+              "url": "https://kollektivetlivet.se/hitta-hit/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Organizer gives Stadsgårdshamnen 6, near Slussen."
+            },
+            {
+              "url": "https://kollektivetlivet.se/faq-3/",
+              "checked_at": "2026-12-19T18:13:32.106Z",
+              "finding": "Venue's normal Tuesday–Thursday Hallen policy is 18+, or 13+ with a legal guardian."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "latest_followup_at": "2026-12-19T18:13:32.106Z"
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 1,
+        "last_obstacle": "Unresolved URLs remain",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -4533,52 +4887,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "slakthusguiden",
-        "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "tickster-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.tickster.com/se/sv/events/in/stockholm",
-        "discovery_urls": [
-          "https://www.tickster.com/se/sv/events/in/stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "research_tier": "core",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kollektivet-livet.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -4629,6 +4937,36 @@
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "bio-fagel-bla",
+        "research_tier": "core",
+        "official_calendar_url": "https://biofagelbla.se/program/",
+        "discovery_urls": [
+          "https://biofagelbla.se/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/bio-fagel-bla.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "the-well-zone",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.thewellzone.se/events",
+        "discovery_urls": [
+          "https://www.thewellzone.se/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/the-well-zone.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -4758,36 +5096,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "stadsgardsterminalen",
-        "research_tier": "core",
-        "official_calendar_url": "https://stadsgardsterminalen.com/program/",
-        "discovery_urls": [
-          "https://stadsgardsterminalen.com/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/stadsgardsterminalen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "bio-fagel-bla",
-        "research_tier": "core",
-        "official_calendar_url": "https://biofagelbla.se/program/",
-        "discovery_urls": [
-          "https://biofagelbla.se/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/bio-fagel-bla.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -4841,54 +5149,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "the-well-zone",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.thewellzone.se/events",
-        "discovery_urls": [
-          "https://www.thewellzone.se/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/the-well-zone.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "sthlm-baile",
         "research_tier": "core",
         "official_calendar_url": "https://debaser.se/kalender",
@@ -4932,6 +5192,39 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "filmform",
@@ -5087,11 +5380,14 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "26a851688a2b59c4a0b8071f89672de882fb70b96beef8c58c5c321a33ca1040",
+  "draft_sha256": "83ddab1590ee9366c933bca1a617c3c0e5bccf7510084a65c5a80ad9e5384314",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-19T17:06:39.077024+00:00",
+  "generated_at": "2026-12-19T18:13:59.331831+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/kollektivet-livet/20261219T181332Z-talks.json",
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/stadsgardsterminalen/20261219T181332Z-cross-listings.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
@@ -5099,5 +5395,5 @@
   },
   "closure_stalled": true,
   "closure_since": "2026-12-19T00:30:41.522574+00:00",
-  "stalled": true
+  "stalled": false
 }
