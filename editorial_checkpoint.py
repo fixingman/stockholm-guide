@@ -73,6 +73,9 @@ def close_source(d, coverage, scan, sid, source, index, outstanding, now):
     """Closure can fail without discarding already validated partial evidence."""
     require(scan.get("status") in ("reviewed_leads", "reviewed_no_fit"), "inbox only promotes full reviews")
     require(not outstanding, "unresolved leads prevent completion")
+    # New submissions still require recent actual evidence; an already accepted
+    # same-window closure is not subsequently invalidated by age alone.
+    checked(scan.get("checked_at"), now)
     checked_urls = urls(scan.get("checked_urls"), "source_scan.checked_urls")
     require(set(discovery_urls(source)) <= set(checked_urls), "configured discovery index missing")
     window_review = scan.get("window_review")
