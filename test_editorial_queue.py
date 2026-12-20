@@ -69,6 +69,7 @@ class QueueTests(unittest.TestCase):
         self.assertEqual(p['next_sources'][0]['source_id'], '18')
 
     def test_issue009_research_milestone_is_not_publication_minimum(self):
+        self.now = datetime(2026, 12, 19, 16, tzinfo=timezone.utc)
         self.draft.update(issue_number="009", window_start="2026-12-20", window_end="2027-01-02")
         self.registry["sources"] = [
             {"id": str(k), "official_calendar_url": f"https://{k}.example/events"}
@@ -89,6 +90,18 @@ class QueueTests(unittest.TestCase):
         self.assertEqual(q["pending_count"], 13)
         self.assertEqual(q["actionable_count"], 13)
         self.assertFalse(q["coverage_complete"])
+
+    def test_expired_same_window_review_does_not_return_to_research_queue(self):
+        self.now = datetime.fromisoformat("2026-12-17T09:15:00+01:00")
+        self.draft.update(issue_number="009", window_start="2026-12-20", window_end="2027-01-02")
+        self.draft["research_coverage"]["source_scans"] = [self.row("a")]
+        initial = plan(self.draft, self.registry, now=self.now)
+        later = plan(self.draft, self.registry, now=datetime.fromisoformat("2026-12-20T22:00:00+01:00"))
+        self.assertEqual(initial["reviewed_count"], later["reviewed_count"])
+        self.assertEqual(later["reviewed_count"], 1)
+        self.assertEqual(later["fresh_reviewed_count"], 0)
+        self.assertEqual(later["freshness_recheck_ids"], ["a"])
+        self.assertNotIn("a", [s["source_id"] for s in later["pending_sources"]])
 
     def test_all_rows_complete_only_enables_curation_not_release(self):
         self.draft["research_coverage"]["source_scans"] = [self.row(k) for k in ("a", "b", "c", "d")]
