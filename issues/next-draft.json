@@ -1000,6 +1000,18 @@
           "https://www.filmform.com/calendar-current/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/filmform/2026-12-20-calendar-review-1140.json"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-20T09:44:30.946411+00:00",
+        "finding": "Complete visible chronological Concert Calendar listing (no pagination controls, text and link previews not truncated) lists three overlapping leads: Remnants at Tensta konsthall 18 Sep–10 Jan 2027, Liam Elion Holiday Band Dec 26 at Hotel Hellsten, and Jonas Kullhammar quartet Jan 2 at Glenn Miller Café. Following listings begin Jan 7 and continue into May. Three relevant FRIM detail pages captured; external organizer schedules/booking routes still require reconciliation.",
+        "candidate_urls": [
+          "https://frim-stockholm.se/en/events",
+          "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
+          "https://frim-stockholm.se/en/events/remnants",
+          "https://frim-stockholm.se/en/events/jonas-kullhammar-sax-max-agnas-p-mauritz-agnas-b-nils-agnas-dr"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/frim-stockholm/20261220T1201Z-serial-recovery-calendar.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1330,6 +1342,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/frim-stockholm/20261220T1201Z-serial-recovery-calendar.json": {
+        "sha256": "72089b06b1dd34a0ff23c7e025529b289030a230ef8fdfaf183a4eb48b25f8bc",
+        "source_id": "frim-stockholm",
+        "checked_at": "2026-12-20T09:44:30.946411+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1458,6 +1478,10 @@
       "filmform": {
         "count": 1,
         "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local)."
+      },
+      "frim-stockholm": {
+        "count": 1,
+        "last_obstacle": "Need original Tensta konsthall visiting hours and venue/organizer confirmation of two concerts and actual admission routes; not full closure."
       }
     },
     "index_checks": {
@@ -2759,6 +2783,38 @@
           "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
         ],
         "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
+      },
+      "frim-stockholm": {
+        "checked_at": "2026-12-20T09:44:30.946411+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "finding": "Complete visible chronological Concert Calendar listing (no pagination controls, text and link previews not truncated) lists three overlapping leads: Remnants at Tensta konsthall 18 Sep–10 Jan 2027, Liam Elion Holiday Band Dec 26 at Hotel Hellsten, and Jonas Kullhammar quartet Jan 2 at Glenn Miller Café. Following listings begin Jan 7 and continue into May. Three relevant FRIM detail pages captured; external organizer schedules/booking routes still require reconciliation.",
+        "leads": [
+          {
+            "url": "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
+            "checked_at": "2026-12-20T09:44:37.163317+00:00",
+            "finding": "FRIM detail confirms Saturday 26 December 2026 20:00 Hotel Hellsten, David Weissglas piano, Liam Elion bass, Kalle Ljungholm drums; adult 120 SEK, pensioner/student 90 SEK, hotel guests free; organizer booking route unknown."
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/remnants",
+            "checked_at": "2026-12-20T09:44:34.059618+00:00",
+            "finding": "FRIM detail confirms 18 September–10 January 2027 at Tensta konsthall, Spånga; actual holiday visiting schedule needs confirmation."
+          },
+          {
+            "url": "https://frim-stockholm.se/en/events/jonas-kullhammar-sax-max-agnas-p-mauritz-agnas-b-nils-agnas-dr",
+            "checked_at": "2026-12-20T09:44:40.202064+00:00",
+            "finding": "FRIM detail confirms Saturday 2 January 2027 20:00 Glenn Miller Café, Jonas Kullhammar sax, Max Agnas piano, Mauritz Agnas bass, Nils Agnas drums; 70 SEK/set; organizer booking route unknown."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://frim-stockholm.se/en/events/liam-elion-holiday-band",
+          "https://frim-stockholm.se/en/events/remnants",
+          "https://frim-stockholm.se/en/events/jonas-kullhammar-sax-max-agnas-p-mauritz-agnas-b-nils-agnas-dr"
+        ],
+        "latest_followup_at": "2026-12-20T09:44:30.946411+00:00"
       }
     }
   },
