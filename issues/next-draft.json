@@ -723,6 +723,43 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Configured official homepage explicitly announces closure through Jan 21 and next exhibition Jan 22. This covers the full window without inferring access or dates from archive. Alternate programme returned Loading... and exhibition detail inaccessible, so the no-fit outcome rests only on the explicit official whole-window venue closure; no offsite public event advertised on the homepage. Bundle 37369f97a5300724b2121e8172125af04b6f5daa."
         }
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-17T19:46:48+01:00",
+        "checked_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/",
+          "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+          "https://bonnierskonsthall.se/vara-fasta-visningar/",
+          "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+          "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/"
+        ],
+        "candidate_urls": [
+          "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+          "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/"
+        ],
+        "finding": "Current all-category calendar reached through the current exhibition page begins 7 January, with subsequent chronological cards through 4 February and load-more after that. Two current exhibitions both end February 14; their exact original details and holiday access were verified and canonically promoted. Both visitor pages explicitly confirm access Dec 20, 23 and Jan 2 only. The dedicated guided tours category says no scheduled tours; ordinary included introductions are general visit information, not separate dated specialist tours, and no holiday-specific sessions asserted. Earlier still-fresh accepted homepage corroborates both exhibitions; fresh root returned a challenge, not new evidence. No other dated relevant in-window programme.",
+        "reviewer": "GPT editorial recovery",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/besok-oss/"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Current all-category calendar reached through the current exhibition page begins 7 January, with subsequent chronological cards through 4 February and load-more after that. Two current exhibitions both end February 14; their exact original details and holiday access were verified and canonically promoted. Both visitor pages explicitly confirm access Dec 20, 23 and Jan 2 only. The dedicated guided tours category says no scheduled tours; ordinary included introductions are general visit information, not separate dated specialist tours, and no holiday-specific sessions asserted. Earlier still-fresh accepted homepage corroborates both exhibitions; fresh root returned a challenge, not new evidence. No other dated relevant in-window programme. Source checked_at deliberately preserves oldest accepted original homepage timestamp; refresh root later if necessary, never substitute challenge page."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1398,6 +1435,23 @@
           "https://konsthallc.se/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/konstrhall-c/2026-12-20T14-09-19-390Z-holiday-closure.json"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-17T19:46:48+01:00",
+        "finding": "Current all-category calendar reached through the current exhibition page begins 7 January, with subsequent chronological cards through 4 February and load-more after that. Two current exhibitions both end February 14; their exact original details and holiday access were verified and canonically promoted. Both visitor pages explicitly confirm access Dec 20, 23 and Jan 2 only. The dedicated guided tours category says no scheduled tours; ordinary included introductions are general visit information, not separate dated specialist tours, and no holiday-specific sessions asserted. Earlier still-fresh accepted homepage corroborates both exhibitions; fresh root returned a challenge, not new evidence. No other dated relevant in-window programme.",
+        "candidate_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/",
+          "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+          "https://bonnierskonsthall.se/vara-fasta-visningar/",
+          "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+          "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/bonniers-konsthall/2026-12-20T14-12-43-382Z-full-window-exhibitions.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1800,6 +1854,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/bonniers-konsthall/2026-12-20T14-12-43-382Z-full-window-exhibitions.json": {
+        "sha256": "ae45b7995ee188f73de3e696b882a182f8b329765cefe3e928518240e1cf515c",
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-17T19:46:48+01:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1838,8 +1900,8 @@
         "last_obstacle": ""
       },
       "bonniers-konsthall": {
-        "count": 3,
-        "last_obstacle": "Need precise holiday guided tour confirmation; don't infer sessions from standard schedule. Bundle 79863795b39a0069d1e571efc897b7deb0baa1eb failed HTTP 403; actual public-web fallback returned official pages."
+        "count": 4,
+        "last_obstacle": ""
       },
       "fargfabriken": {
         "count": 3,
@@ -2212,7 +2274,7 @@
           "https://bonnierskonsthall.se/en/calendar/guided-tours/",
           "https://bonnierskonsthall.se/vara-fasta-visningar/"
         ],
-        "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.",
+        "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.\nCurrent all-category calendar reached through the current exhibition page begins 7 January, with subsequent chronological cards through 4 February and load-more after that. Two current exhibitions both end February 14; their exact original details and holiday access were verified and canonically promoted. Both visitor pages explicitly confirm access Dec 20, 23 and Jan 2 only. The dedicated guided tours category says no scheduled tours; ordinary included introductions are general visit information, not separate dated specialist tours, and no holiday-specific sessions asserted. Earlier still-fresh accepted homepage corroborates both exhibitions; fresh root returned a challenge, not new evidence. No other dated relevant in-window programme.",
         "leads": [
           {
             "url": "https://bonnierskonsthall.se/en/calendar/",
@@ -2278,12 +2340,49 @@
             "url": "https://bonnierskonsthall.se/besok-oss/",
             "checked_at": "2026-12-20T14:05:34.719Z",
             "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/",
+            "checked_at": "2026-12-17T19:46:48+01:00",
+            "finding": "Previously accepted homepage links two current exhibitions; re-read actual immutable packet 20261217-194648-public-pages.json. Current root challenge is not counted as new evidence."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/calendar/",
+            "checked_at": "2026-12-20T14:12:01.502Z",
+            "finding": "Current all-category programme begins Jan 7, chronological later cards to Feb 4, load more after window."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/showings/",
+            "checked_at": "2026-12-20T14:11:58.138Z",
+            "finding": "Two current exhibitions end February 14; next exhibitions begin March 10."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/visit-us/",
+            "checked_at": "2026-12-20T14:12:10.163Z",
+            "finding": "English visitor information confirms closure 24–27 Dec, 30 Dec–1 Jan; regular included guided introductions, no advance booking."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+            "checked_at": "2026-12-20T14:11:58.138Z",
+            "finding": "No scheduled guided tours at this time. Ordinary included exhibition introductions not separately dated special events."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
+            "checked_at": "2026-12-17T19:46:48+01:00",
+            "finding": "Earlier recorded ordinary short introductions and Sunday in-depth tours; no distinct dated holiday special sessions."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+            "checked_at": "2026-12-20T14:05:34.719Z",
+            "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
+          },
+          {
+            "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+            "checked_at": "2026-12-20T14:05:34.719Z",
+            "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
           }
         ],
-        "unresolved_relevant_leads": [
-          "https://bonnierskonsthall.se/en/calendar/guided-tours/",
-          "https://bonnierskonsthall.se/vara-fasta-visningar/"
-        ],
+        "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-20T14:05:34.719Z"
       },
       "fargfabriken": {
