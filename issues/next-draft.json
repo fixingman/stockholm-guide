@@ -596,6 +596,36 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Explicit renovation closure until 8 January covers every day of Dec 20–Jan 2; untruncated official event listing contains only November cards, and its linked public Courses/Events booking calendar independently displays no courses/events. No pagination or qualifying offsite public listings; corporate and private sessions excluded."
         }
+      },
+      {
+        "source_id": "mdt",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-20T12:12:32.311455+00:00",
+        "checked_urls": [
+          "https://mdtsthlm.se/kalender",
+          "https://mdtsthlm.se/en/calendar",
+          "https://mdtsthlm.se/kommande",
+          "https://mdtsthlm.se/en/upcoming",
+          "https://mdtsthlm.se/dyke-monster-dreaming",
+          "https://mdtsthlm.se/en/dyke-monster-dreaming"
+        ],
+        "candidate_urls": [],
+        "finding": "Both Swedish and English official calendars show December 2026 and list only the next two sessions, 12 and 13 February 2027, for Cajsa Godée's dyke monster dreaming. Both upcoming programme pages independently contain only that February performance, with no further pagination or hidden link inventory. Both detail pages confirm the dates. No public in-window event from 20 December to 2 January; February lead retained as a future discovery, not eligible for Issue 009.",
+        "reviewer": "GPT editorial recovery",
+        "review_method": "public_organizer_calendar",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://mdtsthlm.se/kalender",
+            "https://mdtsthlm.se/en/calendar",
+            "https://mdtsthlm.se/kommande",
+            "https://mdtsthlm.se/en/upcoming"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Official untruncated bilingual calendar and complete upcoming programmes extend forward to February 12–13, with no in-window entries and no pagination controls; original detail establishes the only published performances are outside the target dates. Matching public evidence bundle 970066847f304d03f6b3de278e16afbde56315eb with original timestamps."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1224,6 +1254,20 @@
           "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/bonniers-konsthall/2026-12-20T14-05-34-719Z-two-verified-exhibitions.json"
+      },
+      {
+        "source_id": "mdt",
+        "checked_at": "2026-12-20T12:12:32.311455+00:00",
+        "finding": "Both Swedish and English official calendars show December 2026 and list only the next two sessions, 12 and 13 February 2027, for Cajsa Godée's dyke monster dreaming. Both upcoming programme pages independently contain only that February performance, with no further pagination or hidden link inventory. Both detail pages confirm the dates. No public in-window event from 20 December to 2 January; February lead retained as a future discovery, not eligible for Issue 009.",
+        "candidate_urls": [
+          "https://mdtsthlm.se/kalender",
+          "https://mdtsthlm.se/en/calendar",
+          "https://mdtsthlm.se/kommande",
+          "https://mdtsthlm.se/en/upcoming",
+          "https://mdtsthlm.se/dyke-monster-dreaming",
+          "https://mdtsthlm.se/en/dyke-monster-dreaming"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/mdt/2026-12-20T14-07-02-221Z-full-window-no-fit.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1602,6 +1646,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/mdt/2026-12-20T14-07-02-221Z-full-window-no-fit.json": {
+        "sha256": "2b4dfb2fb1a466434219d7f6f4b15f833df464fa165ba482edbaa2e00c66b888",
+        "source_id": "mdt",
+        "checked_at": "2026-12-20T12:12:32.311455+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1742,6 +1794,10 @@
       "arkdes-events": {
         "count": 2,
         "last_obstacle": "Need to inspect calendar week December 28–January 3 and reconcile any additional activity. Original bundle 23836bd5f7826e3007eae80314a6f3fad3c8e44f; Without Borders raw page blob 090cd7c924444b45f33372cf3f0536b694776168; holiday hours official page retrieved separately."
+      },
+      "mdt": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -3189,6 +3245,32 @@
           "https://arkdes.se/en/calendar/?week_offset=2"
         ],
         "latest_followup_at": "2026-12-20T10:43:47.697840+00:00"
+      },
+      "mdt": {
+        "checked_at": "2026-12-20T12:12:32.311455+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://mdtsthlm.se/kalender",
+          "https://mdtsthlm.se/en/calendar",
+          "https://mdtsthlm.se/kommande",
+          "https://mdtsthlm.se/en/upcoming"
+        ],
+        "finding": "Both Swedish and English official calendars show December 2026 and list only the next two sessions, 12 and 13 February 2027, for Cajsa Godée's dyke monster dreaming. Both upcoming programme pages independently contain only that February performance, with no further pagination or hidden link inventory. Both detail pages confirm the dates. No public in-window event from 20 December to 2 January; February lead retained as a future discovery, not eligible for Issue 009.",
+        "leads": [
+          {
+            "url": "https://mdtsthlm.se/dyke-monster-dreaming",
+            "checked_at": "2026-12-20T12:12:53.177327+00:00",
+            "finding": "Cajsa Godée, dyke monster dreaming: 12 February 2027 19:00–22:00 and 13 February 2027 21:00–00:00 at MDT; both outside Issue 009."
+          },
+          {
+            "url": "https://mdtsthlm.se/en/dyke-monster-dreaming",
+            "checked_at": "2026-12-20T12:13:01.731165+00:00",
+            "finding": "Cajsa Godée, dyke monster dreaming: 12 February 2027 19:00–22:00 and 13 February 2027 21:00–00:00 at MDT; both outside Issue 009."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-20T12:12:32.311455+00:00"
       }
     }
   },
