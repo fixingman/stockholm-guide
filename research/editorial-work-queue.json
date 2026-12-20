@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 20,
+    "reviews_to_milestone": 21,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 10,
+    "reviewed_count": 9,
     "blocked_count": 0,
-    "pending_count": 33,
+    "pending_count": 34,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -54,7 +54,6 @@
     ],
     "reviewed_ids": [
       "fylkingen",
-      "kontrar",
       "fargfabriken",
       "sound-of-stockholm",
       "index",
@@ -1144,21 +1143,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "arkdes-events",
-        "research_tier": "core",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "cinemateket-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
@@ -1169,6 +1153,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1347,21 +1346,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -1406,6 +1390,39 @@
         "source_packet": "research/source-packets/fotografiska.json",
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T13:49:05+01:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kontrar.se/",
+            "https://kontrar.se/program/"
+          ],
+          "finding": "Official homepage and complete programme list one performance in the window, KONTRÄR JULSHOW; next programme entry is January 18, followed by January 29–30 and February shows. No further upcoming entries or pagination on programme page.",
+          "leads": [
+            {
+              "url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
+              "finding": "Five sessions December 20, 21, 27, 28, 29 at 19:00–20:15; first two marked few seats, remaining three booking links. Subscriber access, group bookings by email; satirical Christmas theatre.",
+              "checked_at": "2026-12-17T13:49:05+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T13:49:05+01:00"
+        },
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 1,
+        "last_obstacle": "",
         "priority_lane": "discovery"
       },
       {
@@ -1787,6 +1804,55 @@
         "source_packet": "research/source-packets/ronnells-antikvariat.json",
         "attempts": 1,
         "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "arkdes-events",
+        "research_tier": "core",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T10:43:42.942349+00:00",
+          "examined_listing_pages": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/exhibitions/",
+            "https://arkdes.se/en/exhibitions/arkdes-collection-without-borders/",
+            "https://arkdes.se/en/visit/visitor-information/opening-hours/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T10:43:42.942349+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "finding": "English calendar shows no activities this week but has explicit next-week navigation; this does not establish full-window coverage. Gingerbread House exhibition runs through 10 January, free admission, 161 entries on future theme; prior selection comparison and holiday hours pending.",
+          "leads": [
+            {
+              "url": "https://arkdes.se/en/exhibitions/gingerbread-house-2026/",
+              "checked_at": "2026-12-20T10:44:09.130620+00:00",
+              "finding": "27 November 2026–10 January 2027, Hall 1, free admission, no advance registration; queues possible; awards ceremony ended December 12."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/exhibitions/",
+            "https://arkdes.se/en/exhibitions/arkdes-collection-without-borders/",
+            "https://arkdes.se/en/visit/visitor-information/opening-hours/"
+          ],
+          "latest_followup_at": "2026-12-20T10:43:42.942349+00:00"
+        },
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 1,
+        "last_obstacle": "Weekly navigation requires remaining window weeks, exhibition listing and prior selection reconciliation. Bundle 23836bd5f7826e3007eae80314a6f3fad3c8e44f; original calendar and gingerbread page previews untruncated.",
         "priority_lane": "completion"
       },
       {
@@ -3824,21 +3890,6 @@
       ],
       [
         {
-          "source_id": "arkdes-events",
-          "research_tier": "core",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
-          "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "cinemateket-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
@@ -3849,6 +3900,21 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "startskott-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+          "discovery_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -4027,23 +4093,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "startskott-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-          "discovery_urls": [
-            "https://startskott.com/vad-hander-i-stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/startskott-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
           "source_id": "fotografiska",
           "research_tier": "core",
           "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -4088,6 +4137,41 @@
           "source_packet": "research/source-packets/fotografiska.json",
           "attempts": 1,
           "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
+          "source_id": "kontrar",
+          "research_tier": "core",
+          "official_calendar_url": "https://kontrar.se/",
+          "discovery_urls": [
+            "https://kontrar.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T13:49:05+01:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://kontrar.se/",
+              "https://kontrar.se/program/"
+            ],
+            "finding": "Official homepage and complete programme list one performance in the window, KONTRÄR JULSHOW; next programme entry is January 18, followed by January 29–30 and February shows. No further upcoming entries or pagination on programme page.",
+            "leads": [
+              {
+                "url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
+                "finding": "Five sessions December 20, 21, 27, 28, 29 at 19:00–20:15; first two marked few seats, remaining three booking links. Subscriber access, group bookings by email; satirical Christmas theatre.",
+                "checked_at": "2026-12-17T13:49:05+01:00"
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T13:49:05+01:00"
+          },
+          "source_packet": "research/source-packets/kontrar.json",
+          "attempts": 1,
+          "last_obstacle": "",
           "priority_lane": "discovery"
         },
         {
@@ -4474,6 +4558,55 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "arkdes-events",
+          "research_tier": "core",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-20T10:43:42.942349+00:00",
+            "examined_listing_pages": [
+              "https://arkdes.se/en/calendar/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://arkdes.se/en/calendar/?week_offset=1",
+              "https://arkdes.se/en/exhibitions/",
+              "https://arkdes.se/en/exhibitions/arkdes-collection-without-borders/",
+              "https://arkdes.se/en/visit/visitor-information/opening-hours/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-20T10:43:42.942349+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://arkdes.se/en/calendar/"
+            ],
+            "finding": "English calendar shows no activities this week but has explicit next-week navigation; this does not establish full-window coverage. Gingerbread House exhibition runs through 10 January, free admission, 161 entries on future theme; prior selection comparison and holiday hours pending.",
+            "leads": [
+              {
+                "url": "https://arkdes.se/en/exhibitions/gingerbread-house-2026/",
+                "checked_at": "2026-12-20T10:44:09.130620+00:00",
+                "finding": "27 November 2026–10 January 2027, Hall 1, free admission, no advance registration; queues possible; awards ceremony ended December 12."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://arkdes.se/en/calendar/?week_offset=1",
+              "https://arkdes.se/en/exhibitions/",
+              "https://arkdes.se/en/exhibitions/arkdes-collection-without-borders/",
+              "https://arkdes.se/en/visit/visitor-information/opening-hours/"
+            ],
+            "latest_followup_at": "2026-12-20T10:43:42.942349+00:00"
+          },
+          "source_packet": "research/source-packets/arkdes-events.json",
+          "attempts": 1,
+          "last_obstacle": "Weekly navigation requires remaining window weeks, exhibition listing and prior selection reconciliation. Bundle 23836bd5f7826e3007eae80314a6f3fad3c8e44f; original calendar and gingerbread page previews untruncated.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
           "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -4566,7 +4699,9 @@
           "attempts": 2,
           "last_obstacle": "",
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -4581,9 +4716,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -4631,12 +4764,13 @@
         }
       ]
     ],
-    "actionable_count": 33,
+    "actionable_count": 34,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
       "fotografiska",
       "mdt",
+      "kontrar",
       "weld",
       "dansens-hus",
       "kulturhuset",
@@ -5748,21 +5882,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "arkdes-events",
-        "research_tier": "core",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "cinemateket-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
@@ -5773,6 +5892,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -5951,21 +6085,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -6010,6 +6129,39 @@
         "source_packet": "research/source-packets/fotografiska.json",
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T13:49:05+01:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kontrar.se/",
+            "https://kontrar.se/program/"
+          ],
+          "finding": "Official homepage and complete programme list one performance in the window, KONTRÄR JULSHOW; next programme entry is January 18, followed by January 29–30 and February shows. No further upcoming entries or pagination on programme page.",
+          "leads": [
+            {
+              "url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
+              "finding": "Five sessions December 20, 21, 27, 28, 29 at 19:00–20:15; first two marked few seats, remaining three booking links. Subscriber access, group bookings by email; satirical Christmas theatre.",
+              "checked_at": "2026-12-17T13:49:05+01:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T13:49:05+01:00"
+        },
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 1,
+        "last_obstacle": "",
         "priority_lane": "discovery"
       },
       {
@@ -6394,6 +6546,55 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "arkdes-events",
+        "research_tier": "core",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T10:43:42.942349+00:00",
+          "examined_listing_pages": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/exhibitions/",
+            "https://arkdes.se/en/exhibitions/arkdes-collection-without-borders/",
+            "https://arkdes.se/en/visit/visitor-information/opening-hours/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T10:43:42.942349+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "finding": "English calendar shows no activities this week but has explicit next-week navigation; this does not establish full-window coverage. Gingerbread House exhibition runs through 10 January, free admission, 161 entries on future theme; prior selection comparison and holiday hours pending.",
+          "leads": [
+            {
+              "url": "https://arkdes.se/en/exhibitions/gingerbread-house-2026/",
+              "checked_at": "2026-12-20T10:44:09.130620+00:00",
+              "finding": "27 November 2026–10 January 2027, Hall 1, free admission, no advance registration; queues possible; awards ceremony ended December 12."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://arkdes.se/en/calendar/?week_offset=1",
+            "https://arkdes.se/en/exhibitions/",
+            "https://arkdes.se/en/exhibitions/arkdes-collection-without-borders/",
+            "https://arkdes.se/en/visit/visitor-information/opening-hours/"
+          ],
+          "latest_followup_at": "2026-12-20T10:43:42.942349+00:00"
+        },
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 1,
+        "last_obstacle": "Weekly navigation requires remaining window weeks, exhibition listing and prior selection reconciliation. Bundle 23836bd5f7826e3007eae80314a6f3fad3c8e44f; original calendar and gingerbread page previews untruncated.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -6551,12 +6752,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "5e6200168c34b255b4f3edbd7693cb6819836a3ae8ccd190659ddc7e608986ee",
+  "draft_sha256": "1322907c79a5049b599375e2ccee13e8154f2448ae452d60eb49536da6f73181",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-20T12:48:20.401568+00:00",
+  "generated_at": "2026-12-20T13:43:06.450486+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/moderna-museet-stockholm/2026-12-20-calendar-review-1347.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/arkdes-events/2026-12-20-calendar-exhibition-review-1442.json"
     ],
     "rejected": [],
     "normalized": [],

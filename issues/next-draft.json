@@ -1039,6 +1039,16 @@
           "https://www.modernamuseet.se/sv/stockholm/program/aage-gaup/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/moderna-museet-stockholm/2026-12-20-calendar-review-1347.json"
+      },
+      {
+        "source_id": "arkdes-events",
+        "checked_at": "2026-12-20T10:43:42.942349+00:00",
+        "finding": "English calendar shows no activities this week but has explicit next-week navigation; this does not establish full-window coverage. Gingerbread House exhibition runs through 10 January, free admission, 161 entries on future theme; prior selection comparison and holiday hours pending.",
+        "candidate_urls": [
+          "https://arkdes.se/en/calendar/",
+          "https://arkdes.se/en/exhibitions/gingerbread-house-2026/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/arkdes-events/2026-12-20-calendar-exhibition-review-1442.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1393,6 +1403,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/arkdes-events/2026-12-20-calendar-exhibition-review-1442.json": {
+        "sha256": "af2911fed0ef7335af0de798991417eb809d0fe62b1f1ee1656ee061628248f9",
+        "source_id": "arkdes-events",
+        "checked_at": "2026-12-20T10:43:42.942349+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1529,6 +1547,10 @@
       "moderna-museet-stockholm": {
         "count": 1,
         "last_obstacle": "January calendar expansion and individual recurring session/exhibition reconciliation outstanding; bundle reports 76 additional discovered links not prefetched. English calendar raw record inspected; bundle fe5fb96322e6f0a4db86fc308ad23c15529382f1."
+      },
+      "arkdes-events": {
+        "count": 1,
+        "last_obstacle": "Weekly navigation requires remaining window weeks, exhibition listing and prior selection reconciliation. Bundle 23836bd5f7826e3007eae80314a6f3fad3c8e44f; original calendar and gingerbread page previews untruncated."
       }
     },
     "index_checks": {
@@ -2911,6 +2933,29 @@
           "https://www.modernamuseet.se/en/stockholm/exhibitions/"
         ],
         "latest_followup_at": "2026-12-20T10:42:24.145747+00:00"
+      },
+      "arkdes-events": {
+        "checked_at": "2026-12-20T10:43:42.942349+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "finding": "English calendar shows no activities this week but has explicit next-week navigation; this does not establish full-window coverage. Gingerbread House exhibition runs through 10 January, free admission, 161 entries on future theme; prior selection comparison and holiday hours pending.",
+        "leads": [
+          {
+            "url": "https://arkdes.se/en/exhibitions/gingerbread-house-2026/",
+            "checked_at": "2026-12-20T10:44:09.130620+00:00",
+            "finding": "27 November 2026–10 January 2027, Hall 1, free admission, no advance registration; queues possible; awards ceremony ended December 12."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://arkdes.se/en/calendar/?week_offset=1",
+          "https://arkdes.se/en/exhibitions/",
+          "https://arkdes.se/en/exhibitions/arkdes-collection-without-borders/",
+          "https://arkdes.se/en/visit/visitor-information/opening-hours/"
+        ],
+        "latest_followup_at": "2026-12-20T10:43:42.942349+00:00"
       }
     }
   },
