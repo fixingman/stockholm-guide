@@ -5,8 +5,8 @@
   "action": "RESUME",
   "planned_publication": "2026-12-20T09:00:00+01:00",
   "active_until": "2026-12-21T00:00:00+01:00",
-  "generated_at": "2026-12-20T14:14:10.205012+00:00",
-  "draft_blob_sha": "0bf547f259ea8cf8299ff79356c18e5544e8ca4a",
+  "generated_at": "2026-12-20T14:15:27.669345+00:00",
+  "draft_blob_sha": "60e8d7f10c7c45c595ffc8b6102bfc836c84dc40",
   "current_window_start": "2026-12-13",
   "current_window_end": "2026-12-26",
   "reviewed_count": 18,
@@ -166,9 +166,9 @@
   "pool_audit_ok": true,
   "pool_audit_errors": [],
   "ranking": {
-    "ranked_count": 0,
+    "ranked_count": 11,
     "pool_count": 11,
-    "ok": false
+    "ok": true
   },
   "dispatch_policy": "Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. Reserve a bounded event-promotion slot for accepted unpromoted organizer detail leads; preserve other closure/discovery slots. This is planning only.",
   "note": "One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."
