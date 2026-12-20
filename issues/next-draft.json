@@ -990,6 +990,16 @@
           "https://ronnells.se/?post_type=events"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/ronnells-antikvariat/2026-12-20-archive-review-1040.json"
+      },
+      {
+        "source_id": "filmform",
+        "checked_at": "2026-12-20T09:42:34.669937+00:00",
+        "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
+        "candidate_urls": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/filmform/2026-12-20-calendar-review-1140.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1312,6 +1322,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/filmform/2026-12-20-calendar-review-1140.json": {
+        "sha256": "9b98e1e666e59e52c937c54bd0d30e4c5ca81aee9f7bb4a58aa5fab52add9797",
+        "source_id": "filmform",
+        "checked_at": "2026-12-20T09:42:34.669937+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1436,6 +1454,10 @@
       "ronnells-antikvariat": {
         "count": 1,
         "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation."
+      },
+      "filmform": {
+        "count": 1,
+        "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local)."
       }
     },
     "index_checks": {
@@ -2709,6 +2731,34 @@
           "https://ronnells.se/?post_type=events"
         ],
         "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
+      },
+      "filmform": {
+        "checked_at": "2026-12-20T09:42:34.669937+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://www.filmform.com/calendar-upcoming/",
+          "https://www.filmform.com/calendar-current/"
+        ],
+        "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
+        "leads": [
+          {
+            "url": "https://www.filmform.com/calendar-upcoming/",
+            "checked_at": "2026-12-20T09:42:25.254905+00:00",
+            "finding": "No upcoming events at the moment; links to past events."
+          },
+          {
+            "url": "https://www.filmform.com/calendar-current/",
+            "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
+            "checked_at": "2026-12-20T09:42:34.669937+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+          "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+          "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
+        ],
+        "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
       }
     }
   },

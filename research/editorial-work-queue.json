@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 20,
+    "reviews_to_milestone": 21,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 10,
+    "reviewed_count": 9,
     "blocked_count": 0,
-    "pending_count": 33,
+    "pending_count": 34,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -54,7 +54,6 @@
     ],
     "reviewed_ids": [
       "kontrar",
-      "accelerator",
       "fargfabriken",
       "sound-of-stockholm",
       "index",
@@ -1126,21 +1125,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "frim-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -1151,6 +1135,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1214,61 +1213,57 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kulturhuset",
+        "source_id": "filmform",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
+          "https://www.filmform.com/calendar-upcoming/"
         ],
         "reason": "partial review",
         "resume_hint": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
           "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
           ],
           "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
         "prior_index_check": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
           "window_start": "2026-12-20",
           "window_end": "2027-01-02",
           "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
           ],
-          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
           "leads": [
             {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
-              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+              "url": "https://www.filmform.com/calendar-upcoming/",
+              "checked_at": "2026-12-20T09:42:25.254905+00:00",
+              "finding": "No upcoming events at the moment; links to past events."
+            },
+            {
+              "url": "https://www.filmform.com/calendar-current/",
+              "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
+              "checked_at": "2026-12-20T09:42:34.669937+00:00"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
           ],
-          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+          "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
         },
-        "source_packet": "research/source-packets/kulturhuset.json",
+        "source_packet": "research/source-packets/filmform.json",
         "attempts": 1,
-        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+        "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
         "priority_lane": "completion"
       },
       {
@@ -1325,21 +1320,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "moderna-museet-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "arkdes-events",
         "research_tier": "core",
         "official_calendar_url": "https://arkdes.se/en/calendar/",
@@ -1365,6 +1345,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1483,21 +1478,6 @@
         "attempts": 1,
         "last_obstacle": "No independently dated current programme; historical March listing excluded.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "startskott-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fylkingen",
@@ -1665,6 +1645,109 @@
         "source_packet": "research/source-packets/dansens-hus.json",
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
+              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/konserter",
+            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "accelerator",
+        "research_tier": "core",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T09:52:30.001602+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://acceleratorsu.art/",
+            "https://acceleratorsu.art/utstallning/",
+            "https://acceleratorsu.art/evenemang/",
+            "https://acceleratorsu.art/en/utstallning/"
+          ],
+          "finding": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings.",
+          "leads": [
+            {
+              "url": "https://acceleratorsu.art/",
+              "checked_at": "2026-12-17T09:52:30.001602+00:00",
+              "finding": "Homepage lists two current exhibitions and next event 16 January."
+            },
+            {
+              "url": "https://acceleratorsu.art/utstallning/",
+              "checked_at": "2026-12-17T09:52:34.052492+00:00",
+              "finding": "Two current exhibitions end 14 February 2027."
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/",
+              "checked_at": "2026-12-17T09:52:37.705802+00:00",
+              "finding": "All-category current calendar lists six events, all 16 January or later; no pagination."
+            },
+            {
+              "url": "https://acceleratorsu.art/besok-oss/",
+              "checked_at": "2026-12-17T09:52:41.637412+00:00",
+              "finding": "Gallery closed 14 December–12 January, café closed 17 December–10 January."
+            },
+            {
+              "url": "https://acceleratorsu.art/en/visit/",
+              "checked_at": "2026-12-17T14:43:48.872492+00:00",
+              "finding": "English visitor page confirms same holiday closure."
+            },
+            {
+              "url": "https://acceleratorsu.art/en/utstallning/",
+              "checked_at": "2026-12-17T14:43:45.359655+00:00",
+              "finding": "Two current exhibitions and future exhibitions starting 13 March and 17 April."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T09:52:30.001602+00:00"
+        },
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 1,
+        "last_obstacle": "",
         "priority_lane": "discovery"
       },
       {
@@ -3653,21 +3736,6 @@
       ],
       [
         {
-          "source_id": "filmform",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-          "discovery_urls": [
-            "https://www.filmform.com/calendar-upcoming/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/filmform.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "frim-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -3678,6 +3746,21 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/frim-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "moderna-museet-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "discovery_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -3741,61 +3824,57 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "kulturhuset",
+          "source_id": "filmform",
           "research_tier": "core",
-          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
           "discovery_urls": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter"
+            "https://www.filmform.com/calendar-upcoming/"
           ],
           "reason": "partial review",
           "resume_hint": {
-            "checked_at": "2026-12-17T09:52:19.212629+00:00",
+            "checked_at": "2026-12-20T09:42:34.669937+00:00",
             "examined_listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/stadsteatern"
+              "https://www.filmform.com/calendar-upcoming/",
+              "https://www.filmform.com/calendar-current/"
             ],
             "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/konserter",
-              "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-              "https://kulturhusetstadsteatern.se/stadsteatern"
+              "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+              "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+              "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
             ],
             "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
           },
           "prior_index_check": {
-            "checked_at": "2026-12-17T09:52:19.212629+00:00",
+            "checked_at": "2026-12-20T09:42:34.669937+00:00",
             "window_start": "2026-12-20",
             "window_end": "2027-01-02",
             "listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/stadsteatern"
+              "https://www.filmform.com/calendar-upcoming/",
+              "https://www.filmform.com/calendar-current/"
             ],
-            "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+            "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
             "leads": [
               {
-                "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-                "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
-                "checked_at": "2026-12-17T09:52:19.212629+00:00"
+                "url": "https://www.filmform.com/calendar-upcoming/",
+                "checked_at": "2026-12-20T09:42:25.254905+00:00",
+                "finding": "No upcoming events at the moment; links to past events."
+              },
+              {
+                "url": "https://www.filmform.com/calendar-current/",
+                "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
+                "checked_at": "2026-12-20T09:42:34.669937+00:00"
               }
             ],
             "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/konserter",
-              "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-              "https://kulturhusetstadsteatern.se/stadsteatern"
+              "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+              "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+              "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
             ],
-            "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+            "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
           },
-          "source_packet": "research/source-packets/kulturhuset.json",
+          "source_packet": "research/source-packets/filmform.json",
           "attempts": 1,
-          "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+          "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
           "priority_lane": "completion"
         },
         {
@@ -3852,23 +3931,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "moderna-museet-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-          "discovery_urls": [
-            "https://www.modernamuseet.se/en/stockholm/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
           "source_id": "arkdes-events",
           "research_tier": "core",
           "official_calendar_url": "https://arkdes.se/en/calendar/",
@@ -3882,7 +3944,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "cinemateket-stockholm",
           "research_tier": "core",
@@ -3894,6 +3958,21 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "startskott-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+          "discovery_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -4014,23 +4093,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "startskott-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-          "discovery_urls": [
-            "https://startskott.com/vad-hander-i-stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/startskott-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
           "source_id": "fylkingen",
           "research_tier": "core",
           "official_calendar_url": "https://www.fylkingen.se/en/events",
@@ -4061,7 +4123,9 @@
           "attempts": 1,
           "last_obstacle": "",
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "fotografiska",
           "research_tier": "core",
@@ -4199,6 +4263,109 @@
           "priority_lane": "discovery"
         },
         {
+          "source_id": "kulturhuset",
+          "research_tier": "core",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T09:52:19.212629+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/stadsteatern"
+            ],
+            "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+            "leads": [
+              {
+                "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+                "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
+                "checked_at": "2026-12-17T09:52:19.212629+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/konserter",
+              "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+              "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
+              "https://kulturhusetstadsteatern.se/stadsteatern"
+            ],
+            "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+          },
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 1,
+          "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "accelerator",
+          "research_tier": "core",
+          "official_calendar_url": "https://acceleratorsu.art/",
+          "discovery_urls": [
+            "https://acceleratorsu.art/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T09:52:30.001602+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://acceleratorsu.art/",
+              "https://acceleratorsu.art/utstallning/",
+              "https://acceleratorsu.art/evenemang/",
+              "https://acceleratorsu.art/en/utstallning/"
+            ],
+            "finding": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings.",
+            "leads": [
+              {
+                "url": "https://acceleratorsu.art/",
+                "checked_at": "2026-12-17T09:52:30.001602+00:00",
+                "finding": "Homepage lists two current exhibitions and next event 16 January."
+              },
+              {
+                "url": "https://acceleratorsu.art/utstallning/",
+                "checked_at": "2026-12-17T09:52:34.052492+00:00",
+                "finding": "Two current exhibitions end 14 February 2027."
+              },
+              {
+                "url": "https://acceleratorsu.art/evenemang/",
+                "checked_at": "2026-12-17T09:52:37.705802+00:00",
+                "finding": "All-category current calendar lists six events, all 16 January or later; no pagination."
+              },
+              {
+                "url": "https://acceleratorsu.art/besok-oss/",
+                "checked_at": "2026-12-17T09:52:41.637412+00:00",
+                "finding": "Gallery closed 14 December–12 January, café closed 17 December–10 January."
+              },
+              {
+                "url": "https://acceleratorsu.art/en/visit/",
+                "checked_at": "2026-12-17T14:43:48.872492+00:00",
+                "finding": "English visitor page confirms same holiday closure."
+              },
+              {
+                "url": "https://acceleratorsu.art/en/utstallning/",
+                "checked_at": "2026-12-17T14:43:45.359655+00:00",
+                "finding": "Two current exhibitions and future exhibitions starting 13 March and 17 April."
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T09:52:30.001602+00:00"
+          },
+          "source_packet": "research/source-packets/accelerator.json",
+          "attempts": 1,
+          "last_obstacle": "",
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "reimersholme-hotel",
           "research_tier": "core",
           "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -4258,7 +4425,9 @@
           "attempts": 2,
           "last_obstacle": "",
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -4273,9 +4442,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -4323,7 +4490,7 @@
         }
       ]
     ],
-    "actionable_count": 33,
+    "actionable_count": 34,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
@@ -4333,6 +4500,7 @@
       "weld",
       "dansens-hus",
       "kulturhuset",
+      "accelerator",
       "bonniers-konsthall",
       "andētāg",
       "visit-stockholm",
@@ -5422,21 +5590,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "frim-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://frim-stockholm.se/en/events",
@@ -5447,6 +5600,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -5510,61 +5678,57 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kulturhuset",
+        "source_id": "filmform",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
+          "https://www.filmform.com/calendar-upcoming/"
         ],
         "reason": "partial review",
         "resume_hint": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
           "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
           ],
           "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
         "prior_index_check": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
           "window_start": "2026-12-20",
           "window_end": "2027-01-02",
           "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
           ],
-          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
           "leads": [
             {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
-              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+              "url": "https://www.filmform.com/calendar-upcoming/",
+              "checked_at": "2026-12-20T09:42:25.254905+00:00",
+              "finding": "No upcoming events at the moment; links to past events."
+            },
+            {
+              "url": "https://www.filmform.com/calendar-current/",
+              "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
+              "checked_at": "2026-12-20T09:42:34.669937+00:00"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
           ],
-          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+          "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
         },
-        "source_packet": "research/source-packets/kulturhuset.json",
+        "source_packet": "research/source-packets/filmform.json",
         "attempts": 1,
-        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+        "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
         "priority_lane": "completion"
       },
       {
@@ -5621,21 +5785,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "moderna-museet-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "arkdes-events",
         "research_tier": "core",
         "official_calendar_url": "https://arkdes.se/en/calendar/",
@@ -5661,6 +5810,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "startskott-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+        "discovery_urls": [
+          "https://startskott.com/vad-hander-i-stockholm"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -5779,21 +5943,6 @@
         "attempts": 1,
         "last_obstacle": "No independently dated current programme; historical March listing excluded.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "startskott-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fylkingen",
@@ -5964,6 +6113,109 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
+              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/konserter",
+            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "accelerator",
+        "research_tier": "core",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T09:52:30.001602+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://acceleratorsu.art/",
+            "https://acceleratorsu.art/utstallning/",
+            "https://acceleratorsu.art/evenemang/",
+            "https://acceleratorsu.art/en/utstallning/"
+          ],
+          "finding": "The official all-category calendar starts 16 January 2027, with remaining entries 20 and 30 January and 13 February. Both ongoing exhibitions are inaccessible throughout the issue window: Swedish and English visitor pages explicitly close the exhibition space 14 December–12 January. Future exhibitions begin March and April. No in-window public programme; no pagination on current listings.",
+          "leads": [
+            {
+              "url": "https://acceleratorsu.art/",
+              "checked_at": "2026-12-17T09:52:30.001602+00:00",
+              "finding": "Homepage lists two current exhibitions and next event 16 January."
+            },
+            {
+              "url": "https://acceleratorsu.art/utstallning/",
+              "checked_at": "2026-12-17T09:52:34.052492+00:00",
+              "finding": "Two current exhibitions end 14 February 2027."
+            },
+            {
+              "url": "https://acceleratorsu.art/evenemang/",
+              "checked_at": "2026-12-17T09:52:37.705802+00:00",
+              "finding": "All-category current calendar lists six events, all 16 January or later; no pagination."
+            },
+            {
+              "url": "https://acceleratorsu.art/besok-oss/",
+              "checked_at": "2026-12-17T09:52:41.637412+00:00",
+              "finding": "Gallery closed 14 December–12 January, café closed 17 December–10 January."
+            },
+            {
+              "url": "https://acceleratorsu.art/en/visit/",
+              "checked_at": "2026-12-17T14:43:48.872492+00:00",
+              "finding": "English visitor page confirms same holiday closure."
+            },
+            {
+              "url": "https://acceleratorsu.art/en/utstallning/",
+              "checked_at": "2026-12-17T14:43:45.359655+00:00",
+              "finding": "Two current exhibitions and future exhibitions starting 13 March and 17 April."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T09:52:30.001602+00:00"
+        },
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 1,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "reimersholme-hotel",
         "research_tier": "core",
         "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
@@ -6088,12 +6340,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "dc28eea3a1aad6b831b0b9832fe69abdc5af2f0641cb963e16508c34fa9aff9b",
+  "draft_sha256": "e00bb5e7ade4d87221047a9208bab991f9ebd8682db34a54c4146f6ef4d08036",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-20T09:41:43.349893+00:00",
+  "generated_at": "2026-12-20T10:41:40.996777+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/ronnells-antikvariat/2026-12-20-archive-review-1040.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/filmform/2026-12-20-calendar-review-1140.json"
     ],
     "rejected": [],
     "normalized": [],
