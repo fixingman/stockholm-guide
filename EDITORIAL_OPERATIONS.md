@@ -1,5 +1,34 @@
 # Editorial and subscription operations — Stockholm Guide
 
+## Source coverage and freshness (Issue 009 onward)
+
+A genuine full-window source review completed during this edition's preparation
+window remains counted for the edition; its original observation timestamp,
+scope, checked pages, pagination evidence and resolved leads are preserved.
+The 18-review publication minimum and soft 30-review milestone count these
+valid completed reviews, not fresh or repeated attempts. Missing, invalid,
+partial, blocked, probe-only, pre-preparation and future-dated reviews never
+count. Issues 006–008 retain their historical audit semantics.
+
+The source audit, queue and dispatch separately report `fresh_reviewed_count`
+and `freshness_recheck_ids` (completed reviews whose last genuine observation is
+older than 72 hours). These IDs are not pending full-source closures and age
+alone does not block release. Prioritize a focused change check for materially
+time-sensitive listings or uncertainty and fresh original organizer verification
+for all selected events under the unchanged final 24-hour gate. Explicit
+date-bounded holiday closures can retain their original full-window coverage;
+check for a change rather than repeating the entire review. On an unchanged
+official listing, optionally record `freshness_recheck` on the existing source
+scan with timezone-aware `checked_at`, actual `checked_urls` including the
+registered primary calendar, `outcome: "unchanged"`, and a specific factual
+`finding`. Preserve the original `checked_at`; invalid recheck metadata earns
+no freshness credit. If materially new or contradictory evidence emerges,
+correct the canonical review and reopen unresolved work as appropriate.
+New checkpoint submissions and event evidence retain their real observation
+and freshness checks. All event, image, pool, approval, duplicate, privacy,
+artifact and delivery safeguards remain mandatory. Never carry coverage to a
+different issue/window or use stale evidence as current event verification.
+
 The current `guide_data.json` is **a legacy sample**, not a live or approved Sunday issue. The strict checks are intended for **new** editions. CI on sample data uses baseline mode to surface missing evidence without fabricating confirmations.
 
 ## Publication minimum: 18 genuine full-window reviews; target all 49 sources
@@ -8,9 +37,9 @@ Beginning with **Issue 006**, use all IDs from the live `discovery_sources.json`
 
 The Saturday editor targets public content for **every ID**, investigates promising current dated organizer events, and records source-specific findings in `issues/next-draft.json.research_coverage.source_scans`. Sunday finishes/refreshes records toward the full-registry target. Issue 006 remains owner-only: do not modify `issues/current.json` or send subscribers. Luma requires the city index and ALL configured public category pages. A review need not yield a newsletter event. For blocked sources document HTTP/access errors, at least two retries and an alternative public search; never claim a blocked site was reviewed. No account sign-in, private-event circumvention or fictitious attendance.
 
-Each `source_scans` record for Issue 006+ uses: `source_id`, `checked_at` (ISO with offset, within 72h of `published_at`), `status` = `reviewed_leads` / `reviewed_no_fit` / `blocked_after_retry`, `checked_urls` (registered official calendar and required Luma category URLs), `finding` (substantive source-specific observation), `reviewer` and `review_method` (for successful reviews; `public_original_pages`, `public_browser` or `public_organizer_calendar`), plus `candidate_urls` for discovered leads or `attempts` and `alternate_search` for blocked cases. No private data belongs here.
+Each `source_scans` record for Issue 006+ uses: `source_id`, `checked_at` (ISO with offset, within 72h of `published_at` for Issues 006–008; within the issue preparation window for 009+), `status` = `reviewed_leads` / `reviewed_no_fit` / `blocked_after_retry`, `checked_urls` (registered official calendar and required Luma category URLs), `finding` (substantive source-specific observation), `reviewer` and `review_method` (for successful reviews; `public_original_pages`, `public_browser` or `public_organizer_calendar`), plus `candidate_urls` for discovered leads or `attempts` and `alternate_search` for blocked cases. No private data belongs here.
 
-The GitHub no-email production gate executes `source_coverage.py --strict` and requires at least **18 genuine full-window reviewed sources**, with the entire live registry as the target. Partial, stale and probe-only records never count; duplicates and unknown IDs remain errors. It reports incomplete/missing IDs, retains the documented blocked-source budget, and saves an honest source-coverage report. Previously sent Issue 005 is exempt. Sunday Recovery picks up incomplete source IDs instead of restarting research; source coverage never overrides any subscriber or image safety checks.
+The GitHub no-email production gate executes `source_coverage.py --strict` and requires at least **18 genuine full-window reviewed sources**, with the entire live registry as the target. Partial, invalid and probe-only records never count; duplicates and unknown IDs remain errors. It reports incomplete/missing IDs, retains the documented blocked-source budget, and saves an honest source-coverage report. Previously sent Issue 005 is exempt. Sunday Recovery picks up incomplete source IDs instead of restarting research; source coverage never overrides any subscriber or image safety checks.
 
 ## 1. Verified editorial facts
 
@@ -108,6 +137,6 @@ The scheduled ChatGPT automation may not have the same runtime/files as GitHub C
 
 ## Coverage policy update — 30 November 2026
 
-The publication minimum is 18 genuinely full-window reviewed sources, with a target of all 49 current registry sources (derive the target from the live registry). Missing, partial, stale, blocked and probe-only sources never count. Report exact reviewed/target, blocked, incomplete and missing IDs without claiming full coverage. Preserve valid evidence and continue outstanding research; do not restart the draft. This policy supersedes older full-registry publication prerequisites. All event-pool reconciliation, fresh organizer verification, image identity, duplicate prevention, recipient authorization and delivery gates remain mandatory. Issue 006 stays owner-only; no subscriber send and no change to issues/current.json. Rehearse only after every other safeguard passes.
+The publication minimum is 18 genuinely full-window reviewed sources, with a target of all 49 current registry sources (derive the target from the live registry). Missing, partial, invalid, blocked and probe-only sources never count; see the Issue 009+ source freshness policy above. Report exact reviewed/target, blocked, incomplete and missing IDs without claiming full coverage. Preserve valid evidence and continue outstanding research; do not restart the draft. This policy supersedes older full-registry publication prerequisites. All event-pool reconciliation, fresh organizer verification, image identity, duplicate prevention, recipient authorization and delivery gates remain mandatory. Issue 006 stays owner-only; no subscriber send and no change to issues/current.json. Rehearse only after every other safeguard passes.
 
 Scheduled researchers and senders must also follow `AUTOMATION_RUNBOOK.md`. The completed owner-only Issue 006 test must not be sent again or promoted to subscribers.

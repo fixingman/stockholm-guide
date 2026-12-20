@@ -2,7 +2,8 @@
 """Derive the next work from the canonical editorial draft; no new state store.
 
 A probe is not evidence. Valid source records must satisfy the existing strict
-source audit. Missing/stale/invalid rows stay in the queue. A documented blocked
+source audit. Missing/invalid rows stay in the queue; from Issue 009 age alone
+is a separate freshness signal, not loss of completed coverage. A documented blocked
 source is distinct from a genuine review, and never counted as reviewed.
 """
 import argparse
@@ -75,7 +76,7 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
             "research_tier": research_tier(src, draft),
             "official_calendar_url": src["official_calendar_url"],
             "discovery_urls": discovery_urls(src),
-            "reason": "partial review" if key in index_checks else ("unreviewed" if not rows else "incomplete, invalid or stale full-window review"),
+            "reason": "partial review" if key in index_checks else ("unreviewed" if not rows else "incomplete or invalid full-window review"),
             "resume_hint": resume_hint(index_checks.get(key), draft, now),
             "prior_index_check": index_checks.get(key),
             "source_packet": "research/source-packets/" + key + ".json",
@@ -153,6 +154,8 @@ def plan(draft, registry, *, now=None, limit=5, attempted_this_run=()):
         "stage": "CURATE" if (publication_coverage["ready_for_source_coverage"] and milestone_met) or complete else "REVIEW",
         "registry_count": len(ids),
         "reviewed_count": len(reviewed),
+        "fresh_reviewed_count": publication_coverage.get("fresh_reviewed_count", len(reviewed)),
+        "freshness_recheck_ids": publication_coverage.get("freshness_recheck_ids", []),
         "blocked_count": len(blocked),
         "pending_count": len(ids) - len(reviewed),
         "historical_registry_count": len(all_ids),

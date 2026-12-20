@@ -1,15 +1,44 @@
 # Stockholm Guide scheduled execution
 
+## Source coverage and freshness (Issue 009 onward)
+
+A genuine full-window source review completed during this edition's preparation
+window remains counted for the edition; its original observation timestamp,
+scope, checked pages, pagination evidence and resolved leads are preserved.
+The 18-review publication minimum and soft 30-review milestone count these
+valid completed reviews, not fresh or repeated attempts. Missing, invalid,
+partial, blocked, probe-only, pre-preparation and future-dated reviews never
+count. Issues 006–008 retain their historical audit semantics.
+
+The source audit, queue and dispatch separately report `fresh_reviewed_count`
+and `freshness_recheck_ids` (completed reviews whose last genuine observation is
+older than 72 hours). These IDs are not pending full-source closures and age
+alone does not block release. Prioritize a focused change check for materially
+time-sensitive listings or uncertainty and fresh original organizer verification
+for all selected events under the unchanged final 24-hour gate. Explicit
+date-bounded holiday closures can retain their original full-window coverage;
+check for a change rather than repeating the entire review. On an unchanged
+official listing, optionally record `freshness_recheck` on the existing source
+scan with timezone-aware `checked_at`, actual `checked_urls` including the
+registered primary calendar, `outcome: "unchanged"`, and a specific factual
+`finding`. Preserve the original `checked_at`; invalid recheck metadata earns
+no freshness credit. If materially new or contradictory evidence emerges,
+correct the canonical review and reopen unresolved work as appropriate.
+New checkpoint submissions and event evidence retain their real observation
+and freshness checks. All event, image, pool, approval, duplicate, privacy,
+artifact and delivery safeguards remain mandatory. Never carry coverage to a
+different issue/window or use stale evidence as current event verification.
+
 The live repository is the source of truth. Scheduled task prompts must fetch the
 current files instead of treating an older conversation summary as current state.
 The publication minimum is **18 genuinely full-window reviewed sources**; target
-all live registered sources (currently **49**). Missing, partial, stale, blocked
+all live registered sources (currently **49**). Missing, partial, invalid, blocked
 and probe-only records never count. Report exact coverage and remaining IDs.
 Every event, image, freshness, privacy and duplicate-delivery gate still applies.
 
 ## Issue 009 onward — research milestone, not a release gate
 
-The operational milestone is 30 genuinely completed fresh full-window source reviews (or all active sources if fewer than 30). The publication minimum stays 18, and every active source remains the research target. The generated queue and dispatch expose these separately. At 18, begin ranking in parallel but keep research the primary activity while below 30 and actionable work remains. Do not stop at 30; continue useful research toward full coverage. Aim to finish major source closures on Saturday, then prioritize mutable facts, final ranking, images, validation and explicit approval before Sunday 09:00. Do not miss a genuinely ready release solely for the soft milestone; disclose the shortfall. No gate or authorization is relaxed. Count actual accepted full-window reviews, not partial packets or public-page captures. After publication, current.json/history changes trigger the existing lifecycle to refresh scope; ALREADY_PUBLISHED is a terminal state for that edition.
+The operational milestone is 30 genuinely completed full-window source reviews (or all active sources if fewer than 30). The publication minimum stays 18, and every active source remains the research target. The generated queue and dispatch expose these separately. At 18, begin ranking in parallel but keep research the primary activity while below 30 and actionable work remains. Do not stop at 30; continue useful research toward full coverage. Aim to finish major source closures on Saturday, then prioritize mutable facts, final ranking, images, validation and explicit approval before Sunday 09:00. Do not miss a genuinely ready release solely for the soft milestone; disclose the shortfall. No gate or authorization is relaxed. Count actual accepted full-window reviews, not partial packets or public-page captures. After publication, current.json/history changes trigger the existing lifecycle to refresh scope; ALREADY_PUBLISHED is a terminal state for that edition.
 
 ## Stage-based continuation (Issue 008 onward)
 
@@ -620,7 +649,7 @@ source, title, dates, venue, price, booking status and original review timestamp
 Reuse established facts when identity is independently confirmed; never add a
 second copy of an already represented event or automatically count the second
 source as reviewed. Conflicting facts and alias URLs require resolution. Recheck
-mutable details and final 24h event / 72h source freshness. Missing or unknown
+mutable details and final 24h event freshness and separate 72h source freshness reporting. Missing or unknown
 booking status is never converted to an availability claim.
 
 The existing anonymous Chromium public source sweep now captures readable DOM
@@ -714,7 +743,7 @@ assumed or provisioned here.
 
 ### Independent event evidence and source coverage
 
-An individually verified event from a partial source can reconcile into the eligible pool and public calendar using the exact event record and specific original-page lead in an accepted same-window checkpoint. The pool audit and calendar renderer verify the packet content SHA-256 against its canonical receipt, source/window/URL, scheduled status, booking state and event timing/location. A raw listing or a receipt alone cannot qualify; a specifically unresolved event URL needs accepted resolution evidence. The 18 genuine full-window minimum, 49 target, 24h final event freshness, 72h source freshness and all other release gates are unchanged. Retain the immutable checkpoint files for future rendering of issues using this evidence path.
+An individually verified event from a partial source can reconcile into the eligible pool and public calendar using the exact event record and specific original-page lead in an accepted same-window checkpoint. The pool audit and calendar renderer verify the packet content SHA-256 against its canonical receipt, source/window/URL, scheduled status, booking state and event timing/location. A raw listing or a receipt alone cannot qualify; a specifically unresolved event URL needs accepted resolution evidence. The 18 genuine full-window minimum, 49 target, 24h final event freshness and all other release gates remain; source freshness follows the Issue 009+ policy above. Retain the immutable checkpoint files for future rendering of issues using this evidence path.
 
 ## Active research scope — effective Issue 007 (6 December 2026)
 

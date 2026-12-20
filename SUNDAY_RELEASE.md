@@ -1,5 +1,34 @@
 # Sunday release integration, subscriber privacy and scanning cues
 
+## Source coverage and freshness (Issue 009 onward)
+
+A genuine full-window source review completed during this edition's preparation
+window remains counted for the edition; its original observation timestamp,
+scope, checked pages, pagination evidence and resolved leads are preserved.
+The 18-review publication minimum and soft 30-review milestone count these
+valid completed reviews, not fresh or repeated attempts. Missing, invalid,
+partial, blocked, probe-only, pre-preparation and future-dated reviews never
+count. Issues 006–008 retain their historical audit semantics.
+
+The source audit, queue and dispatch separately report `fresh_reviewed_count`
+and `freshness_recheck_ids` (completed reviews whose last genuine observation is
+older than 72 hours). These IDs are not pending full-source closures and age
+alone does not block release. Prioritize a focused change check for materially
+time-sensitive listings or uncertainty and fresh original organizer verification
+for all selected events under the unchanged final 24-hour gate. Explicit
+date-bounded holiday closures can retain their original full-window coverage;
+check for a change rather than repeating the entire review. On an unchanged
+official listing, optionally record `freshness_recheck` on the existing source
+scan with timezone-aware `checked_at`, actual `checked_urls` including the
+registered primary calendar, `outcome: "unchanged"`, and a specific factual
+`finding`. Preserve the original `checked_at`; invalid recheck metadata earns
+no freshness credit. If materially new or contradictory evidence emerges,
+correct the canonical review and reopen unresolved work as appropriate.
+New checkpoint submissions and event evidence retain their real observation
+and freshness checks. All event, image, pool, approval, duplicate, privacy,
+artifact and delivery safeguards remain mandatory. Never carry coverage to a
+different issue/window or use stale evidence as current event verification.
+
 ## Issue 008 onward — candidate first, publication after delivery
 
 This section supersedes older instructions that promote current.json before the
@@ -69,8 +98,7 @@ exact session time, leave `event_start` unset and label it flexible: **never
 invent a pin**. The exact event must have independent provenance: a matching genuine
 `reviewed_leads` candidate or an accepted same-window event checkpoint with
 verified content hash and supporting original-page evidence. Partial sources
-never count as completed coverage. The separate 24h event and 72h source
-freshness release gates remain unchanged.
+never count as completed coverage. The strict 24h final event gate remains unchanged; source freshness is separately reported from Issue 009 (see above).
 Do not add sold-out, cancelled, blocked, expired, or unverified links to public
 calendar-only entries. `build_calendar.py` rechecks this provenance and
 freshness independently before rendering. If a verified event was excluded
@@ -91,8 +119,8 @@ issue; public CI never handles subscribers or sends email.
 
 1. Before Saturday 15:00 and Sunday 09:00 Europe/Stockholm, the GitHub Action `Sweep every registered public source (no email)` performs anonymous, bounded public HTTP probes of every official source calendar and every Luma category URL, with read-only Chromium supplementation for JavaScript-heavy listings. It writes **both** public `research/source-probe.json` and **`research/source-review-checklist.json`** to the separate `source-audit` branch and uploads both as GitHub artifacts. The checklist contains exactly one row for every registered source, marked `NOT_REVIEWED` until the Saturday/Sunday agent actually examines it. HTTP success is never editorial verification; no private records or emails are used. If the scheduled report is absent or stale (>6 hours), editorial agents must consult the live registry and genuinely review the missing sources themselves, not waive the coverage gate.
 2. Saturday Prep reads the live registry and both `source-audit:research/source-probe.json` and `source-audit:research/source-review-checklist.json`, targets public event-listing evidence for all registered source IDs, reaching at least 18 genuine full-window reviews before publication and records `research_coverage.source_scans` in `issues/next-draft.json`. An HTTP 200 / source-probe link does **not** make a source editorially reviewed. Look for actual dated original organizer pages and qualify dates, location, availability and fit. Mark a source as `reviewed_leads` with actual event URLs, `reviewed_no_fit` with a source-specific finding, or `blocked_after_retry` with at least two documented URL/outcome attempts and an alternate public search.
-3. Sunday resumes incomplete Saturday source reviews toward the full target, refreshes facts by actually rechecking sources, and preserves the log in the canonical draft. Issue 006 remains owner-only; do not copy it into `issues/current.json`. Each record needs `source_id`, `checked_at`, `checked_urls` including the registered official index (and all configured Luma category URLs), `finding`, and a named `reviewer` plus `review_method` for successful reviews. Review timestamps must be within 72h before the issue publication time. Only public provenance; no subscriber data.
-4. The **real GitHub production job** runs `python source_coverage.py --issue issues/current.json --registry discovery_sources.json --strict --report release/source-coverage-report.json`. From Issue 006 this requires at least 18 valid full-window reviews. Missing, incomplete, stale or probe-only records are excluded and reported. Duplicate/unknown IDs, fabricated evidence and >20% documented blocked sources still block release. It accepts a small number of documented inaccessible sources only after retries; those are reported separately and never counted as successful reviews. The audit report is attached to the validated release artifact. A strong editorial shortlist can have zero items from an inspected source; never pad the issue merely to claim breadth.
+3. Sunday resumes incomplete Saturday source reviews toward the full target, refreshes facts by actually rechecking sources, and preserves the log in the canonical draft. Issue 006 remains owner-only; do not copy it into `issues/current.json`. Each record needs `source_id`, `checked_at`, `checked_urls` including the registered official index (and all configured Luma category URLs), `finding`, and a named `reviewer` plus `review_method` for successful reviews. For Issues 006–008 review timestamps must be within 72h before publication; from 009 use the separate coverage/freshness policy above. Only public provenance; no subscriber data.
+4. The **real GitHub production job** runs `python source_coverage.py --issue issues/current.json --registry discovery_sources.json --strict --report release/source-coverage-report.json`. From Issue 006 this requires at least 18 valid full-window reviews. Missing, incomplete, invalid or probe-only records are excluded and reported; aged completed reviews follow the Issue 009+ policy above. Duplicate/unknown IDs, fabricated evidence and >20% documented blocked sources still block release. It accepts a small number of documented inaccessible sources only after retries; those are reported separately and never counted as successful reviews. The audit report is attached to the validated release artifact. A strong editorial shortlist can have zero items from an inspected source; never pad the issue merely to claim breadth.
 5. On failures, Sunday Recovery resumes using the saved draft and public probe, explicitly names incomplete IDs, retries inaccessible sources, and reruns the same gate. **Do not bypass or forge the source audit.** Issue 005 is historically exempt because it was sent before this rule.
 
 This reports source attempts and coverage gaps honestly, not that every external site is accessible or that the automated probe itself fully verified every listed event. Only actual editorial reviews count toward verified coverage. Existing live photo, event-freshness, owner-only Gmail and private release authorization safeguards are unchanged.
@@ -213,7 +241,7 @@ The previously validated issue **005** reused all three TEST-006/TEST-008 Top Pi
 
 ## Coverage policy update — 30 November 2026
 
-The publication minimum is 18 genuinely full-window reviewed sources, with a target of all 49 current registry sources (derive the target from the live registry). Missing, partial, stale, blocked and probe-only sources never count. Report exact reviewed/target, blocked, incomplete and missing IDs without claiming full coverage. Preserve valid evidence and continue outstanding research; do not restart the draft. This policy supersedes older full-registry publication prerequisites. All event-pool reconciliation, fresh organizer verification, image identity, duplicate prevention, recipient authorization and delivery gates remain mandatory. Issue 006 stays owner-only; no subscriber send and no change to issues/current.json. Rehearse only after every other safeguard passes.
+The publication minimum is 18 genuinely full-window reviewed sources, with a target of all 49 current registry sources (derive the target from the live registry). Missing, partial, invalid, blocked and probe-only sources never count; see the Issue 009+ source freshness policy above. Report exact reviewed/target, blocked, incomplete and missing IDs without claiming full coverage. Preserve valid evidence and continue outstanding research; do not restart the draft. This policy supersedes older full-registry publication prerequisites. All event-pool reconciliation, fresh organizer verification, image identity, duplicate prevention, recipient authorization and delivery gates remain mandatory. Issue 006 stays owner-only; no subscriber send and no change to issues/current.json. Rehearse only after every other safeguard passes.
 
 ## Issue 006 audit at d52c943 — 30 November 2026
 
