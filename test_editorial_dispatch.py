@@ -177,6 +177,50 @@ class DispatchTests(unittest.TestCase):
         q["operational_milestone_met"]=True
         self.assertEqual([x["source_id"] for x in dispatch()["jobs"]],["agg1","agg2","agg3"])
 
+    def test_partial_event_promotion_keeps_closure_and_discovery_without_counting_review(self):
+        now=datetime.fromisoformat("2026-12-20T12:00:00+01:00")
+        listing="https://e.example/events"
+        url="https://e.example/exhibition"
+        path="research/checkpoints/009-2026-12-20-to-2027-01-02/e/partial.json"
+        registry={"sources":[dict(id=k, official_calendar_url=f"https://{k}.example/events",
+                                  source_type="organizer") for k in ("a","b","c","d","e")]}
+        partial={"source_id":"e","checkpoint_id":path,"checked_at":now.isoformat(),
+                 "candidate_urls":[listing,url]}
+        index={"window_start":"2026-12-20","window_end":"2027-01-02",
+               "checked_at":now.isoformat(),"listing_pages":[listing],
+               "unresolved_relevant_leads":[],
+               "leads":[{"url":url,"checked_at":now.isoformat(),"finding":"Individually dated exhibition detail"}]}
+        coverage={"source_scans":[],"eligible_verified_events":[],
+                  "partial_reviews":[partial],
+                  "checkpoint_receipts":{path:{"source_id":"e","sha256":"a"*64,"checked_at":now.isoformat()}}}
+        draft={"issue_number":"009","window_start":"2026-12-20","window_end":"2027-01-02",
+               "research_coverage":coverage,"review_progress":{"index_checks":{"e":index}},
+               "calendar_only_events":[]}
+        def dispatch():
+            q=plan(draft,registry,now=now)
+            r={"queue":q,"action":"RESUME","planned_publication":"2026-12-20T09:00:00+01:00"}
+            return make_dispatch(r,draft,json.dumps(draft).encode(),{},registry,now)
+        d=dispatch()
+        promoted=[j for j in d["jobs"] if j["event_promotion_hint"]]
+        self.assertEqual(len(promoted),1)
+        self.assertEqual(promoted[0]["first_page_url"],url)
+        self.assertEqual(promoted[0]["event_promotion_hint"]["checkpoint_path"],path)
+        self.assertEqual(len({j["source_id"] for j in d["jobs"]}),3)
+        self.assertEqual(d["reviewed_count"],0)
+        self.assertEqual(d["ranking"]["pool_count"],0)
+        self.assertEqual(d["pending_count"],5)
+        index["unresolved_relevant_leads"]=[url]
+        self.assertFalse(any(j["event_promotion_hint"] for j in dispatch()["jobs"]))
+        index["unresolved_relevant_leads"]=[]
+        coverage["eligible_verified_events"]=[{"source_id":"e","url":url,"title":"Exhibition","verification_status":"verified_eligible"}]
+        self.assertFalse(any(j["event_promotion_hint"] for j in dispatch()["jobs"]))
+        coverage["eligible_verified_events"]=[]
+        partial["checked_at"]=(now-timedelta(hours=73)).isoformat()
+        self.assertFalse(any(j["event_promotion_hint"] for j in dispatch()["jobs"]))
+        partial["checked_at"]=now.isoformat()
+        registry["sources"][-1]["source_type"]="aggregator"
+        self.assertFalse(any(j["event_promotion_hint"] for j in dispatch()["jobs"]))
+
     def test_compact_job_and_rotation(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")
         registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d")]}
