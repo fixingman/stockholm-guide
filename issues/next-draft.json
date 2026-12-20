@@ -972,6 +972,15 @@
           "https://debaser.se/events"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/sthlm-baile/20261220T0155Z-debaser-window-index.json"
+      },
+      {
+        "source_id": "varmeverket",
+        "checked_at": "2026-12-19T21:46:45.752585+00:00",
+        "finding": "Official homepage states the building closed 1 September 2026 for renovation and plans to reopen autumn 2027; Program and Lokaler explicitly marked STÄNGT. Visible events are retrospective archive, not upcoming listings.",
+        "candidate_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/varmeverket/2026-12-20-closure-evidence-0749.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1278,6 +1287,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/varmeverket/2026-12-20-closure-evidence-0749.json": {
+        "sha256": "1d82c18572ff1bd505c990638d2704f10ca1c1a2b7f2dddfdba9f908c2a3a6b3",
+        "source_id": "varmeverket",
+        "checked_at": "2026-12-19T21:46:45.752585+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1394,6 +1411,10 @@
       "sthlm-baile": {
         "count": 1,
         "last_obstacle": "Five in-window detail URLs from official venue calendar require reconciliation for organizer attribution and eligibility. No claim that all 74 omitted links are relevant, and no closure or fresh event verification claimed."
+      },
+      "varmeverket": {
+        "count": 1,
+        "last_obstacle": "Independent promoter search not yet performed; no full source scan claimed."
       }
     },
     "index_checks": {
@@ -2629,6 +2650,24 @@
           "https://debaser.se/events/nyar-med-nostalgiklubben"
         ],
         "latest_followup_at": "2026-12-19T20:20:53.141798+00:00"
+      },
+      "varmeverket": {
+        "checked_at": "2026-12-19T21:46:45.752585+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://www.varmeverket.com/"
+        ],
+        "finding": "Official homepage states the building closed 1 September 2026 for renovation and plans to reopen autumn 2027; Program and Lokaler explicitly marked STÄNGT. Visible events are retrospective archive, not upcoming listings.",
+        "leads": [
+          {
+            "url": "https://www.varmeverket.com/",
+            "finding": "Official closure timeline explicitly covers the entire issue window; reopening planned autumn 2027.",
+            "checked_at": "2026-12-19T21:46:45.752585+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-19T21:46:45.752585+00:00"
       }
     }
   },
