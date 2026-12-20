@@ -702,6 +702,29 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Fresh untruncated chronological upcoming and archive listings bracket the window (Dec 19 before; Jan 16 after), and both in-window cards are reconciled on the original pages; all subsequent visible cards are later than Jan 2. Prior accepted checkpoint 20261219T181332Z-cross-listings.json corroborates duplicate route and venue; new detail captures in bundle 4ea8b7e3692af7b39ad3954586f48339510e0c39 supply entry and booking evidence. No exact NYE end or live ticket stock asserted."
         }
+      },
+      {
+        "source_id": "konstrhall-c",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-20T12:13:07.129630+00:00",
+        "checked_urls": [
+          "https://konsthallc.se/",
+          "https://www.konsthallc.se/en/program"
+        ],
+        "candidate_urls": [],
+        "finding": "Organizer homepage explicitly says the gallery is closed through January 21; upcoming named exhibition starts January 22 and ends March 14 2027. Latest December items are institutional news (new director and archive project), not dated public in-window experiences. The alternate programme page returns only Loading..., and detail retrieval failed; this does not overturn the explicit venue closure covering every day in scope. No in-window on-site public gallery visit, vernissage or exhibition is advertised.",
+        "reviewer": "GPT editorial recovery",
+        "review_method": "public_organizer_calendar",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://konsthallc.se/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Configured official homepage explicitly announces closure through Jan 21 and next exhibition Jan 22. This covers the full window without inferring access or dates from archive. Alternate programme returned Loading... and exhibition detail inaccessible, so the no-fit outcome rests only on the explicit official whole-window venue closure; no offsite public event advertised on the homepage. Bundle 37369f97a5300724b2121e8172125af04b6f5daa."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1368,6 +1391,15 @@
           "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/stadsgardsterminalen/2026-12-20T14-08-31-900Z-two-events-window-review.json"
+      },
+      {
+        "source_id": "konstrhall-c",
+        "checked_at": "2026-12-20T12:13:07.129630+00:00",
+        "finding": "Organizer homepage explicitly says the gallery is closed through January 21; upcoming named exhibition starts January 22 and ends March 14 2027. Latest December items are institutional news (new director and archive project), not dated public in-window experiences. The alternate programme page returns only Loading..., and detail retrieval failed; this does not overturn the explicit venue closure covering every day in scope. No in-window on-site public gallery visit, vernissage or exhibition is advertised.",
+        "candidate_urls": [
+          "https://konsthallc.se/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/konstrhall-c/2026-12-20T14-09-19-390Z-holiday-closure.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1762,6 +1794,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/konstrhall-c/2026-12-20T14-09-19-390Z-holiday-closure.json": {
+        "sha256": "7d222075f1ec77df94dd4dbd1314349b360adb442c20da8c1ba9566ac623a10e",
+        "source_id": "konstrhall-c",
+        "checked_at": "2026-12-20T12:13:07.129630+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1904,6 +1944,10 @@
         "last_obstacle": "Need to inspect calendar week December 28–January 3 and reconcile any additional activity. Original bundle 23836bd5f7826e3007eae80314a6f3fad3c8e44f; Without Borders raw page blob 090cd7c924444b45f33372cf3f0536b694776168; holiday hours official page retrieved separately."
       },
       "mdt": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "konstrhall-c": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -3387,6 +3431,24 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-20T12:12:32.311455+00:00"
+      },
+      "konstrhall-c": {
+        "checked_at": "2026-12-20T12:13:07.129630+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://konsthallc.se/"
+        ],
+        "finding": "Organizer homepage explicitly says the gallery is closed through January 21; upcoming named exhibition starts January 22 and ends March 14 2027. Latest December items are institutional news (new director and archive project), not dated public in-window experiences. The alternate programme page returns only Loading..., and detail retrieval failed; this does not overturn the explicit venue closure covering every day in scope. No in-window on-site public gallery visit, vernissage or exhibition is advertised.",
+        "leads": [
+          {
+            "url": "https://konsthallc.se/",
+            "checked_at": "2026-12-20T12:13:07.129630+00:00",
+            "finding": "Closed through January 21. Next exhibition January 22–March 14, 2027; latest news dated December 10 and 14."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-20T12:13:07.129630+00:00"
       }
     }
   },
