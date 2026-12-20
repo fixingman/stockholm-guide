@@ -981,6 +981,15 @@
           "https://www.varmeverket.com/"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/varmeverket/2026-12-20-closure-evidence-0749.json"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "checked_at": "2026-12-20T06:50:44.757700+00:00",
+        "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
+        "candidate_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/ronnells-antikvariat/2026-12-20-archive-review-1040.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1295,6 +1304,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/ronnells-antikvariat/2026-12-20-archive-review-1040.json": {
+        "sha256": "1c822419d7b81548a19353371d4367c05a944028ea1f8241fd835d841612e79d",
+        "source_id": "ronnells-antikvariat",
+        "checked_at": "2026-12-20T06:50:44.757700+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1415,6 +1432,10 @@
       "varmeverket": {
         "count": 1,
         "last_obstacle": "Independent promoter search not yet performed; no full source scan claimed."
+      },
+      "ronnells-antikvariat": {
+        "count": 1,
+        "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation."
       }
     },
     "index_checks": {
@@ -2668,6 +2689,26 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-19T21:46:45.752585+00:00"
+      },
+      "ronnells-antikvariat": {
+        "checked_at": "2026-12-20T06:50:44.757700+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
+        "leads": [
+          {
+            "url": "https://ronnells.se/?post_type=events",
+            "finding": "December archive includes eight entries; exact dates and exhibition closing date remain unresolved.",
+            "checked_at": "2026-12-20T06:50:44.757700+00:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
       }
     }
   },
