@@ -176,6 +176,64 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                 len(pair[1].get("discovery_urls") or []),
                 pair[0]))
             ranked = [selected] + ranked[:2]
+    # A partial source may already contain an individually verified event.
+    # Give saved, non-listing detail leads their own bounded editorial slot
+    # without changing source closure, event eligibility or freshness gates.
+    # Only use accepted matching-scope partials; known unresolved/conflicting
+    # leads continue in the ordinary completion lane.
+    pool_urls = {e.get("url") for e in draft.get("research_coverage", {}).get("eligible_verified_events", [])
+                 if isinstance(e, dict)}
+    promotion = {}
+    for i, entry in enumerate(pending):
+        sid = entry["source_id"]
+        old = progress.get(sid, {})
+        if (entry.get("research_tier") == "fallback" or is_aggregator(entry)
+                or old.get("window_start") != q["window_start"]
+                or old.get("window_end") != q["window_end"]
+                or (entry.get("last_obstacle") or "").startswith("Source closure deferred: ")):
+            continue
+        partials = []
+        for partial in draft.get("research_coverage", {}).get("partial_reviews", []):
+            path = partial.get("checkpoint_id")
+            receipt = receipts.get(path, {})
+            observed = timestamp(partial.get("checked_at"))
+            if (partial.get("source_id") == sid and receipt.get("source_id") == sid
+                    and receipt.get("sha256") and observed
+                    and timedelta(0) <= now-observed <= timedelta(hours=72)):
+                partials.append((observed, path, partial))
+        if not partials:
+            continue
+        _, path, partial = max(partials, key=lambda x: (x[0], x[1]))
+        excluded = (pool_urls | set(old.get("listing_pages") or [])
+                    | set(entry.get("discovery_urls") or [])
+                    | set(old.get("unresolved_relevant_leads") or []))
+        candidates = set(partial.get("candidate_urls") or []) - excluded
+        leads = []
+        for lead in old.get("leads", []):
+            if not isinstance(lead, dict):
+                continue
+            url = lead.get("url")
+            observed = timestamp(lead.get("checked_at") or partial.get("checked_at"))
+            if (url in candidates and isinstance(url, str) and url.startswith("https://")
+                    and observed and timedelta(0) <= now-observed <= timedelta(hours=72)
+                    and len(lead.get("finding") or "") >= 12):
+                leads.append({"url": url, "checked_at": observed.isoformat()})
+        if leads:
+            promotion[sid] = {"checkpoint_path": path, "checkpoint_sha256": receipts[path]["sha256"],
+                              "detail_leads": leads[:3],
+                              "note": "Unpromoted saved detail leads; inspect original evidence and verify event eligibility. Not a verified event or source closure."}
+    if promotion:
+        selected = min(((i, e) for i, e in enumerate(pending) if e["source_id"] in promotion),
+                       key=lambda pair: (touched.get(pair[1]["source_id"], 0),
+                                         -len(promotion[pair[1]["source_id"]]["detail_leads"]), pair[0]))
+        selected_id = selected[1]["source_id"]
+        ranked = [pair for pair in ranked if pair[1]["source_id"] != selected_id]
+        slot = 0 if len(receipts) % 3 == 0 else min(1, len(ranked))
+        if ranked and ranked[0][1].get("research_tier") == "fallback":
+            slot = 0
+        ranked.insert(slot, selected)
+        ranked = ranked[:3]
+        promotion = {selected_id: promotion[selected_id]}
     jobs = []
     for _, entry in ranked:
         sid = entry["source_id"]
@@ -210,19 +268,23 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                 repair = {"path": path, "sha256": receipt["sha256"],
                           "error": receipt["closure_error"],
                           "checked_at": receipt["checked_at"]}
+        promotion_hint = promotion.get(sid) if not repair else None
+        if promotion_hint:
+            candidate = promotion_hint["detail_leads"][0]["url"]
         jobs.append({"source_id":sid, "official_url":entry["official_calendar_url"],
                      "job_type":"repair_saved_closure" if repair else "research",
                      "repair_packet":repair,
                      "first_page_url":None if repair else candidate, "discovery_urls":entry.get("discovery_urls", []),
                      "saved_lead":known.get(candidate), "saved_checked_at":old.get("checked_at"),
                      "public_evidence_hint":ready.get(sid),
+                     "event_promotion_hint":promotion_hint,
                      "unexamined_discovery_urls":unexamined,
                      "last_obstacle":entry.get("last_obstacle"),
                      "priority_lane":entry.get("priority_lane", "discovery"),
                      "editorial_instructions":by_id[sid].get("editorial_instructions",""),
                      "unresolved_count":len(unresolved), "remaining_urls":unresolved,
                      "next_action":("Read repair_packet first. Correct only the named closure gap using actual saved evidence and original timestamps. Retrieve pages only for missing or stale facts; write a new immutable correction, never edit the original."
-                                    if repair else "Open first_page_url and persist actual new evidence before more research."),
+                                    if repair else ("Read the saved checkpoint and matching bundle; verify individual saved detail leads, write eligible event objects immediately even if the source remains partial, and then continue closure or the next distinct job." if promotion_hint else "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.")),
                      "packet_directory":f"research/checkpoints/{q['issue_number']}-{q['window_start']}-to-{q['window_end']}/{sid}/"})
     planning = source_audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
     pool = pool_audit(draft, root=root)
@@ -245,7 +307,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
             "target_reviewed_count":q["target_reviewed_count"],
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
             "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
-            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. This is planning only.",
+            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. Reserve a bounded event-promotion slot for accepted unpromoted organizer detail leads; preserve other closure/discovery slots. This is planning only.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}
 
 def write_dispatch(root, result, now, *, evidence_ref=None):
