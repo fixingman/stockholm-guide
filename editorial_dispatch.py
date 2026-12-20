@@ -295,6 +295,8 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
             "draft_blob_sha":hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest(),
             "current_window_start":current.get("window_start"),"current_window_end":current.get("window_end"),
             "reviewed_count":planning["reviewed_count"],"registered_count":planning["registered_count"],
+            "fresh_reviewed_count":planning.get("fresh_reviewed_count", planning["reviewed_count"]),
+            "freshness_recheck_ids":planning.get("freshness_recheck_ids", []),
             "pending_count":q["pending_count"],"actionable_count":q["actionable_count"],
             "historical_registry_count":q.get("historical_registry_count", q["registry_count"]),
             "policy_deferred_sources":q.get("policy_deferred_sources", []),"jobs":jobs,
