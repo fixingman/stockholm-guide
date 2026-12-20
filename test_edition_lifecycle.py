@@ -186,6 +186,17 @@ class LifecycleTests(unittest.TestCase):
         self.assertTrue(later["closure_stalled"])
         self.assertEqual(later["queue"]["reviewed_count"],0)
 
+    def test_release_priority_does_not_raise_closure_stall(self):
+        now = datetime.fromisoformat("2026-12-05T18:00:00+01:00")
+        r = prepare(self.root, self.now)
+        r["queue"]["publication_minimum_met"] = True
+        observe(self.root, r, now)
+        self.assertFalse(observe(self.root, r, now+timedelta(hours=3)))
+        self.assertFalse(r["closure_stalled"])
+        r["queue"]["publication_minimum_met"] = False
+        observe(self.root, r, now+timedelta(hours=3))
+        self.assertTrue(r["closure_stalled"])
+
     def test_dst(self):
         # Spring forward: 09 Sunday CEST is exactly 72h after 08 Thursday CET.
         self.assertFalse(window(datetime.fromisoformat("2027-03-25T07:59:59+01:00"))[3])

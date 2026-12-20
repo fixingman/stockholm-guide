@@ -221,6 +221,32 @@ class DispatchTests(unittest.TestCase):
         registry["sources"][-1]["source_type"]="aggregator"
         self.assertFalse(any(j["event_promotion_hint"] for j in dispatch()["jobs"]))
 
+    def test_release_priority_switch_preserves_pending_and_minimum(self):
+        from unittest.mock import patch
+        release = "2026-12-20T09:00:00+01:00"
+        registry = {"sources": [{"id": "a", "official_calendar_url": "https://a.example/events"}]}
+        draft = {"issue_number": "009", "window_start": "2026-12-20", "window_end": "2027-01-02",
+                 "research_coverage": {"source_scans": [], "eligible_verified_events": []}}
+        def dispatch(at, minimum):
+            now = datetime.fromisoformat(at)
+            r = {"queue": plan(draft, registry, now=now), "action": "RESUME", "planned_publication": release}
+            planning = {"reviewed_count": 18 if minimum else 17, "registered_count": 43,
+                        "ready_for_source_coverage": minimum}
+            with patch("editorial_dispatch.source_audit", return_value=planning):
+                return make_dispatch(r, draft, json.dumps(draft).encode(), {}, registry, now)
+        before = dispatch("2026-12-19T17:59:59+01:00", True)
+        after = dispatch("2026-12-19T18:00:00+01:00", True)
+        below = dispatch("2026-12-19T18:00:00+01:00", False)
+        self.assertEqual(before["execution_mode"], "RESEARCH")
+        self.assertTrue(before["jobs"])
+        self.assertEqual(after["execution_mode"], "RELEASE_READINESS")
+        self.assertEqual(after["jobs"], [])
+        self.assertEqual(after["pending_count"], before["pending_count"])
+        self.assertTrue(after["publication_minimum_met"])
+        self.assertEqual(below["execution_mode"], "RESEARCH")
+        self.assertTrue(below["jobs"])
+        self.assertFalse(below["publication_minimum_met"])
+
     def test_compact_job_and_rotation(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")
         registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d")]}
