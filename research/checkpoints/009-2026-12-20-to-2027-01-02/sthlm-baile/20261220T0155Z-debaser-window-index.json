@@ -1,0 +1,33 @@
+{
+  "issue_number": "009",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "source_id": "sthlm-baile",
+  "checked_at": "2026-12-19T20:20:53.141798+00:00",
+  "listing_pages": [
+    "https://debaser.se/kalender",
+    "https://debaser.se/events"
+  ],
+  "finding": "Official Debaser full raw calendar lists five events Dec 25–31: Klubb Död JULDAGSDEPPEN, Zora Christmas Party, Grown & Sexy 30+, Cumbia Nena and Nyår med Nostalgiklubben. Calendar then jumps to Jan 8; no visible STHLM Baile-specific event title. Need organizer identity and relevant detail reconciliation; 74 discovered links omitted by bounded prefetch. Separate Events category has no visible dates.",
+  "leads": [
+    {
+      "url": "https://debaser.se/kalender",
+      "checked_at": "2026-12-19T20:20:53.141798+00:00",
+      "finding": "Untruncated chronological calendar has Dec 19 then Dec 25 (two cards), Dec 26 (two), Dec 31 (one), then Jan 8 2027; no visible STHLM Baile title."
+    },
+    {
+      "url": "https://debaser.se/events",
+      "checked_at": "2026-12-19T20:20:59.738902+00:00",
+      "finding": "Generic Events category displayed no dated event cards in saved snapshot."
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+    "https://debaser.se/events/zora-christmas-party",
+    "https://debaser.se/events/grown-sexy-30",
+    "https://debaser.se/events/cumbia-nena-29780",
+    "https://debaser.se/events/nyar-med-nostalgiklubben"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Five in-window detail URLs from official venue calendar require reconciliation for organizer attribution and eligibility. No claim that all 74 omitted links are relevant, and no closure or fresh event verification claimed."
+}
