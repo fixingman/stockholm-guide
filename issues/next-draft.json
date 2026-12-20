@@ -962,6 +962,16 @@
           "https://www.thewellzone.se/private-sessions"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/the-well-zone/20261220T0154Z-renovation-programme.json"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "checked_at": "2026-12-19T20:20:53.141798+00:00",
+        "finding": "Official Debaser full raw calendar lists five events Dec 25–31: Klubb Död JULDAGSDEPPEN, Zora Christmas Party, Grown & Sexy 30+, Cumbia Nena and Nyår med Nostalgiklubben. Calendar then jumps to Jan 8; no visible STHLM Baile-specific event title. Need organizer identity and relevant detail reconciliation; 74 discovered links omitted by bounded prefetch. Separate Events category has no visible dates.",
+        "candidate_urls": [
+          "https://debaser.se/kalender",
+          "https://debaser.se/events"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/sthlm-baile/20261220T0155Z-debaser-window-index.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1260,6 +1270,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/sthlm-baile/20261220T0155Z-debaser-window-index.json": {
+        "sha256": "f6b4c979707ff23f7e76365fcb3686198f7b55f4cded7d7f13e30c82d6019931",
+        "source_id": "sthlm-baile",
+        "checked_at": "2026-12-19T20:20:53.141798+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1372,6 +1390,10 @@
       "the-well-zone": {
         "count": 2,
         "last_obstacle": "Official See all events link points to a separate public booking calendar not present in the saved bundle; establish whether any public in-window exception exists. No eligible event claimed."
+      },
+      "sthlm-baile": {
+        "count": 1,
+        "last_obstacle": "Five in-window detail URLs from official venue calendar require reconciliation for organizer attribution and eligibility. No claim that all 74 omitted links are relevant, and no closure or fresh event verification claimed."
       }
     },
     "index_checks": {
@@ -2577,6 +2599,36 @@
           "https://www.getmana.app/s/thewellzone/courses"
         ],
         "latest_followup_at": "2026-12-19T18:25:17.248103+00:00"
+      },
+      "sthlm-baile": {
+        "checked_at": "2026-12-19T20:20:53.141798+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://debaser.se/kalender",
+          "https://debaser.se/events"
+        ],
+        "finding": "Official Debaser full raw calendar lists five events Dec 25–31: Klubb Död JULDAGSDEPPEN, Zora Christmas Party, Grown & Sexy 30+, Cumbia Nena and Nyår med Nostalgiklubben. Calendar then jumps to Jan 8; no visible STHLM Baile-specific event title. Need organizer identity and relevant detail reconciliation; 74 discovered links omitted by bounded prefetch. Separate Events category has no visible dates.",
+        "leads": [
+          {
+            "url": "https://debaser.se/kalender",
+            "checked_at": "2026-12-19T20:20:53.141798+00:00",
+            "finding": "Untruncated chronological calendar has Dec 19 then Dec 25 (two cards), Dec 26 (two), Dec 31 (one), then Jan 8 2027; no visible STHLM Baile title."
+          },
+          {
+            "url": "https://debaser.se/events",
+            "checked_at": "2026-12-19T20:20:59.738902+00:00",
+            "finding": "Generic Events category displayed no dated event cards in saved snapshot."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+          "https://debaser.se/events/zora-christmas-party",
+          "https://debaser.se/events/grown-sexy-30",
+          "https://debaser.se/events/cumbia-nena-29780",
+          "https://debaser.se/events/nyar-med-nostalgiklubben"
+        ],
+        "latest_followup_at": "2026-12-19T20:20:53.141798+00:00"
       }
     }
   },

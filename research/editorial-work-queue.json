@@ -1129,21 +1129,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "sthlm-baile",
-        "research_tier": "core",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "varmeverket",
         "research_tier": "core",
         "official_calendar_url": "https://www.varmeverket.com/",
@@ -1154,6 +1139,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1208,6 +1208,64 @@
         "source_packet": "research/source-packets/mint.json",
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "research_tier": "core",
+        "official_calendar_url": "https://debaser.se/kalender",
+        "discovery_urls": [
+          "https://debaser.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T20:20:53.141798+00:00",
+          "examined_listing_pages": [
+            "https://debaser.se/kalender",
+            "https://debaser.se/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+            "https://debaser.se/events/zora-christmas-party",
+            "https://debaser.se/events/grown-sexy-30",
+            "https://debaser.se/events/cumbia-nena-29780",
+            "https://debaser.se/events/nyar-med-nostalgiklubben"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T20:20:53.141798+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://debaser.se/kalender",
+            "https://debaser.se/events"
+          ],
+          "finding": "Official Debaser full raw calendar lists five events Dec 25–31: Klubb Död JULDAGSDEPPEN, Zora Christmas Party, Grown & Sexy 30+, Cumbia Nena and Nyår med Nostalgiklubben. Calendar then jumps to Jan 8; no visible STHLM Baile-specific event title. Need organizer identity and relevant detail reconciliation; 74 discovered links omitted by bounded prefetch. Separate Events category has no visible dates.",
+          "leads": [
+            {
+              "url": "https://debaser.se/kalender",
+              "checked_at": "2026-12-19T20:20:53.141798+00:00",
+              "finding": "Untruncated chronological calendar has Dec 19 then Dec 25 (two cards), Dec 26 (two), Dec 31 (one), then Jan 8 2027; no visible STHLM Baile title."
+            },
+            {
+              "url": "https://debaser.se/events",
+              "checked_at": "2026-12-19T20:20:59.738902+00:00",
+              "finding": "Generic Events category displayed no dated event cards in saved snapshot."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+            "https://debaser.se/events/zora-christmas-party",
+            "https://debaser.se/events/grown-sexy-30",
+            "https://debaser.se/events/cumbia-nena-29780",
+            "https://debaser.se/events/nyar-med-nostalgiklubben"
+          ],
+          "latest_followup_at": "2026-12-19T20:20:53.141798+00:00"
+        },
+        "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 1,
+        "last_obstacle": "Five in-window detail URLs from official venue calendar require reconciliation for organizer attribution and eligibility. No claim that all 74 omitted links are relevant, and no closure or fresh event verification claimed.",
         "priority_lane": "completion"
       },
       {
@@ -1280,6 +1338,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -1336,51 +1439,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "visit-stockholm",
@@ -1467,21 +1525,6 @@
         "attempts": 1,
         "last_obstacle": "No independently dated current programme; historical March listing excluded.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "moderna-museet-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "arkdes-events",
@@ -3453,21 +3496,6 @@
       ],
       [
         {
-          "source_id": "sthlm-baile",
-          "research_tier": "core",
-          "official_calendar_url": "https://debaser.se/kalender",
-          "discovery_urls": [
-            "https://debaser.se/kalender"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/sthlm-baile.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "varmeverket",
           "research_tier": "core",
           "official_calendar_url": "https://www.varmeverket.com/",
@@ -3478,6 +3506,21 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/varmeverket.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "ronnells-antikvariat",
+          "research_tier": "core",
+          "official_calendar_url": "https://ronnells.se/?post_type=events",
+          "discovery_urls": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/ronnells-antikvariat.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -3532,6 +3575,64 @@
           "source_packet": "research/source-packets/mint.json",
           "attempts": 1,
           "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "sthlm-baile",
+          "research_tier": "core",
+          "official_calendar_url": "https://debaser.se/kalender",
+          "discovery_urls": [
+            "https://debaser.se/kalender"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-19T20:20:53.141798+00:00",
+            "examined_listing_pages": [
+              "https://debaser.se/kalender",
+              "https://debaser.se/events"
+            ],
+            "unresolved_relevant_leads": [
+              "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+              "https://debaser.se/events/zora-christmas-party",
+              "https://debaser.se/events/grown-sexy-30",
+              "https://debaser.se/events/cumbia-nena-29780",
+              "https://debaser.se/events/nyar-med-nostalgiklubben"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-19T20:20:53.141798+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://debaser.se/kalender",
+              "https://debaser.se/events"
+            ],
+            "finding": "Official Debaser full raw calendar lists five events Dec 25–31: Klubb Död JULDAGSDEPPEN, Zora Christmas Party, Grown & Sexy 30+, Cumbia Nena and Nyår med Nostalgiklubben. Calendar then jumps to Jan 8; no visible STHLM Baile-specific event title. Need organizer identity and relevant detail reconciliation; 74 discovered links omitted by bounded prefetch. Separate Events category has no visible dates.",
+            "leads": [
+              {
+                "url": "https://debaser.se/kalender",
+                "checked_at": "2026-12-19T20:20:53.141798+00:00",
+                "finding": "Untruncated chronological calendar has Dec 19 then Dec 25 (two cards), Dec 26 (two), Dec 31 (one), then Jan 8 2027; no visible STHLM Baile title."
+              },
+              {
+                "url": "https://debaser.se/events",
+                "checked_at": "2026-12-19T20:20:59.738902+00:00",
+                "finding": "Generic Events category displayed no dated event cards in saved snapshot."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+              "https://debaser.se/events/zora-christmas-party",
+              "https://debaser.se/events/grown-sexy-30",
+              "https://debaser.se/events/cumbia-nena-29780",
+              "https://debaser.se/events/nyar-med-nostalgiklubben"
+            ],
+            "latest_followup_at": "2026-12-19T20:20:53.141798+00:00"
+          },
+          "source_packet": "research/source-packets/sthlm-baile.json",
+          "attempts": 1,
+          "last_obstacle": "Five in-window detail URLs from official venue calendar require reconciliation for organizer attribution and eligibility. No claim that all 74 omitted links are relevant, and no closure or fresh event verification claimed.",
           "priority_lane": "completion"
         },
         {
@@ -3604,6 +3705,53 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "filmform",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+          "discovery_urls": [
+            "https://www.filmform.com/calendar-upcoming/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/filmform.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
+          "source_id": "frim-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "discovery_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/frim-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "moderna-museet-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "discovery_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "kulturhuset",
           "research_tier": "core",
           "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -3660,53 +3808,6 @@
           "attempts": 1,
           "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "ronnells-antikvariat",
-          "research_tier": "core",
-          "official_calendar_url": "https://ronnells.se/?post_type=events",
-          "discovery_urls": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/ronnells-antikvariat.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
-          "source_id": "filmform",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-          "discovery_urls": [
-            "https://www.filmform.com/calendar-upcoming/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/filmform.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "frim-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://frim-stockholm.se/en/events",
-          "discovery_urls": [
-            "https://frim-stockholm.se/en/events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/frim-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "visit-stockholm",
@@ -3793,21 +3894,6 @@
           "attempts": 1,
           "last_obstacle": "No independently dated current programme; historical March listing excluded.",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "moderna-museet-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-          "discovery_urls": [
-            "https://www.modernamuseet.se/en/stockholm/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "arkdes-events",
@@ -5014,21 +5100,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "sthlm-baile",
-        "research_tier": "core",
-        "official_calendar_url": "https://debaser.se/kalender",
-        "discovery_urls": [
-          "https://debaser.se/kalender"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/sthlm-baile.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "varmeverket",
         "research_tier": "core",
         "official_calendar_url": "https://www.varmeverket.com/",
@@ -5039,6 +5110,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -5093,6 +5179,64 @@
         "source_packet": "research/source-packets/mint.json",
         "attempts": 1,
         "last_obstacle": "Exact holiday access dates not stated; Swedish archive preview clipped.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "sthlm-baile",
+        "research_tier": "core",
+        "official_calendar_url": "https://debaser.se/kalender",
+        "discovery_urls": [
+          "https://debaser.se/kalender"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-19T20:20:53.141798+00:00",
+          "examined_listing_pages": [
+            "https://debaser.se/kalender",
+            "https://debaser.se/events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+            "https://debaser.se/events/zora-christmas-party",
+            "https://debaser.se/events/grown-sexy-30",
+            "https://debaser.se/events/cumbia-nena-29780",
+            "https://debaser.se/events/nyar-med-nostalgiklubben"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-19T20:20:53.141798+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://debaser.se/kalender",
+            "https://debaser.se/events"
+          ],
+          "finding": "Official Debaser full raw calendar lists five events Dec 25–31: Klubb Död JULDAGSDEPPEN, Zora Christmas Party, Grown & Sexy 30+, Cumbia Nena and Nyår med Nostalgiklubben. Calendar then jumps to Jan 8; no visible STHLM Baile-specific event title. Need organizer identity and relevant detail reconciliation; 74 discovered links omitted by bounded prefetch. Separate Events category has no visible dates.",
+          "leads": [
+            {
+              "url": "https://debaser.se/kalender",
+              "checked_at": "2026-12-19T20:20:53.141798+00:00",
+              "finding": "Untruncated chronological calendar has Dec 19 then Dec 25 (two cards), Dec 26 (two), Dec 31 (one), then Jan 8 2027; no visible STHLM Baile title."
+            },
+            {
+              "url": "https://debaser.se/events",
+              "checked_at": "2026-12-19T20:20:59.738902+00:00",
+              "finding": "Generic Events category displayed no dated event cards in saved snapshot."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+            "https://debaser.se/events/zora-christmas-party",
+            "https://debaser.se/events/grown-sexy-30",
+            "https://debaser.se/events/cumbia-nena-29780",
+            "https://debaser.se/events/nyar-med-nostalgiklubben"
+          ],
+          "latest_followup_at": "2026-12-19T20:20:53.141798+00:00"
+        },
+        "source_packet": "research/source-packets/sthlm-baile.json",
+        "attempts": 1,
+        "last_obstacle": "Five in-window detail URLs from official venue calendar require reconciliation for organizer attribution and eligibility. No claim that all 74 omitted links are relevant, and no closure or fresh event verification claimed.",
         "priority_lane": "completion"
       },
       {
@@ -5165,6 +5309,51 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/frim-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -5221,51 +5410,6 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "frim-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://frim-stockholm.se/en/events",
-        "discovery_urls": [
-          "https://frim-stockholm.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/frim-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "visit-stockholm",
@@ -5352,21 +5496,6 @@
         "attempts": 1,
         "last_obstacle": "No independently dated current programme; historical March listing excluded.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "moderna-museet-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "arkdes-events",
@@ -5477,11 +5606,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "5997d28ab6d243e3675e3359edf4643c6d248e79b171958f497094b1089683d0",
+  "draft_sha256": "eef88293a901a2dfc8fbff3782adbc1a3d3714f6ac049af87934783ac54d16af",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-20T01:54:51.135000+00:00",
+  "generated_at": "2026-12-20T01:55:52.864999+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/sthlm-baile/20261220T0155Z-debaser-window-index.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
