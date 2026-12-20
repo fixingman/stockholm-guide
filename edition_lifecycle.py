@@ -92,7 +92,9 @@ def prepare(root, now):
     def scope(d):
         return d.get("window_start"),d.get("window_end")
     result = {"window_start":target[0],"window_end":target[1],
-              "planned_publication":release.isoformat(),\n              "late_recovery":active and start < now.astimezone(ZONE).date(),\n              "active_until":datetime.combine((end if active and start < now.astimezone(ZONE).date() else start)+timedelta(days=1), time(0), ZONE).isoformat()}
+              "planned_publication":release.isoformat(),
+              "late_recovery":active and start < now.astimezone(ZONE).date(),
+              "active_until":datetime.combine((end if active and start < now.astimezone(ZONE).date() else start)+timedelta(days=1), time(0), ZONE).isoformat()}
     if not active:
         return dict(result, action="OUTSIDE_WINDOW")
     if scope(current)==target:
@@ -152,7 +154,8 @@ def scope_snapshot(root, result, now):
         "window_end": target[1],
         "preparation_opens_at": (release.astimezone(timezone.utc)-timedelta(hours=72)).astimezone(ZONE).isoformat(),
         "planned_publication": release.isoformat(),
-        "active_until": result["active_until"],\n        "late_recovery": result["late_recovery"],
+        "active_until": result["active_until"],
+        "late_recovery": result["late_recovery"],
         "current_issue": current["issue_number"],
         "draft_issue": draft["issue_number"],
         "draft_blob_sha": hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest(),
