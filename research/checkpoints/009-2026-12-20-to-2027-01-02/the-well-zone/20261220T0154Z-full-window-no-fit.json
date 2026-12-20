@@ -1,0 +1,67 @@
+{
+  "issue_number": "009",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "source_id": "the-well-zone",
+  "checked_at": "2026-12-19T18:25:17.248103+00:00",
+  "listing_pages": [
+    "https://www.thewellzone.se/events",
+    "https://www.getmana.app/s/thewellzone/courses"
+  ],
+  "finding": "Organizer's complete events listing explicitly states venue closed for renovation until 8 January; the only dated cards are November 17, 24 and 27. The linked organizer booking Courses/Events calendar returned no courses/events. Corporate workshops and one-to-one private sessions are not public dated events. No eligible public event in Dec 20–Jan 2.",
+  "leads": [
+    {
+      "url": "https://www.thewellzone.se/events",
+      "finding": "Closed for renovation until 8 January; November 17 HELD, November 24 lymphatic workshop, November 27 members AW only; no in-window listing in the complete untruncated events page.",
+      "checked_at": "2026-12-19T18:25:17.248103+00:00"
+    },
+    {
+      "url": "https://www.thewellzone.se/workshops",
+      "finding": "Renovation closure until 8 January; this category consists of corporate group workshops and privately arranged team sessions, not dated public events.",
+      "checked_at": "2026-12-19T18:25:23.222254+00:00"
+    },
+    {
+      "url": "https://www.thewellzone.se/private-sessions",
+      "finding": "Renovation closure until 8 January; one-to-one private sessions advertised, not dated public programme.",
+      "checked_at": "2026-12-19T18:25:20.233376+00:00"
+    },
+    {
+      "url": "https://www.getmana.app/s/thewellzone/courses",
+      "finding": "Organizer-linked Mana Courses/Events public page explicitly displays 'There are no courses/events'; no date cards or pagination.",
+      "checked_at": "2026-12-20T01:54:08.731Z"
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://www.thewellzone.se/workshops",
+    "https://www.thewellzone.se/private-sessions",
+    "https://www.getmana.app/s/thewellzone/courses"
+  ],
+  "last_obstacle": null,
+  "source_scan": {
+    "source_id": "the-well-zone",
+    "status": "reviewed_no_fit",
+    "checked_at": "2026-12-19T18:25:17.248103+00:00",
+    "checked_urls": [
+      "https://www.thewellzone.se/events",
+      "https://www.getmana.app/s/thewellzone/courses",
+      "https://www.thewellzone.se/workshops",
+      "https://www.thewellzone.se/private-sessions"
+    ],
+    "candidate_urls": [],
+    "finding": "Organizer's complete events listing explicitly states venue closed for renovation until 8 January; the only dated cards are November 17, 24 and 27. The linked organizer booking Courses/Events calendar returned no courses/events. Corporate workshops and one-to-one private sessions are not public dated events. No eligible public event in Dec 20–Jan 2.",
+    "reviewer": "GPT editorial worker (inline tandem trial)",
+    "review_method": "public_original_pages",
+    "window_review": {
+      "window_start": "2026-12-20",
+      "window_end": "2027-01-02",
+      "listing_pages": [
+        "https://www.thewellzone.se/events",
+        "https://www.getmana.app/s/thewellzone/courses"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Explicit renovation closure until 8 January covers every day of Dec 20–Jan 2; untruncated official event listing contains only November cards, and its linked public Courses/Events booking calendar independently displays no courses/events. No pagination or qualifying offsite public listings; corporate and private sessions excluded."
+    }
+  }
+}
