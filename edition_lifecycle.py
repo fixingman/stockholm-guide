@@ -155,7 +155,6 @@ def observe(root, result, now):
     since=prior["unchanged_since"] if same else now.isoformat()
     # Stall observation is diagnostic, not a reason to run another editor.
     # Overnight inactivity is not a failed research run.
-    # Overnight inactivity is not a failed research run.
     morning=datetime.combine(local.date(),time(9),ZONE)
     effective_since=max(datetime.fromisoformat(since),morning)
     stalled=(9 <= local.hour <= 22

@@ -1,7 +1,7 @@
 import json
 import unittest
 from datetime import datetime, timedelta
-from editorial_dispatch import make_dispatch, evidence_hint
+from editorial_dispatch import make_dispatch, evidence_hint, release_cutoff
 from editorial_queue import plan
 
 class DispatchTests(unittest.TestCase):
@@ -220,6 +220,12 @@ class DispatchTests(unittest.TestCase):
         partial["checked_at"]=now.isoformat()
         registry["sources"][-1]["source_type"]="aggregator"
         self.assertFalse(any(j["event_promotion_hint"] for j in dispatch()["jobs"]))
+
+    def test_release_cutoff_uses_stockholm_time_across_dst(self):
+        spring = datetime.fromisoformat("2027-03-28T09:00:00+02:00")
+        fall = datetime.fromisoformat("2027-10-31T09:00:00+01:00")
+        self.assertEqual(release_cutoff(spring).isoformat(), "2027-03-27T18:00:00+01:00")
+        self.assertEqual(release_cutoff(fall).isoformat(), "2027-10-30T18:00:00+02:00")
 
     def test_release_priority_switch_preserves_pending_and_minimum(self):
         from unittest.mock import patch

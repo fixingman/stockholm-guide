@@ -8,6 +8,7 @@ import re
 import subprocess
 from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from editorial_pool_audit import audit as pool_audit
 from editorial_ranking import audit as ranking_audit
 from source_coverage import audit as source_audit, timestamp
@@ -103,7 +104,7 @@ def read_evidence_bundles(root, queue, ref):
 
 
 def release_cutoff(release):
-    return (release - timedelta(days=1)).replace(hour=18, minute=0, second=0, microsecond=0)
+    return (release.astimezone(ZoneInfo("Europe/Stockholm")) - timedelta(days=1)).replace(hour=18, minute=0, second=0, microsecond=0)
 
 
 def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evidence_bundles=None):
