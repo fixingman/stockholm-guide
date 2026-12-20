@@ -6,8 +6,8 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 12,
-    "publication_minimum_met": true,
+    "reviews_to_milestone": 16,
+    "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
     "issue_number": "009",
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 18,
+    "reviewed_count": 14,
     "blocked_count": 0,
-    "pending_count": 25,
+    "pending_count": 29,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -59,12 +59,8 @@
       "kontrar",
       "weld",
       "accelerator",
-      "bonniers-konsthall",
       "fargfabriken",
-      "sound-of-stockholm",
       "konstrhall-c",
-      "index",
-      "lumen-project",
       "fallan",
       "stadsgardsterminalen",
       "the-well-zone",
@@ -937,16 +933,16 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "cinemateket-stockholm",
+        "source_id": "startskott-stockholm",
         "research_tier": "core",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
         "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          "https://startskott.com/vad-hander-i-stockholm"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1132,21 +1128,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -1232,6 +1213,49 @@
         "source_packet": "research/source-packets/dansens-hus.json",
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
+              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/konserter",
+            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "discovery"
       },
       {
@@ -1399,46 +1423,132 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kulturhuset",
+        "source_id": "sound-of-stockholm",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://soundofstockholm.se/",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
+          "https://soundofstockholm.se/"
         ],
         "reason": "partial review",
         "resume_hint": null,
         "prior_index_check": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "checked_at": "2026-12-17T17:47:16.970949+00:00",
           "window_start": "2026-12-20",
           "window_end": "2027-01-02",
           "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://soundofstockholm.se/"
           ],
-          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
           "leads": [
             {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
-              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+              "url": "https://soundofstockholm.se/",
+              "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
+              "checked_at": "2026-12-17T17:47:16.970949+00:00"
             }
           ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
-          ],
-          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T17:47:16.970949+00:00"
         },
-        "source_packet": "research/source-packets/kulturhuset.json",
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
         "attempts": 1,
-        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "index",
+        "research_tier": "core",
+        "official_calendar_url": "https://indexfoundation.se/",
+        "discovery_urls": [
+          "https://indexfoundation.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T17:48:51.635813+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://indexfoundation.se/",
+            "https://indexfoundation.se/exhibitions",
+            "https://indexfoundation.se/talks-and-events",
+            "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027"
+          ],
+          "finding": "Index's dated official winter-break notice states that the gallery is closed from 19 December 2026 through at least 6 January 2027, covering every day from 20 December to 2 January. The current Ellis exhibition and Pontus Pettersson residency nominally extend beyond this window, but are not publicly visitable during the closure. The separate talks/events index advertises no in-window special event.",
+          "leads": [
+            {
+              "url": "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+              "finding": "Official dated winter-break announcement says Index closes from 19 December 2026 until at least 6 January 2027, entirely covering the editorial window; body says through Thursday 7 January, a minor end-date inconsistency irrelevant to this window.",
+              "checked_at": "2026-12-17T17:48:30.245156+00:00"
+            },
+            {
+              "url": "https://indexfoundation.se/exhibitions",
+              "finding": "Current Ellis exhibition nominally runs 20 November–14 February, but the explicit complete-window visitor closure supersedes its calendar date as an opportunity to visit.",
+              "checked_at": "2026-12-17T17:48:26.730288+00:00"
+            },
+            {
+              "url": "https://indexfoundation.se/talks-and-events",
+              "finding": "Separate talks/events page offers no dated in-window event; saved untruncated calendar content examined.",
+              "checked_at": "2026-12-17T17:48:51.635813+00:00"
+            },
+            {
+              "url": "https://indexfoundation.se/exhibitions/pontus-pettersson-air",
+              "finding": "Long-running AIR residency dates overlap window, but winter closure prevents an ordinary visitor event during the issue.",
+              "checked_at": "2026-12-17T17:48:40.759497+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T17:48:51.635813+00:00"
+        },
+        "source_packet": "research/source-packets/index.json",
+        "attempts": 1,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T18:27:41.177665+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "finding": "Complete official year-grouped events listing has 33 cards, 29 under 2019–2025 and three in 2026 whose original detail pages confirm February, September and November dates. The sole upcoming event is 28 February 2027, outside the issue's 20 December–2 January window. No in-window event. Preserve February advance lead and recheck on Saturday/Sunday per source policy.",
+          "leads": [
+            {
+              "url": "https://lumenproject.se/events/lumen-project-spring-222/",
+              "checked_at": "2026-12-17T18:27:53.264819+00:00",
+              "finding": "22 February 2026, already elapsed."
+            },
+            {
+              "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+              "checked_at": "2026-12-17T18:27:44.341613+00:00",
+              "finding": "28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, published admission 350 SEK; organizer links to Nortic, inventory not verified. Advance lead only, outside issue."
+            },
+            {
+              "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
+              "checked_at": "2026-12-17T18:27:47.367355+00:00",
+              "finding": "15 November 2026, already elapsed."
+            },
+            {
+              "url": "https://lumenproject.se/events/lumen-autumn/",
+              "checked_at": "2026-12-17T18:27:50.335308+00:00",
+              "finding": "18 September 2026, already elapsed."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T18:27:41.177665+00:00"
+        },
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 1,
+        "last_obstacle": "",
         "priority_lane": "discovery"
       },
       {
@@ -1536,6 +1646,193 @@
         "attempts": 1,
         "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T10:44:42.735570+00:00",
+          "examined_listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/tidning/",
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/unga-cinemateket/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T10:44:42.735570+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "finding": "Official Stockholm spring 2027 programme starts January 15 with O Brother, Where Art Thou?; first ten chronological screenings January 15–20 are outside issue window. Earlier programme and separate youth programme remain to be reconciled.",
+          "leads": [
+            {
+              "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+              "checked_at": "2026-12-20T10:44:42.735570+00:00",
+              "finding": "Spring 2027 programme starts January 15; show-more control and earlier programme link present. Original raw record digest 1eb38df5aec4d69b55c8ada9b548ecfd507f72d90818a93b524c2c47b7ec886d"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/tidning/",
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/unga-cinemateket/"
+          ],
+          "latest_followup_at": "2026-12-20T10:44:42.735570+00:00"
+        },
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Current spring programme alone does not establish end of autumn season or separate youth programme coverage.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+            "https://bonnierskonsthall.se/vara-fasta-visningar/"
+          ],
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.\nCurrent all-category calendar reached through the current exhibition page begins 7 January, with subsequent chronological cards through 4 February and load-more after that. Two current exhibitions both end February 14; their exact original details and holiday access were verified and canonically promoted. Both visitor pages explicitly confirm access Dec 20, 23 and Jan 2 only. The dedicated guided tours category says no scheduled tours; ordinary included introductions are general visit information, not separate dated specialist tours, and no holiday-specific sessions asserted. Earlier still-fresh accepted homepage corroborates both exhibitions; fresh root returned a challenge, not new evidence. No other dated relevant in-window programme.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/showings/",
+              "finding": "Two exhibitions run 9 December through 14 February 2027; next exhibitions start 10 March.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Rakel and Tekla Bergman Fröberg and Henrik Jonsson exhibit sculptures and other works exploring memory and transformed objects, 9 December–14 February.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "finding": "Haring's approximately 23-metre tribute to Maria is shown in full for the first time in over three decades, 9 December–14 February.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+              "finding": "English guided-tour category currently lists no scheduled tours; recurring visitor-page tours are not separately confirmed for holidays.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Holiday opening exceptions: 23 December 12–20, 2 January 12–18; closed 24–27 December and 30 December–1 January; regular Sunday 12–18.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
+              "finding": "Regular short tours Wednesdays 13,15,17,19 and Thursday–Sunday 13,15; Sunday long tour 14; limited capacity. Holiday-specific sessions not explicitly confirmed.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. Rakel and Tekla Bergman Fröberg and Henrik Jonsson transform found objects and art-historical references into sculptures and new narratives. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. The complete approximately 23-metre 1985 painting dedicated to Maria Bonnier Dahlin is displayed for the first time in more than three decades. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "checked_at": "2026-12-17T19:46:48+01:00",
+              "finding": "Previously accepted homepage links two current exhibitions; re-read actual immutable packet 20261217-194648-public-pages.json. Current root challenge is not counted as new evidence."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "checked_at": "2026-12-20T14:12:01.502Z",
+              "finding": "Current all-category programme begins Jan 7, chronological later cards to Feb 4, load more after window."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/showings/",
+              "checked_at": "2026-12-20T14:11:58.138Z",
+              "finding": "Two current exhibitions end February 14; next exhibitions begin March 10."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "checked_at": "2026-12-20T14:12:10.163Z",
+              "finding": "English visitor information confirms closure 24–27 Dec, 30 Dec–1 Jan; regular included guided introductions, no advance booking."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+              "checked_at": "2026-12-20T14:11:58.138Z",
+              "finding": "No scheduled guided tours at this time. Ordinary included exhibition introductions not separately dated special events."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
+              "checked_at": "2026-12-17T19:46:48+01:00",
+              "finding": "Earlier recorded ordinary short introductions and Sunday in-depth tours; no distinct dated holiday special sessions."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-20T14:05:34.719Z"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 4,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
       },
       {
         "source_id": "klubb-kaprifol",
@@ -3118,16 +3415,16 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "cinemateket-stockholm",
+          "source_id": "startskott-stockholm",
           "research_tier": "core",
-          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
           "discovery_urls": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            "https://startskott.com/vad-hander-i-stockholm"
           ],
           "reason": "unreviewed",
           "resume_hint": null,
           "prior_index_check": null,
-          "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "source_packet": "research/source-packets/startskott-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -3315,21 +3612,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "startskott-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-          "discovery_urls": [
-            "https://startskott.com/vad-hander-i-stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/startskott-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "fotografiska",
           "research_tier": "core",
           "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -3415,6 +3697,49 @@
           "source_packet": "research/source-packets/dansens-hus.json",
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "kulturhuset",
+          "research_tier": "core",
+          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "discovery_urls": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/stadsteatern",
+            "https://kulturhusetstadsteatern.se/konserter"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T09:52:19.212629+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://kulturhusetstadsteatern.se/",
+              "https://kulturhusetstadsteatern.se/stadsteatern"
+            ],
+            "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+            "leads": [
+              {
+                "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+                "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
+                "checked_at": "2026-12-17T09:52:19.212629+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+              "https://kulturhusetstadsteatern.se/kalender",
+              "https://kulturhusetstadsteatern.se/konserter",
+              "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+              "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
+              "https://kulturhusetstadsteatern.se/stadsteatern"
+            ],
+            "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+          },
+          "source_packet": "research/source-packets/kulturhuset.json",
+          "attempts": 1,
+          "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
           "priority_lane": "discovery"
         },
         {
@@ -3584,46 +3909,132 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "kulturhuset",
+          "source_id": "sound-of-stockholm",
           "research_tier": "core",
-          "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+          "official_calendar_url": "https://soundofstockholm.se/",
           "discovery_urls": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/konserter"
+            "https://soundofstockholm.se/"
           ],
           "reason": "partial review",
           "resume_hint": null,
           "prior_index_check": {
-            "checked_at": "2026-12-17T09:52:19.212629+00:00",
+            "checked_at": "2026-12-17T17:47:16.970949+00:00",
             "window_start": "2026-12-20",
             "window_end": "2027-01-02",
             "listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/stadsteatern"
+              "https://soundofstockholm.se/"
             ],
-            "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+            "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
             "leads": [
               {
-                "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-                "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
-                "checked_at": "2026-12-17T09:52:19.212629+00:00"
+                "url": "https://soundofstockholm.se/",
+                "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
+                "checked_at": "2026-12-17T17:47:16.970949+00:00"
               }
             ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/konserter",
-              "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-              "https://kulturhusetstadsteatern.se/stadsteatern"
-            ],
-            "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T17:47:16.970949+00:00"
           },
-          "source_packet": "research/source-packets/kulturhuset.json",
+          "source_packet": "research/source-packets/sound-of-stockholm.json",
           "attempts": 1,
-          "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+          "last_obstacle": "",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "index",
+          "research_tier": "core",
+          "official_calendar_url": "https://indexfoundation.se/",
+          "discovery_urls": [
+            "https://indexfoundation.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T17:48:51.635813+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://indexfoundation.se/",
+              "https://indexfoundation.se/exhibitions",
+              "https://indexfoundation.se/talks-and-events",
+              "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027"
+            ],
+            "finding": "Index's dated official winter-break notice states that the gallery is closed from 19 December 2026 through at least 6 January 2027, covering every day from 20 December to 2 January. The current Ellis exhibition and Pontus Pettersson residency nominally extend beyond this window, but are not publicly visitable during the closure. The separate talks/events index advertises no in-window special event.",
+            "leads": [
+              {
+                "url": "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+                "finding": "Official dated winter-break announcement says Index closes from 19 December 2026 until at least 6 January 2027, entirely covering the editorial window; body says through Thursday 7 January, a minor end-date inconsistency irrelevant to this window.",
+                "checked_at": "2026-12-17T17:48:30.245156+00:00"
+              },
+              {
+                "url": "https://indexfoundation.se/exhibitions",
+                "finding": "Current Ellis exhibition nominally runs 20 November–14 February, but the explicit complete-window visitor closure supersedes its calendar date as an opportunity to visit.",
+                "checked_at": "2026-12-17T17:48:26.730288+00:00"
+              },
+              {
+                "url": "https://indexfoundation.se/talks-and-events",
+                "finding": "Separate talks/events page offers no dated in-window event; saved untruncated calendar content examined.",
+                "checked_at": "2026-12-17T17:48:51.635813+00:00"
+              },
+              {
+                "url": "https://indexfoundation.se/exhibitions/pontus-pettersson-air",
+                "finding": "Long-running AIR residency dates overlap window, but winter closure prevents an ordinary visitor event during the issue.",
+                "checked_at": "2026-12-17T17:48:40.759497+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T17:48:51.635813+00:00"
+          },
+          "source_packet": "research/source-packets/index.json",
+          "attempts": 1,
+          "last_obstacle": "",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "lumen-project",
+          "research_tier": "core",
+          "official_calendar_url": "https://lumenproject.se/events/",
+          "discovery_urls": [
+            "https://lumenproject.se/events/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T18:27:41.177665+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://lumenproject.se/events/"
+            ],
+            "finding": "Complete official year-grouped events listing has 33 cards, 29 under 2019–2025 and three in 2026 whose original detail pages confirm February, September and November dates. The sole upcoming event is 28 February 2027, outside the issue's 20 December–2 January window. No in-window event. Preserve February advance lead and recheck on Saturday/Sunday per source policy.",
+            "leads": [
+              {
+                "url": "https://lumenproject.se/events/lumen-project-spring-222/",
+                "checked_at": "2026-12-17T18:27:53.264819+00:00",
+                "finding": "22 February 2026, already elapsed."
+              },
+              {
+                "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+                "checked_at": "2026-12-17T18:27:44.341613+00:00",
+                "finding": "28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, published admission 350 SEK; organizer links to Nortic, inventory not verified. Advance lead only, outside issue."
+              },
+              {
+                "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
+                "checked_at": "2026-12-17T18:27:47.367355+00:00",
+                "finding": "15 November 2026, already elapsed."
+              },
+              {
+                "url": "https://lumenproject.se/events/lumen-autumn/",
+                "checked_at": "2026-12-17T18:27:50.335308+00:00",
+                "finding": "18 September 2026, already elapsed."
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T18:27:41.177665+00:00"
+          },
+          "source_packet": "research/source-packets/lumen-project.json",
+          "attempts": 1,
+          "last_obstacle": "",
           "priority_lane": "discovery"
         },
         {
@@ -3721,6 +4132,195 @@
           "attempts": 1,
           "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
           "priority_lane": "completion"
+        }
+      ],
+      [
+        {
+          "source_id": "cinemateket-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "discovery_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-20T10:44:42.735570+00:00",
+            "examined_listing_pages": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/tidning/",
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/unga-cinemateket/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-20T10:44:42.735570+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+            ],
+            "finding": "Official Stockholm spring 2027 programme starts January 15 with O Brother, Where Art Thou?; first ten chronological screenings January 15–20 are outside issue window. Earlier programme and separate youth programme remain to be reconciled.",
+            "leads": [
+              {
+                "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+                "checked_at": "2026-12-20T10:44:42.735570+00:00",
+                "finding": "Spring 2027 programme starts January 15; show-more control and earlier programme link present. Original raw record digest 1eb38df5aec4d69b55c8ada9b548ecfd507f72d90818a93b524c2c47b7ec886d"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/tidning/",
+              "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/unga-cinemateket/"
+            ],
+            "latest_followup_at": "2026-12-20T10:44:42.735570+00:00"
+          },
+          "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "Current spring programme alone does not establish end of autumn season or separate youth programme coverage.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "bonniers-konsthall",
+          "research_tier": "core",
+          "official_calendar_url": "https://bonnierskonsthall.se/",
+          "discovery_urls": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/besok-oss/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T19:46:48+01:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://bonnierskonsthall.se/en/calendar/",
+              "https://bonnierskonsthall.se/besok-oss/",
+              "https://bonnierskonsthall.se/",
+              "https://bonnierskonsthall.se/en/visit-us/",
+              "https://bonnierskonsthall.se/en/showings/",
+              "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+              "https://bonnierskonsthall.se/vara-fasta-visningar/"
+            ],
+            "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.\nCurrent all-category calendar reached through the current exhibition page begins 7 January, with subsequent chronological cards through 4 February and load-more after that. Two current exhibitions both end February 14; their exact original details and holiday access were verified and canonically promoted. Both visitor pages explicitly confirm access Dec 20, 23 and Jan 2 only. The dedicated guided tours category says no scheduled tours; ordinary included introductions are general visit information, not separate dated specialist tours, and no holiday-specific sessions asserted. Earlier still-fresh accepted homepage corroborates both exhibitions; fresh root returned a challenge, not new evidence. No other dated relevant in-window programme.",
+            "leads": [
+              {
+                "url": "https://bonnierskonsthall.se/en/calendar/",
+                "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/besok-oss/",
+                "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/",
+                "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/visit-us/",
+                "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14.",
+                "checked_at": "2026-12-17T19:46:48+01:00"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/showings/",
+                "finding": "Two exhibitions run 9 December through 14 February 2027; next exhibitions start 10 March.",
+                "checked_at": "2026-12-17T19:40:47.044Z"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+                "finding": "Rakel and Tekla Bergman Fröberg and Henrik Jonsson exhibit sculptures and other works exploring memory and transformed objects, 9 December–14 February.",
+                "checked_at": "2026-12-17T19:40:47.044Z"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+                "finding": "Haring's approximately 23-metre tribute to Maria is shown in full for the first time in over three decades, 9 December–14 February.",
+                "checked_at": "2026-12-17T19:40:47.044Z"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+                "finding": "English guided-tour category currently lists no scheduled tours; recurring visitor-page tours are not separately confirmed for holidays.",
+                "checked_at": "2026-12-17T19:40:47.044Z"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/",
+                "finding": "Holiday opening exceptions: 23 December 12–20, 2 January 12–18; closed 24–27 December and 30 December–1 January; regular Sunday 12–18.",
+                "checked_at": "2026-12-17T19:40:47.044Z"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
+                "finding": "Regular short tours Wednesdays 13,15,17,19 and Thursday–Sunday 13,15; Sunday long tour 14; limited capacity. Holiday-specific sessions not explicitly confirmed.",
+                "checked_at": "2026-12-17T19:40:47.044Z"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. Rakel and Tekla Bergman Fröberg and Henrik Jonsson transform found objects and art-historical references into sculptures and new narratives. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. The complete approximately 23-metre 1985 painting dedicated to Maria Bonnier Dahlin is displayed for the first time in more than three decades. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/besok-oss/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/",
+                "checked_at": "2026-12-17T19:46:48+01:00",
+                "finding": "Previously accepted homepage links two current exhibitions; re-read actual immutable packet 20261217-194648-public-pages.json. Current root challenge is not counted as new evidence."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/calendar/",
+                "checked_at": "2026-12-20T14:12:01.502Z",
+                "finding": "Current all-category programme begins Jan 7, chronological later cards to Feb 4, load more after window."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/showings/",
+                "checked_at": "2026-12-20T14:11:58.138Z",
+                "finding": "Two current exhibitions end February 14; next exhibitions begin March 10."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/visit-us/",
+                "checked_at": "2026-12-20T14:12:10.163Z",
+                "finding": "English visitor information confirms closure 24–27 Dec, 30 Dec–1 Jan; regular included guided introductions, no advance booking."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+                "checked_at": "2026-12-20T14:11:58.138Z",
+                "finding": "No scheduled guided tours at this time. Ordinary included exhibition introductions not separately dated special events."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
+                "checked_at": "2026-12-17T19:46:48+01:00",
+                "finding": "Earlier recorded ordinary short introductions and Sunday in-depth tours; no distinct dated holiday special sessions."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-20T14:05:34.719Z"
+          },
+          "source_packet": "research/source-packets/bonniers-konsthall.json",
+          "attempts": 4,
+          "last_obstacle": "",
+          "priority_lane": "discovery"
         },
         {
           "source_id": "klubb-kaprifol",
@@ -3769,9 +4369,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "opi-lab",
           "research_tier": "fallback",
@@ -3789,15 +4387,19 @@
         }
       ]
     ],
-    "actionable_count": 25,
+    "actionable_count": 29,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "fotografiska",
       "dansens-hus",
       "kulturhuset",
+      "bonniers-konsthall",
+      "sound-of-stockholm",
       "andētāg",
       "visit-stockholm",
+      "index",
       "mint",
+      "lumen-project",
       "nattljud",
       "evenemangstockholm",
       "slakthusguiden",
@@ -4683,16 +5285,16 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "cinemateket-stockholm",
+        "source_id": "startskott-stockholm",
         "research_tier": "core",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
         "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          "https://startskott.com/vad-hander-i-stockholm"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "source_packet": "research/source-packets/startskott-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -4878,21 +5480,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "startskott-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-        "discovery_urls": [
-          "https://startskott.com/vad-hander-i-stockholm"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/startskott-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -4978,6 +5565,49 @@
         "source_packet": "research/source-packets/dansens-hus.json",
         "attempts": 1,
         "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://kulturhusetstadsteatern.se/",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "leads": [
+            {
+              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
+              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+            "https://kulturhusetstadsteatern.se/kalender",
+            "https://kulturhusetstadsteatern.se/konserter",
+            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
+            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
+            "https://kulturhusetstadsteatern.se/stadsteatern"
+          ],
+          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+        },
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 1,
+        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "discovery"
       },
       {
@@ -5145,46 +5775,132 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "kulturhuset",
+        "source_id": "sound-of-stockholm",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://soundofstockholm.se/",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
+          "https://soundofstockholm.se/"
         ],
         "reason": "partial review",
         "resume_hint": null,
         "prior_index_check": {
-          "checked_at": "2026-12-17T09:52:19.212629+00:00",
+          "checked_at": "2026-12-17T17:47:16.970949+00:00",
           "window_start": "2026-12-20",
           "window_end": "2027-01-02",
           "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
+            "https://soundofstockholm.se/"
           ],
-          "finding": "Homepage and theatre category show extensive theatre, exhibition and concert programming; Omfamnad detail confirms exhibition through 10 January and bookable sessions 20 and 21 December.",
+          "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
           "leads": [
             {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "finding": "Gallery 5, 9 May 2026–10 January 2027, 0–150 SEK; 20 Dec 11–17 and 21 Dec 11–18 listed; 16 additional sessions hidden. Holiday opening and remaining stock not verified.",
-              "checked_at": "2026-12-17T09:52:19.212629+00:00"
+              "url": "https://soundofstockholm.se/",
+              "finding": "Official single-page 2026 festival programme explicitly runs November 19–22 at Fylkingen and Rönnells; all 14 schedule entries are on those four dates. Full immutable text has no December or January programme, no pagination controls or additional support links. Ticket links belong to the November festival. No eligible events in the target window.",
+              "checked_at": "2026-12-17T17:47:16.970949+00:00"
             }
           ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-            "https://kulturhusetstadsteatern.se/utstallningar/dimitra-konstantinidi-stockholmskartan",
-            "https://kulturhusetstadsteatern.se/stadsteatern"
-          ],
-          "latest_followup_at": "2026-12-17T09:52:19.212629+00:00"
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T17:47:16.970949+00:00"
         },
-        "source_packet": "research/source-packets/kulturhuset.json",
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
         "attempts": 1,
-        "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "index",
+        "research_tier": "core",
+        "official_calendar_url": "https://indexfoundation.se/",
+        "discovery_urls": [
+          "https://indexfoundation.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T17:48:51.635813+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://indexfoundation.se/",
+            "https://indexfoundation.se/exhibitions",
+            "https://indexfoundation.se/talks-and-events",
+            "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027"
+          ],
+          "finding": "Index's dated official winter-break notice states that the gallery is closed from 19 December 2026 through at least 6 January 2027, covering every day from 20 December to 2 January. The current Ellis exhibition and Pontus Pettersson residency nominally extend beyond this window, but are not publicly visitable during the closure. The separate talks/events index advertises no in-window special event.",
+          "leads": [
+            {
+              "url": "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+              "finding": "Official dated winter-break announcement says Index closes from 19 December 2026 until at least 6 January 2027, entirely covering the editorial window; body says through Thursday 7 January, a minor end-date inconsistency irrelevant to this window.",
+              "checked_at": "2026-12-17T17:48:30.245156+00:00"
+            },
+            {
+              "url": "https://indexfoundation.se/exhibitions",
+              "finding": "Current Ellis exhibition nominally runs 20 November–14 February, but the explicit complete-window visitor closure supersedes its calendar date as an opportunity to visit.",
+              "checked_at": "2026-12-17T17:48:26.730288+00:00"
+            },
+            {
+              "url": "https://indexfoundation.se/talks-and-events",
+              "finding": "Separate talks/events page offers no dated in-window event; saved untruncated calendar content examined.",
+              "checked_at": "2026-12-17T17:48:51.635813+00:00"
+            },
+            {
+              "url": "https://indexfoundation.se/exhibitions/pontus-pettersson-air",
+              "finding": "Long-running AIR residency dates overlap window, but winter closure prevents an ordinary visitor event during the issue.",
+              "checked_at": "2026-12-17T17:48:40.759497+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T17:48:51.635813+00:00"
+        },
+        "source_packet": "research/source-packets/index.json",
+        "attempts": 1,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T18:27:41.177665+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "finding": "Complete official year-grouped events listing has 33 cards, 29 under 2019–2025 and three in 2026 whose original detail pages confirm February, September and November dates. The sole upcoming event is 28 February 2027, outside the issue's 20 December–2 January window. No in-window event. Preserve February advance lead and recheck on Saturday/Sunday per source policy.",
+          "leads": [
+            {
+              "url": "https://lumenproject.se/events/lumen-project-spring-222/",
+              "checked_at": "2026-12-17T18:27:53.264819+00:00",
+              "finding": "22 February 2026, already elapsed."
+            },
+            {
+              "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+              "checked_at": "2026-12-17T18:27:44.341613+00:00",
+              "finding": "28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, published admission 350 SEK; organizer links to Nortic, inventory not verified. Advance lead only, outside issue."
+            },
+            {
+              "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
+              "checked_at": "2026-12-17T18:27:47.367355+00:00",
+              "finding": "15 November 2026, already elapsed."
+            },
+            {
+              "url": "https://lumenproject.se/events/lumen-autumn/",
+              "checked_at": "2026-12-17T18:27:50.335308+00:00",
+              "finding": "18 September 2026, already elapsed."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T18:27:41.177665+00:00"
+        },
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 1,
+        "last_obstacle": "",
         "priority_lane": "discovery"
       },
       {
@@ -5284,6 +6000,193 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "cinemateket-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T10:44:42.735570+00:00",
+          "examined_listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/tidning/",
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/unga-cinemateket/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T10:44:42.735570+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "finding": "Official Stockholm spring 2027 programme starts January 15 with O Brother, Where Art Thou?; first ten chronological screenings January 15–20 are outside issue window. Earlier programme and separate youth programme remain to be reconciled.",
+          "leads": [
+            {
+              "url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+              "checked_at": "2026-12-20T10:44:42.735570+00:00",
+              "finding": "Spring 2027 programme starts January 15; show-more control and earlier programme link present. Original raw record digest 1eb38df5aec4d69b55c8ada9b548ecfd507f72d90818a93b524c2c47b7ec886d"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/tidning/",
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/unga-cinemateket/"
+          ],
+          "latest_followup_at": "2026-12-20T10:44:42.735570+00:00"
+        },
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "Current spring programme alone does not establish end of autumn season or separate youth programme coverage.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T19:46:48+01:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/besok-oss/",
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+            "https://bonnierskonsthall.se/vara-fasta-visningar/"
+          ],
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.\nCurrent all-category calendar reached through the current exhibition page begins 7 January, with subsequent chronological cards through 4 February and load-more after that. Two current exhibitions both end February 14; their exact original details and holiday access were verified and canonically promoted. Both visitor pages explicitly confirm access Dec 20, 23 and Jan 2 only. The dedicated guided tours category says no scheduled tours; ordinary included introductions are general visit information, not separate dated specialist tours, and no holiday-specific sessions asserted. Earlier still-fresh accepted homepage corroborates both exhibitions; fresh root returned a challenge, not new evidence. No other dated relevant in-window programme.",
+          "leads": [
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "finding": "Calendar lists Dec 12 family tour, Dec 13 One Hour Art, then Jan 7 Baby Thursday and later January events; load more follows Jan 31.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "finding": "Regular admission 130 SEK, students/seniors 100; under 26, members and jobseekers free. Dec 23 12–20, Dec 24–27 closed, Dec 30–Jan 1 closed, Jan 2 12–18; Mon/Tue closed. Standard Sunday 12–18. Guided tours included, limited capacity, no advance booking.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Grant recipients exhibition Dec 9–Feb 14 2027; homepage links Keith Haring / For Maria.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "finding": "English visitor page confirms standard hours and admission; short Swedish tours Wed 13,15,17,19 and Thu–Sun 13,15; Sunday in-depth 14.",
+              "checked_at": "2026-12-17T19:46:48+01:00"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/showings/",
+              "finding": "Two exhibitions run 9 December through 14 February 2027; next exhibitions start 10 March.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "finding": "Rakel and Tekla Bergman Fröberg and Henrik Jonsson exhibit sculptures and other works exploring memory and transformed objects, 9 December–14 February.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "finding": "Haring's approximately 23-metre tribute to Maria is shown in full for the first time in over three decades, 9 December–14 February.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+              "finding": "English guided-tour category currently lists no scheduled tours; recurring visitor-page tours are not separately confirmed for holidays.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "finding": "Holiday opening exceptions: 23 December 12–20, 2 January 12–18; closed 24–27 December and 30 December–1 January; regular Sunday 12–18.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
+              "finding": "Regular short tours Wednesdays 13,15,17,19 and Thursday–Sunday 13,15; Sunday long tour 14; limited capacity. Holiday-specific sessions not explicitly confirmed.",
+              "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. Rakel and Tekla Bergman Fröberg and Henrik Jonsson transform found objects and art-historical references into sculptures and new narratives. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. The complete approximately 23-metre 1985 painting dedicated to Maria Bonnier Dahlin is displayed for the first time in more than three decades. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/",
+              "checked_at": "2026-12-17T19:46:48+01:00",
+              "finding": "Previously accepted homepage links two current exhibitions; re-read actual immutable packet 20261217-194648-public-pages.json. Current root challenge is not counted as new evidence."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/",
+              "checked_at": "2026-12-20T14:12:01.502Z",
+              "finding": "Current all-category programme begins Jan 7, chronological later cards to Feb 4, load more after window."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/showings/",
+              "checked_at": "2026-12-20T14:11:58.138Z",
+              "finding": "Two current exhibitions end February 14; next exhibitions begin March 10."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/visit-us/",
+              "checked_at": "2026-12-20T14:12:10.163Z",
+              "finding": "English visitor information confirms closure 24–27 Dec, 30 Dec–1 Jan; regular included guided introductions, no advance booking."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/calendar/guided-tours/",
+              "checked_at": "2026-12-20T14:11:58.138Z",
+              "finding": "No scheduled guided tours at this time. Ordinary included exhibition introductions not separately dated special events."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
+              "checked_at": "2026-12-17T19:46:48+01:00",
+              "finding": "Earlier recorded ordinary short introductions and Sunday in-depth tours; no distinct dated holiday special sessions."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "Exact exhibition detail confirms dates Dec 9–Feb 14, already canonical verified eligible in this issue; holiday visit dates and admission established."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-20T14:05:34.719Z"
+        },
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 4,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -5350,17 +6253,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "dce625ffcde059b783d3af780d2a46023a4a0f6206a7319a1c762772e05f284a",
+  "draft_sha256": "2c93b28c2177bb26e37ee7e6c7c8c775bdf5d8d32d1734043bd728c0e954c35b",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-20T14:33:26.155716+00:00",
+  "generated_at": "2026-12-20T18:48:05.486812+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/cinemateket-stockholm/20261220-1947-programme-review.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
-  "closure_stalled": false,
+  "closure_stalled": true,
   "closure_since": "2026-12-20T14:14:10.205012+00:00",
   "stalled": false
 }
