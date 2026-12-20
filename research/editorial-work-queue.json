@@ -1027,6 +1027,67 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "moderna-museet-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T10:42:24.145747+00:00",
+          "examined_listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T10:42:24.145747+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "finding": "Original English calendar raw record shows December 22 and 29 Monir guided tours at 18:00, December 26 Robert Rauschenberg at 15:00, December 27 Aage Gaup at 15:00 and December 30 Aage Gaup at 15:30. January is a separate calendar heading without expanded dates. Current exhibitions index lists Monir, Aage Gaup and Jan Håfström through February 28, January 24 and March 14 respectively. Full-window closure not established.",
+          "leads": [
+            {
+              "url": "https://www.modernamuseet.se/en/stockholm/events/",
+              "checked_at": "2026-12-20T10:42:31.774614+00:00",
+              "finding": "Current events index includes Christmas holidays December 19–January 10, recurring guided tours, Free Friday and Drink & Draw; exact sessions still require reconciliation."
+            },
+            {
+              "url": "https://www.modernamuseet.se/en/stockholm/exhibitions/",
+              "checked_at": "2026-12-20T10:42:35.915071+00:00",
+              "finding": "Nine current exhibition cards, next new exhibition Remedios Varo opens February 20."
+            },
+            {
+              "url": "https://www.modernamuseet.se/sv/stockholm/program/aage-gaup/",
+              "checked_at": "2026-12-20T10:43:10.257753+00:00",
+              "finding": "Swedish guided tour December 20 15:00–15:45 floor 2, included in admission, collect tour ticket at information desk; stock unknown."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "latest_followup_at": "2026-12-20T10:42:24.145747+00:00"
+        },
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "January calendar expansion and individual recurring session/exhibition reconciliation outstanding; bundle reports 76 additional discovered links not prefetched. English calendar raw record inspected; bundle fe5fb96322e6f0a4db86fc308ad23c15529382f1.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "kollektivet-livet",
         "research_tier": "core",
         "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -1081,6 +1142,36 @@
         "attempts": 1,
         "last_obstacle": "Unresolved URLs remain",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "arkdes-events",
+        "research_tier": "core",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "bio-fagel-bla",
@@ -1144,36 +1235,6 @@
         "attempts": 1,
         "last_obstacle": "Special screening details and exact session ticket routes require fresh verification; no closure claimed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "moderna-museet-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "arkdes-events",
-        "research_tier": "core",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "mint",
@@ -1286,75 +1347,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-20T09:42:34.669937+00:00",
-          "examined_listing_pages": [
-            "https://www.filmform.com/calendar-upcoming/",
-            "https://www.filmform.com/calendar-current/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
-            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
-            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-20T09:42:34.669937+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://www.filmform.com/calendar-upcoming/",
-            "https://www.filmform.com/calendar-current/"
-          ],
-          "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
-          "leads": [
-            {
-              "url": "https://www.filmform.com/calendar-upcoming/",
-              "checked_at": "2026-12-20T09:42:25.254905+00:00",
-              "finding": "No upcoming events at the moment; links to past events."
-            },
-            {
-              "url": "https://www.filmform.com/calendar-current/",
-              "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
-              "checked_at": "2026-12-20T09:42:34.669937+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
-            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
-            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
-          ],
-          "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
-        },
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 1,
-        "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "cinemateket-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "startskott-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -1415,6 +1407,108 @@
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T08:51:56.205903+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.weld.se/",
+            "https://www.weld.se/program/weld-autumn-2026/sv/"
+          ],
+          "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
+          "leads": [
+            {
+              "url": "https://www.weld.se/program/weld-autumn-2026/sv/",
+              "finding": "Full immutable autumn programme ends with Anna Pehrsson on 18–19 December; no later December entries.",
+              "checked_at": "2026-12-17T08:52:02.876035+00:00"
+            },
+            {
+              "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+              "finding": "Both performances at 19:00 on 18 and 19 December, explicitly the year's final premiere.",
+              "checked_at": "2026-12-17T08:52:09.622343+00:00"
+            },
+            {
+              "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+              "finding": "Installation opens 8 January and ends 10 January, outside window.",
+              "checked_at": "2026-12-17T08:52:12.917493+00:00"
+            },
+            {
+              "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
+              "finding": "First session 23 January; subsequent sessions May, July and October, all outside window.",
+              "checked_at": "2026-12-17T08:51:56.205903+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T08:51:56.205903+00:00"
+        },
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 1,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
+          "examined_listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
+          "leads": [
+            {
+              "url": "https://www.filmform.com/calendar-upcoming/",
+              "checked_at": "2026-12-20T09:42:25.254905+00:00",
+              "finding": "No upcoming events at the moment; links to past events."
+            },
+            {
+              "url": "https://www.filmform.com/calendar-current/",
+              "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
+              "checked_at": "2026-12-20T09:42:34.669937+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
+          ],
+          "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
+        },
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 1,
+        "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
+        "priority_lane": "completion"
       },
       {
         "source_id": "visit-stockholm",
@@ -1509,97 +1603,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-20T06:50:44.757700+00:00",
-          "examined_listing_pages": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-20T06:50:44.757700+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
-          "leads": [
-            {
-              "url": "https://ronnells.se/?post_type=events",
-              "finding": "December archive includes eight entries; exact dates and exhibition closing date remain unresolved.",
-              "checked_at": "2026-12-20T06:50:44.757700+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
-        },
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 1,
-        "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "weld",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.weld.se/",
-        "discovery_urls": [
-          "https://www.weld.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-17T08:51:56.205903+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://www.weld.se/",
-            "https://www.weld.se/program/weld-autumn-2026/sv/"
-          ],
-          "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
-          "leads": [
-            {
-              "url": "https://www.weld.se/program/weld-autumn-2026/sv/",
-              "finding": "Full immutable autumn programme ends with Anna Pehrsson on 18–19 December; no later December entries.",
-              "checked_at": "2026-12-17T08:52:02.876035+00:00"
-            },
-            {
-              "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
-              "finding": "Both performances at 19:00 on 18 and 19 December, explicitly the year's final premiere.",
-              "checked_at": "2026-12-17T08:52:09.622343+00:00"
-            },
-            {
-              "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
-              "finding": "Installation opens 8 January and ends 10 January, outside window.",
-              "checked_at": "2026-12-17T08:52:12.917493+00:00"
-            },
-            {
-              "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
-              "finding": "First session 23 January; subsequent sessions May, July and October, all outside window.",
-              "checked_at": "2026-12-17T08:51:56.205903+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T08:51:56.205903+00:00"
-        },
-        "source_packet": "research/source-packets/weld.json",
-        "attempts": 1,
-        "last_obstacle": "",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -1684,39 +1687,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "accelerator",
         "research_tier": "core",
         "official_calendar_url": "https://acceleratorsu.art/",
@@ -1775,6 +1745,82 @@
         "attempts": 1,
         "last_obstacle": "",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T06:50:44.757700+00:00",
+          "examined_listing_pages": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T06:50:44.757700+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
+          "leads": [
+            {
+              "url": "https://ronnells.se/?post_type=events",
+              "finding": "December archive includes eight entries; exact dates and exhibition closing date remain unresolved.",
+              "checked_at": "2026-12-20T06:50:44.757700+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
+        },
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 1,
+        "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "reimersholme-hotel",
@@ -3659,6 +3705,67 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "moderna-museet-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "discovery_urls": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-20T10:42:24.145747+00:00",
+            "examined_listing_pages": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/",
+              "https://www.modernamuseet.se/en/stockholm/events/",
+              "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/",
+              "https://www.modernamuseet.se/en/stockholm/events/",
+              "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-20T10:42:24.145747+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/",
+              "https://www.modernamuseet.se/en/stockholm/events/",
+              "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+            ],
+            "finding": "Original English calendar raw record shows December 22 and 29 Monir guided tours at 18:00, December 26 Robert Rauschenberg at 15:00, December 27 Aage Gaup at 15:00 and December 30 Aage Gaup at 15:30. January is a separate calendar heading without expanded dates. Current exhibitions index lists Monir, Aage Gaup and Jan Håfström through February 28, January 24 and March 14 respectively. Full-window closure not established.",
+            "leads": [
+              {
+                "url": "https://www.modernamuseet.se/en/stockholm/events/",
+                "checked_at": "2026-12-20T10:42:31.774614+00:00",
+                "finding": "Current events index includes Christmas holidays December 19–January 10, recurring guided tours, Free Friday and Drink & Draw; exact sessions still require reconciliation."
+              },
+              {
+                "url": "https://www.modernamuseet.se/en/stockholm/exhibitions/",
+                "checked_at": "2026-12-20T10:42:35.915071+00:00",
+                "finding": "Nine current exhibition cards, next new exhibition Remedios Varo opens February 20."
+              },
+              {
+                "url": "https://www.modernamuseet.se/sv/stockholm/program/aage-gaup/",
+                "checked_at": "2026-12-20T10:43:10.257753+00:00",
+                "finding": "Swedish guided tour December 20 15:00–15:45 floor 2, included in admission, collect tour ticket at information desk; stock unknown."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.modernamuseet.se/en/stockholm/calendar/",
+              "https://www.modernamuseet.se/en/stockholm/events/",
+              "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+            ],
+            "latest_followup_at": "2026-12-20T10:42:24.145747+00:00"
+          },
+          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+          "attempts": 1,
+          "last_obstacle": "January calendar expansion and individual recurring session/exhibition reconciliation outstanding; bundle reports 76 additional discovered links not prefetched. English calendar raw record inspected; bundle fe5fb96322e6f0a4db86fc308ad23c15529382f1.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "kollektivet-livet",
           "research_tier": "core",
           "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -3713,6 +3820,38 @@
           "attempts": 1,
           "last_obstacle": "Unresolved URLs remain",
           "priority_lane": "completion"
+        }
+      ],
+      [
+        {
+          "source_id": "arkdes-events",
+          "research_tier": "core",
+          "official_calendar_url": "https://arkdes.se/en/calendar/",
+          "discovery_urls": [
+            "https://arkdes.se/en/calendar/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/arkdes-events.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "cinemateket-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+          "discovery_urls": [
+            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/cinemateket-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
           "source_id": "bio-fagel-bla",
@@ -3776,38 +3915,6 @@
           "attempts": 1,
           "last_obstacle": "Special screening details and exact session ticket routes require fresh verification; no closure claimed.",
           "priority_lane": "completion"
-        }
-      ],
-      [
-        {
-          "source_id": "moderna-museet-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-          "discovery_urls": [
-            "https://www.modernamuseet.se/en/stockholm/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "arkdes-events",
-          "research_tier": "core",
-          "official_calendar_url": "https://arkdes.se/en/calendar/",
-          "discovery_urls": [
-            "https://arkdes.se/en/calendar/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/arkdes-events.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
         },
         {
           "source_id": "mint",
@@ -3920,6 +4027,118 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "startskott-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
+          "discovery_urls": [
+            "https://startskott.com/vad-hander-i-stockholm"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/startskott-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
+        {
+          "source_id": "fotografiska",
+          "research_tier": "core",
+          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+          "discovery_urls": [
+            "https://stockholm.fotografiska.com/en/events"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T08:51:19.329486+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://stockholm.fotografiska.com/en/events",
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://stockholm.fotografiska.com/sv/events"
+            ],
+            "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
+            "leads": [
+              {
+                "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+                "checked_at": "2026-12-17T08:51:44.351705+00:00",
+                "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
+              "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+              "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+              "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+              "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+              "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+              "https://stockholm.fotografiska.com/en/live",
+              "https://stockholm.fotografiska.com/en/in-focus",
+              "https://stockholm.fotografiska.com/en/academy"
+            ],
+            "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
+          },
+          "source_packet": "research/source-packets/fotografiska.json",
+          "attempts": 1,
+          "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "weld",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.weld.se/",
+          "discovery_urls": [
+            "https://www.weld.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": null,
+          "prior_index_check": {
+            "checked_at": "2026-12-17T08:51:56.205903+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://www.weld.se/",
+              "https://www.weld.se/program/weld-autumn-2026/sv/"
+            ],
+            "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
+            "leads": [
+              {
+                "url": "https://www.weld.se/program/weld-autumn-2026/sv/",
+                "finding": "Full immutable autumn programme ends with Anna Pehrsson on 18–19 December; no later December entries.",
+                "checked_at": "2026-12-17T08:52:02.876035+00:00"
+              },
+              {
+                "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+                "finding": "Both performances at 19:00 on 18 and 19 December, explicitly the year's final premiere.",
+                "checked_at": "2026-12-17T08:52:09.622343+00:00"
+              },
+              {
+                "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+                "finding": "Installation opens 8 January and ends 10 January, outside window.",
+                "checked_at": "2026-12-17T08:52:12.917493+00:00"
+              },
+              {
+                "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
+                "finding": "First session 23 January; subsequent sessions May, July and October, all outside window.",
+                "checked_at": "2026-12-17T08:51:56.205903+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T08:51:56.205903+00:00"
+          },
+          "source_packet": "research/source-packets/weld.json",
+          "attempts": 1,
+          "last_obstacle": "",
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "filmform",
           "research_tier": "core",
           "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
@@ -3972,85 +4191,6 @@
           "attempts": 1,
           "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
           "priority_lane": "completion"
-        },
-        {
-          "source_id": "cinemateket-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-          "discovery_urls": [
-            "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/cinemateket-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
-          "source_id": "startskott-stockholm",
-          "research_tier": "core",
-          "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
-          "discovery_urls": [
-            "https://startskott.com/vad-hander-i-stockholm"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/startskott-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "fotografiska",
-          "research_tier": "core",
-          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-          "discovery_urls": [
-            "https://stockholm.fotografiska.com/en/events"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-17T08:51:19.329486+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://stockholm.fotografiska.com/en/events",
-              "https://stockholm.fotografiska.com/en/exhibition",
-              "https://stockholm.fotografiska.com/sv/events"
-            ],
-            "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
-            "leads": [
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-                "checked_at": "2026-12-17T08:51:44.351705+00:00",
-                "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
-              "https://stockholm.fotografiska.com/en/events/guided-tours",
-              "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-              "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
-              "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
-              "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
-              "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
-              "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
-              "https://stockholm.fotografiska.com/en/live",
-              "https://stockholm.fotografiska.com/en/in-focus",
-              "https://stockholm.fotografiska.com/en/academy"
-            ],
-            "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
-          },
-          "source_packet": "research/source-packets/fotografiska.json",
-          "attempts": 1,
-          "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
-          "priority_lane": "discovery"
         },
         {
           "source_id": "visit-stockholm",
@@ -4145,99 +4285,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "ronnells-antikvariat",
-          "research_tier": "core",
-          "official_calendar_url": "https://ronnells.se/?post_type=events",
-          "discovery_urls": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-20T06:50:44.757700+00:00",
-            "examined_listing_pages": [
-              "https://ronnells.se/?post_type=events"
-            ],
-            "unresolved_relevant_leads": [
-              "https://ronnells.se/?post_type=events"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-20T06:50:44.757700+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://ronnells.se/?post_type=events"
-            ],
-            "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
-            "leads": [
-              {
-                "url": "https://ronnells.se/?post_type=events",
-                "finding": "December archive includes eight entries; exact dates and exhibition closing date remain unresolved.",
-                "checked_at": "2026-12-20T06:50:44.757700+00:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://ronnells.se/?post_type=events"
-            ],
-            "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
-          },
-          "source_packet": "research/source-packets/ronnells-antikvariat.json",
-          "attempts": 1,
-          "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
-          "priority_lane": "completion"
-        },
-        {
-          "source_id": "weld",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.weld.se/",
-          "discovery_urls": [
-            "https://www.weld.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-17T08:51:56.205903+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://www.weld.se/",
-              "https://www.weld.se/program/weld-autumn-2026/sv/"
-            ],
-            "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
-            "leads": [
-              {
-                "url": "https://www.weld.se/program/weld-autumn-2026/sv/",
-                "finding": "Full immutable autumn programme ends with Anna Pehrsson on 18–19 December; no later December entries.",
-                "checked_at": "2026-12-17T08:52:02.876035+00:00"
-              },
-              {
-                "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
-                "finding": "Both performances at 19:00 on 18 and 19 December, explicitly the year's final premiere.",
-                "checked_at": "2026-12-17T08:52:09.622343+00:00"
-              },
-              {
-                "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
-                "finding": "Installation opens 8 January and ends 10 January, outside window.",
-                "checked_at": "2026-12-17T08:52:12.917493+00:00"
-              },
-              {
-                "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
-                "finding": "First session 23 January; subsequent sessions May, July and October, all outside window.",
-                "checked_at": "2026-12-17T08:51:56.205903+00:00"
-              }
-            ],
-            "unresolved_relevant_leads": [],
-            "latest_followup_at": "2026-12-17T08:51:56.205903+00:00"
-          },
-          "source_packet": "research/source-packets/weld.json",
-          "attempts": 1,
-          "last_obstacle": "",
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
           "source_id": "dansens-hus",
           "research_tier": "core",
           "official_calendar_url": "https://dansenshus.se/",
@@ -4277,7 +4324,9 @@
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -4320,39 +4369,6 @@
           "attempts": 1,
           "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
           "priority_lane": "discovery"
-        },
-        {
-          "source_id": "klubb-kaprifol",
-          "research_tier": "core",
-          "official_calendar_url": "https://klubb-kaprifol.se/",
-          "discovery_urls": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "examined_listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "unresolved_relevant_leads": [],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-            "leads": [],
-            "unresolved_relevant_leads": [],
-            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-          },
-          "source_packet": "research/source-packets/klubb-kaprifol.json",
-          "attempts": 1,
-          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-          "priority_lane": "completion"
         },
         {
           "source_id": "accelerator",
@@ -4413,6 +4429,82 @@
           "attempts": 1,
           "last_obstacle": "",
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "ronnells-antikvariat",
+          "research_tier": "core",
+          "official_calendar_url": "https://ronnells.se/?post_type=events",
+          "discovery_urls": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-20T06:50:44.757700+00:00",
+            "examined_listing_pages": [
+              "https://ronnells.se/?post_type=events"
+            ],
+            "unresolved_relevant_leads": [
+              "https://ronnells.se/?post_type=events"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-20T06:50:44.757700+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://ronnells.se/?post_type=events"
+            ],
+            "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
+            "leads": [
+              {
+                "url": "https://ronnells.se/?post_type=events",
+                "finding": "December archive includes eight entries; exact dates and exhibition closing date remain unresolved.",
+                "checked_at": "2026-12-20T06:50:44.757700+00:00"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://ronnells.se/?post_type=events"
+            ],
+            "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
+          },
+          "source_packet": "research/source-packets/ronnells-antikvariat.json",
+          "attempts": 1,
+          "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
+          "priority_lane": "completion"
+        },
+        {
+          "source_id": "klubb-kaprifol",
+          "research_tier": "core",
+          "official_calendar_url": "https://klubb-kaprifol.se/",
+          "discovery_urls": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "examined_listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "unresolved_relevant_leads": [],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+            "leads": [],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+          },
+          "source_packet": "research/source-packets/klubb-kaprifol.json",
+          "attempts": 1,
+          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+          "priority_lane": "completion"
         },
         {
           "source_id": "reimersholme-hotel",
@@ -5539,6 +5631,67 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "moderna-museet-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
+        "discovery_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T10:42:24.145747+00:00",
+          "examined_listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T10:42:24.145747+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "finding": "Original English calendar raw record shows December 22 and 29 Monir guided tours at 18:00, December 26 Robert Rauschenberg at 15:00, December 27 Aage Gaup at 15:00 and December 30 Aage Gaup at 15:30. January is a separate calendar heading without expanded dates. Current exhibitions index lists Monir, Aage Gaup and Jan Håfström through February 28, January 24 and March 14 respectively. Full-window closure not established.",
+          "leads": [
+            {
+              "url": "https://www.modernamuseet.se/en/stockholm/events/",
+              "checked_at": "2026-12-20T10:42:31.774614+00:00",
+              "finding": "Current events index includes Christmas holidays December 19–January 10, recurring guided tours, Free Friday and Drink & Draw; exact sessions still require reconciliation."
+            },
+            {
+              "url": "https://www.modernamuseet.se/en/stockholm/exhibitions/",
+              "checked_at": "2026-12-20T10:42:35.915071+00:00",
+              "finding": "Nine current exhibition cards, next new exhibition Remedios Varo opens February 20."
+            },
+            {
+              "url": "https://www.modernamuseet.se/sv/stockholm/program/aage-gaup/",
+              "checked_at": "2026-12-20T10:43:10.257753+00:00",
+              "finding": "Swedish guided tour December 20 15:00–15:45 floor 2, included in admission, collect tour ticket at information desk; stock unknown."
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.modernamuseet.se/en/stockholm/calendar/",
+            "https://www.modernamuseet.se/en/stockholm/events/",
+            "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+          ],
+          "latest_followup_at": "2026-12-20T10:42:24.145747+00:00"
+        },
+        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
+        "attempts": 1,
+        "last_obstacle": "January calendar expansion and individual recurring session/exhibition reconciliation outstanding; bundle reports 76 additional discovered links not prefetched. English calendar raw record inspected; bundle fe5fb96322e6f0a4db86fc308ad23c15529382f1.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "kollektivet-livet",
         "research_tier": "core",
         "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
@@ -5593,6 +5746,36 @@
         "attempts": 1,
         "last_obstacle": "Unresolved URLs remain",
         "priority_lane": "completion"
+      },
+      {
+        "source_id": "arkdes-events",
+        "research_tier": "core",
+        "official_calendar_url": "https://arkdes.se/en/calendar/",
+        "discovery_urls": [
+          "https://arkdes.se/en/calendar/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/arkdes-events.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "cinemateket-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
+        "discovery_urls": [
+          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/cinemateket-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "bio-fagel-bla",
@@ -5656,36 +5839,6 @@
         "attempts": 1,
         "last_obstacle": "Special screening details and exact session ticket routes require fresh verification; no closure claimed.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "moderna-museet-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.modernamuseet.se/en/stockholm/calendar/",
-        "discovery_urls": [
-          "https://www.modernamuseet.se/en/stockholm/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/moderna-museet-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "arkdes-events",
-        "research_tier": "core",
-        "official_calendar_url": "https://arkdes.se/en/calendar/",
-        "discovery_urls": [
-          "https://arkdes.se/en/calendar/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/arkdes-events.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "mint",
@@ -5798,75 +5951,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "filmform",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
-        "discovery_urls": [
-          "https://www.filmform.com/calendar-upcoming/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-20T09:42:34.669937+00:00",
-          "examined_listing_pages": [
-            "https://www.filmform.com/calendar-upcoming/",
-            "https://www.filmform.com/calendar-current/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
-            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
-            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-20T09:42:34.669937+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://www.filmform.com/calendar-upcoming/",
-            "https://www.filmform.com/calendar-current/"
-          ],
-          "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
-          "leads": [
-            {
-              "url": "https://www.filmform.com/calendar-upcoming/",
-              "checked_at": "2026-12-20T09:42:25.254905+00:00",
-              "finding": "No upcoming events at the moment; links to past events."
-            },
-            {
-              "url": "https://www.filmform.com/calendar-current/",
-              "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
-              "checked_at": "2026-12-20T09:42:34.669937+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
-            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
-            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
-          ],
-          "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
-        },
-        "source_packet": "research/source-packets/filmform.json",
-        "attempts": 1,
-        "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "cinemateket-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/",
-        "discovery_urls": [
-          "https://www.filminstitutet.se/sv/se-och-samtala-om-film/cinemateket-stockholm/program/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/cinemateket-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "startskott-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://startskott.com/vad-hander-i-stockholm",
@@ -5927,6 +6011,108 @@
         "attempts": 1,
         "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": null,
+        "prior_index_check": {
+          "checked_at": "2026-12-17T08:51:56.205903+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.weld.se/",
+            "https://www.weld.se/program/weld-autumn-2026/sv/"
+          ],
+          "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
+          "leads": [
+            {
+              "url": "https://www.weld.se/program/weld-autumn-2026/sv/",
+              "finding": "Full immutable autumn programme ends with Anna Pehrsson on 18–19 December; no later December entries.",
+              "checked_at": "2026-12-17T08:52:02.876035+00:00"
+            },
+            {
+              "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
+              "finding": "Both performances at 19:00 on 18 and 19 December, explicitly the year's final premiere.",
+              "checked_at": "2026-12-17T08:52:09.622343+00:00"
+            },
+            {
+              "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+              "finding": "Installation opens 8 January and ends 10 January, outside window.",
+              "checked_at": "2026-12-17T08:52:12.917493+00:00"
+            },
+            {
+              "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
+              "finding": "First session 23 January; subsequent sessions May, July and October, all outside window.",
+              "checked_at": "2026-12-17T08:51:56.205903+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T08:51:56.205903+00:00"
+        },
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 1,
+        "last_obstacle": "",
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "filmform",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.filmform.com/calendar-upcoming/",
+        "discovery_urls": [
+          "https://www.filmform.com/calendar-upcoming/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
+          "examined_listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T09:42:34.669937+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://www.filmform.com/calendar-upcoming/",
+            "https://www.filmform.com/calendar-current/"
+          ],
+          "finding": "Upcoming calendar explicitly says no upcoming events; current calendar has eight entries, including three Stockholm leads, one streaming programme and four non-Stockholm exhibitions. No pagination controls on either raw capture.",
+          "leads": [
+            {
+              "url": "https://www.filmform.com/calendar-upcoming/",
+              "checked_at": "2026-12-20T09:42:25.254905+00:00",
+              "finding": "No upcoming events at the moment; links to past events."
+            },
+            {
+              "url": "https://www.filmform.com/calendar-current/",
+              "finding": "Stockholm leads: Spårvägsmuseet films through Jan 24 2027; Semper Augustus at SSE Dec 1–31; Keyhole Conversation at Hägerstensåsens medborgarhus Dec 20 18–21. Other entries Berlin, Davis, Malmö, London and streaming.",
+              "checked_at": "2026-12-20T09:42:34.669937+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.filmform.com/calendar/catti-brandelius-och-guillermo-alvarez-pa-sparvagsmuseet/",
+            "https://www.filmform.com/calendar/semper-augustus-in-suspensions-at-sse/",
+            "https://www.filmform.com/calendar/keyhole-conversation-visas-i-4-rum-och-kok/"
+          ],
+          "latest_followup_at": "2026-12-20T09:42:34.669937+00:00"
+        },
+        "source_packet": "research/source-packets/filmform.json",
+        "attempts": 1,
+        "last_obstacle": "Original venue detail and public access/holiday opening need reconciliation for three Stockholm leads; current listing has eight entries (four non-Stockholm exhibitions, one streaming and three local).",
+        "priority_lane": "completion"
       },
       {
         "source_id": "visit-stockholm",
@@ -6021,97 +6207,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "ronnells-antikvariat",
-        "research_tier": "core",
-        "official_calendar_url": "https://ronnells.se/?post_type=events",
-        "discovery_urls": [
-          "https://ronnells.se/?post_type=events"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-20T06:50:44.757700+00:00",
-          "examined_listing_pages": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "unresolved_relevant_leads": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-20T06:50:44.757700+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
-          "leads": [
-            {
-              "url": "https://ronnells.se/?post_type=events",
-              "finding": "December archive includes eight entries; exact dates and exhibition closing date remain unresolved.",
-              "checked_at": "2026-12-20T06:50:44.757700+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://ronnells.se/?post_type=events"
-          ],
-          "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
-        },
-        "source_packet": "research/source-packets/ronnells-antikvariat.json",
-        "attempts": 1,
-        "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "weld",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.weld.se/",
-        "discovery_urls": [
-          "https://www.weld.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-17T08:51:56.205903+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://www.weld.se/",
-            "https://www.weld.se/program/weld-autumn-2026/sv/"
-          ],
-          "finding": "Official homepage upcoming programme and complete autumn programme show the final 2026 performances on 18–19 December, followed by Observatören 8–10 January and full circle starting 23 January. No listed event overlaps 20 December–2 January.",
-          "leads": [
-            {
-              "url": "https://www.weld.se/program/weld-autumn-2026/sv/",
-              "finding": "Full immutable autumn programme ends with Anna Pehrsson on 18–19 December; no later December entries.",
-              "checked_at": "2026-12-17T08:52:02.876035+00:00"
-            },
-            {
-              "url": "https://www.weld.se/program/dec-1819-langt-ifran-var-det-en-o-anna-pehrsson/sv/",
-              "finding": "Both performances at 19:00 on 18 and 19 December, explicitly the year's final premiere.",
-              "checked_at": "2026-12-17T08:52:09.622343+00:00"
-            },
-            {
-              "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
-              "finding": "Installation opens 8 January and ends 10 January, outside window.",
-              "checked_at": "2026-12-17T08:52:12.917493+00:00"
-            },
-            {
-              "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
-              "finding": "First session 23 January; subsequent sessions May, July and October, all outside window.",
-              "checked_at": "2026-12-17T08:51:56.205903+00:00"
-            }
-          ],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T08:51:56.205903+00:00"
-        },
-        "source_packet": "research/source-packets/weld.json",
-        "attempts": 1,
-        "last_obstacle": "",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "dansens-hus",
         "research_tier": "core",
         "official_calendar_url": "https://dansenshus.se/",
@@ -6196,39 +6291,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "accelerator",
         "research_tier": "core",
         "official_calendar_url": "https://acceleratorsu.art/",
@@ -6287,6 +6349,82 @@
         "attempts": 1,
         "last_obstacle": "",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "ronnells-antikvariat",
+        "research_tier": "core",
+        "official_calendar_url": "https://ronnells.se/?post_type=events",
+        "discovery_urls": [
+          "https://ronnells.se/?post_type=events"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-20T06:50:44.757700+00:00",
+          "examined_listing_pages": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "unresolved_relevant_leads": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-20T06:50:44.757700+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "finding": "Captured official archive lists eight December 2026 entries, including Dubbelrelease, Adventspoesi, INCORPOREALITY exhibition, FRIM #73, Bob Dylan book release, Nordiska museet Christmas market, Sunyatakvartetten and Blomsterunge part 2. Month headings alone do not establish exact dates or exhibition duration.",
+          "leads": [
+            {
+              "url": "https://ronnells.se/?post_type=events",
+              "finding": "December archive includes eight entries; exact dates and exhibition closing date remain unresolved.",
+              "checked_at": "2026-12-20T06:50:44.757700+00:00"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://ronnells.se/?post_type=events"
+          ],
+          "latest_followup_at": "2026-12-20T06:50:44.757700+00:00"
+        },
+        "source_packet": "research/source-packets/ronnells-antikvariat.json",
+        "attempts": 1,
+        "last_obstacle": "Archive month headings lack exact dates; individual December event pages and exhibition duration require reconciliation.",
+        "priority_lane": "completion"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "reimersholme-hotel",
@@ -6413,11 +6551,13 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "8ab80bda136ef42ec655652b1c68a8ead46c5274e80536f0ae308fe4f65f98e8",
+  "draft_sha256": "5e6200168c34b255b4f3edbd7693cb6819836a3ae8ccd190659ddc7e608986ee",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-20T12:11:10.602834+00:00",
+  "generated_at": "2026-12-20T12:48:20.401568+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/moderna-museet-stockholm/2026-12-20-calendar-review-1347.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],

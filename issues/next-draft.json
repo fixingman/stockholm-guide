@@ -1027,6 +1027,18 @@
           "https://www.glennmillercafe.se/konserter"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/frim-stockholm/20261220T1203Z-serial-recovery-venue-reconciliation.json"
+      },
+      {
+        "source_id": "moderna-museet-stockholm",
+        "checked_at": "2026-12-20T10:42:24.145747+00:00",
+        "finding": "Original English calendar raw record shows December 22 and 29 Monir guided tours at 18:00, December 26 Robert Rauschenberg at 15:00, December 27 Aage Gaup at 15:00 and December 30 Aage Gaup at 15:30. January is a separate calendar heading without expanded dates. Current exhibitions index lists Monir, Aage Gaup and Jan Håfström through February 28, January 24 and March 14 respectively. Full-window closure not established.",
+        "candidate_urls": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "https://www.modernamuseet.se/en/stockholm/events/",
+          "https://www.modernamuseet.se/en/stockholm/exhibitions/",
+          "https://www.modernamuseet.se/sv/stockholm/program/aage-gaup/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/moderna-museet-stockholm/2026-12-20-calendar-review-1347.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1373,6 +1385,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/moderna-museet-stockholm/2026-12-20-calendar-review-1347.json": {
+        "sha256": "cbcd56d935cab7fc2147d322a0cf1c52f6b580114df4bf9b655c56ff30652f9c",
+        "source_id": "moderna-museet-stockholm",
+        "checked_at": "2026-12-20T10:42:24.145747+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1505,6 +1525,10 @@
       "frim-stockholm": {
         "count": 2,
         "last_obstacle": "FRIM Hellsten date/lineup not yet independently confirmed by original venue; Tensta holiday visit dates and Glenn Miller date association remain unresolved. No eligible event or full review submitted."
+      },
+      "moderna-museet-stockholm": {
+        "count": 1,
+        "last_obstacle": "January calendar expansion and individual recurring session/exhibition reconciliation outstanding; bundle reports 76 additional discovered links not prefetched. English calendar raw record inspected; bundle fe5fb96322e6f0a4db86fc308ad23c15529382f1."
       }
     },
     "index_checks": {
@@ -2853,6 +2877,40 @@
           "https://frim-stockholm.se/en/events/jonas-kullhammar-sax-max-agnas-p-mauritz-agnas-b-nils-agnas-dr"
         ],
         "latest_followup_at": "2026-12-20T09:44:30.946411+00:00"
+      },
+      "moderna-museet-stockholm": {
+        "checked_at": "2026-12-20T10:42:24.145747+00:00",
+        "window_start": "2026-12-20",
+        "window_end": "2027-01-02",
+        "listing_pages": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "https://www.modernamuseet.se/en/stockholm/events/",
+          "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+        ],
+        "finding": "Original English calendar raw record shows December 22 and 29 Monir guided tours at 18:00, December 26 Robert Rauschenberg at 15:00, December 27 Aage Gaup at 15:00 and December 30 Aage Gaup at 15:30. January is a separate calendar heading without expanded dates. Current exhibitions index lists Monir, Aage Gaup and Jan Håfström through February 28, January 24 and March 14 respectively. Full-window closure not established.",
+        "leads": [
+          {
+            "url": "https://www.modernamuseet.se/en/stockholm/events/",
+            "checked_at": "2026-12-20T10:42:31.774614+00:00",
+            "finding": "Current events index includes Christmas holidays December 19–January 10, recurring guided tours, Free Friday and Drink & Draw; exact sessions still require reconciliation."
+          },
+          {
+            "url": "https://www.modernamuseet.se/en/stockholm/exhibitions/",
+            "checked_at": "2026-12-20T10:42:35.915071+00:00",
+            "finding": "Nine current exhibition cards, next new exhibition Remedios Varo opens February 20."
+          },
+          {
+            "url": "https://www.modernamuseet.se/sv/stockholm/program/aage-gaup/",
+            "checked_at": "2026-12-20T10:43:10.257753+00:00",
+            "finding": "Swedish guided tour December 20 15:00–15:45 floor 2, included in admission, collect tour ticket at information desk; stock unknown."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.modernamuseet.se/en/stockholm/calendar/",
+          "https://www.modernamuseet.se/en/stockholm/events/",
+          "https://www.modernamuseet.se/en/stockholm/exhibitions/"
+        ],
+        "latest_followup_at": "2026-12-20T10:42:24.145747+00:00"
       }
     }
   },
