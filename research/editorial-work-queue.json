@@ -522,7 +522,7 @@
             "https://bonnierskonsthall.se/en/calendar/guided-tours/",
             "https://bonnierskonsthall.se/vara-fasta-visningar/"
           ],
-          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.",
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.",
           "leads": [
             {
               "url": "https://bonnierskonsthall.se/en/calendar/",
@@ -573,17 +573,32 @@
               "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
               "finding": "Regular short tours Wednesdays 13,15,17,19 and Thursday–Sunday 13,15; Sunday long tour 14; limited capacity. Holiday-specific sessions not explicitly confirmed.",
               "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. Rakel and Tekla Bergman Fröberg and Henrik Jonsson transform found objects and art-historical references into sculptures and new narratives. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. The complete approximately 23-metre 1985 painting dedicated to Maria Bonnier Dahlin is displayed for the first time in more than three decades. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
             }
           ],
           "unresolved_relevant_leads": [
             "https://bonnierskonsthall.se/en/calendar/guided-tours/",
             "https://bonnierskonsthall.se/vara-fasta-visningar/"
           ],
-          "latest_followup_at": "2026-12-17T19:40:47.044Z"
+          "latest_followup_at": "2026-12-20T14:05:34.719Z"
         },
         "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Recurring tour schedule versus empty English category needs reconciliation; exhibition event objects not yet submitted.",
+        "attempts": 3,
+        "last_obstacle": "Need precise holiday guided tour confirmation; don't infer sessions from standard schedule. Bundle 79863795b39a0069d1e571efc897b7deb0baa1eb failed HTTP 403; actual public-web fallback returned official pages.",
         "priority_lane": "completion"
       },
       {
@@ -2497,7 +2512,7 @@
             "https://bonnierskonsthall.se/en/calendar/guided-tours/",
             "https://bonnierskonsthall.se/vara-fasta-visningar/"
           ],
-          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.",
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.",
           "leads": [
             {
               "url": "https://bonnierskonsthall.se/en/calendar/",
@@ -2548,17 +2563,32 @@
               "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
               "finding": "Regular short tours Wednesdays 13,15,17,19 and Thursday–Sunday 13,15; Sunday long tour 14; limited capacity. Holiday-specific sessions not explicitly confirmed.",
               "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. Rakel and Tekla Bergman Fröberg and Henrik Jonsson transform found objects and art-historical references into sculptures and new narratives. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. The complete approximately 23-metre 1985 painting dedicated to Maria Bonnier Dahlin is displayed for the first time in more than three decades. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
             }
           ],
           "unresolved_relevant_leads": [
             "https://bonnierskonsthall.se/en/calendar/guided-tours/",
             "https://bonnierskonsthall.se/vara-fasta-visningar/"
           ],
-          "latest_followup_at": "2026-12-17T19:40:47.044Z"
+          "latest_followup_at": "2026-12-20T14:05:34.719Z"
         },
         "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Recurring tour schedule versus empty English category needs reconciliation; exhibition event objects not yet submitted.",
+        "attempts": 3,
+        "last_obstacle": "Need precise holiday guided tour confirmation; don't infer sessions from standard schedule. Bundle 79863795b39a0069d1e571efc897b7deb0baa1eb failed HTTP 403; actual public-web fallback returned official pages.",
         "priority_lane": "completion"
       },
       {
@@ -3294,7 +3324,7 @@
               "https://bonnierskonsthall.se/en/calendar/guided-tours/",
               "https://bonnierskonsthall.se/vara-fasta-visningar/"
             ],
-            "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.",
+            "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.",
             "leads": [
               {
                 "url": "https://bonnierskonsthall.se/en/calendar/",
@@ -3345,17 +3375,32 @@
                 "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
                 "finding": "Regular short tours Wednesdays 13,15,17,19 and Thursday–Sunday 13,15; Sunday long tour 14; limited capacity. Holiday-specific sessions not explicitly confirmed.",
                 "checked_at": "2026-12-17T19:40:47.044Z"
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. Rakel and Tekla Bergman Fröberg and Henrik Jonsson transform found objects and art-historical references into sculptures and new narratives. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. The complete approximately 23-metre 1985 painting dedicated to Maria Bonnier Dahlin is displayed for the first time in more than three decades. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+              },
+              {
+                "url": "https://bonnierskonsthall.se/besok-oss/",
+                "checked_at": "2026-12-20T14:05:34.719Z",
+                "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
               }
             ],
             "unresolved_relevant_leads": [
               "https://bonnierskonsthall.se/en/calendar/guided-tours/",
               "https://bonnierskonsthall.se/vara-fasta-visningar/"
             ],
-            "latest_followup_at": "2026-12-17T19:40:47.044Z"
+            "latest_followup_at": "2026-12-20T14:05:34.719Z"
           },
           "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 2,
-          "last_obstacle": "Recurring tour schedule versus empty English category needs reconciliation; exhibition event objects not yet submitted.",
+          "attempts": 3,
+          "last_obstacle": "Need precise holiday guided tour confirmation; don't infer sessions from standard schedule. Bundle 79863795b39a0069d1e571efc897b7deb0baa1eb failed HTTP 403; actual public-web fallback returned official pages.",
           "priority_lane": "completion"
         },
         {
@@ -5319,7 +5364,7 @@
             "https://bonnierskonsthall.se/en/calendar/guided-tours/",
             "https://bonnierskonsthall.se/vara-fasta-visningar/"
           ],
-          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.",
+          "finding": "Public web retrieval succeeds despite all five saved collector observations returning HTTP 403. Calendar jumps from Dec 13 to Jan 7; Swedish visitor page confirms gallery access Dec 20, 23 and Jan 2 only within window, with holiday closures overriding standard hours. Current grant recipients exhibition and Keith Haring require individual detail reconciliation.\nBoth exhibition detail pages verified; holiday access corroborated. Recurring tours have no separately confirmed holiday sessions.\nOrganizer public-web fallback confirms both exhibition details and holiday gallery admission. The automated bundle continues to return HTTP 403. Recurring holiday-specific guided tours are not independently confirmed, so source remains partial.",
           "leads": [
             {
               "url": "https://bonnierskonsthall.se/en/calendar/",
@@ -5370,17 +5415,32 @@
               "url": "https://bonnierskonsthall.se/vara-fasta-visningar/",
               "finding": "Regular short tours Wednesdays 13,15,17,19 and Thursday–Sunday 13,15; Sunday long tour 14; limited capacity. Holiday-specific sessions not explicitly confirmed.",
               "checked_at": "2026-12-17T19:40:47.044Z"
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. Rakel and Tekla Bergman Fröberg and Henrik Jonsson transform found objects and art-historical references into sculptures and new narratives. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "9 December 2026–14 February 2027. In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. The complete approximately 23-metre 1985 painting dedicated to Maria Bonnier Dahlin is displayed for the first time in more than three decades. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
+            },
+            {
+              "url": "https://bonnierskonsthall.se/besok-oss/",
+              "checked_at": "2026-12-20T14:05:34.719Z",
+              "finding": "In-window public gallery dates: 20 Dec 12–18, 23 Dec 12–20, 2 Jan 12–18. Closed Mon/Tue, 24–27 Dec, 30 Dec–1 Jan. 130 SEK; students and pensioners 100 SEK; under 26, members and jobseekers free."
             }
           ],
           "unresolved_relevant_leads": [
             "https://bonnierskonsthall.se/en/calendar/guided-tours/",
             "https://bonnierskonsthall.se/vara-fasta-visningar/"
           ],
-          "latest_followup_at": "2026-12-17T19:40:47.044Z"
+          "latest_followup_at": "2026-12-20T14:05:34.719Z"
         },
         "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Recurring tour schedule versus empty English category needs reconciliation; exhibition event objects not yet submitted.",
+        "attempts": 3,
+        "last_obstacle": "Need precise holiday guided tour confirmation; don't infer sessions from standard schedule. Bundle 79863795b39a0069d1e571efc897b7deb0baa1eb failed HTTP 403; actual public-web fallback returned official pages.",
         "priority_lane": "completion"
       },
       {
@@ -6839,12 +6899,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "cdb55e76a52c60cc761f7f30363c8002ba2083f9ee72d04a83031ced1aa5a9d3",
+  "draft_sha256": "06240e1e8a53a5b65450f6940aafc4a054f785dec07f3872f0c9c981b24a70e7",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-20T14:04:05.841054+00:00",
+  "generated_at": "2026-12-20T14:06:19.636497+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/arkdes-events/2026-12-20T14-03-37-602Z-verified-three-exhibitions.json"
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/bonniers-konsthall/2026-12-20T14-05-34-719Z-two-verified-exhibitions.json"
     ],
     "rejected": [],
     "normalized": [],
