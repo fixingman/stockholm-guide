@@ -1,5 +1,9 @@
 # Stockholm Guide scheduled execution
 
+## Current cost and execution policy — effective 21 December 2026
+
+This section supersedes earlier cadence and repeated-bootstrap instructions below. Existing ChatGPT editor: Thu–Sun 07:45, 10:45, 13:45, 16:45, 19:45 Stockholm; audit: Thu–Sun 20:15. Maximum 20+4 scheduled wakes/week, at most one recorded serial editor recovery per issue. Existing no-email GitHub lifecycle: 05:17, 08:17, 11:17, 14:17, 17:17, 20:17 UTC Thu–Sun, plus immediate checkpoint/authorized data pushes. Public browser prefetch is scheduled/manual only, not automatically repeated after each checkpoint. The full source sweep and release protections are unchanged. Use live scope and worker skill, matching dispatch execution_mode and exact draft/current headers; fetch full ledger only when necessary. From Saturday 18:00 Stockholm, if the strict minimum is met, dispatch is RELEASE_READINESS; pending sources stay visible but do not consume further discovery slots. Audit reads and replaces research/reliability-baseline.json, measures real output and readiness, tests repairs and compares actual next-run results. Do not reread the entire historical reliability log or repeat diagnoses, create tasks, or increase cadence. No changes to strict validation or authorization gates. Scope expiry still prevents reopening an expired issue.
+
 ## Source coverage and freshness (Issue 009 onward)
 
 A genuine full-window source review completed during this edition's preparation
