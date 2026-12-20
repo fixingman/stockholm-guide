@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Rolling audit cursor, not a second historical log. Replace prior snapshot; append only verified new repairs or issue outcomes to ISSUE_008_RELIABILITY.md. Never use as release authorization.",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-20T23:58:35.359Z",
   "issue": "009",
   "window_start": "2026-12-20",
   "window_end": "2027-01-02",
@@ -10,25 +10,25 @@
   "eligible_ranked": 11,
   "eligible_total": 11,
   "published_issue": "008",
-  "release_outcome": "expired without validated/publication proof",
-  "scope_next_issue": "010",
+  "release_outcome": "late production candidate sealed; owner test verified; subscriber authorization pending",
+  "scope_next_issue": "009 (late recovery)",
   "editor_run_cursor": "e44659d6-76ac-8323-8a7d-d6b6ddf5fb8f",
-  "dispatch_blob": "3b6df3ddc579dd60775b59e9fac1eba15e21fca7",
+  "dispatch_blob": "896c18af7d8cf93ff0288225f0f4287f386592ed",
   "repair": {
-    "id": "cost-bounded-dispatch-59",
-    "merge": "5eab60e4c93d272e9d944605132c809527c9a86b",
-    "status": "merged, CI verified; unattended Issue 010 acceptance pending",
-    "acceptance": "Compare actual delta in closures and verified events per scheduled wakeup, zero-output evidence when attributable, candidate readiness by Sunday. No repeat audit or recovery for identical evidence. If run attribution is unknown, record interval delta only."
+    "id": "weekly-late-recovery-60",
+    "merge": "ba45776a2f1d2a068fa407b2f87c8aa07713282f",
+    "status": "merged, successful 009 interactive late recovery; unattended acceptance pending",
+    "acceptance": "Weekly test must be delivered and privately verified; no silent skip after Sunday deadline. Check actual stage and recovery without re-sending."
   },
   "weekly_budget": {
     "previous_editor": 68,
-    "editor": 20,
+    "editor": 25,
     "previous_audit": 32,
-    "audit": 4,
+    "audit": 5,
     "previous_lifecycle_cron": 96,
-    "lifecycle_cron": 24,
+    "lifecycle_cron": 30,
     "extra_editor_recoveries_max_per_issue": 1,
-    "note": "Scheduled wakeups, not measured tokens or monetary spend; immediate checkpoint ingestion remains event-driven."
+    "note": "Monday recovery retained at owner request; 30 scheduled AI wakes/week versus 100 original. No additional task. Count, not measured token spending."
   },
   "last_recovery": null
 }
