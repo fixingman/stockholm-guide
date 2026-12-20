@@ -1,5 +1,10 @@
 # Sunday release integration, subscriber privacy and scanning cues
 
+## Weekly delivery obligation — owner instruction 21 December 2026
+
+The weekly owner-only test must not be quietly skipped. Sunday 09:00 Stockholm remains the deadline, not a cutoff that invalidates a still-current edition. The deterministic lifecycle may recover the immediately next unpublished production draft through the end of its genuine coverage window; late_recovery is explicit; preserve exact dates, actual evidence, strict event freshness, source minimum, images, QA, duplicate checks and all recipient protections. Monday recovery slots use the existing editor and audit, not a new worker. Prioritize a verified late test before research for the next edition; never send an obsolete edition. The owner explicitly requested one owner-only [TEST] every week, including Issue 009. This is standing authorization for one strict, sealed production-candidate staging email to the existing verified owner only (no CC/BCC). Bind the exact issue/window, source SHA, HTML digest and subject to that authorization in the private bundled handoff; require real zero-duplicate searches and actual Inbox/MIME verification. Do not send a revision without separate explicit approval. It is not approval for any subscriber send; subscriber release still requires separate exact candidate authorization and private gates. CI never sends. If the owner test is blocked by a real failure, continue repair with truthful evidence and surface the precise blocker, not a skipped-week status.
+
+
 ## Source coverage and freshness (Issue 009 onward)
 
 A genuine full-window source review completed during this edition's preparation
