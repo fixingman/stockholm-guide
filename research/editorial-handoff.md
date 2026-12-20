@@ -1,6 +1,6 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 009: 2026-12-27–2027-01-09**
-Public source probe: 2026-12-20T23:38:18.400806+00:00
+Public source probe: 2026-12-20T23:55:20.118389+00:00
 **49/49 sources in 7 batches; 1559 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
