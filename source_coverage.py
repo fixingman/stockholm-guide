@@ -10,12 +10,41 @@ import argparse
 import json
 import re
 from collections import Counter
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urlparse
 
 
 MINIMUM_REVIEWED_SOURCES = 18
+SOURCE_FRESHNESS_HOURS = 72
+
+
+def preparation_open(issue):
+    """Stable issue-specific boundary; mirror the Sunday lifecycle clock."""
+    try:
+        start = date.fromisoformat(issue['window_start'])
+        return datetime.combine(start, time(9), ZoneInfo('Europe/Stockholm')).astimezone(timezone.utc) - timedelta(hours=72)
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def latest_source_check(row, primary, checked_at, now, published):
+    """Optional focused unchanged-listing recheck; never replaces original review."""
+    note = row.get('freshness_recheck')
+    if note is None:
+        return checked_at, False
+    if not isinstance(note, dict):
+        return checked_at, True
+    at = timestamp(note.get('checked_at'))
+    urls = note.get('checked_urls')
+    finding = note.get('finding')
+    if (not at or at < checked_at or at > min(now, published) + timedelta(minutes=10)
+            or note.get('outcome') != 'unchanged'
+            or not isinstance(urls, list) or primary not in urls or not all(https(u) for u in urls)
+            or not isinstance(finding, str) or len(finding.strip()) < 20):
+        return checked_at, True
+    return at, False
 
 REVIEWED = {"reviewed_leads", "reviewed_no_fit"}
 BLOCKED = "blocked_after_retry"
@@ -106,6 +135,9 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
     reviewed = blocked = 0
     substantive_findings = []
     reviewed_ids, incomplete_ids, incomplete_details = [], [], {}
+    fresh_ids, stale_ids = [], []
+    persistent_coverage = (issue_index(issue) or 0) >= 9
+    opens = preparation_open(issue) if persistent_coverage else None
     for row in records:
         if not isinstance(row, dict):
             errors.append("Invalid source scan record")
@@ -137,7 +169,14 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
             # Saturday scouting and Sunday final review are within the
             # 14-day issue's closing preparation window.
             age = published - checked_at
-            if age < -timedelta(minutes=10) or age > timedelta(hours=72):
+            if persistent_coverage and status in REVIEWED:
+                # A genuine review of this exact edition remains coverage throughout
+                # the edition; the moving age threshold is reported separately.
+                if opens is None or checked_at < opens:
+                    errors.append(source_id + ": source review predates this issue's preparation window")
+                if age < -timedelta(minutes=10):
+                    errors.append(source_id + ": source review is future-dated relative to publication")
+            elif age < -timedelta(minutes=10) or age > timedelta(hours=SOURCE_FRESHNESS_HOURS):
                 errors.append(source_id + ": source review is future-dated or >72h stale")
             if checked_at > now + timedelta(minutes=10):
                 errors.append(source_id + ": review timestamp is in the future")
@@ -189,6 +228,10 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
             if len(errors) == row_error_start:
                 reviewed += 1
                 reviewed_ids.append(source_id)
+                latest, invalid_recheck = latest_source_check(row, primary, checked_at, now, published) if persistent_coverage else (checked_at, False)
+                if invalid_recheck:
+                    warnings.append(source_id + ": invalid focused freshness recheck; original observation retained")
+                (stale_ids if now - latest > timedelta(hours=SOURCE_FRESHNESS_HOURS) else fresh_ids).append(source_id)
             else:
                 incomplete_ids.append(source_id)
                 incomplete_details[source_id] = errors[row_error_start:]
@@ -224,6 +267,8 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
         warnings.append("Policy-excluded from this edition's active target: " + ", ".join(sorted(excluded_ids)))
     if active_accounted != len(ids):
         warnings.append(f"Source coverage {active_accounted}/{len(ids)} active records; target every active source")
+    if persistent_coverage and stale_ids:
+        warnings.append("Completed reviews older than 72h; targeted change checks, not repeat full reviews: " + ", ".join(sorted(stale_ids)))
     if reviewed < required:
         errors.append(f"Full-window reviewed sources {reviewed}/{len(ids)}; require minimum {required}")
     return {
@@ -232,6 +277,9 @@ def audit(issue, registry, *, strict=True, as_of=None, minimum_reviews=None):
         "minimum_reviewed_count": required,
         "target_reviewed_count": len(ids),
         "reviewed_ids": sorted(reviewed_ids),
+        "fresh_reviewed_count": len(fresh_ids),
+        "freshness_recheck_ids": sorted(stale_ids),
+        "source_freshness_hours": SOURCE_FRESHNESS_HOURS,
         "incomplete_count": len(incomplete_ids),
         "incomplete_ids": sorted(incomplete_ids),
         "incomplete_details": incomplete_details,
