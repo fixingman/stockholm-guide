@@ -197,6 +197,29 @@ class LifecycleTests(unittest.TestCase):
         observe(self.root, r, now+timedelta(hours=3))
         self.assertTrue(r["closure_stalled"])
 
+    def test_late_unpublished_production_resumes_without_rollover(self):
+        old = json.loads(self.old_bytes)
+        old.update(issue_number="008", window_start="2026-12-13",
+                   window_end="2026-12-26", release_mode="production")
+        self.current.write_text(json.dumps(old))
+        draft = dict(old, issue_number="009", window_start="2026-12-20",
+                     window_end="2027-01-02", rehearsal=False, visual_test=False)
+        self.draft.write_text(json.dumps(draft))
+        saved = self.draft.read_bytes()
+        for stamp in ("2026-12-21T00:01:00+01:00", "2026-12-24T10:00:00+01:00"):
+            now = datetime.fromisoformat(stamp)
+            result = prepare(self.root, now)
+            self.assertEqual(result["action"], "RESUME")
+            self.assertTrue(result["late_recovery"])
+            scope = scope_snapshot(self.root, result, now)
+            self.assertEqual(scope["target_issue"], "009")
+            self.assertEqual(scope["active_until"], "2027-01-03T00:00:00+01:00")
+            self.assertEqual(self.draft.read_bytes(), saved)
+        self.current.write_text(json.dumps(draft))
+        result = prepare(self.root, datetime.fromisoformat("2026-12-24T10:00:00+01:00"))
+        self.assertEqual(result["action"], "INITIALIZED")
+        self.assertEqual(result["queue"]["issue_number"], "010")
+
     def test_dst(self):
         # Spring forward: 09 Sunday CEST is exactly 72h after 08 Thursday CET.
         self.assertFalse(window(datetime.fromisoformat("2027-03-25T07:59:59+01:00"))[3])

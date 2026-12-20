@@ -303,7 +303,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
         jobs = []
     return {"issue_number":q["issue_number"],"window_start":q["window_start"],"window_end":q["window_end"],
             "action":result["action"],"planned_publication":result["planned_publication"],
-            "active_until":end.isoformat(),"generated_at":now.isoformat(),
+            "active_until":result.get("active_until", end.isoformat()),"late_recovery":result.get("late_recovery", False),"generated_at":now.isoformat(),
             "draft_blob_sha":hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest(),
             "current_window_start":current.get("window_start"),"current_window_end":current.get("window_end"),
             "reviewed_count":planning["reviewed_count"],"registered_count":planning["registered_count"],

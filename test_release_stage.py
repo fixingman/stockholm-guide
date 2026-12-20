@@ -8,6 +8,18 @@ from payload_integrity import html_digest
 from release_stage import early_images, readiness, seal_bundle, RUNTIME
 
 class ReleaseStageTests(unittest.TestCase):
+    def test_late_production_scope_only_for_immediately_next_issue(self):
+        from release_stage import scope_status
+        from datetime import datetime
+        current = {"issue_number":"008","window_start":"2026-12-13","window_end":"2026-12-26"}
+        draft = {"issue_number":"009","window_start":"2026-12-20","window_end":"2027-01-02",
+                 "release_mode":"production","rehearsal":False,"visual_test":False}
+        monday = datetime.fromisoformat("2026-12-21T01:00:00+01:00")
+        self.assertEqual(scope_status(draft,current,now=monday),"ACTIVE")
+        self.assertEqual(scope_status(draft,draft,now=monday),"OUTSIDE_WINDOW")
+        self.assertEqual(scope_status(dict(draft,issue_number="010"),current,now=monday),"OUTSIDE_WINDOW")
+        self.assertNotEqual(scope_status(draft,current,now=datetime.fromisoformat("2027-01-03T00:00:00+01:00")),"ACTIVE")
+
     def test_ranking_only_new_or_missing_pool_records_need_work(self):
         from editorial_ranking import audit, score
         a, b = "https://example.org/a", "https://example.org/b"

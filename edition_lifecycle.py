@@ -33,6 +33,27 @@ def window(now):
     # All Sunday is available for recovery, including after the morning release.
     return start, start+timedelta(days=13), release, now >= opens
 
+def effective_window(now, draft, current):
+    """Recover the immediately next unpublished production edition, not an obsolete draft."""
+    regular = window(now)
+    try:
+        start = date.fromisoformat(draft["window_start"])
+        end = date.fromisoformat(draft["window_end"])
+        prior = date.fromisoformat(current["window_start"])
+        sequential = (edition_number(draft) == edition_number(current) + 1
+                      and start == prior + timedelta(days=7)
+                      and end == start + timedelta(days=13)
+                      and start.weekday() == 6)
+    except (KeyError, TypeError, ValueError):
+        return regular
+    today = now.astimezone(ZONE).date()
+    if (sequential and draft.get("release_mode") == "production"
+            and draft.get("rehearsal") is False and draft.get("visual_test") is False
+            and start < today <= end):
+        return start, end, datetime.combine(start, time(RELEASE_HOUR), ZONE), True
+    return regular
+
+
 def edition_number(d):
     return int(d["issue_number"])
 
@@ -66,12 +87,14 @@ def prepare(root, now):
     current = read(root/"issues"/"current.json")
     draft = read(draft_path)
     registry = read(root/"discovery_sources.json")
-    start,end,release,active = window(now)
+    start,end,release,active = effective_window(now, draft, current)
     target = (start.isoformat(),end.isoformat())
     def scope(d):
         return d.get("window_start"),d.get("window_end")
     result = {"window_start":target[0],"window_end":target[1],
-              "planned_publication":release.isoformat()}
+              "planned_publication":release.isoformat(),
+              "late_recovery":active and start < now.astimezone(ZONE).date(),
+              "active_until":datetime.combine((end if active and start < now.astimezone(ZONE).date() else start)+timedelta(days=1), time(0), ZONE).isoformat()}
     if not active:
         return dict(result, action="OUTSIDE_WINDOW")
     if scope(current)==target:
@@ -116,7 +139,7 @@ def scope_snapshot(root, result, now):
     current = read(root / "issues/current.json")
     raw = (root / "issues/next-draft.json").read_bytes()
     draft = json.loads(raw)
-    start, end, release, _ = window(now)
+    start, end, release, _ = effective_window(now, draft, current)
     target = (start.isoformat(), end.isoformat())
     def matches(issue):
         return (issue.get("window_start"), issue.get("window_end")) == target
@@ -131,7 +154,8 @@ def scope_snapshot(root, result, now):
         "window_end": target[1],
         "preparation_opens_at": (release.astimezone(timezone.utc)-timedelta(hours=72)).astimezone(ZONE).isoformat(),
         "planned_publication": release.isoformat(),
-        "active_until": datetime.combine(start+timedelta(days=1), time(0), ZONE).isoformat(),
+        "active_until": result["active_until"],
+        "late_recovery": result["late_recovery"],
         "current_issue": current["issue_number"],
         "draft_issue": draft["issue_number"],
         "draft_blob_sha": hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest(),
