@@ -243,6 +243,52 @@
         "booking_status": "unknown",
         "notes": "Exact exhibition dates and description retrieved from official detail; Swedish visitor page confirms admission and holiday exceptions. No live stock claim."
       }
+    },
+    {
+      "source_id": "stadsgardsterminalen",
+      "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+      "title": "Diskopunk | Juldagen",
+      "dates": "25 Dec 2026, doors 19:00; live start approximate",
+      "venue": "Kollektivet Livet, Lilla Scen, Stadsgårdsterminalen, Stockholm",
+      "price": "295–345 SEK advertised",
+      "description": "Christmas Day homecoming concert from Stockholm's punk-inflected dance-rock band, followed by a separate free Popklubb & Panda 2.0 afterparty on Stora Scen.",
+      "booking": "Advance ticket via https://tickets.nortic.se/ticket/show/365039; 20+, or 18+ with advance ticket. Actual stock unknown.",
+      "event_start": "2026-12-25T19:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-25T19:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://stadsgardsterminalen.com/event/diskopunk/",
+        "checked_at": "2026-12-20T13:45:51.035057+00:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "19:00 is doors, exact performance start not published; official detail and prior seller specific performance field identify Lilla Scen despite seller category tag. Free afterparty is separate and not a second paid ticket."
+      }
+    },
+    {
+      "source_id": "stadsgardsterminalen",
+      "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+      "title": "Sthlm EMO Club Nyår",
+      "dates": "31 Dec 2026, early ticket entry 22:00; regular ticket entry midnight",
+      "venue": "Kollektivet Livet, Stora Scen, Stadsgårdsterminalen, Stockholm",
+      "price": "195–370 SEK advertised",
+      "description": "Emo and pop-punk New Year's party with We Came As Bromance, karaoke and Guitar Hero; early entry includes a terrace countdown and sparkling drink.",
+      "booking": "Advance ticket via https://tickets.nortic.se/ticket/show/367611; choose early or regular entry; 20+, or 18+ with advance ticket. Actual stock unknown.",
+      "event_start": "2026-12-31T22:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-31T22:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+        "checked_at": "2026-12-20T13:45:54.407139+00:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "notes": "Official detail confirms entry from 22:00 early, midnight ordinary. Detailed programme advertises activities until 05:00 but prior summary conflicted; end not asserted. Identity, access date, price, admission and venue verified. One event per Nortic route."
+      }
     }
   ],
   "unavailable": [],
@@ -626,6 +672,39 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Official untruncated bilingual calendar and complete upcoming programmes extend forward to February 12–13, with no in-window entries and no pagination controls; original detail establishes the only published performances are outside the target dates. Matching public evidence bundle 970066847f304d03f6b3de278e16afbde56315eb with original timestamps."
         }
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-20T13:45:44.423862+00:00",
+        "checked_urls": [
+          "https://stadsgardsterminalen.com/program/",
+          "https://stadsgardsterminalen.com/program/arkiv/",
+          "https://stadsgardsterminalen.com/event/diskopunk/",
+          "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+          "https://kollektivetlivet.se/event/diskopunk/",
+          "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+          "https://tickets.nortic.se/ticket/show/365039",
+          "https://tickets.nortic.se/ticket/show/367611"
+        ],
+        "candidate_urls": [
+          "https://stadsgardsterminalen.com/event/diskopunk/",
+          "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+        ],
+        "finding": "Official upcoming listing chronologically contains only Diskopunk Dec 25 and Sthlm EMO Club Dec 31 within window; next listed card is Jan 16, load-more is beyond window, archive newest is Dec 19. Both original terminal details reconcile exact entry dates, venue, ticket routes and advertised prices; prior cross-listings share the same Nortic routes and are not separate events. NYE closing time remains nonessential uncertainty, not claimed; stock not verified.",
+        "reviewer": "GPT editorial recovery",
+        "review_method": "public_organizer_calendar",
+        "window_review": {
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://stadsgardsterminalen.com/program/",
+            "https://stadsgardsterminalen.com/program/arkiv/"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Fresh untruncated chronological upcoming and archive listings bracket the window (Dec 19 before; Jan 16 after), and both in-window cards are reconciled on the original pages; all subsequent visible cards are later than Jan 2. Prior accepted checkpoint 20261219T181332Z-cross-listings.json corroborates duplicate route and venue; new detail captures in bundle 4ea8b7e3692af7b39ad3954586f48339510e0c39 supply entry and booking evidence. No exact NYE end or live ticket stock asserted."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -681,6 +760,18 @@
         "source_id": "bonniers-konsthall",
         "title": "Keith Haring / For Maria",
         "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "title": "Diskopunk | Juldagen",
+        "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "title": "Sthlm EMO Club Nyår",
+        "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
         "verification_status": "verified_eligible"
       }
     ],
@@ -1268,6 +1359,18 @@
           "https://mdtsthlm.se/en/dyke-monster-dreaming"
         ],
         "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/mdt/2026-12-20T14-07-02-221Z-full-window-no-fit.json"
+      },
+      {
+        "source_id": "stadsgardsterminalen",
+        "checked_at": "2026-12-20T13:45:44.423862+00:00",
+        "finding": "Official upcoming listing chronologically contains only Diskopunk Dec 25 and Sthlm EMO Club Dec 31 within window; next listed card is Jan 16, load-more is beyond window, archive newest is Dec 19. Both original terminal details reconcile exact entry dates, venue, ticket routes and advertised prices; prior cross-listings share the same Nortic routes and are not separate events. NYE closing time remains nonessential uncertainty, not claimed; stock not verified.",
+        "candidate_urls": [
+          "https://stadsgardsterminalen.com/program/",
+          "https://stadsgardsterminalen.com/program/arkiv/",
+          "https://stadsgardsterminalen.com/event/diskopunk/",
+          "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
+        ],
+        "checkpoint_id": "research/checkpoints/009-2026-12-20-to-2027-01-02/stadsgardsterminalen/2026-12-20T14-08-31-900Z-two-events-window-review.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1654,6 +1757,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/009-2026-12-20-to-2027-01-02/stadsgardsterminalen/2026-12-20T14-08-31-900Z-two-events-window-review.json": {
+        "sha256": "8547a2720c0f58949f2fbfe1e66b0a202cad596322fa1d10c9625c63c4319777",
+        "source_id": "stadsgardsterminalen",
+        "checked_at": "2026-12-20T13:45:44.423862+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1756,8 +1867,8 @@
         "last_obstacle": "Unresolved URLs remain"
       },
       "stadsgardsterminalen": {
-        "count": 1,
-        "last_obstacle": "Unresolved URLs remain"
+        "count": 2,
+        "last_obstacle": ""
       },
       "bio-fagel-bla": {
         "count": 1,
@@ -2907,9 +3018,10 @@
         "window_start": "2026-12-20",
         "window_end": "2027-01-02",
         "listing_pages": [
-          "https://stadsgardsterminalen.com/program/"
+          "https://stadsgardsterminalen.com/program/",
+          "https://stadsgardsterminalen.com/program/arkiv/"
         ],
-        "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.",
+        "finding": "The terminal programme has two cards inside Dec 20–Jan 2, both duplicate listings of Kollektivet Livet events with matching official ticket routes. Keep one event per ticket route. The New Year closing time conflicts and current stock is not established. No complete source closure or final event claimed.\nOfficial upcoming listing chronologically contains only Diskopunk Dec 25 and Sthlm EMO Club Dec 31 within window; next listed card is Jan 16, load-more is beyond window, archive newest is Dec 19. Both original terminal details reconcile exact entry dates, venue, ticket routes and advertised prices; prior cross-listings share the same Nortic routes and are not separate events. NYE closing time remains nonessential uncertainty, not claimed; stock not verified.",
         "leads": [
           {
             "url": "https://stadsgardsterminalen.com/event/diskopunk/",
@@ -2940,13 +3052,20 @@
             "url": "https://tickets.nortic.se/ticket/show/367611",
             "checked_at": "2026-12-19T18:13:32.106Z",
             "finding": "Seller corroborates staggered admission and advertises some programming until 05:00; does not resolve summary conflict. Ticket stock not verified."
+          },
+          {
+            "url": "https://stadsgardsterminalen.com/event/diskopunk/",
+            "checked_at": "2026-12-20T13:45:51.035057+00:00",
+            "finding": "25 Dec 2026, doors 19:00; live start approximate; Kollektivet Livet, Lilla Scen, Stadsgårdsterminalen, Stockholm; 295–345 SEK advertised; Advance ticket via https://tickets.nortic.se/ticket/show/365039; 20+, or 18+ with advance ticket. Actual stock unknown.; 19:00 is doors, exact performance start not published; official detail and prior seller specific performance field identify Lilla Scen despite seller category tag. Free afterparty is separate and not a second paid ticket."
+          },
+          {
+            "url": "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/",
+            "checked_at": "2026-12-20T13:45:54.407139+00:00",
+            "finding": "31 Dec 2026, early ticket entry 22:00; regular ticket entry midnight; Kollektivet Livet, Stora Scen, Stadsgårdsterminalen, Stockholm; 195–370 SEK advertised; Advance ticket via https://tickets.nortic.se/ticket/show/367611; choose early or regular entry; 20+, or 18+ with advance ticket. Actual stock unknown.; Official detail confirms entry from 22:00 early, midnight ordinary. Detailed programme advertises activities until 05:00 but prior summary conflicted; end not asserted. Identity, access date, price, admission and venue verified. One event per Nortic route."
           }
         ],
-        "unresolved_relevant_leads": [
-          "https://stadsgardsterminalen.com/event/diskopunk/",
-          "https://stadsgardsterminalen.com/event/sthlm-emo-club-nyar/"
-        ],
-        "latest_followup_at": "2026-12-19T18:13:32.106Z"
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-20T13:45:44.423862+00:00"
       },
       "bio-fagel-bla": {
         "checked_at": "2026-12-19T18:14:45.231893+00:00",
