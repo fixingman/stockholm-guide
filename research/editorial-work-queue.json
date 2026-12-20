@@ -6,7 +6,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 21,
+    "reviews_to_milestone": 20,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -15,9 +15,9 @@
     "window_end": "2027-01-02",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 9,
+    "reviewed_count": 10,
     "blocked_count": 0,
-    "pending_count": 34,
+    "pending_count": 33,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -53,6 +53,7 @@
       }
     ],
     "reviewed_ids": [
+      "fylkingen",
       "kontrar",
       "fargfabriken",
       "sound-of-stockholm",
@@ -1369,35 +1370,50 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "fylkingen",
+        "source_id": "fotografiska",
         "research_tier": "core",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
+          "https://stockholm.fotografiska.com/en/events"
         ],
         "reason": "partial review",
         "resume_hint": null,
         "prior_index_check": {
-          "checked_at": "2026-12-17T08:50:58.290519+00:00",
+          "checked_at": "2026-12-17T08:51:19.329486+00:00",
           "window_start": "2026-12-20",
           "window_end": "2027-01-02",
           "listing_pages": [
-            "https://www.fylkingen.se/en/events"
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://stockholm.fotografiska.com/sv/events"
           ],
-          "finding": "Complete chronological Next Events listing shows 17, 18 and 19 December 2026 followed by 9 January 2027 and later dates through April; no event intersects 20 December–2 January. No pagination controls or clipped text/links in saved listing.",
+          "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
           "leads": [
             {
-              "url": "https://www.fylkingen.se/en/events",
-              "finding": "Complete chronological Next Events listing shows 17, 18 and 19 December 2026 followed by 9 January 2027 and later dates through April; no event intersects 20 December–2 January. No pagination controls or clipped text/links in saved listing.",
-              "checked_at": "2026-12-17T08:50:58.290519+00:00"
+              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "checked_at": "2026-12-17T08:51:44.351705+00:00",
+              "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
             }
           ],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T08:50:58.290519+00:00"
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy"
+          ],
+          "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
         },
-        "source_packet": "research/source-packets/fylkingen.json",
+        "source_packet": "research/source-packets/fotografiska.json",
         "attempts": 1,
-        "last_obstacle": "",
+        "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "discovery"
       },
       {
@@ -1536,53 +1552,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fotografiska",
-        "research_tier": "core",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-        "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-17T08:51:19.329486+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://stockholm.fotografiska.com/sv/events"
-          ],
-          "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
-          "leads": [
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-              "checked_at": "2026-12-17T08:51:44.351705+00:00",
-              "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
-            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
-            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
-            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
-            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy"
-          ],
-          "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
-        },
-        "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 1,
-        "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "weld",
         "research_tier": "core",
         "official_calendar_url": "https://www.weld.se/",
@@ -1672,39 +1641,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -1746,6 +1682,39 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "accelerator",
@@ -4037,35 +4006,50 @@
           "priority_lane": "discovery"
         },
         {
-          "source_id": "fylkingen",
+          "source_id": "fotografiska",
           "research_tier": "core",
-          "official_calendar_url": "https://www.fylkingen.se/en/events",
+          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
           "discovery_urls": [
-            "https://www.fylkingen.se/en/events"
+            "https://stockholm.fotografiska.com/en/events"
           ],
           "reason": "partial review",
           "resume_hint": null,
           "prior_index_check": {
-            "checked_at": "2026-12-17T08:50:58.290519+00:00",
+            "checked_at": "2026-12-17T08:51:19.329486+00:00",
             "window_start": "2026-12-20",
             "window_end": "2027-01-02",
             "listing_pages": [
-              "https://www.fylkingen.se/en/events"
+              "https://stockholm.fotografiska.com/en/events",
+              "https://stockholm.fotografiska.com/en/exhibition",
+              "https://stockholm.fotografiska.com/sv/events"
             ],
-            "finding": "Complete chronological Next Events listing shows 17, 18 and 19 December 2026 followed by 9 January 2027 and later dates through April; no event intersects 20 December–2 January. No pagination controls or clipped text/links in saved listing.",
+            "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
             "leads": [
               {
-                "url": "https://www.fylkingen.se/en/events",
-                "finding": "Complete chronological Next Events listing shows 17, 18 and 19 December 2026 followed by 9 January 2027 and later dates through April; no event intersects 20 December–2 January. No pagination controls or clipped text/links in saved listing.",
-                "checked_at": "2026-12-17T08:50:58.290519+00:00"
+                "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+                "checked_at": "2026-12-17T08:51:44.351705+00:00",
+                "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
               }
             ],
-            "unresolved_relevant_leads": [],
-            "latest_followup_at": "2026-12-17T08:50:58.290519+00:00"
+            "unresolved_relevant_leads": [
+              "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
+              "https://stockholm.fotografiska.com/en/events/guided-tours",
+              "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+              "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+              "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+              "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+              "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+              "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+              "https://stockholm.fotografiska.com/en/live",
+              "https://stockholm.fotografiska.com/en/in-focus",
+              "https://stockholm.fotografiska.com/en/academy"
+            ],
+            "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
           },
-          "source_packet": "research/source-packets/fylkingen.json",
+          "source_packet": "research/source-packets/fotografiska.json",
           "attempts": 1,
-          "last_obstacle": "",
+          "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
           "priority_lane": "discovery"
         },
         {
@@ -4204,55 +4188,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "fotografiska",
-          "research_tier": "core",
-          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-          "discovery_urls": [
-            "https://stockholm.fotografiska.com/en/events"
-          ],
-          "reason": "partial review",
-          "resume_hint": null,
-          "prior_index_check": {
-            "checked_at": "2026-12-17T08:51:19.329486+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://stockholm.fotografiska.com/en/events",
-              "https://stockholm.fotografiska.com/en/exhibition",
-              "https://stockholm.fotografiska.com/sv/events"
-            ],
-            "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
-            "leads": [
-              {
-                "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-                "checked_at": "2026-12-17T08:51:44.351705+00:00",
-                "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
-              "https://stockholm.fotografiska.com/en/events/guided-tours",
-              "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-              "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-              "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
-              "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
-              "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
-              "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
-              "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
-              "https://stockholm.fotografiska.com/en/live",
-              "https://stockholm.fotografiska.com/en/in-focus",
-              "https://stockholm.fotografiska.com/en/academy"
-            ],
-            "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
-          },
-          "source_packet": "research/source-packets/fotografiska.json",
-          "attempts": 1,
-          "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
-          "priority_lane": "discovery"
-        }
-      ],
-      [
-        {
           "source_id": "weld",
           "research_tier": "core",
           "official_calendar_url": "https://www.weld.se/",
@@ -4299,7 +4234,9 @@
           "attempts": 1,
           "last_obstacle": "",
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "dansens-hus",
           "research_tier": "core",
@@ -4340,39 +4277,6 @@
           "attempts": 1,
           "last_obstacle": "Calendar VISA FLER pagination not exhausted; Romeo ticket price and stock not established. Workshop audience suitability needs editorial reconciliation.",
           "priority_lane": "discovery"
-        },
-        {
-          "source_id": "klubb-kaprifol",
-          "research_tier": "core",
-          "official_calendar_url": "https://klubb-kaprifol.se/",
-          "discovery_urls": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "examined_listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "unresolved_relevant_leads": [],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-17T22:53:02.419081+00:00",
-            "window_start": "2026-12-20",
-            "window_end": "2027-01-02",
-            "listing_pages": [
-              "https://klubb-kaprifol.se/"
-            ],
-            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-            "leads": [],
-            "unresolved_relevant_leads": [],
-            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-          },
-          "source_packet": "research/source-packets/klubb-kaprifol.json",
-          "attempts": 1,
-          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-          "priority_lane": "completion"
         },
         {
           "source_id": "kulturhuset",
@@ -4416,6 +4320,39 @@
           "attempts": 1,
           "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
           "priority_lane": "discovery"
+        },
+        {
+          "source_id": "klubb-kaprifol",
+          "research_tier": "core",
+          "official_calendar_url": "https://klubb-kaprifol.se/",
+          "discovery_urls": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "examined_listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "unresolved_relevant_leads": [],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-17T22:53:02.419081+00:00",
+            "window_start": "2026-12-20",
+            "window_end": "2027-01-02",
+            "listing_pages": [
+              "https://klubb-kaprifol.se/"
+            ],
+            "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+            "leads": [],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+          },
+          "source_packet": "research/source-packets/klubb-kaprifol.json",
+          "attempts": 1,
+          "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+          "priority_lane": "completion"
         },
         {
           "source_id": "accelerator",
@@ -4537,9 +4474,7 @@
           "attempts": 2,
           "last_obstacle": "",
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -4554,7 +4489,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -4602,11 +4539,10 @@
         }
       ]
     ],
-    "actionable_count": 34,
+    "actionable_count": 33,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "reimersholme-hotel",
-      "fylkingen",
       "fotografiska",
       "mdt",
       "weld",
@@ -5946,35 +5882,50 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "fylkingen",
+        "source_id": "fotografiska",
         "research_tier": "core",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
+          "https://stockholm.fotografiska.com/en/events"
         ],
         "reason": "partial review",
         "resume_hint": null,
         "prior_index_check": {
-          "checked_at": "2026-12-17T08:50:58.290519+00:00",
+          "checked_at": "2026-12-17T08:51:19.329486+00:00",
           "window_start": "2026-12-20",
           "window_end": "2027-01-02",
           "listing_pages": [
-            "https://www.fylkingen.se/en/events"
+            "https://stockholm.fotografiska.com/en/events",
+            "https://stockholm.fotografiska.com/en/exhibition",
+            "https://stockholm.fotografiska.com/sv/events"
           ],
-          "finding": "Complete chronological Next Events listing shows 17, 18 and 19 December 2026 followed by 9 January 2027 and later dates through April; no event intersects 20 December–2 January. No pagination controls or clipped text/links in saved listing.",
+          "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
           "leads": [
             {
-              "url": "https://www.fylkingen.se/en/events",
-              "finding": "Complete chronological Next Events listing shows 17, 18 and 19 December 2026 followed by 9 January 2027 and later dates through April; no event intersects 20 December–2 January. No pagination controls or clipped text/links in saved listing.",
-              "checked_at": "2026-12-17T08:50:58.290519+00:00"
+              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+              "checked_at": "2026-12-17T08:51:44.351705+00:00",
+              "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
             }
           ],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T08:50:58.290519+00:00"
+          "unresolved_relevant_leads": [
+            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/events/guided-tours",
+            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
+            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
+            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
+            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
+            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
+            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
+            "https://stockholm.fotografiska.com/en/live",
+            "https://stockholm.fotografiska.com/en/in-focus",
+            "https://stockholm.fotografiska.com/en/academy"
+          ],
+          "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
         },
-        "source_packet": "research/source-packets/fylkingen.json",
+        "source_packet": "research/source-packets/fotografiska.json",
         "attempts": 1,
-        "last_obstacle": "",
+        "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
         "priority_lane": "discovery"
       },
       {
@@ -6113,53 +6064,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fotografiska",
-        "research_tier": "core",
-        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
-        "discovery_urls": [
-          "https://stockholm.fotografiska.com/en/events"
-        ],
-        "reason": "partial review",
-        "resume_hint": null,
-        "prior_index_check": {
-          "checked_at": "2026-12-17T08:51:19.329486+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://stockholm.fotografiska.com/en/events",
-            "https://stockholm.fotografiska.com/en/exhibition",
-            "https://stockholm.fotografiska.com/sv/events"
-          ],
-          "finding": "English and Swedish event calendars show New Year's Eve on 31 December, recurring tours and December programme; exhibition listing shows five current exhibitions including Donald Boström closing 31 December. Detail reconciliation remains pending.",
-          "leads": [
-            {
-              "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-              "checked_at": "2026-12-17T08:51:44.351705+00:00",
-              "finding": "Year-long course costs SEK 28000; published session list jumps from 6 December to 10 January, with inconsistent overall dates."
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/events/guided-tours",
-            "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-            "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-            "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
-            "https://stockholm.fotografiska.com/en/exhibitions/donald-bostrom",
-            "https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father",
-            "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
-            "https://stockholm.fotografiska.com/en/exhibitions/nils-petter-lofstedt",
-            "https://stockholm.fotografiska.com/en/live",
-            "https://stockholm.fotografiska.com/en/in-focus",
-            "https://stockholm.fotografiska.com/en/academy"
-          ],
-          "latest_followup_at": "2026-12-17T08:51:19.329486+00:00"
-        },
-        "source_packet": "research/source-packets/fotografiska.json",
-        "attempts": 1,
-        "last_obstacle": "Exhibition and event detail reconciliation, holiday tour dates and distinct category listings remain pending.",
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "weld",
         "research_tier": "core",
         "official_calendar_url": "https://www.weld.se/",
@@ -6249,39 +6153,6 @@
         "priority_lane": "discovery"
       },
       {
-        "source_id": "klubb-kaprifol",
-        "research_tier": "core",
-        "official_calendar_url": "https://klubb-kaprifol.se/",
-        "discovery_urls": [
-          "https://klubb-kaprifol.se/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "examined_listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "unresolved_relevant_leads": [],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-17T22:53:02.419081+00:00",
-          "window_start": "2026-12-20",
-          "window_end": "2027-01-02",
-          "listing_pages": [
-            "https://klubb-kaprifol.se/"
-          ],
-          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
-          "leads": [],
-          "unresolved_relevant_leads": [],
-          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
-        },
-        "source_packet": "research/source-packets/klubb-kaprifol.json",
-        "attempts": 1,
-        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -6323,6 +6194,39 @@
         "attempts": 1,
         "last_obstacle": "Full calendar date filtering and category/detail reconciliation outstanding; 36 additional discovered links not prefetched. Omfamnad additional sessions and holiday hours unresolved.",
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "klubb-kaprifol",
+        "research_tier": "core",
+        "official_calendar_url": "https://klubb-kaprifol.se/",
+        "discovery_urls": [
+          "https://klubb-kaprifol.se/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "examined_listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-17T22:53:02.419081+00:00",
+          "window_start": "2026-12-20",
+          "window_end": "2027-01-02",
+          "listing_pages": [
+            "https://klubb-kaprifol.se/"
+          ],
+          "finding": "Complete captured homepage lists only Club Night March 15 without year, at Bistro Marie, marked sold out; no December 20–January 2 programme, candidate links or pagination shown.",
+          "leads": [],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-17T22:53:02.419081+00:00"
+        },
+        "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 1,
+        "last_obstacle": "No independently dated current programme; historical March listing excluded.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "accelerator",
@@ -6509,13 +6413,11 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "d5da98db12558ada675ae88cffd6cd3360827a38dd55610bdbee6cfae2cf1d5d",
+  "draft_sha256": "8ab80bda136ef42ec655652b1c68a8ead46c5274e80536f0ae308fe4f65f98e8",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-20T12:02:10.677711+00:00",
+  "generated_at": "2026-12-20T12:11:10.602834+00:00",
   "checkpoint_inbox": {
-    "accepted": [
-      "research/checkpoints/009-2026-12-20-to-2027-01-02/frim-stockholm/20261220T1203Z-serial-recovery-venue-reconciliation.json"
-    ],
+    "accepted": [],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
