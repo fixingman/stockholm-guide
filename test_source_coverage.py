@@ -142,6 +142,58 @@ class CoverageTests(unittest.TestCase):
         self.assertTrue(out["ready_for_source_coverage"])
         self.assertEqual(out["reviewed_count"], 48)
 
+    def test_issue009_full_review_persists_but_freshness_is_separate(self):
+        reg = registry()
+        issue = checked_issue(reg)
+        issue.update(issue_number="009", window_start="2026-12-20", window_end="2027-01-02")
+        from source_coverage import active_source
+        active = {s["id"] for s in reg["sources"] if active_source(s, issue)}
+        rows = [r for r in issue["research_coverage"]["source_scans"] if r["source_id"] in active][:18]
+        issue["research_coverage"]["source_scans"] = rows
+        for row in rows:
+            row["checked_at"] = "2026-12-17T09:10:00+01:00"
+            row["window_review"].update(window_start=issue["window_start"], window_end=issue["window_end"])
+        before = datetime.fromisoformat("2026-12-20T09:00:00+01:00")
+        after = datetime.fromisoformat("2026-12-20T22:00:00+01:00")
+        for now, expected_fresh in ((before, 18), (after, 0)):
+            issue["published_at"] = now.isoformat()
+            result = audit(issue, reg, as_of=now)
+            self.assertTrue(result["ready_for_source_coverage"], result["errors"])
+            self.assertEqual(result["reviewed_count"], 18)
+            self.assertEqual(result["fresh_reviewed_count"], expected_fresh)
+            self.assertEqual(len(result["freshness_recheck_ids"]), 18-expected_fresh)
+        original = rows[0]["checked_at"]
+        rows[0]["freshness_recheck"] = {
+            "checked_at": after.isoformat(), "checked_urls": [rows[0]["checked_urls"][0]],
+            "outcome": "unchanged", "finding": "Fixture: original published programme still unchanged."
+        }
+        result = audit(issue, reg, as_of=after)
+        self.assertEqual(result["reviewed_count"], 18)
+        self.assertEqual(result["fresh_reviewed_count"], 1)
+        self.assertEqual(rows[0]["checked_at"], original)
+        rows[0]["freshness_recheck"]["checked_urls"] = ["https://unrelated.example"]
+        self.assertEqual(audit(issue, reg, as_of=after)["fresh_reviewed_count"], 0)
+        # A recheck cannot rescue a pre-window, wrong-window, or probe review.
+        for value in ("2026-12-17T08:59:59+01:00", "2026-12-21T09:00:00+01:00"):
+            rows[0]["checked_at"] = value
+            result = audit(issue, reg, as_of=after)
+            self.assertFalse(result["ready_for_source_coverage"])
+            self.assertEqual(result["reviewed_count"], 17)
+        rows[0]["checked_at"] = original
+        rows[0]["window_review"]["unresolved_relevant_leads"] = ["https://example.org/pending"]
+        self.assertFalse(audit(issue, reg, as_of=after)["ready_for_source_coverage"])
+
+    def test_late_coverage_does_not_waive_event_freshness(self):
+        from final_freshness import audit_freshness
+        now = datetime.fromisoformat("2026-12-20T22:00:00+01:00")
+        event = {"title":"Fixture", "final_review":{
+            "checked_at":"2026-12-19T21:59:00+01:00",
+            "organizer_source_url":"https://example.org/event",
+            "event_status":"scheduled","booking_status":"available"}}
+        result = audit_freshness({"issue_number":"009","date_range":"fixture","top3":[event]}, now=now)
+        self.assertFalse(result["ready_for_send"])
+        self.assertTrue(any("outside 24h" in e for e in result["errors"]))
+
     def test_exact_18_pass_17_fail_and_target_stays_49(self):
         reg = registry()
         issue = checked_issue(reg)
