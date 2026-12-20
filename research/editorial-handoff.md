@@ -1,7 +1,7 @@
 # Stockholm Guide — next-issue research handoff
-**Issue 009: 2026-12-20–2027-01-02**
-Public source probe: 2026-12-20T22:32:15.063119+00:00
-**49/49 sources in 7 batches; 1609 UNVERIFIED links; 0 editorial reviews.**
+**Issue 009: 2026-12-27–2027-01-09**
+Public source probe: 2026-12-20T23:38:18.400806+00:00
+**49/49 sources in 7 batches; 1559 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
@@ -30,11 +30,11 @@ Do not release or describe these links as verified. Work from original organizer
 - mint — 60 links (60 not in last issue); index_reachable
 - lumen-project — 34 links (34 not in last issue); index_reachable
 - fallan — 49 links (49 not in last issue); index_reachable
-- nattljud — 159 links (159 not in last issue); index_reachable
+- nattljud — 116 links (116 not in last issue); index_reachable
 
 ## Batch 4
 - resident-advisor — 0 links (0 not in last issue); index_unavailable
-- evenemangstockholm — 54 links (54 not in last issue); index_reachable
+- evenemangstockholm — 47 links (47 not in last issue); index_reachable
 - slakthusguiden — 20 links (20 not in last issue); index_reachable
 - luma-stockholm — 4 links (4 not in last issue); index_reachable
 - meetup-stockholm — 40 links (40 not in last issue); index_reachable
