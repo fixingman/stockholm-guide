@@ -1,0 +1,36 @@
+{
+  "issue_number": "009",
+  "window_start": "2026-12-20",
+  "window_end": "2027-01-02",
+  "source_id": "the-well-zone",
+  "checked_at": "2026-12-19T18:25:17.248103+00:00",
+  "listing_pages": [
+    "https://www.thewellzone.se/events"
+  ],
+  "finding": "Official events page explicitly announces closure for renovation until 8 January, spanning the complete issue window. Visible programme consists of November 17 and 24 workshops and November 27 members-only gathering, all outside scope. Linked public booking calendar not captured; confirm whether it lists any in-window public/offsite exception before closure.",
+  "leads": [
+    {
+      "url": "https://www.thewellzone.se/events",
+      "finding": "Closed for renovation until 8 January; November 17 HELD, November 24 lymphatic workshop, November 27 members AW only; no in-window listing in the complete untruncated events page.",
+      "checked_at": "2026-12-19T18:25:17.248103+00:00"
+    },
+    {
+      "url": "https://www.thewellzone.se/workshops",
+      "finding": "Renovation closure until 8 January; this category consists of corporate group workshops and privately arranged team sessions, not dated public events.",
+      "checked_at": "2026-12-19T18:25:23.222254+00:00"
+    },
+    {
+      "url": "https://www.thewellzone.se/private-sessions",
+      "finding": "Renovation closure until 8 January; one-to-one private sessions advertised, not dated public programme.",
+      "checked_at": "2026-12-19T18:25:20.233376+00:00"
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://www.getmana.app/s/thewellzone/courses"
+  ],
+  "resolved_urls": [
+    "https://www.thewellzone.se/workshops",
+    "https://www.thewellzone.se/private-sessions"
+  ],
+  "last_obstacle": "Official See all events link points to a separate public booking calendar not present in the saved bundle; establish whether any public in-window exception exists. No eligible event claimed."
+}
