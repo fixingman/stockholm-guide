@@ -8,6 +8,7 @@ import re
 import subprocess
 from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from editorial_pool_audit import audit as pool_audit
 from editorial_ranking import audit as ranking_audit
 from source_coverage import audit as source_audit, timestamp
@@ -100,6 +101,10 @@ def read_evidence_bundles(root, queue, ref):
         except (ValueError, UnicodeError):
             continue
     return bundles
+
+
+def release_cutoff(release):
+    return (release.astimezone(ZoneInfo("Europe/Stockholm")) - timedelta(days=1)).replace(hour=18, minute=0, second=0, microsecond=0)
 
 
 def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evidence_bundles=None):
@@ -289,6 +294,13 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
     planning = source_audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)
     pool = pool_audit(draft, root=root)
     ranking = ranking_audit(draft)
+    # Saturday 18:00 in the publication timezone is a hard dispatch switch,
+    # not a change to any evidence or release gate. Keep pending sources in
+    # the authoritative queue; do not offer discovery as the next action.
+    cutoff = release_cutoff(release)
+    release_priority = now >= cutoff and planning["ready_for_source_coverage"]
+    if release_priority:
+        jobs = []
     return {"issue_number":q["issue_number"],"window_start":q["window_start"],"window_end":q["window_end"],
             "action":result["action"],"planned_publication":result["planned_publication"],
             "active_until":end.isoformat(),"generated_at":now.isoformat(),
@@ -306,8 +318,11 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
             "operational_milestone_met":q["operational_milestone_met"],
             "reviews_to_milestone":q["reviews_to_milestone"],
             "research_stage":q["stage"],
+            "execution_mode":"RELEASE_READINESS" if release_priority else "RESEARCH",
+            "release_priority_from":cutoff.isoformat(),
             "target_reviewed_count":q["target_reviewed_count"],
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
+            "eligible_event_urls":sorted(url for url in pool_urls if isinstance(url, str)),
             "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
             "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. Reserve a bounded event-promotion slot for accepted unpromoted organizer detail leads; preserve other closure/discovery slots. This is planning only.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}

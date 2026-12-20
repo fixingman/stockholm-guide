@@ -7,7 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from editorial_queue import plan
 from editorial_checkpoint import apply_inbox
-from editorial_dispatch import write_dispatch
+from editorial_dispatch import write_dispatch, release_cutoff
 
 ZONE = ZoneInfo("Europe/Stockholm")
 # Existing Sunday Release task starts at 09:00 Stockholm; 15:00 is recovery.
@@ -153,8 +153,7 @@ def observe(root, result, now):
     local=now.astimezone(ZONE)
     same=(prior.get("draft_sha256")==digest and prior.get("observation_date")==local.date().isoformat())
     since=prior["unchanged_since"] if same else now.isoformat()
-    # The editorial task runs at 09:45, 11:45, ..., 21:45 local time,
-    # after the hourly lifecycle preparation at minute 17.
+    # Stall observation is diagnostic, not a reason to run another editor.
     # Overnight inactivity is not a failed research run.
     morning=datetime.combine(local.date(),time(9),ZONE)
     effective_since=max(datetime.fromisoformat(since),morning)
@@ -171,7 +170,9 @@ def observe(root, result, now):
     gained = reviewed - baseline
     closure_since = (prior.get("closure_since", now.isoformat()) if same_window_day
                      and "closure_baseline_ids" in prior and not gained else now.isoformat())
-    closure_stalled = (9 <= local.hour <= 22 and queue["actionable_count"] > 0
+    release_priority = (queue["publication_minimum_met"] and
+                        now >= release_cutoff(datetime.fromisoformat(result["planned_publication"])))
+    closure_stalled = (not release_priority and 9 <= local.hour <= 22 and queue["actionable_count"] > 0
                        and now-max(datetime.fromisoformat(closure_since), morning)>=timedelta(hours=3))
     result["closure_stalled"] = closure_stalled
     result["closure_since"] = closure_since
