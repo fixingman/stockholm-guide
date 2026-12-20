@@ -21,9 +21,9 @@ RUNTIME = ("owner_delivery_handoff.py", "release_authorization.py",
 def scope_status(draft, current, *, now=None):
     """Do not perform image/network validation for obsolete or inactive drafts."""
     from datetime import datetime, timezone
-    from edition_lifecycle import window
+    from edition_lifecycle import effective_window
     now = now or datetime.now(timezone.utc)
-    start, end, _, active = window(now)
+    start, end, _, active = effective_window(now, draft, current)
     scope = (draft.get("window_start"), draft.get("window_end"))
     target = (start.isoformat(), end.isoformat())
     if not active:

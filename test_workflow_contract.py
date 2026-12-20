@@ -43,7 +43,7 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertIn("- 'research/lifecycle-recovery/**'", push)
         self.assertIn("- issues/current.json", push)
         self.assertIn("- issues/production-delivery-history.json", push)
-        self.assertIn("cron: '17 5,8,11,14,17,20 * * 0,4,5,6'", text)
+        self.assertIn("cron: '17 5,8,11,14,17,20 * * 0,1,4,5,6'", text)
         self.assertIn("test_workflow_contract", text.split("  prepare:", 1)[0])
         self.assertIn("needs: regression", text)
         prefetch = text.split("  public-evidence-prefetch:", 1)[1]
