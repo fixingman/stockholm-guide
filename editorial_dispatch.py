@@ -6,7 +6,7 @@ import hashlib
 import json
 import re
 import subprocess
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from editorial_pool_audit import audit as pool_audit
@@ -105,6 +105,64 @@ def read_evidence_bundles(root, queue, ref):
 
 def release_cutoff(release):
     return (release.astimezone(ZoneInfo("Europe/Stockholm")) - timedelta(days=1)).replace(hour=18, minute=0, second=0, microsecond=0)
+
+
+def prior_event_hints(current, draft, now):
+    """Reuse the previous published edition as a bounded discovery index.
+
+    Inspired by event-discovery's persistent seen-event store, but never
+    discard recurring performances or carry forward verification or scores.
+    """
+    if (current.get("issue_number") == draft.get("issue_number")
+            or current.get("release_mode") != "production"
+            or current.get("draft_status") != "editorially_complete"):
+        return {}
+    published = timestamp(current.get("published_at"))
+    if published is None or published > now:
+        return {}
+    zone = ZoneInfo("Europe/Stockholm")
+    def day(value):
+        if not isinstance(value, str):
+            return None
+        try:
+            if len(value) == 10:
+                return date.fromisoformat(value)
+            dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            return dt.astimezone(zone).date() if dt.utcoffset() is not None else None
+        except ValueError:
+            return None
+    start = max(date.fromisoformat(draft["window_start"]), now.astimezone(zone).date())
+    end = date.fromisoformat(draft["window_end"])
+    known = {(e.get("source_id"), e.get("url")) for e in
+             current.get("research_coverage", {}).get("eligible_verified_events", [])
+             if e.get("verification_status") == "verified_eligible"}
+    result, seen = {}, set()
+    for section in ("top3", "new_discoveries", "worth_reconsidering", "calendar_only_events"):
+        for event in current.get(section, []):
+            sid, url = event.get("source_id"), event.get("url")
+            if (not sid or not isinstance(url, str) or not url.startswith("https://")
+                    or (sid, url) not in known or (sid, url) in seen):
+                continue
+            review = event.get("final_review") or {}
+            checked = timestamp(review.get("checked_at"))
+            if (review.get("organizer_source_url") != url or review.get("event_status") != "scheduled"
+                    or checked is None or checked > now):
+                continue
+            spans = [(day(event.get("visit_start")), day(event.get("visit_end")))]
+            if event.get("sessions"):
+                spans += [(day(x.get("event_start")), day(x.get("session_end") or x.get("event_end") or x.get("event_start")))
+                          for x in event["sessions"] if isinstance(x, dict)]
+            else:
+                spans.append((day(event.get("event_start")), day(event.get("session_end") or event.get("event_end") or event.get("event_start"))))
+            if not any(a and b and a <= b and a <= end and b >= start for a,b in spans):
+                continue
+            seen.add((sid, url))
+            rows = result.setdefault(sid, [])
+            rows.append({"url":url, "title":str(event.get("title",""))[:160],
+                         "prior_issue":current["issue_number"], "previous_section":section,
+                         "historical_checked_at":review["checked_at"],
+                         "verification":"HISTORICAL_HINT_RECHECK_REQUIRED"})
+    return result
 
 
 def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evidence_bundles=None):
@@ -239,6 +297,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
         ranked.insert(slot, selected)
         ranked = ranked[:3]
         promotion = {selected_id: promotion[selected_id]}
+    history = prior_event_hints(current, draft, now)
     jobs = []
     for _, entry in ranked:
         sid = entry["source_id"]
@@ -283,6 +342,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                      "saved_lead":known.get(candidate), "saved_checked_at":old.get("checked_at"),
                      "public_evidence_hint":ready.get(sid),
                      "event_promotion_hint":promotion_hint,
+                     "prior_event_hints":[h for h in history.get(sid, []) if h["url"] not in pool_urls and h["url"] not in known][:3] if not repair else [],
                      "unexamined_discovery_urls":unexamined,
                      "last_obstacle":entry.get("last_obstacle"),
                      "priority_lane":entry.get("priority_lane", "discovery"),

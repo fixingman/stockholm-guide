@@ -44,6 +44,16 @@ class EvidenceTests(unittest.TestCase):
         self.put("research/editorial-dispatch.json",dict(ROW,window_end="2026-12-25",draft_blob_sha="fixture-blob"))
         with self.assertRaises(ValueError):
             load_scope(self.root,AT,"fixture-blob")
+    def test_historical_event_hints_use_existing_host_guard(self):
+        job=dict(JOB, prior_event_hints=[
+            {"url":"https://example.com/old-event","verification":"HISTORICAL_HINT_RECHECK_REQUIRED"},
+            {"url":"https://evil.example/old-event","verification":"HISTORICAL_HINT_RECHECK_REQUIRED"},
+            {"url":"https://example.com/unsupported","verification":"unknown"}])
+        rows,hosts=targets(job)
+        self.assertIn(("https://example.com/old-event","detail"),rows)
+        self.assertNotIn(("https://evil.example/old-event","detail"),rows)
+        self.assertNotIn(("https://example.com/unsupported","detail"),rows)
+
     def test_targets_and_url_safety(self):
         rows,hosts=targets(JOB)
         self.assertEqual(rows,[("https://example.com/events","listing"),("https://example.com/event/one","detail")])

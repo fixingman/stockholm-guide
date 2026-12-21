@@ -399,7 +399,10 @@ def targets(job, scope=None):
     listings = configured(job) + scoped_listing_urls(job, scope)
     hosts = {host(u) for u in listings} - {None}
     extra = [job.get("first_page_url")] + job.get("remaining_urls", [])
-    ordered = list(dict.fromkeys(listings + extra))
+    history = [h["url"] for h in job.get("prior_event_hints", [])[:3]
+               if isinstance(h, dict) and h.get("verification") == "HISTORICAL_HINT_RECHECK_REQUIRED"
+               and isinstance(h.get("url"), str)]
+    ordered = list(dict.fromkeys(listings + extra + history))
     return [(u, "listing" if u in listings or category_url(u) else "detail") for u in ordered if allowed(u, hosts)], hosts
 
 def lumen_listing_selection(record, start):
