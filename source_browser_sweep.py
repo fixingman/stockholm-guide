@@ -10,10 +10,10 @@ import argparse
 import asyncio
 import json
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 from datetime import datetime, timezone
 
-from source_sweep import discover_links, safe_https
+from source_sweep import discover_links, safe_https, structured_event_links, MAX_JSONLD_CHARS
 
 
 
@@ -34,6 +34,16 @@ async def capture_page(page, max_pages=3):
         text = await page.locator("body").inner_text(timeout=5000)
         links = await page.locator("a[href]").evaluate_all(
             "(nodes) => nodes.map(n => [n.href, (n.innerText||n.getAttribute('aria-label')||'').trim().slice(0,140)])")
+        # Optional bounded structured pointers supplement the actual DOM anchors.
+        # Never use JSON-LD alone as complete source or final event evidence.
+        try:
+            scripts = await page.locator('script[type="application/ld+json"]').evaluate_all(
+                "(nodes, limit) => nodes.slice(0,32).map(n => n.textContent || '').filter(t => t.length <= limit)",
+                MAX_JSONLD_CHARS)
+            for raw in scripts:
+                links.extend((urljoin(page.url, url), label) for url, label in structured_event_links(raw))
+        except Exception:
+            pass  # The visible DOM remains the authoritative capture.
         controls = await page.locator("a, button").evaluate_all(
             """nodes => nodes.filter(n => /^(load more|show more|visa fler|ladda fler|nästa sida|next page)$/i.test((n.innerText || n.getAttribute('aria-label') || '').trim())).map(n => ({text:(n.innerText||n.getAttribute('aria-label')||'').trim(),href:n.href||null}))""")
         snapshots.append({"url": page.url, "visible_text": text[:MAX_DOM_CHARS],

@@ -566,6 +566,10 @@ def reusable(record, at):
     return timedelta(0) <= age < ttl
 
 def choose_jobs(dispatch, queue, evidence_dir, at, limit, scope=None):
+    # A release-ready dispatch deliberately omits new-source jobs. Do not
+    # reintroduce them through the full queue (or install Chromium for them).
+    if dispatch.get("execution_mode") == "RELEASE_READINESS":
+        return []
     reviewed = set(queue.get("reviewed_ids", []))
     by_id = {}
     repairs = {r["source_id"] for r in dispatch.get("jobs",[]) if r.get("job_type")=="repair_saved_closure"}

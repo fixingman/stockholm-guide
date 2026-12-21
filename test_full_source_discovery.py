@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from datetime import datetime, timezone
 from unittest.mock import patch
-from source_sweep import discover_links, inspect
+from source_sweep import discover_links, inspect, LinkExtractor, structured_event_links
 from source_review_checklist import build
 from editorial_handoff import build_handoff, write_source_packets
 
@@ -41,6 +41,24 @@ class CompleteDiscoveryTests(unittest.TestCase):
             one=json.loads((Path(tmp)/"test-source.json").read_text())
             self.assertEqual(len(one["unverified_candidates"]),70)
             self.assertEqual(one["review_status"],"NOT_REVIEWED")
+
+    def test_structured_event_discovery_and_year_round_labels(self):
+        parser = LinkExtractor()
+        parser.feed('<a href="/jazz">14 februari</a><a href="/future">2031</a>'
+                    '<a href="/show">Utställning</a>'
+                    '<script type="application/ld+json">' + json.dumps({
+                        "@graph": [
+                            {"@type": "MusicEvent", "url": "/concert-123", "name": "Jazz",
+                             "startDate": "2027-02-14", "eventStatus": "EventCancelled"},
+                            {"@type": "Organization", "url": "/about", "name": "Organizer"},
+                            {"@type": "Event", "name": "Missing URL"}]}) + '</script>')
+        links = discover_links(self.url, parser.links)
+        self.assertEqual(len(links), 4)
+        self.assertTrue(all(x["unverified"] is True for x in links))
+        self.assertTrue(any("2027-02-14" in x["label"] for x in links))
+        self.assertFalse(any("about" in x["url"] for x in links))
+        self.assertEqual(structured_event_links("{broken"), [])
+        self.assertEqual(structured_event_links("x" * 256001), [])
 
     def test_truncated_network_read_remains_followup(self):
         with patch("source_sweep.fetch",return_value={

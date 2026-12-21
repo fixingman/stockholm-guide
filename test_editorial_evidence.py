@@ -355,6 +355,11 @@ class EvidenceTests(unittest.TestCase):
         chosen = choose_jobs({"jobs":[JOB]},queue,self.root/scope_dir(SCOPE),AT,1)
         self.assertEqual([x["source_id"] for x in chosen],["fixture"])
 
+    def test_release_readiness_skips_all_optional_source_prefetch(self):
+        dispatch = {"execution_mode":"RELEASE_READINESS", "jobs":[]}
+        queue = {"next_sources":[JOB], "reviewed_ids":[]}
+        self.assertEqual(choose_jobs(dispatch, queue, self.root/scope_dir(SCOPE), AT, 6), [])
+
     def test_rotates_completed_and_fresh_sources(self):
         from editorial_evidence import write_bundle
         latest={}
