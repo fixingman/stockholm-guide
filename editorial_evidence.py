@@ -557,6 +557,119 @@ def records_for(folder):
             latest[key] = (path, record)
     return latest
 
+CHANGE_SCHEMA = "public-page-content-v1"
+CHANGE_LOOKBACK = 2
+CHANGE_MAX_AGE = timedelta(days=21)
+
+def content_fingerprint(record):
+    """Fingerprint the *observed* content, not the observation timestamp.
+
+    Equality is advisory, never proof that the organizer's full schedule,
+    availability or external ticket page is unchanged. Fail closed on clipped,
+    ambiguous or incomplete captures. Retain all visible lines and link order
+    so distinct sessions/price associations cannot be silently collapsed.
+    """
+    if record.get("status") != "captured":
+        return None
+    snapshots = record.get("snapshots")
+    if not isinstance(snapshots, list) or not snapshots:
+        return None
+    pages = []
+    for snap in snapshots:
+        if (not isinstance(snap, dict) or not isinstance(snap.get("visible_text"), str)
+                or not snap["visible_text"].strip() or not isinstance(snap.get("url"), str)
+                or snap.get("text_truncated") is not False or snap.get("pagination_error")
+                or not isinstance(snap.get("pagination_controls"), list)):
+            return None
+        pages.append({k: v for k, v in snap.items() if k != "captured_at"})
+    # The last page still offers continuation: no completeness/equality claim.
+    if pages[-1]["pagination_controls"]:
+        return None
+    for key in ("candidate_links", "support_links"):
+        rows = record.get(key)
+        if not isinstance(rows, list) or any(
+                not isinstance(row, dict) or not isinstance(row.get("url"), str)
+                for row in rows):
+            return None
+    association = record.get("screening_association")
+    if association is not None and (not isinstance(association, dict)
+                                    or association.get("errors")):
+        return None
+    identity = [record.get(k) for k in ("source_id", "url", "kind")]
+    if not all(isinstance(v, str) and v for v in identity):
+        return None
+    value = {"schema": CHANGE_SCHEMA, "identity": identity, "snapshots": pages,
+             "candidate_links": record["candidate_links"], "support_links": record["support_links"],
+             "screening_association": association}
+    return digest(encode(value))
+
+def previous_observation(worktree, folder, scope, sid, record, latest):
+    """Latest matching raw observation from this and two earlier issue windows.
+
+    Compare only the exact source, URL and kind; never transfer verification,
+    timestamps or source review credit across issue boundaries. Ignore corrupt,
+    future, mismatched and old baselines rather than treating them as unchanged.
+    """
+    at = stamp(record["observed_at"])
+    key = digest(record["url"])[:20]
+    candidates = []
+    if record["url"] in latest:
+        candidates.append(latest[record["url"]])
+    base = worktree / ROOT
+    earlier = []
+    for issue_dir in base.glob("*"):
+        match = re.fullmatch(r"[0-9]+-(\d{4}-\d{2}-\d{2})-to-(\d{4}-\d{2}-\d{2})", issue_dir.name)
+        if match and match[1] < scope["window_start"] and issue_dir.is_dir():
+            earlier.append((match[1], issue_dir))
+    for _, issue_dir in sorted(earlier, reverse=True)[:CHANGE_LOOKBACK]:
+        # Only the matching URL directory, not every captured page.
+        paths = sorted((issue_dir / sid / "observations" / key).glob("*.json"), reverse=True)
+        for path in paths[:3]:
+            try:
+                prior = read_record(path)
+                expected_folder = scope_dir({"target_issue": prior["issue_number"],
+                    "window_start": prior["window_start"], "window_end": prior["window_end"]})
+                if worktree / expected_folder != issue_dir:
+                    continue
+                candidates.append((path, prior))
+            except (OSError, ValueError, KeyError, TypeError):
+                continue
+    valid = []
+    for path, prior in candidates:
+        try:
+            age = at - stamp(prior["observed_at"])
+            if (timedelta(0) < age <= CHANGE_MAX_AGE
+                    and all(prior.get(k) == record.get(k) for k in ("source_id", "url", "kind"))):
+                valid.append((stamp(prior["observed_at"]), path, prior))
+        except (ValueError, KeyError, TypeError):
+            continue
+    return max(valid, key=lambda x: (x[0], str(x[1])))[1:] if valid else None
+
+def annotate_change(worktree, folder, scope, sid, record, latest):
+    """Return original evidence plus bounded, provenance-linked change hints."""
+    identity = digest(encode([sid, record["url"], record["kind"]]))
+    fingerprint = content_fingerprint(record)
+    previous = previous_observation(worktree, folder, scope, sid, record, latest)
+    result = {"schema": CHANGE_SCHEMA, "page_identity": identity, "content_sha256": fingerprint,
+              "state": "FETCH_FAILED" if record.get("status") != "captured" else "INCOMPARABLE"}
+    if previous:
+        path, prior = previous
+        old_hash = content_fingerprint(prior)
+        result["baseline"] = {"raw_path": str(path.relative_to(worktree)),
+                              "raw_record_sha256": digest(encode(prior)),
+                              "observed_at": prior["observed_at"],
+                              "issue_number": prior["issue_number"], "content_sha256": old_hash}
+        if fingerprint and old_hash:
+            result["state"] = "UNCHANGED" if fingerprint == old_hash else "CHANGED"
+            old_urls = {row["url"] for row in prior["candidate_links"]}
+            new_urls = {row["url"] for row in record["candidate_links"]}
+            added, missing = sorted(new_urls-old_urls), sorted(old_urls-new_urls)
+            result.update(added_lead_count=len(added), missing_lead_count=len(missing),
+                          added_leads=added[:8], missing_leads=missing[:8])
+    elif fingerprint:
+        result["state"] = "NEW"
+    return record | {"content_change": result}
+
 def reusable(record, at):
     age = at-stamp(record["observed_at"])
     ttl = CAPTURED_TTL if record["status"]=="captured" else FAILED_TTL
@@ -771,8 +884,9 @@ async def collect(scope,jobs,worktree,detail_limit):
                         print("REUSED",sid,url,cached[1]["status"],flush=True)
                         return
                     record=await observe(browser,scope,sid,url,kind,hosts)
+                    record=annotate_change(worktree,folder,scope,sid,record,latest)
                     path=persist(worktree,folder,scope,sid,latest,record)
-                    print("PERSISTED",sid,record["status"],path.relative_to(worktree),flush=True)
+                    print("PERSISTED",sid,record["status"],record["content_change"]["state"],path.relative_to(worktree),flush=True)
                 for url,kind in initial:
                     await obtain(url,kind)
                 # One additional three-page segment per pass, anchored in the

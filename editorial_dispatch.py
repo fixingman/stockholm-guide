@@ -82,6 +82,83 @@ def evidence_hint(bundle, byte_count, entry, queue, now):
             "note": "Compact captured page set; editorial inspection required. No source or event verified."}
 
 
+def page_change_hint(bundle, entry, queue, now, limit=6):
+    """Compact change-first advisory handoff, even for incomplete source bundles."""
+    scope = {k: queue[k] for k in ("issue_number", "window_start", "window_end")}
+    if (not isinstance(bundle, dict) or any(bundle.get(k) != v for k, v in scope.items())
+            or bundle.get("source_id") != entry["source_id"]
+            or bundle.get("classification") != "UNVERIFIED_PUBLIC_PAGE_EVIDENCE"
+            or bundle.get("editorial_review_complete") is not False):
+        return None
+    sid = entry["source_id"]
+    prefix = f"research/page-evidence/{scope['issue_number']}-{scope['window_start']}-to-{scope['window_end']}/{sid}/observations/"
+    states = ("CHANGED", "NEW", "INCOMPARABLE", "FETCH_FAILED", "UNCHANGED")
+    counts = dict.fromkeys(states, 0)
+    rows = []
+    untracked = 0
+    def sha(value):
+        return isinstance(value, str) and bool(re.fullmatch(r"[a-f0-9]{64}", value))
+    def path_ok(value, expected_prefix):
+        return (isinstance(value, str) and value.startswith(expected_prefix)
+                and ".." not in value.split("/") and value.endswith(".json"))
+    observations = bundle.get("observations")
+    if not isinstance(observations, list):
+        return None
+    for row in observations:
+        if not isinstance(row, dict):
+            untracked += 1
+            continue
+        change = row.get("content_change")
+        if not isinstance(change, dict):
+            untracked += 1
+            continue
+        state = change.get("state")
+        observed = timestamp(row.get("observed_at"))
+        if (any(row.get(k) != v for k, v in scope.items()) or row.get("source_id") != sid
+                or row.get("classification") != "UNVERIFIED_PUBLIC_PAGE_EVIDENCE"
+                or change.get("schema") != "public-page-content-v1" or state not in states
+                or not sha(change.get("page_identity"))
+                or not sha(row.get("raw_record_sha256")) or not path_ok(row.get("raw_path"), prefix)
+                or not isinstance(row.get("url"), str) or not row["url"].startswith("https://")
+                or not observed or not timedelta(0) <= now-observed <= timedelta(hours=24)
+                or (state in ("CHANGED", "NEW", "UNCHANGED")
+                    and (row.get("status") != "captured" or not sha(change.get("content_sha256"))))):
+            untracked += 1
+            continue
+        old = change.get("baseline") or {}
+        if state in ("CHANGED", "UNCHANGED"):
+            if not isinstance(old, dict):
+                untracked += 1
+                continue
+            old_path = old.get("raw_path")
+            old_time = timestamp(old.get("observed_at"))
+            if (not sha(old.get("raw_record_sha256")) or not sha(old.get("content_sha256"))
+                    or not path_ok(old_path, "research/page-evidence/")
+                    or f"/{sid}/observations/" not in old_path
+                    or not old_time or not timedelta(0) < observed-old_time <= timedelta(days=21)
+                    or (state == "UNCHANGED") != (change["content_sha256"] == old["content_sha256"])):
+                untracked += 1
+                continue
+        counts[state] += 1
+        item = {"state": state, "url": row["url"], "kind": row.get("kind"),
+                "observed_at": row["observed_at"], "raw_path": row["raw_path"],
+                "raw_record_sha256": row["raw_record_sha256"]}
+        if state in ("CHANGED", "UNCHANGED"):
+            item.update(baseline={k: old.get(k) for k in ("raw_path", "raw_record_sha256", "observed_at", "issue_number")},
+                        added_lead_count=change.get("added_lead_count", 0),
+                        missing_lead_count=change.get("missing_lead_count", 0))
+            for key in ("added_leads", "missing_leads"):
+                values = change.get(key)
+                item[key] = [v for v in values[:3] if isinstance(v, str) and v.startswith("https://")] if isinstance(values, list) else []
+        rows.append(item)
+    if not rows:
+        return None
+    rows.sort(key=lambda row: (states.index(row["state"]), row["kind"] != "listing", row["url"]))
+    return {"counts": counts, "untracked_or_stale_pages": untracked,
+            "pages": rows[:limit], "omitted_pages": max(0, len(rows)-limit),
+            "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."}
+
+
 def read_evidence_bundles(root, queue, ref):
     """Read only matching-window bundles from the pinned fetched evidence commit."""
     if not ref or not re.fullmatch(r"[0-9a-f]{40}", ref):
@@ -158,18 +235,80 @@ def prior_event_hints(current, draft, now):
                 continue
             seen.add((sid, url))
             rows = result.setdefault(sid, [])
+            identity = event_fact_identity(event)
             rows.append({"url":url, "title":str(event.get("title",""))[:160],
                          "prior_issue":current["issue_number"], "previous_section":section,
                          "historical_checked_at":review["checked_at"],
+                         **({"event_identity": identity["event_identity"],
+                             "historical_event_fact_sha256": identity["event_fact_sha256"]}
+                            if identity else {}),
                          "verification":"HISTORICAL_HINT_RECHECK_REQUIRED"})
     return result
 
 
+def event_fact_identity(event):
+    """Stable organizer URL identity plus exact occurrence IDs and fact digest.
+
+    Advisory only: never replace canonical exact URLs or automatically merge
+    cross-source aliases. Include visible fact fields, not verification timestamps
+    or image metadata. A changed schedule is a change, not a new unrelated event.
+    """
+    sid, url = event.get("source_id"), event.get("url")
+    if not isinstance(sid, str) or not sid or not isinstance(url, str) or not url.startswith("https://"):
+        return None
+    def digest(value):
+        return hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
+                            separators=(",", ":")).encode("utf-8")).hexdigest()
+    identity = digest(["event-url-v1", sid, url])
+    def instant(value):
+        t = timestamp(value)
+        return t.astimezone(ZoneInfo("UTC")).isoformat() if t else None
+    def day(value):
+        try:
+            return date.fromisoformat(value).isoformat()
+        except (ValueError, TypeError):
+            return None
+    sessions = event.get("sessions") or []
+    starts = [instant(row.get("event_start")) for row in sessions if isinstance(row, dict)]
+    if sessions and (len(starts) != len(sessions) or not all(starts)):
+        return None
+    if not sessions and event.get("event_start"):
+        starts = [instant(event["event_start"])]
+        if not all(starts):
+            return None
+    if starts:
+        occurrences = [digest([identity, "session", start]) for start in sorted(set(starts))]
+    elif day(event.get("visit_start")) and day(event.get("visit_end")):
+        occurrences = [digest([identity, "visit", day(event["visit_start"]), day(event["visit_end"])])]
+    else:
+        return None
+    fields = ("title", "description", "venue", "dates", "price", "booking", "event_status",
+              "event_start", "event_end", "session_end", "sessions", "visit_start", "visit_end",
+              "exhibition_close_date", "calendar_mode", "calendar_note", "schedule_note", "experience_type")
+    facts = {key: event.get(key) for key in fields}
+    review = event.get("final_review") or {}
+    facts["review_status"] = {key: review.get(key) for key in ("event_status", "booking_status", "notes")}
+    return {"event_identity": identity, "occurrence_ids": occurrences,
+            "event_fact_sha256": digest(["event-facts-v1", facts])}
+
+
 def compact_editorial_work(draft, ranking, *, batch_size=8):
+
     """Bounded advisory ranking/alias work; never mutates the canonical pool."""
     events = [event for section in ("top3", "new_discoveries", "worth_reconsidering", "calendar_only_events")
               for event in draft.get(section, []) if isinstance(event, dict) and event.get("url")]
     missing = set(ranking.get("missing_urls", []))
+    ledger = draft.get("editorial_ranking") or {}
+    ranked_rows = ledger.get("rows", {}) if isinstance(ledger, dict) else {}
+    if not isinstance(ranked_rows, dict):
+        ranked_rows = {}
+    identities = {event["url"]: event_fact_identity(event) for event in events}
+    # Hash-bound rows can be reused only while their facts match. Legacy
+    # rows remain compatible; this is advisory and does not change release gates.
+    changed = {url for url, row in ranked_rows.items()
+               if isinstance(row, dict) and row.get("event_fact_sha256")
+               and identities.get(url) and row["event_fact_sha256"] != identities[url]["event_fact_sha256"]}
+    missing |= changed
     compact = []
     groups = {}
     norm = lambda value: " ".join(str(value or "").casefold().split())
@@ -179,6 +318,14 @@ def compact_editorial_work(draft, ranking, *, batch_size=8):
             compact.append(dict({"url": url}, **{key: str(event.get(key) or "")[:limit] for key, limit in
                             (("title", 160), ("description", 320), ("venue", 160),
                              ("dates", 180), ("price", 120), ("booking", 120))}))
+            identity = identities[url]
+            if identity:
+                occurrence_ids = identity["occurrence_ids"]
+                compact[-1].update(event_identity=identity["event_identity"],
+                                   event_fact_sha256=identity["event_fact_sha256"],
+                                   occurrence_count=len(occurrence_ids),
+                                   occurrence_ids=occurrence_ids[:8])
+            compact[-1]["work_reason"] = "MATERIAL_FACTS_CHANGED" if url in changed else "UNRANKED"
             missing.remove(url)
         title, venue = norm(event.get("title")), norm(event.get("venue"))
         if not title or not venue:
@@ -203,7 +350,7 @@ def compact_editorial_work(draft, ranking, *, batch_size=8):
     aliases = [list(dict.fromkeys(urls)) for urls in groups.values()]
     aliases = [urls for urls in aliases if len(urls) > 1]
     return {"ranking_batch": compact, "possible_alias_groups": aliases[:batch_size],
-            "remaining_unranked": len(missing), "remaining_alias_groups": max(0, len(aliases)-batch_size),
+            "remaining_unranked": len(missing), "changed_ranked_count": len(changed), "remaining_alias_groups": max(0, len(aliases)-batch_size),
             "note": "Advisory only: score verified missing rows in a single batch; inspect aliases, preserve distinct sessions and evidence. No automatic merging."}
 
 
@@ -374,6 +521,8 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                 repair = {"path": path, "sha256": receipt["sha256"],
                           "error": receipt["closure_error"],
                           "checked_at": receipt["checked_at"]}
+        captured_bundle = (evidence_bundles or {}).get(sid)
+        change_hint = page_change_hint(captured_bundle[0], entry, q, now) if captured_bundle and not repair else None
         promotion_hint = promotion.get(sid) if not repair else None
         if promotion_hint:
             candidate = promotion_hint["detail_leads"][0]["url"]
@@ -383,6 +532,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                      "first_page_url":None if repair else candidate, "discovery_urls":entry.get("discovery_urls", []),
                      "saved_lead":known.get(candidate), "saved_checked_at":old.get("checked_at"),
                      "public_evidence_hint":ready.get(sid),
+                     "page_change_hint":change_hint,
                      "event_promotion_hint":promotion_hint,
                      "prior_event_hints":[h for h in history.get(sid, []) if h["url"] not in pool_urls and h["url"] not in known][:3] if not repair else [],
                      "unexamined_discovery_urls":unexamined,

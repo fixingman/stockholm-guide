@@ -1,10 +1,61 @@
 import json
 import unittest
 from datetime import datetime, timedelta
-from editorial_dispatch import make_dispatch, evidence_hint, release_cutoff, prior_event_hints, compact_editorial_work
+from editorial_dispatch import make_dispatch, evidence_hint, release_cutoff, prior_event_hints, compact_editorial_work, page_change_hint, event_fact_identity
 from editorial_queue import plan
 
 class DispatchTests(unittest.TestCase):
+    def test_change_hint_is_bounded_and_prioritizes_deltas_without_closure(self):
+        now=datetime.fromisoformat("2026-12-24T12:00:00+01:00")
+        scope={"issue_number":"010","window_start":"2026-12-27","window_end":"2027-01-09"}
+        prefix="research/page-evidence/010-2026-12-27-to-2027-01-09/a/observations/"
+        def row(i,state):
+            new_hash="a"*64 if state=="UNCHANGED" else "b"*64
+            return dict(scope,source_id="a",classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+                         url=f"https://example.com/{i}",kind="detail",status="captured",
+                         observed_at=now.isoformat(),raw_path=prefix+f"{i}/record.json",raw_record_sha256="c"*64,
+                         content_change={"schema":"public-page-content-v1","state":state,
+                             "page_identity":"d"*64,"content_sha256":new_hash,
+                             "baseline":{"raw_path":"research/page-evidence/009-2026-12-20-to-2027-01-02/a/observations/old/record.json",
+                                         "raw_record_sha256":"e"*64,"observed_at":(now-timedelta(days=7)).isoformat(),
+                                         "issue_number":"009","content_sha256":"a"*64}})
+        observations=[row(i,"UNCHANGED") for i in range(8)] + [row(8,"CHANGED"),row(9,"NEW")]
+        observations.append(row(10,"UNCHANGED") | {"observed_at":(now-timedelta(days=2)).isoformat()})
+        bundle=dict(scope,source_id="a",classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",editorial_review_complete=False,
+                    observations=observations,additional_discovered_links_not_prefetched=99)
+        result=page_change_hint(bundle,{"source_id":"a"},scope,now)
+        self.assertEqual([x["state"] for x in result["pages"][:2]],["CHANGED","NEW"])
+        self.assertEqual(result["counts"]["UNCHANGED"],8)
+        self.assertEqual(result["untracked_or_stale_pages"],1)
+        self.assertEqual(result["omitted_pages"],4)
+        self.assertFalse(bundle["editorial_review_complete"])
+        self.assertIsNone(page_change_hint(bundle | {"issue_number":"011"},{"source_id":"a"},scope,now))
+        bad=row(1,"UNCHANGED")
+        bad["content_change"]["baseline"]["content_sha256"]="f"*64
+        self.assertIsNone(page_change_hint(bundle | {"observations":[bad]},{"source_id":"a"},scope,now))
+
+    def test_event_fact_identity_and_ranked_change_are_advisory(self):
+        old={"source_id":"a","url":"https://example.com/show","title":"Concert","venue":"Hall",
+             "price":"150 SEK","sessions":[{"event_start":"2026-12-27T19:00:00+01:00"},
+                                          {"event_start":"2026-12-27T21:00:00+01:00"}],
+             "final_review":{"event_status":"scheduled","booking_status":"unknown","checked_at":"2026-12-20T12:00:00+01:00"}}
+        identity=event_fact_identity(old)
+        self.assertEqual(len(identity["occurrence_ids"]),2)
+        refreshed=dict(old,final_review=dict(old["final_review"],checked_at="2026-12-21T12:00:00+01:00"))
+        self.assertEqual(event_fact_identity(refreshed),identity)
+        moved=dict(refreshed,price="200 SEK")
+        self.assertEqual(event_fact_identity(moved)["event_identity"],identity["event_identity"])
+        self.assertNotEqual(event_fact_identity(moved)["event_fact_sha256"],identity["event_fact_sha256"])
+        new_slot=dict(moved,sessions=[{"event_start":"2026-12-27T20:00:00+01:00"}])
+        self.assertNotEqual(event_fact_identity(new_slot)["occurrence_ids"],identity["occurrence_ids"])
+        draft={"calendar_only_events":[moved],"editorial_ranking":{"rows":{old["url"]:{"event_fact_sha256":identity["event_fact_sha256"]}}}}
+        result=compact_editorial_work(draft,{"missing_urls":[]})
+        self.assertEqual(result["changed_ranked_count"],1)
+        self.assertEqual(result["ranking_batch"][0]["work_reason"],"MATERIAL_FACTS_CHANGED")
+        draft["calendar_only_events"]=[refreshed]
+        self.assertEqual(compact_editorial_work(draft,{"missing_urls":[]})["ranking_batch"],[])
+        self.assertIsNone(event_fact_identity(dict(old,sessions=[{"event_start":"unknown"}])))
+
     def test_compact_batch_preserves_distinct_performance_times_and_aliases(self):
         def event(i, hour):
             return dict(url=f'https://organizer.example/{i}', title='Concert', venue='Venue',
@@ -145,7 +196,9 @@ class DispatchTests(unittest.TestCase):
         scope={k:draft[k] for k in ("issue_number","window_start","window_end")}
         url="https://e.example/events"
         row=dict(scope,source_id="e",url=url,kind="listing",classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
-                 status="captured",observed_at=now.isoformat(),raw_path="immutable.json",raw_record_sha256="a"*64,
+                 status="captured",observed_at=now.isoformat(),
+                 raw_path="research/page-evidence/009-2026-12-20-to-2027-01-02/e/observations/key/record.json",raw_record_sha256="a"*64,
+                 content_change={"schema":"public-page-content-v1","state":"NEW","page_identity":"b"*64,"content_sha256":"c"*64},
                  link_preview_truncated=False,snapshots=[{"visible_text":"Actual listing text fixture",
                  "text_truncated":False,"preview_truncated":False,"pagination_controls":[]}])
         bundle=dict(scope,source_id="e",classification="UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
@@ -159,6 +212,7 @@ class DispatchTests(unittest.TestCase):
         d=dispatch()
         self.assertEqual([x["source_id"] for x in d["jobs"]],["e","a","b"])
         self.assertEqual(d["jobs"][0]["public_evidence_hint"]["bundle_bytes"],1200)
+        self.assertEqual(d["jobs"][0]["page_change_hint"]["pages"][0]["state"],"NEW")
         self.assertEqual(d["reviewed_count"],0)
         self.assertEqual(d["pending_count"],5)
         draft["research_coverage"]["checkpoint_receipts"]={"one":{"source_id":"c"},"two":{"source_id":"c"}}

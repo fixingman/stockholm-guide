@@ -6,7 +6,7 @@ from pathlib import Path
 from editorial_evidence import (ROOT, load_scope, scope_dir, targets, selected_candidates,
     persist, read_record, records_for, reusable, choose_jobs, host, component, read_json,
     MAX_TEXT_PREVIEW, allowed, category_targets, editorial_date_hint,
-    discover_support_links, support_targets, support_capture_ready)
+    discover_support_links, support_targets, support_capture_ready, content_fingerprint, annotate_change, digest, encode)
 
 AT=datetime(2026,12,10,20,0,tzinfo=timezone.utc)
 SCOPE={"action":"RESUME","target_issue":"008","draft_issue":"008","window_start":"2026-12-13",
@@ -32,6 +32,83 @@ class EvidenceTests(unittest.TestCase):
                     snapshots=[{"visible_text":"a"*(MAX_TEXT_PREVIEW+1),"text_truncated":False,"url":"https://example.com/events"}],
                     candidate_links=[{"url":"https://example.com/event/2026-12-19","label":"19 Dec"}],
                     support_links=[])
+    def comparable(self, at=AT, **kwargs):
+        row=self.record(at=at)
+        row["snapshots"]=[{"url":row["url"], "visible_text":"Concert 19 Dec 19:00; 150 SEK",
+                           "text_truncated":False,"pagination_controls":[],"captured_at":at.isoformat()}]
+        row.update(kwargs)
+        return row
+
+    def test_change_detection_ignores_fetch_timestamp_but_not_event_facts(self):
+        old=self.comparable()
+        latest={}
+        path=persist(self.root,self.folder,SCOPE,"fixture",latest,old,push=False)
+        new=self.comparable(AT+timedelta(hours=7))
+        changed=annotate_change(self.root,self.folder,SCOPE,"fixture",new,latest)["content_change"]
+        self.assertEqual(changed["state"],"UNCHANGED")
+        self.assertEqual(changed["baseline"]["raw_path"],str(path.relative_to(self.root)))
+        self.assertEqual(changed["baseline"]["raw_record_sha256"],digest(encode(old)))
+        self.assertEqual(content_fingerprint(old),content_fingerprint(new))
+        for fact in ("Concert 19 Dec 20:00; 150 SEK","Concert 19 Dec 19:00; 200 SEK",
+                     "Concert 19 Dec 19:00; sold out", "Cancelled", "Concert 19 Dec 19:00; 150 SEK\nConcert 19 Dec 21:00; 150 SEK"):
+            new["snapshots"][0]["visible_text"]=fact
+            result=annotate_change(self.root,self.folder,SCOPE,"fixture",new,latest)["content_change"]
+            self.assertEqual(result["state"],"CHANGED")
+        self.assertFalse(new["coverage_complete"])
+
+    def test_change_detection_tracks_link_delta_preserving_session_links(self):
+        old=self.comparable()
+        latest={}
+        persist(self.root,self.folder,SCOPE,"fixture",latest,old,push=False)
+        new=self.comparable(AT+timedelta(hours=7),candidate_links=[
+            {"url":"https://example.com/event/session-2","label":"second performance"}])
+        result=annotate_change(self.root,self.folder,SCOPE,"fixture",new,latest)["content_change"]
+        self.assertEqual(result["state"],"CHANGED")
+        self.assertEqual(result["added_leads"],["https://example.com/event/session-2"])
+        self.assertEqual(result["missing_leads"],[old["candidate_links"][0]["url"]])
+        self.assertEqual(len(new["candidate_links"]),1)
+
+    def test_change_detection_fails_closed_for_partial_failed_or_unknown(self):
+        latest={}
+        old=self.comparable()
+        persist(self.root,self.folder,SCOPE,"fixture",latest,old,push=False)
+        for key,value in (("text_truncated",True),("pagination_error","timeout"),
+                          ("pagination_controls",[{"text":"Next page"}])):
+            new=self.comparable(AT+timedelta(hours=7))
+            new["snapshots"][0][key]=value
+            self.assertEqual(annotate_change(self.root,self.folder,SCOPE,"fixture",new,latest)["content_change"]["state"],"INCOMPARABLE")
+        new=self.comparable(AT+timedelta(hours=7),status="failed")
+        self.assertEqual(annotate_change(self.root,self.folder,SCOPE,"fixture",new,latest)["content_change"]["state"],"FETCH_FAILED")
+        self.assertFalse(new["coverage_complete"])
+
+    def test_change_detection_reuses_baseline_across_editions_without_new_scope_credit(self):
+        old=self.comparable()
+        persist(self.root,self.folder,SCOPE,"fixture",{},old,push=False)
+        scope=dict(SCOPE,target_issue="009",window_start="2026-12-20",window_end="2027-01-02")
+        folder=self.root/scope_dir(scope)/"fixture"
+        new=self.comparable(AT+timedelta(days=7),issue_number="009",window_start=scope["window_start"],window_end=scope["window_end"])
+        annotated=annotate_change(self.root,folder,scope,"fixture",new,{})
+        self.assertEqual(annotated["content_change"]["state"],"UNCHANGED")
+        self.assertEqual(annotated["content_change"]["baseline"]["issue_number"],"008")
+        self.assertEqual(annotated["observed_at"],new["observed_at"])
+        self.assertEqual(annotated["issue_number"],"009")
+        self.assertFalse(annotated["coverage_complete"])
+        self.assertEqual(new["snapshots"],annotated["snapshots"])
+        new["url"]="https://example.com/different"
+        self.assertEqual(annotate_change(self.root,folder,scope,"fixture",new,{})["content_change"]["state"],"NEW")
+
+    def test_change_detection_rejects_future_stale_and_corrupt_baseline(self):
+        old=self.comparable()
+        path=persist(self.root,self.folder,SCOPE,"fixture",{},old,push=False)
+        scope=dict(SCOPE,target_issue="009",window_start="2026-12-20",window_end="2027-01-02")
+        folder=self.root/scope_dir(scope)/"fixture"
+        for at in (AT-timedelta(hours=1),AT+timedelta(days=22)):
+            new=self.comparable(at,issue_number="009",window_start=scope["window_start"],window_end=scope["window_end"])
+            self.assertEqual(annotate_change(self.root,folder,scope,"fixture",new,{})["content_change"]["state"],"NEW")
+        path.write_text(path.read_text().replace("150 SEK","999 SEK"))
+        new=self.comparable(AT+timedelta(days=7),issue_number="009",window_start=scope["window_start"],window_end=scope["window_end"])
+        self.assertEqual(annotate_change(self.root,folder,scope,"fixture",new,{})["content_change"]["state"],"NEW")
+
     def test_scope_and_blob_mismatch(self):
         self.put("research/editorial-scope.json",SCOPE)
         self.put("research/editorial-dispatch.json",dict(ROW,draft_blob_sha="fixture-blob",jobs=[JOB]))
