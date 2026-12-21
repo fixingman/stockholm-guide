@@ -10,10 +10,50 @@ import json
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from urllib.parse import urlsplit
+import re
 
 STOCKHOLM = ZoneInfo("Europe/Stockholm")
 PUBLIC_BASE = "https://fixingman.github.io/stockholm-guide/"
 SUBSCRIPTION_TIMED_SECTIONS = frozenset(("top3", "new_discoveries"))
+
+
+def closing_identity(url, day=None):
+    """Known organizer exhibition aliases only, never generic URL/title merging."""
+    p = urlsplit(url)
+    path = p.path.rstrip("/")
+    # Do not strip query parameters (some identify distinct events).
+    if p.scheme != "https" or p.query or p.fragment:
+        return url
+    if p.netloc == "stockholm.fotografiska.com":
+        match = re.fullmatch(r"/(?:en|sv)/exhibitions/([^/]+)", path)
+        if match:
+            return "fotografiska:exhibition:" + match[1]
+    if p.netloc == "bonnierskonsthall.se":
+        match = re.fullmatch(r"/(?:en/)?utstallning/([^/]+)", path)
+        if match:
+            slug = match[1]
+            if slug == "maria-bonnier-dahlins-stiftelses-stipendiater-2026-01":
+                slug = "maria-bonnier-dahlin-foundation-grant-recipients-2026-01"
+            return "bonniers:exhibition:" + slug
+    # The competition FAQ is reused annually: match this verified edition only.
+    if day == "2027-01-10" and (
+        (p.netloc == "pepparkakshus.arkdes.se" and path == "/en/questions-and-answers")
+        or (p.netloc == "arkdes.se" and path == "/en/exhibitions/gingerbread-house-2026")
+    ):
+        return "arkdes:gingerbread-house-2026"
+    return url
+
+
+def closing_preference(event):
+    """Keep the existing English organizer-page UID where known aliases coexist."""
+    url = event["url"]
+    p = urlsplit(url)
+    return (p.netloc == "pepparkakshus.arkdes.se", not p.path.startswith("/en/"), url)
+
+
+def closing_key(url, day):
+    return closing_identity(url, day), day
 
 
 def filename(event):
@@ -117,18 +157,29 @@ def subscription_events(events, closings=(), *, publication_date=None):
     result = []
     seen = set()
     closing_keys = set()
+    # Keep a canonical existing archive UID when a later edition uses the
+    # alternate language URL. Do not change the UID scheme for unrelated events.
+    preferred_archives = {}
+    for archived in sorted(closings, key=closing_preference):
+        if archived.get("close_date"):
+            preferred_archives.setdefault(closing_key(archived["url"], archived["close_date"]), archived)
     # Actual final dates take precedence over a stale archived date.
-    current_endings = {e["url"]: e["exhibition_close_date"] for e in events if e.get("exhibition_close_date")}
+    current_endings = {closing_identity(e["url"], e["exhibition_close_date"]): e["exhibition_close_date"] for e in events if e.get("exhibition_close_date")}
 
     def add_closing(event, day, *, before_break=False):
         if not day or (publication_date and day < publication_date):
             return
-        key = (event["url"], day)
+        key = closing_key(event["url"], day)
         if key in closing_keys:
             return
         reminder = dict(event, date=day, kind="closing", single_event_end=None,
                         reminder_date=None, last_open_day=day if before_break else None)
-        uid = filename(reminder)[:-4]
+        anchor = preferred_archives.get(key)
+        uid_row = reminder
+        if (anchor and anchor["url"] != event["url"]
+                and closing_preference(anchor) < closing_preference(event) and not before_break):
+            uid_row = dict(reminder, url=anchor["url"], title=anchor["title"])
+        uid = filename(uid_row)[:-4]
         if uid in seen:
             return
         closing_keys.add(key)
@@ -168,9 +219,9 @@ def subscription_events(events, closings=(), *, publication_date=None):
         add_closing(event, actual)
         reminder_day = event.get("reminder_date") or (event.get("date") if event.get("kind") == "closing" else None)
         add_closing(event, reminder_day, before_break=bool(event.get("last_open_day")))
-    for closing in closings:
+    for closing in sorted(closings, key=closing_preference):
         day = closing.get("close_date")
-        if not day or current_endings.get(closing["url"], day) != day:
+        if not day or current_endings.get(closing_identity(closing["url"], day), day) != day:
             continue
         add_closing(closing, day)
     return result

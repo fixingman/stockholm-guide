@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from build_calendar import build_data, render
-from calendar_ical import filename, ical_bytes, write_feeds
+from calendar_ical import filename, ical_bytes, write_feeds, subscription_events, closing_identity
 from test_calendar import sample
 
 
@@ -40,6 +40,44 @@ class CalendarICSTests(unittest.TestCase):
             moved = dict(original, section="worth_reconsidering", id="other-1")
             self.assertEqual(filename(original), filename(moved))
             self.assertEqual(original["ical_url"], "./calendar-events/" + filename(original))
+
+    def test_retained_language_aliases_and_distinct_same_day_closings(self):
+        day = "2027-02-14"
+        en = "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/"
+        sv = "https://bonnierskonsthall.se/utstallning/keith-haring-for-maria/"
+        other = "https://bonnierskonsthall.se/utstallning/different-exhibition/"
+        grant_en = "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
+        grant_sv = "https://bonnierskonsthall.se/utstallning/maria-bonnier-dahlins-stiftelses-stipendiater-2026-01/"
+        def archive(url, title):
+            return dict(url=url,title=title,close_date=day,last_verified_at="2026-11-25T10:00:00+01:00",venue="Gallery")
+        rows=[archive(sv,"Keith Haring"),archive(en,"Keith Haring / For Maria"),
+              archive(other,"Different exhibition"),archive(grant_sv,"Stipendiater"),archive(grant_en,"Grant recipients")]
+        result=subscription_events([],rows)
+        self.assertEqual({r["url"] for r in result},{en,other,grant_en})
+        expected_uid=filename(dict(rows[1],date=day,kind="closing"))[:-4]
+        current=dict(rows[0],kind="flexible",exhibition_close_date=day)
+        merged=subscription_events([current],rows)
+        self.assertEqual(len(merged),3)
+        self.assertEqual(next(r for r in merged if r["url"]==sv)["subscription_uid"],expected_uid)
+        data=build_data(sample(),archived_closings=rows)
+        self.assertEqual(len([r for r in data["future_closings"] if r["date"]==day]),3)
+        self.assertEqual(len(data["subscription_closings"]),3)
+        # Current changed dates suppress stale alternate-language archive entries.
+        changed=dict(current,exhibition_close_date="2027-02-15")
+        revised=subscription_events([changed],rows)
+        self.assertFalse(any(r["url"]==en for r in revised))
+        self.assertTrue(any(r["url"]==sv and r["date"]=="2027-02-15" for r in revised))
+
+    def test_only_known_alias_routes_and_year_specific_faq_are_grouped(self):
+        en="https://stockholm.fotografiska.com/en/exhibitions/diana-markosian-father"
+        sv="https://stockholm.fotografiska.com/sv/exhibitions/diana-markosian-father"
+        self.assertEqual(closing_identity(en),closing_identity(sv))
+        self.assertNotEqual(closing_identity(en+"?session=1"),closing_identity(en+"?session=2"))
+        self.assertNotEqual(closing_identity("https://example.org/en/exhibitions/a"),closing_identity("https://example.org/sv/exhibitions/a"))
+        faq="https://pepparkakshus.arkdes.se/en/questions-and-answers/"
+        exhibition="https://arkdes.se/en/exhibitions/gingerbread-house-2026/"
+        self.assertEqual(closing_identity(faq,"2027-01-10"),closing_identity(exhibition,"2027-01-10"))
+        self.assertNotEqual(closing_identity(faq,"2028-01-10"),closing_identity(exhibition,"2028-01-10"))
 
     def test_long_unicode_lines_fold_at_75_octets_and_escape_text(self):
         event = next(e for e in self.data["events"] if e["kind"] == "event").copy()

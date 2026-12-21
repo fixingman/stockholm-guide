@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 from editorial_scanning import enhance, has_verified_last_chance
-from calendar_ical import filename as ical_filename, PUBLIC_BASE
+from calendar_ical import filename as ical_filename, PUBLIC_BASE, closing_identity, closing_key, closing_preference
 from editorial_pool_audit import has_event_provenance
 from copy import deepcopy
 
@@ -319,15 +319,17 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
     # Separate long-term closing records from the current edition's experience count.
     later_closings, closing_keys = [], set()
     subscription_closings = []
-    current_endings = {e["url"]: e["exhibition_close_date"] for e in items if e.get("exhibition_close_date")}
-    invalidated = {row["url"] for section in SECTIONS for row in issue.get(section, [])
+    current_endings = {closing_identity(e["url"], e["exhibition_close_date"]): e["exhibition_close_date"] for e in items if e.get("exhibition_close_date")}
+    invalidated = {closing_identity(row["url"], row.get("exhibition_close_date")) for section in SECTIONS for row in issue.get(section, [])
                    if row.get("url") and (row.get("final_review") or {}).get("organizer_source_url") == row["url"]
                    and (row.get("final_review") or {}).get("event_status") in ("cancelled", "rescheduled")}
     for event in items:
         window = event.get("visit_window")
         closing_day = event.get("exhibition_close_date") or (window.get("end") if window and event.get("is_ongoing_exhibition") and not event.get("last_open_day") else None)
         if closing_day and closing_day > end.isoformat() and closing_day >= publication.date().isoformat():
-            key = (event["url"], closing_day)
+            key = closing_key(event["url"], closing_day)
+            if key in closing_keys:
+                continue
             closing_keys.add(key)
             later_closings.append({
                 "id": "future-" + event["id"],
@@ -336,7 +338,8 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
                 "venue": event["venue"], "date": closing_day,
                 "archive": False,
             })
-    for entry in archived_closings or []:
+    archive_keys = set()
+    for entry in sorted((e for e in (archived_closings or []) if isinstance(e, dict) and isinstance(e.get("url"), str)), key=closing_preference):
         if not isinstance(entry, dict):
             continue
         url, closing_day = entry.get("url"), entry.get("close_date")
@@ -346,18 +349,21 @@ def build_data(issue, *, feed_file="calendar.ics", events_dir="calendar-events",
             calendar_date.fromisoformat(closing_day)
         except ValueError:
             continue
-        key = (url, closing_day)
+        key = closing_key(url, closing_day)
         last_reviewed = timestamp(entry.get("last_verified_at"))
         if not last_reviewed:
             continue
-        if (closing_day >= publication.date().isoformat() and url not in invalidated
-                and current_endings.get(url, closing_day) == closing_day):
-            subscription_closings.append({
+        identity = closing_identity(url, closing_day)
+        if (closing_day < publication.date().isoformat() or identity in invalidated
+                or current_endings.get(identity, closing_day) != closing_day or key in archive_keys):
+            continue
+        archive_keys.add(key)
+        subscription_closings.append({
                 "title": entry.get("title") or "Exhibition", "url": url,
                 "venue": entry.get("venue", ""), "close_date": closing_day,
                 "description": entry.get("description", ""),
                 "last_verified": last_reviewed.date().isoformat(),
-            })
+        })
         if closing_day <= end.isoformat() or key in closing_keys:
             continue
         closing_keys.add(key)
