@@ -23,10 +23,10 @@ from urllib.request import Request, urlopen
 
 USER_AGENT = "StockholmGuideDiscovery/1.0 (+public event discovery; no login)"
 LINK_PATTERN = re.compile(
-    r"event|events|kalender|calendar|whats.on|what.s.on|program|"
-    r"konsert|utstall|exhibit|performance|show|ticket|biljett|"
+    r"event|events|evenemang|kalender|calendar|whats.on|what.s.on|program|"
+    r"konsert|utst[aä]ll|exhibit|performance|show|ticket|biljett|"
     r"workshop|ritkurs|croquis|session|samtal|talk|festival|"
-    r"\b2026\b|\b2027\b|november|december|dec\b|nov\b", re.I
+    r"\b20\d{2}\b|\b(?:january|januari|february|februari|march|mars|april|may|maj|june|juni|july|juli|august|augusti|september|october|oktober|november|december)\b|\b(?:jan|feb|mar|apr|jun|jul|aug|sep|oct|okt|nov|dec)\b", re.I
 )
 SKIP_PATH = re.compile(
     r"login|signin|signup|register|account|privacy|cookie|"
@@ -36,6 +36,45 @@ MAX_READ = 4_000_000
 # Network reads are bounded, but discovered links are never silently clipped.
 
 
+MAX_JSONLD_CHARS = 256_000
+MAX_JSONLD_NODES = 5000
+
+
+def structured_event_links(raw):
+    """Public Schema.org JSON-LD pointers, discovery only, never verified facts.
+
+    Handle arrays and @graph without trusting price/status or synthesizing a URL.
+    Bounded parsing supplements ordinary anchors; it never proves completeness.
+    """
+    if not isinstance(raw, str) or len(raw) > MAX_JSONLD_CHARS:
+        return []
+    try:
+        value = json.loads(raw)
+    except (ValueError, RecursionError):
+        return []
+    stack, links, visited = [value], [], 0
+    while stack and visited < MAX_JSONLD_NODES:
+        node = stack.pop()
+        visited += 1
+        if isinstance(node, list):
+            stack.extend(reversed(node[:MAX_JSONLD_NODES]))
+        elif isinstance(node, dict):
+            types = node.get("@type", [])
+            types = types if isinstance(types, list) else [types]
+            event = any(isinstance(t, str) and (
+                t == "Event" or t.endswith("Event") and ":" not in t and "/" not in t
+                or t.startswith(("https://schema.org/", "http://schema.org/")) and t.endswith("Event")
+            ) for t in types)
+            url = node.get("url")
+            if event and isinstance(url, str) and url.strip():
+                title = node.get("name") if isinstance(node.get("name"), str) else ""
+                start = node.get("startDate") if isinstance(node.get("startDate"), str) else ""
+                links.append((url, ("Event " + start[:35] + " " + title)[:140]))
+            # Follow nested ItemList, graph, subEvent, and other JSON objects.
+            stack.extend(reversed(list(node.values())[:MAX_JSONLD_NODES]))
+    return links
+
+
 class LinkExtractor(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -43,9 +82,14 @@ class LinkExtractor(HTMLParser):
         self.current = None
         self.title_parts = []
         self.in_title = False
+        self.jsonld = None
+        self.jsonld_chars = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "script" and (a.get("type") or "").lower().strip() == "application/ld+json":
+            self.jsonld = []
+            self.jsonld_chars = 0
         if tag == "a":
             self.current = [a.get("href", ""), []]
         if tag == "title":
@@ -54,12 +98,20 @@ class LinkExtractor(HTMLParser):
             self.title_parts.append(a["content"])
 
     def handle_data(self, data):
+        if self.jsonld is not None:
+            self.jsonld_chars += len(data)
+            if self.jsonld_chars <= MAX_JSONLD_CHARS:
+                self.jsonld.append(data)
         if self.current is not None:
             self.current[1].append(data)
         if self.in_title:
             self.title_parts.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "script" and self.jsonld is not None:
+            if self.jsonld_chars <= MAX_JSONLD_CHARS:
+                self.links.extend(structured_event_links("".join(self.jsonld)))
+            self.jsonld = None
         if tag == "a" and self.current is not None:
             self.links.append((self.current[0], " ".join(self.current[1]).strip()))
             self.current = None
