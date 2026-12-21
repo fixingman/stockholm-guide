@@ -1,10 +1,26 @@
 import json
 import unittest
 from datetime import datetime, timedelta
-from editorial_dispatch import make_dispatch, evidence_hint, release_cutoff, prior_event_hints
+from editorial_dispatch import make_dispatch, evidence_hint, release_cutoff, prior_event_hints, compact_editorial_work
 from editorial_queue import plan
 
 class DispatchTests(unittest.TestCase):
+    def test_compact_batch_preserves_distinct_performance_times_and_aliases(self):
+        def event(i, hour):
+            return dict(url=f'https://organizer.example/{i}', title='Concert', venue='Venue',
+                        event_start=f'2026-12-27T{hour:02d}:00:00+01:00', description='x'*500)
+        events=[event(0,19),event(1,19),event(2,20)]+[event(i,21) for i in range(3,12)]
+        draft={'calendar_only_events':events}
+        missing=[x['url'] for x in events[1:]]
+        result=compact_editorial_work(draft, {'missing_urls':missing})
+        self.assertEqual(len(result['ranking_batch']),8)
+        self.assertEqual(result['ranking_batch'][0]['url'],events[1]['url'])
+        self.assertEqual(len(result['ranking_batch'][0]['description']),320)
+        self.assertEqual(result['remaining_unranked'],3)
+        self.assertIn([events[0]['url'],events[1]['url']],result['possible_alias_groups'])
+        self.assertFalse(any(events[2]['url'] in group for group in result['possible_alias_groups']))
+        self.assertEqual(len(draft['calendar_only_events']),12)
+
     def test_prior_event_hints_are_bounded_unverified_and_skip_expired_sessions(self):
         now=datetime.fromisoformat("2026-12-24T12:00:00+01:00")
         draft={"issue_number":"010","window_start":"2026-12-27","window_end":"2027-01-09",

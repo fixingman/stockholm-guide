@@ -165,6 +165,48 @@ def prior_event_hints(current, draft, now):
     return result
 
 
+def compact_editorial_work(draft, ranking, *, batch_size=8):
+    """Bounded advisory ranking/alias work; never mutates the canonical pool."""
+    events = [event for section in ("top3", "new_discoveries", "worth_reconsidering", "calendar_only_events")
+              for event in draft.get(section, []) if isinstance(event, dict) and event.get("url")]
+    missing = set(ranking.get("missing_urls", []))
+    compact = []
+    groups = {}
+    norm = lambda value: " ".join(str(value or "").casefold().split())
+    for event in events:
+        url = event["url"]
+        if url in missing and len(compact) < batch_size:
+            compact.append(dict({"url": url}, **{key: str(event.get(key) or "")[:limit] for key, limit in
+                            (("title", 160), ("description", 320), ("venue", 160),
+                             ("dates", 180), ("price", 120), ("booking", 120))}))
+            missing.remove(url)
+        title, venue = norm(event.get("title")), norm(event.get("venue"))
+        if not title or not venue:
+            continue
+        def exact_time(value):
+            t = timestamp(value)
+            return t.astimezone(ZoneInfo("UTC")).isoformat() if t else None
+        sessions = event.get("sessions") or []
+        if sessions:
+            starts = tuple(sorted(set(exact_time(row.get("event_start")) or ""
+                                      for row in sessions if isinstance(row, dict))))
+            timing = ("sessions", starts) if starts and all(starts) else None
+        elif event.get("event_start"):
+            start = exact_time(event["event_start"])
+            timing = ("sessions", (start,)) if start else None
+        elif event.get("visit_start") and event.get("visit_end"):
+            timing = ("visit_range", event["visit_start"], event["visit_end"])
+        else:
+            timing = None
+        if timing:
+            groups.setdefault((title, venue, timing), []).append(url)
+    aliases = [list(dict.fromkeys(urls)) for urls in groups.values()]
+    aliases = [urls for urls in aliases if len(urls) > 1]
+    return {"ranking_batch": compact, "possible_alias_groups": aliases[:batch_size],
+            "remaining_unranked": len(missing), "remaining_alias_groups": max(0, len(aliases)-batch_size),
+            "note": "Advisory only: score verified missing rows in a single batch; inspect aliases, preserve distinct sessions and evidence. No automatic merging."}
+
+
 def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evidence_bundles=None):
     q = result["queue"]
     release = datetime.fromisoformat(result["planned_publication"])
@@ -384,6 +426,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
             "pool_audit_ok":pool["ok"],"pool_audit_errors":pool["errors"],
             "eligible_event_urls":sorted(url for url in pool_urls if isinstance(url, str)),
             "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
+            "compact_editorial_work":compact_editorial_work(draft, ranking) if planning["ready_for_source_coverage"] and pool["ok"] else None,
             "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. Reserve a bounded event-promotion slot for accepted unpromoted organizer detail leads; preserve other closure/discovery slots. This is planning only.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}
 
