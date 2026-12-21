@@ -1,10 +1,46 @@
 import json
 import unittest
 from datetime import datetime, timedelta
-from editorial_dispatch import make_dispatch, evidence_hint, release_cutoff
+from editorial_dispatch import make_dispatch, evidence_hint, release_cutoff, prior_event_hints
 from editorial_queue import plan
 
 class DispatchTests(unittest.TestCase):
+    def test_prior_event_hints_are_bounded_unverified_and_skip_expired_sessions(self):
+        now=datetime.fromisoformat("2026-12-24T12:00:00+01:00")
+        draft={"issue_number":"010","window_start":"2026-12-27","window_end":"2027-01-09",
+               "research_coverage":{"eligible_verified_events":[],"source_scans":[]}}
+        def event(name, **schedule):
+            url="https://a.example/"+name
+            return dict(source_id="a", url=url, title=name, **schedule,
+                        final_review={"organizer_source_url":url,"event_status":"scheduled",
+                                      "checked_at":"2026-12-20T12:00:00+01:00"})
+        events=[event("past",event_start="2026-12-20T12:00:00+01:00"),
+                event("exhibit",visit_start="2026-12-01",visit_end="2027-01-10"),
+                event("recurring",sessions=[{"event_start":"2026-12-20T12:00:00+01:00"},
+                                             {"event_start":"2027-01-02T12:00:00+01:00"}]),
+                event("gap",sessions=[{"event_start":"2026-12-23T12:00:00+01:00"},
+                                       {"event_start":"2027-01-10T12:00:00+01:00"}]),
+                event("unsupported",event_start="2027-01-03T12:00:00+01:00"),
+                event("third",event_start="2027-01-03T14:00:00+01:00"),
+                event("fourth",event_start="2027-01-04T14:00:00+01:00")]
+        current={"issue_number":"009","release_mode":"production","draft_status":"editorially_complete",
+                 "published_at":"2026-12-20T12:00:00+01:00","calendar_only_events":events,
+                 "research_coverage":{"eligible_verified_events":[dict(source_id=e["source_id"],url=e["url"],
+                 verification_status="verified_eligible") for e in events if e["title"]!="unsupported"]}}
+        hints=prior_event_hints(current,draft,now)["a"]
+        self.assertEqual([x["title"] for x in hints],["exhibit","recurring","third","fourth"])
+        self.assertTrue(all(x["verification"]=="HISTORICAL_HINT_RECHECK_REQUIRED" for x in hints))
+        registry={"sources":[{"id":"a","official_calendar_url":"https://a.example/events"}]}
+        q=plan(draft,registry,now=now)
+        r={"queue":q,"action":"RESUME","planned_publication":"2026-12-27T09:00:00+01:00"}
+        d=make_dispatch(r,draft,json.dumps(draft).encode(),current,registry,now)
+        self.assertEqual([x["title"] for x in d["jobs"][0]["prior_event_hints"]],["exhibit","recurring","third"])
+        self.assertEqual(d["jobs"][0]["first_page_url"],"https://a.example/events")
+        self.assertEqual(d["reviewed_count"],0)
+        self.assertEqual(d["eligible_event_urls"],[])
+        current["release_mode"]="owner_only"
+        self.assertEqual(prior_event_hints(current,draft,now),{})
+
     def test_known_unresolved_lead_does_not_hide_unexamined_official_alternative(self):
         now=datetime.fromisoformat("2026-12-04T12:00:00+01:00")
         primary="https://a.example/events"
