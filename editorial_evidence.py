@@ -713,6 +713,24 @@ def choose_jobs(dispatch, queue, evidence_dir, at, limit, scope=None):
                               and reusable(available[url],at) for url,_ in desired))
             if denied:
                 continue
+            # A fully captured, uncapped bundle need not be re-planned while
+            # every original observation is still within its existing TTL.
+            # No timestamp refresh, scope promotion or source closure occurs.
+            if (scope and not frontier and desired
+                    and bundle.get("issue_number")==scope["target_issue"]
+                    and bundle.get("window_start")==scope["window_start"]
+                    and bundle.get("window_end")==scope["window_end"]
+                    and bundle.get("additional_discovered_links_not_prefetched")==0
+                    and all(url in available and available[url].get("kind")==kind
+                            for url,kind in desired)
+                    and all(r.get("status")=="captured" and reusable(r,at)
+                            and support_capture_ready(r,r.get("kind"))
+                            and content_fingerprint(r)
+                            and not r.get("link_preview_truncated")
+                            and not r.get("support_link_preview_truncated")
+                            and not any(s.get("preview_truncated") for s in r.get("snapshots",[]))
+                            for r in available.values())):
+                continue
             if (not frontier and finished and timedelta(0) <= at-stamp(finished) < SOURCE_TTL
                     and all(url in available and reusable(available[url],at)
                             and support_capture_ready(available[url],kind) for url,kind in desired)):
@@ -870,7 +888,7 @@ async def collect(scope,jobs,worktree,detail_limit):
     end=date.fromisoformat(scope["window_end"])
     base=worktree/scope_dir(scope)
     async with async_playwright() as p:
-        browser=await p.chromium.launch(headless=True)
+        browser=None
         try:
             for job in jobs:
                 sid=job["source_id"]
@@ -878,11 +896,14 @@ async def collect(scope,jobs,worktree,detail_limit):
                 latest=records_for(folder)
                 initial,hosts=targets(job,scope)
                 async def obtain(url,kind):
+                    nonlocal browser
                     cached=latest.get(url)
                     if (cached and cached[1].get("kind")==kind and reusable(cached[1],now())
                             and support_capture_ready(cached[1],kind)):
                         print("REUSED",sid,url,cached[1]["status"],flush=True)
                         return
+                    if browser is None:
+                        browser=await p.chromium.launch(headless=True)
                     record=await observe(browser,scope,sid,url,kind,hosts)
                     record=annotate_change(worktree,folder,scope,sid,record,latest)
                     path=persist(worktree,folder,scope,sid,latest,record)
@@ -911,7 +932,8 @@ async def collect(scope,jobs,worktree,detail_limit):
                 bundle=write_bundle(worktree,folder,scope,sid,latest,now().isoformat(),omitted+category_omitted+support_omitted)
                 publish(worktree,[bundle],f"Finish bounded public prefetch: {sid}")
         finally:
-            await browser.close()
+            if browser is not None:
+                await browser.close()
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

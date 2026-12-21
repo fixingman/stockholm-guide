@@ -69,7 +69,11 @@ jobs:
         run: python -m unittest test_source_coverage test_discovery_sources test_editorial_handoff test_workflow_contract test_full_source_discovery test_editorial_queue test_research_workpack
       - name: Attempt every official public source and configured category page
         run: |
-          python source_sweep.py --registry discovery_sources.json --output /tmp/source-probe.json --workers 7 --timeout 12 --retries 2
+          # The prior probe contains only public link hints, never editorial evidence.
+          if git fetch --depth=1 origin source-audit; then
+            git show FETCH_HEAD:research/source-probe.json > /tmp/prior-source-probe.json || rm -f /tmp/prior-source-probe.json
+          fi
+          python source_sweep.py --prior-probe /tmp/prior-source-probe.json --registry discovery_sources.json --output /tmp/source-probe.json --workers 7 --timeout 12 --retries 2
           python - <<'PY'
           import json
           r=json.load(open("/tmp/source-probe.json"))
@@ -131,6 +135,8 @@ jobs:
             f"{result['total_discovered_links']} unverified leads.",
             "",
             "> Index loading is not editorial verification. Every source requires a separate source_scans review before release.",
+            "",
+            f"HTTP requests: {result['http_network_requests']}; revalidated HTML pages: {result['http_revalidated_pages']}; HTML bytes read: {result['http_body_bytes_seen']}; browser targets: {result['browser_target_count']}.",
             "",
             "| Source | Probe status | Leads |",
             "|:--|:--|--:|"

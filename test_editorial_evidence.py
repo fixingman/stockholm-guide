@@ -467,6 +467,22 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(choose_jobs({"jobs":[missing]},queue,self.root/scope_dir(SCOPE),AT,1)[0]["source_id"],"fixture")
 
 
+    def test_complete_bundle_skips_replanning_only_within_original_observation_ttl(self):
+        from editorial_evidence import write_bundle
+        latest={}
+        for url,kind in targets(JOB,SCOPE)[0]:
+            r=self.comparable(url=url,kind=kind)
+            persist(self.root,self.folder,SCOPE,"fixture",latest,r,push=False)
+        queue={"reviewed_ids":[],"next_sources":[JOB]}
+        dispatch={"jobs":[JOB]}
+        def planned(hours):
+            return choose_jobs(dispatch,queue,self.root/scope_dir(SCOPE),AT+timedelta(hours=hours),1,scope=SCOPE)
+        write_bundle(self.root,self.folder,SCOPE,"fixture",latest,AT.isoformat(),0)
+        self.assertEqual(planned(5),[])
+        self.assertEqual(planned(6),[JOB])
+        write_bundle(self.root,self.folder,SCOPE,"fixture",latest,AT.isoformat(),1)
+        self.assertEqual(planned(5),[JOB])
+
     def test_cinema_association_prioritizes_dated_screenings_without_exclusion(self):
         from cinema_screening_evidence import URL
         old="https://biofagelbla.se/movie/old/?showtime=1"

@@ -80,6 +80,34 @@ async def capture_page(page, max_pages=3):
     return snapshots, anchors
 
 
+JS_FALLBACK_IDS = {"mdt", "konstrhall-c", "kulturhuset", "stockholm-filmfestival",
+                   "richter-holtermann", "opi-lab", "eken-marknad", "resident-advisor",
+                   "meetup-stockholm", "nattoga", "visit-stockholm", "nattljud", "luma-stockholm"}
+
+def browser_targets(item):
+    """For static discovery fallback, visit only deficient configured URLs.
+
+    Dynamic/aggregator sources continue to render every configured URL, even
+    after a 304. HTML links never replace later source/editorial verification.
+    """
+    urls=list(dict.fromkeys(u for u in item.get("attempted_urls",[]) if safe_https(u)))
+    dynamic=item.get("source_type")=="aggregator" or item.get("source_id") in JS_FALLBACK_IDS
+    if dynamic:
+        return urls
+    needs=(item.get("probe_status")!="index_reachable" or item.get("index_followup_required")
+           or len(item.get("candidate_links",[]))<4)
+    if not needs:
+        return []
+    last={a.get("url"):a for a in item.get("attempts",[]) if isinstance(a,dict)}
+    deficient=[]
+    for url in urls:
+        row=last.get(url,{})
+        count=row.get("event_candidate_count")
+        if (row.get("status")!="reachable" or row.get("truncated")
+                or type(count) is not int or count<4):
+            deficient.append(url)
+    return deficient or urls  # unknown/contradictory status must not suppress fallback
+
 async def enrich(report, concurrency=4, timeout=11000):
     try:
         from playwright.async_api import async_playwright
@@ -90,35 +118,21 @@ async def enrich(report, concurrency=4, timeout=11000):
         browser = await p.chromium.launch(headless=True)
         try:
             async def check(item):
-                is_aggregator = item.get("source_type") == "aggregator"
-                js_fallback_ids = {"mdt", "konstrhall-c", "kulturhuset", "stockholm-filmfestival", "richter-holtermann", "opi-lab", "eken-marknad", "resident-advisor", "meetup-stockholm", "nattoga", "visit-stockholm", "nattljud"}
-                needs_browser = (
-                    is_aggregator or item.get("source_id") in js_fallback_ids
-                    or item.get("source_id") == "luma-stockholm"
-                    or item.get("probe_status") != "index_reachable"
-                    or item.get("index_followup_required")
-                    or len(item.get("candidate_links", [])) < 4
-                )
-                if not needs_browser:
-                    item["browser_status"] = "not_needed_html_leads_available"
+                urls=browser_targets(item)
+                item["browser_target_count"]=len(urls)
+                if not urls:
+                    item["browser_status"]="not_needed_html_leads_available"
                     return
                 attempts = []
                 leads = {}
                 # Browser cannot read private pages; never click RSVP buttons
                 # or pursue credential gated routes.
-                for url in item.get("attempted_urls", []):
-                    if not safe_https(url):
-                        continue
+                for url in urls:
                     async with sem:
                         page = None
                         try:
                             page = await browser.new_page(viewport={"width":1200,"height":850})
                             response = await page.goto(url,wait_until="domcontentloaded",timeout=timeout)
-                            await page.wait_for_timeout(1500)
-                            fetched = await page.locator("a[href]").evaluate_all(
-                                "(nodes) => nodes.map(n => [n.href, (n.innerText||n.getAttribute('aria-label')||'').trim().slice(0,140)])"
-                            )
-                            more = await page.locator("a, button").evaluate_all("""nodes => nodes.filter(n => /^(load more|show more|visa fler|ladda fler|nästa sida|next page)$/i.test((n.innerText || n.getAttribute('aria-label') || '').trim())).map(n => ({text:(n.innerText||n.getAttribute('aria-label')||'').trim(),href:n.href||null}))""")
                             status = response.status if response else None
                             if status is None or status >= 400:
                                 # Chromium can successfully render an HTTP 403/404
@@ -126,10 +140,12 @@ async def enrich(report, concurrency=4, timeout=11000):
                                 attempts.append({"url":url,"final_url":page.url,
                                                  "http_code":status,
                                                  "status":"browser_http_error",
-                                                 "all_visible_anchor_count":len(fetched),
+                                                 "all_visible_anchor_count":0,
                                                  "event_candidate_count":0})
                             else:
+                                await page.wait_for_timeout(1500)
                                 snapshots, fetched = await capture_page(page)
+                                more=snapshots[0].get("pagination_controls",[]) if snapshots else []
                                 links = discover_links(page.url, fetched)
                                 for lead in links:
                                     leads.setdefault(lead["url"],lead)
@@ -161,6 +177,7 @@ async def enrich(report, concurrency=4, timeout=11000):
         finally:
             await browser.close()
     report["total_discovered_links"] = sum(len(s.get("candidate_links",[])) for s in report["sources"])
+    report["browser_target_count"]=sum(s.get("browser_target_count",0) for s in report["sources"])
     report["browser_enriched_count"] = sum(s.get("browser_status")=="dom_read" for s in report["sources"])
     report["browser_unavailable_count"] = sum(s.get("browser_status")=="unavailable" for s in report["sources"])
     report.setdefault("limitations",[]).append(
@@ -182,6 +199,7 @@ def main():
     print(json.dumps({
         "sources_attempted":report["attempted_count"],
         "browser_dom_loaded_sources":report["browser_enriched_count"],
+        "browser_target_count":report["browser_target_count"],
         "browser_unavailable_sources":report["browser_unavailable_count"],
         "total_unverified_leads":report["total_discovered_links"],
         "editorial_review_count":report["editorially_reviewed_count"]
