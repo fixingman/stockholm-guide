@@ -58,6 +58,16 @@
           "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/reimersholme-hotel/20261224-1641-review.json"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-24T18:16:36Z",
+        "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.",
+        "candidate_urls": [
+          "https://bonnierskonsthall.se/kalender/",
+          "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/20261224T181636-dot-lead.json"
       }
     ],
     "checkpoint_receipts": {
@@ -68,6 +78,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/20261224T181636-dot-lead.json": {
+        "sha256": "4831fb29fb29688eb0740950d932777a37ead60be495e3c25d526ba608ed7a30",
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-24T18:16:36Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -76,6 +94,10 @@
       "reimersholme-hotel": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "bonniers-konsthall": {
+        "count": 1,
+        "last_obstacle": "Unresolved URLs remain"
       }
     },
     "index_checks": {
@@ -92,6 +114,33 @@
         "leads": [],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-24T16:41:26+01:00"
+      },
+      "bonniers-konsthall": {
+        "checked_at": "2026-12-24T18:16:36Z",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://bonnierskonsthall.se/kalender/"
+        ],
+        "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.",
+        "leads": [
+          {
+            "url": "https://bonnierskonsthall.se/kalender/",
+            "finding": "Calendar shows Babytorsdag Jan 7 and Ljushuvet Jan 9, then Jan 10 onward.",
+            "checked_at": "2026-12-24T18:16:36Z"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
+            "finding": "Jan 9 14:00–17:00 Stockholm, Torsgatan 19: Olle Halvars guides children in making illuminated self-portrait sculptures with reused materials after a tour with adults. Recommended age 9+, children/members free, adult 130 SEK, student/pensioner 100 SEK, exhibition admission included, limited places, booking linked. Workshop children-only after tour. Vendor direct retrieval unavailable in this check; no verified live stock.",
+            "checked_at": "2026-12-24T18:16:36Z"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
+          "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
+          "https://bonnierskonsthall.se/kalender/"
+        ],
+        "latest_followup_at": "2026-12-24T18:16:36Z"
       }
     }
   },

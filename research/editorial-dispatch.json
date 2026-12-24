@@ -6,8 +6,8 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-24T15:42:15.083407+00:00",
-  "draft_blob_sha": "5195365ed93415d96cc4eeb2c759c42c164486bd",
+  "generated_at": "2026-12-24T18:17:23.716685+00:00",
+  "draft_blob_sha": "8f544bc3381fe6216394496ebbf951a7efdd2148",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
   "reviewed_count": 1,
@@ -50,68 +50,6 @@
     }
   ],
   "jobs": [
-    {
-      "source_id": "weld",
-      "official_url": "https://www.weld.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.weld.se/",
-      "discovery_urls": [
-        "https://www.weld.se/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": {
-        "bundle_bytes": 2794,
-        "captured_pages": 1,
-        "oldest_observed_at": "2026-12-24T12:36:04.112178+00:00",
-        "note": "Compact captured page set; editorial inspection required. No source or event verified."
-      },
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 0,
-          "NEW": 0,
-          "INCOMPARABLE": 0,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 1
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.weld.se/",
-            "kind": "listing",
-            "observed_at": "2026-12-24T12:36:04.112178+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-24T12-36-04.112178+00-00.json",
-            "raw_record_sha256": "0722ffd993f42ea2a8c0dcd9d9924d3adf8dd6ecf111e0002f05e191dfe7e3c2",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/784a03a70aa34a345c81/2026-12-20T12-05-02.373157+00-00.json",
-              "raw_record_sha256": "aaee6af10f2bdc6557693163d338847a3eb18b193ca56a80173add9a9d4f87f5",
-              "observed_at": "2026-12-20T12:05:02.373157+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          }
-        ],
-        "omitted_pages": 0,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://www.weld.se/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/weld/"
-    },
     {
       "source_id": "fylkingen",
       "official_url": "https://www.fylkingen.se/en/events",
@@ -260,138 +198,43 @@
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/fylkingen/"
     },
     {
-      "source_id": "fotografiska",
-      "official_url": "https://stockholm.fotografiska.com/en/events",
+      "source_id": "weld",
+      "official_url": "https://www.weld.se/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://stockholm.fotografiska.com/en/events",
+      "first_page_url": "https://www.weld.se/",
       "discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
+        "https://www.weld.se/"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
-      "public_evidence_hint": null,
+      "public_evidence_hint": {
+        "bundle_bytes": 2794,
+        "captured_pages": 1,
+        "oldest_observed_at": "2026-12-24T12:36:04.112178+00:00",
+        "note": "Compact captured page set; editorial inspection required. No source or event verified."
+      },
       "page_change_hint": {
         "counts": {
-          "CHANGED": 9,
-          "NEW": 2,
+          "CHANGED": 0,
+          "NEW": 0,
           "INCOMPARABLE": 0,
           "FETCH_FAILED": 0,
-          "UNCHANGED": 0
+          "UNCHANGED": 1
         },
         "untracked_or_stale_pages": 0,
         "pages": [
           {
-            "state": "CHANGED",
-            "url": "https://stockholm.fotografiska.com/en/events",
+            "state": "UNCHANGED",
+            "url": "https://www.weld.se/",
             "kind": "listing",
-            "observed_at": "2026-12-24T12:35:25.072828+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/4e3382efab144d3cc900/2026-12-24T12-35-25.072828+00-00.json",
-            "raw_record_sha256": "bce612cf335abff0e424a037de292cca6dee366d7fe19adc3a6cdc7581f7d220",
+            "observed_at": "2026-12-24T12:36:04.112178+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-24T12-36-04.112178+00-00.json",
+            "raw_record_sha256": "0722ffd993f42ea2a8c0dcd9d9924d3adf8dd6ecf111e0002f05e191dfe7e3c2",
             "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fotografiska/observations/4e3382efab144d3cc900/2026-12-20T19-43-15.643849+00-00.json",
-              "raw_record_sha256": "550fa6939a09d3c6b200cdc11cf74a527cb6c7a914b7a1ad71a26a1aa351257f",
-              "observed_at": "2026-12-20T19:43:15.643849+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://stockholm.fotografiska.com/en/events/youth-guided-tour-are-men-ok"
-            ],
-            "missing_leads": [
-              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://stockholm.fotografiska.com/en/exhibition",
-            "kind": "listing",
-            "observed_at": "2026-12-24T12:35:28.533269+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/ba7f7c8056f7307ddfeb/2026-12-24T12-35-28.533269+00-00.json",
-            "raw_record_sha256": "f4e2152e493ebd8cf3c693a2d6eba98849e1185097a5b5e596fb12bc33c2e6cd",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fotografiska/observations/ba7f7c8056f7307ddfeb/2026-12-20T19-43-19.021174+00-00.json",
-              "raw_record_sha256": "a8fa09a3b6799ac6f27f043079e11cfa6792cb9cc8e5298429ffcb60d45bcf16",
-              "observed_at": "2026-12-20T19:43:19.021174+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://stockholm.fotografiska.com/sv/events",
-            "kind": "listing",
-            "observed_at": "2026-12-24T12:35:31.416594+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/97f2f9d779dd7b3f5dd9/2026-12-24T12-35-31.416594+00-00.json",
-            "raw_record_sha256": "a040a32a7d4287622693f78fa0d470c0b41c27cc8c76c009044dbc5d28a1e440",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fotografiska/observations/97f2f9d779dd7b3f5dd9/2026-12-20T19-43-21.836486+00-00.json",
-              "raw_record_sha256": "0242ec413fcdffbdb8e67f42badc25a1218f0a5002a85d7c7e5437d48fddacd2",
-              "observed_at": "2026-12-20T19:43:21.836486+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://stockholm.fotografiska.com/sv/events/ungdomsvisning-are-men-ok"
-            ],
-            "missing_leads": [
-              "https://stockholm.fotografiska.com/sv/events/art-of-drag-admira-christmas-edition-2"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
-            "kind": "detail",
-            "observed_at": "2026-12-24T12:35:54.849707+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/e33f0a3da914f7dcef11/2026-12-24T12-35-54.849707+00-00.json",
-            "raw_record_sha256": "07ec9bd06a5f9916ce2e28a7b6cd62f3b101435b582b3da0e4a8a8f788ce8811",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fotografiska/observations/e33f0a3da914f7dcef11/2026-12-20T19-43-38.837330+00-00.json",
-              "raw_record_sha256": "7745424dfb2841adb6a29517abd3f91f5c3e5dfcd54d53f56453d7504e63475f",
-              "observed_at": "2026-12-20T19:43:38.837330+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 1,
-            "added_leads": [],
-            "missing_leads": [
-              "https://stockholm.fotografiska.com/en/events/art-of-drag-admira-christmas-edition-2"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://stockholm.fotografiska.com/en/events/my-fotografiska-life",
-            "kind": "detail",
-            "observed_at": "2026-12-24T12:35:51.733289+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/4930b4fb35a77658f877/2026-12-24T12-35-51.733289+00-00.json",
-            "raw_record_sha256": "70c119a7d5a7f3257725c3f546f402eafc8090b56e4b969d0ee866c15f91c35d",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fotografiska/observations/4930b4fb35a77658f877/2026-12-20T19-43-36.213879+00-00.json",
-              "raw_record_sha256": "53195f399e2ee92b7c943a22eed7115af8835ea7675c874ff90a7af1c6af1553",
-              "observed_at": "2026-12-20T19:43:36.213879+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://stockholm.fotografiska.com/en/events/new-years-at-fotografiska-2026",
-            "kind": "detail",
-            "observed_at": "2026-12-24T12:35:40.191679+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/cc89eba920158645f3c8/2026-12-24T12-35-40.191679+00-00.json",
-            "raw_record_sha256": "313becad17f22b4bbdfb7ea8a9fdb9cbf7f28b25836ff2d8d3230f30fa179027",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fotografiska/observations/cc89eba920158645f3c8/2026-12-20T19-43-30.268762+00-00.json",
-              "raw_record_sha256": "2378b9f4bc44066fd9dc19d04e6e46353520e81b255f7a2f4da1dc7e725b5726",
-              "observed_at": "2026-12-20T19:43:30.268762+00:00",
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/784a03a70aa34a345c81/2026-12-20T12-05-02.373157+00-00.json",
+              "raw_record_sha256": "aaee6af10f2bdc6557693163d338847a3eb18b193ca56a80173add9a9d4f87f5",
+              "observed_at": "2026-12-20T12:05:02.373157+00:00",
               "issue_number": "009"
             },
             "added_lead_count": 0,
@@ -400,13 +243,13 @@
             "missing_leads": []
           }
         ],
-        "omitted_pages": 5,
+        "omitted_pages": 0,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
+        "https://www.weld.se/"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
@@ -414,7 +257,66 @@
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/weld/"
+    },
+    {
+      "source_id": "bonniers-konsthall",
+      "official_url": "https://bonnierskonsthall.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
+      "discovery_urls": [
+        "https://bonnierskonsthall.se/",
+        "https://bonnierskonsthall.se/en/calendar/",
+        "https://bonnierskonsthall.se/en/showings/",
+        "https://bonnierskonsthall.se/en/visit-us/",
+        "https://bonnierskonsthall.se/besok-oss/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": "2026-12-24T18:16:36Z",
+      "public_evidence_hint": null,
+      "page_change_hint": null,
+      "event_promotion_hint": null,
+      "prior_event_hints": [
+        {
+          "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+          "title": "Keith Haring / For Maria",
+          "prior_issue": "009",
+          "previous_section": "top3",
+          "historical_checked_at": "2026-12-20T14:05:34.719Z",
+          "event_identity": "bda38f64cb570ec30bd917cafbd25a06cc526b610c048c456a931d0645028312",
+          "historical_event_fact_sha256": "4c50f1e937cda8cda4bb15ace5d231d4f6a4367dde6f79e99be1b2923353f3c4",
+          "verification": "HISTORICAL_HINT_RECHECK_REQUIRED"
+        },
+        {
+          "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+          "title": "Maria Bonnier Dahlin Foundation Grant Recipients 2026",
+          "prior_issue": "009",
+          "previous_section": "calendar_only_events",
+          "historical_checked_at": "2026-12-20T14:05:34.719Z",
+          "event_identity": "29984414ddb9a0d82c3bca1603a427a93ee542f96c8796e75ff8e8da39f85229",
+          "historical_event_fact_sha256": "8961626ce468cb4a363609ba591e16d45015618588ca40127ed292735082e6da",
+          "verification": "HISTORICAL_HINT_RECHECK_REQUIRED"
+        }
+      ],
+      "unexamined_discovery_urls": [
+        "https://bonnierskonsthall.se/",
+        "https://bonnierskonsthall.se/en/calendar/",
+        "https://bonnierskonsthall.se/en/showings/",
+        "https://bonnierskonsthall.se/en/visit-us/",
+        "https://bonnierskonsthall.se/besok-oss/"
+      ],
+      "last_obstacle": "Unresolved URLs remain",
+      "priority_lane": "completion",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The official homepage works through public web retrieval even when automated GitHub browser requests receive HTTP 403. Use the linked official calendar, exhibitions and visit-information pages; inspect individual original event/exhibition pages and holiday exceptions. If the collector is blocked, the editor may use ordinary public web retrieval and the organizer-linked pressroom https://www.mynewsdesk.com/se/bonniers_konsthall for supplemental discovery and exhibition confirmation, not as a substitute for complete public programme/access evidence. Never bypass access restrictions or treat press-only invitations as public events. If the saved evidence shows explicit HTTP 403, do not repeat the same collector request. Use ordinary public web retrieval of the linked English calendar and exhibitions and Swedish visitor-information page https://bonnierskonsthall.se/besok-oss/; challenge pages are not successful retrievals. Check actual holiday access, not only standard hours. Pressroom remains supplemental and respect access restrictions.",
+      "unresolved_count": 3,
+      "remaining_urls": [
+        "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
+        "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
+        "https://bonnierskonsthall.se/kalender/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/"
     }
   ],
   "publication_minimum_met": false,
