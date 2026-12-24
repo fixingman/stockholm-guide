@@ -17,14 +17,83 @@
   "calendar_only_events": [],
   "unavailable": [],
   "research_coverage": {
-    "source_scans": [],
+    "source_scans": [
+      {
+        "source_id": "reimersholme-hotel",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-24T16:41:26+01:00",
+        "checked_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "candidate_urls": [],
+        "finding": "All three configured listings examined. Swedish listing shows December 25 followed by January 22, March 13 and May 29. English and Tickster opened snapshots show December 22 followed by the same January, March and May dates; current search results also show December 25. Neither variant contains a date in December 27–January 9. Lists end after four entries without pagination.",
+        "reviewer": "GPT editorial worker",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://reimersholmehotel.se/evenemang/",
+            "https://reimersholmehotel.se/en/upcoming-events/",
+            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "All three configured listings examined. Swedish listing shows December 25 followed by January 22, March 13 and May 29. English and Tickster opened snapshots show December 22 followed by the same January, March and May dates; current search results also show December 25. Neither variant contains a date in December 27–January 9. Lists end after four entries without pagination."
+        }
+      }
+    ],
     "eligible_verified_events": [],
     "registry_count": 49,
-    "partial_reviews": []
+    "partial_reviews": [
+      {
+        "source_id": "reimersholme-hotel",
+        "checked_at": "2026-12-24T16:41:26+01:00",
+        "finding": "All three configured listings examined. Swedish listing shows December 25 followed by January 22, March 13 and May 29. English and Tickster opened snapshots show December 22 followed by the same January, March and May dates; current search results also show December 25. Neither variant contains a date in December 27–January 9. Lists end after four entries without pagination.",
+        "candidate_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/reimersholme-hotel/20261224-1641-review.json"
+      }
+    ],
+    "checkpoint_receipts": {
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/reimersholme-hotel/20261224-1641-review.json": {
+        "sha256": "210bb9f2a05eaa694d7be4be66e866c412bfd21870e4dceb54ffbe1f8a3d2f96",
+        "source_id": "reimersholme-hotel",
+        "checked_at": "2026-12-24T16:41:26+01:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
+      }
+    }
   },
   "review_progress": {
-    "attempts": {},
-    "index_checks": {}
+    "attempts": {
+      "reimersholme-hotel": {
+        "count": 1,
+        "last_obstacle": ""
+      }
+    },
+    "index_checks": {
+      "reimersholme-hotel": {
+        "checked_at": "2026-12-24T16:41:26+01:00",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "finding": "All three configured listings examined. Swedish listing shows December 25 followed by January 22, March 13 and May 29. English and Tickster opened snapshots show December 22 followed by the same January, March and May dates; current search results also show December 25. Neither variant contains a date in December 27–January 9. Lists end after four entries without pagination.",
+        "leads": [],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-24T16:41:26+01:00"
+      }
+    }
   },
   "draft_notes": [
     "Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks."

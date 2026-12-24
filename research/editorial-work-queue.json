@@ -4,12 +4,11 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "late_recovery": false,
   "active_until": "2026-12-28T00:00:00+01:00",
-  "action": "INITIALIZED",
-  "archive": "issues/archive/issue-009-2026-12-20-to-2027-01-02.json",
+  "action": "RESUME",
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 30,
+    "reviews_to_milestone": 29,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -18,11 +17,11 @@
     "window_end": "2027-01-09",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 0,
-    "fresh_reviewed_count": 0,
+    "reviewed_count": 1,
+    "fresh_reviewed_count": 1,
     "freshness_recheck_ids": [],
     "blocked_count": 0,
-    "pending_count": 43,
+    "pending_count": 42,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -57,26 +56,11 @@
         "reason": "retired"
       }
     ],
-    "reviewed_ids": [],
+    "reviewed_ids": [
+      "reimersholme-hotel"
+    ],
     "blocked_ids": [],
     "next_sources": [
-      {
-        "source_id": "reimersholme-hotel",
-        "research_tier": "core",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
       {
         "source_id": "fylkingen",
         "research_tier": "core",
@@ -721,23 +705,6 @@
     ],
     "research_batch": [
       {
-        "source_id": "reimersholme-hotel",
-        "research_tier": "core",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "fylkingen",
         "research_tier": "core",
         "official_calendar_url": "https://www.fylkingen.se/en/events",
@@ -811,27 +778,28 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kulturhuset.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       }
     ],
     "research_waves": [
       [
-        {
-          "source_id": "reimersholme-hotel",
-          "research_tier": "core",
-          "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-          "discovery_urls": [
-            "https://reimersholmehotel.se/evenemang/",
-            "https://reimersholmehotel.se/en/upcoming-events/",
-            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/reimersholme-hotel.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
         {
           "source_id": "fylkingen",
           "research_tier": "core",
@@ -906,9 +874,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -926,7 +892,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "accelerator",
           "research_tier": "core",
@@ -1005,9 +973,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "visit-stockholm",
           "research_tier": "core",
@@ -1022,7 +988,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "index",
           "research_tier": "core",
@@ -1097,9 +1065,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
@@ -1114,7 +1080,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "slakthusguiden",
           "research_tier": "core",
@@ -1193,9 +1161,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "bio-fagel-bla",
           "research_tier": "core",
@@ -1210,7 +1176,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "the-well-zone",
           "research_tier": "core",
@@ -1285,9 +1253,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "cyklopen",
           "research_tier": "core",
@@ -1302,7 +1268,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "ronnells-antikvariat",
           "research_tier": "core",
@@ -1377,9 +1345,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "cinemateket-stockholm",
           "research_tier": "core",
@@ -1394,7 +1360,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -1469,9 +1437,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "opi-lab",
           "research_tier": "fallback",
@@ -1489,10 +1455,9 @@
         }
       ]
     ],
-    "actionable_count": 43,
+    "actionable_count": 42,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
-      "reimersholme-hotel",
       "fylkingen",
       "fotografiska",
       "mdt",
@@ -1538,23 +1503,6 @@
     ],
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
-      {
-        "source_id": "reimersholme-hotel",
-        "research_tier": "core",
-        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
-        "discovery_urls": [
-          "https://reimersholmehotel.se/evenemang/",
-          "https://reimersholmehotel.se/en/upcoming-events/",
-          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/reimersholme-hotel.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
       {
         "source_id": "fylkingen",
         "research_tier": "core",
@@ -2200,17 +2148,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "f347438a8555802a3946c8ad283a3f25ebd7b5ec52861bb2e1b3561b79dd68e8",
+  "draft_sha256": "cb6e57b4fe42ed3f2325693e83b438e89c0dd6428c5ea908e68aded1ab3b4e42",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-24T12:32:49.104556+00:00",
+  "generated_at": "2026-12-24T15:42:15.083407+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/reimersholme-hotel/20261224-1641-review.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-24T12:32:49.104556+00:00",
+  "closure_since": "2026-12-24T15:42:15.083407+00:00",
   "stalled": false
 }
