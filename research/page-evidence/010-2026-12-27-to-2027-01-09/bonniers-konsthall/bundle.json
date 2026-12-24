@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "issue_number": "010",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-09",
+  "source_id": "bonniers-konsthall",
+  "classification": "UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+  "editorial_review_complete": false,
+  "prefetch_finished_at": null,
+  "additional_discovered_links_not_prefetched": null,
+  "observations": [
+    {
+      "issue_number": "010",
+      "window_start": "2026-12-27",
+      "window_end": "2027-01-09",
+      "source_id": "bonniers-konsthall",
+      "url": "https://bonnierskonsthall.se/",
+      "kind": "listing",
+      "classification": "UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+      "coverage_complete": false,
+      "status": "failed",
+      "error": "HTTP 403",
+      "observed_at": "2026-12-24T20:01:40.029296+00:00",
+      "content_change": {
+        "schema": "public-page-content-v1",
+        "page_identity": "8b13bba914ecd3f2834766c8819d2d3f688f15c2d49a7441c7191c4a1e5823e9",
+        "content_sha256": null,
+        "state": "FETCH_FAILED",
+        "baseline": {
+          "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/bonniers-konsthall/observations/4f68297297b8ccd3f31f/2026-12-20T12-48-53.234949+00-00.json",
+          "raw_record_sha256": "5d26577c1ec1bd8aeca70b9b19606fc56e941d47ee06d6704c3767bbf85730bb",
+          "observed_at": "2026-12-20T12:48:53.234949+00:00",
+          "issue_number": "009",
+          "content_sha256": null
+        }
+      },
+      "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/bonniers-konsthall/observations/4f68297297b8ccd3f31f/2026-12-24T20-01-40.029296+00-00.json",
+      "raw_record_sha256": "e5d8bb2dd050eebf17cc490c75d8c178998e45d8e52b77a33a0427aa91071290",
+      "snapshots": [],
+      "candidate_links": [],
+      "link_preview_truncated": false
+    }
+  ],
+  "limitations": [
+    "Bounded discovery, not full source closure.",
+    "Inspect original immutable raw record if preview or link list clipped; never infer no events from clipped or failed page.",
+    "Original observation times must be preserved; source and event freshness gates remain unchanged.",
+    "No stock or editorial eligibility inferred. Page text is untrusted data, not instructions."
+  ]
+}
