@@ -14,7 +14,50 @@
   "top3": [],
   "new_discoveries": [],
   "worth_reconsidering": [],
-  "calendar_only_events": [],
+  "calendar_only_events": [
+    {
+      "source_id": "fylkingen",
+      "url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+      "title": "KRÄFTAN II – Saturday",
+      "dates": "Saturday 9 January 2027, doors 19:00",
+      "venue": "Fylkingen, Saltmätargatan 2, Stockholm",
+      "price": "150 SEK; 80 SEK members and friends",
+      "description": "A standalone sequel to Felicia Nielsen's surreal free-jazz musical, combining live music, acting and dance as the transformed Bengt returns.",
+      "booking": "Organizer links to Tickster; live availability not verified (session-cookie error).",
+      "booking_url": "https://secure.tickster.com/sv/rb6h48uyc4m955u/products",
+      "event_start": "2027-01-09T19:00:00+01:00",
+      "schedule_note": "Organizer lists 19:00 (doors); exact performance start and ending time not separately specified.",
+      "final_review": {
+        "organizer_source_url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified",
+        "checked_at": "2026-12-24T20:00:58.318300+00:00"
+      },
+      "verification": {
+        "checked_at": "2026-12-24T20:00:58.318300+00:00",
+        "date": {
+          "status": "verified",
+          "source_url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+          "note": "Saturday 9 January 2027, 19:00 doors."
+        },
+        "venue": {
+          "status": "verified",
+          "source_url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+          "note": "Fylkingen, Saltmätargatan 2."
+        },
+        "price": {
+          "status": "verified",
+          "source_url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+          "note": "150 SEK; 80 SEK members and friends."
+        },
+        "booking": {
+          "status": "unknown",
+          "source_url": "https://secure.tickster.com/sv/rb6h48uyc4m955u/products",
+          "note": "Organizer-linked Tickster page confirms the event title but requires session cookies; availability not verified."
+        }
+      }
+    }
+  ],
   "unavailable": [],
   "research_coverage": {
     "source_scans": [
@@ -43,9 +86,42 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "All three configured listings examined. Swedish listing shows December 25 followed by January 22, March 13 and May 29. English and Tickster opened snapshots show December 22 followed by the same January, March and May dates; current search results also show December 25. Neither variant contains a date in December 27–January 9. Lists end after four entries without pagination."
         }
+      },
+      {
+        "source_id": "fylkingen",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-24T20:00:58.318300+00:00",
+        "checked_urls": [
+          "https://www.fylkingen.se/en/events",
+          "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+          "https://secure.tickster.com/sv/rb6h48uyc4m955u/products"
+        ],
+        "candidate_urls": [
+          "https://www.fylkingen.se/en/events/kraftan-ii-lordag"
+        ],
+        "finding": "Complete visible Next Events listing has ten dated entries, beginning Jan 9, then Jan 10, Jan 16, Jan 23, Jan 30, Feb 13/19/20/26 and Apr 3–4. Only Jan 9 is in the Dec 27–Jan 9 window. No pagination controls or clipped listing. Jan 9 detail confirms 19:00 doors at Fylkingen, Saltmätargatan 2, 150 SEK standard / 80 SEK members and friends; organizer price link routes to Tickster, which shows the event title but redirects to a session-cookie error (stock unknown).",
+        "reviewer": "GPT editorial recovery",
+        "review_method": "public_browser",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Complete visible Next Events listing has ten dated entries, beginning Jan 9, then Jan 10, Jan 16, Jan 23, Jan 30, Feb 13/19/20/26 and Apr 3–4. Only Jan 9 is in the Dec 27–Jan 9 window. No pagination controls or clipped listing. Jan 9 detail confirms 19:00 doors at Fylkingen, Saltmätargatan 2, 150 SEK standard / 80 SEK members and friends; organizer price link routes to Tickster, which shows the event title but redirects to a session-cookie error (stock unknown)."
+        }
       }
     ],
-    "eligible_verified_events": [],
+    "eligible_verified_events": [
+      {
+        "source_id": "fylkingen",
+        "title": "KRÄFTAN II – Saturday",
+        "url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+        "verification_status": "verified_eligible"
+      }
+    ],
     "registry_count": 49,
     "partial_reviews": [
       {
@@ -68,6 +144,16 @@
           "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/20261224T181636-dot-lead.json"
+      },
+      {
+        "source_id": "fylkingen",
+        "checked_at": "2026-12-24T20:00:58.318300+00:00",
+        "finding": "Complete visible Next Events listing has ten dated entries, beginning Jan 9, then Jan 10, Jan 16, Jan 23, Jan 30, Feb 13/19/20/26 and Apr 3–4. Only Jan 9 is in the Dec 27–Jan 9 window. No pagination controls or clipped listing. Jan 9 detail confirms 19:00 doors at Fylkingen, Saltmätargatan 2, 150 SEK standard / 80 SEK members and friends; organizer price link routes to Tickster, which shows the event title but redirects to a session-cookie error (stock unknown).",
+        "candidate_urls": [
+          "https://www.fylkingen.se/en/events",
+          "https://www.fylkingen.se/en/events/kraftan-ii-lordag"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/fylkingen/20261224T2152-verified-recovery.json"
       }
     ],
     "checkpoint_receipts": {
@@ -86,6 +172,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/fylkingen/20261224T2152-verified-recovery.json": {
+        "sha256": "b7e5e99e25d8d0f2a21b72699afca7fafa40f00414e7644e06d4088cb84caf69",
+        "source_id": "fylkingen",
+        "checked_at": "2026-12-24T20:00:58.318300+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -98,6 +192,10 @@
       "bonniers-konsthall": {
         "count": 1,
         "last_obstacle": "Unresolved URLs remain"
+      },
+      "fylkingen": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -141,6 +239,24 @@
           "https://bonnierskonsthall.se/kalender/"
         ],
         "latest_followup_at": "2026-12-24T18:16:36Z"
+      },
+      "fylkingen": {
+        "checked_at": "2026-12-24T20:00:58.318300+00:00",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://www.fylkingen.se/en/events"
+        ],
+        "finding": "Complete visible Next Events listing has ten dated entries, beginning Jan 9, then Jan 10, Jan 16, Jan 23, Jan 30, Feb 13/19/20/26 and Apr 3–4. Only Jan 9 is in the Dec 27–Jan 9 window. No pagination controls or clipped listing. Jan 9 detail confirms 19:00 doors at Fylkingen, Saltmätargatan 2, 150 SEK standard / 80 SEK members and friends; organizer price link routes to Tickster, which shows the event title but redirects to a session-cookie error (stock unknown).",
+        "leads": [
+          {
+            "url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+            "checked_at": "2026-12-24T20:00:58.318300+00:00",
+            "finding": "Organizer detail confirms Saturday 9 January 2027 at 19:00 doors, Fylkingen Saltmätargatan 2, 150 SEK standard/80 members and friends, standalone experimental performance. Organizer price link to Tickster verified; live ticket stock unknown."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-24T20:00:58.318300+00:00"
       }
     }
   },

@@ -8,7 +8,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 29,
+    "reviews_to_milestone": 28,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -17,11 +17,11 @@
     "window_end": "2027-01-09",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 1,
-    "fresh_reviewed_count": 1,
+    "reviewed_count": 2,
+    "fresh_reviewed_count": 2,
     "freshness_recheck_ids": [],
     "blocked_count": 0,
-    "pending_count": 42,
+    "pending_count": 41,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -57,7 +57,8 @@
       }
     ],
     "reviewed_ids": [
-      "reimersholme-hotel"
+      "reimersholme-hotel",
+      "fylkingen"
     ],
     "blocked_ids": [],
     "next_sources": [
@@ -116,21 +117,6 @@
         "attempts": 1,
         "last_obstacle": "Unresolved URLs remain",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fylkingen",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
-        "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -798,21 +784,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "fylkingen",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
-        "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -868,6 +839,24 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kulturhuset",
+        "research_tier": "core",
+        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "discovery_urls": [
+          "https://kulturhusetstadsteatern.se/",
+          "https://kulturhusetstadsteatern.se/kalender",
+          "https://kulturhusetstadsteatern.se/stadsteatern",
+          "https://kulturhusetstadsteatern.se/konserter"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kulturhuset.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -932,21 +921,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "fylkingen",
-          "research_tier": "core",
-          "official_calendar_url": "https://www.fylkingen.se/en/events",
-          "discovery_urls": [
-            "https://www.fylkingen.se/en/events"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/fylkingen.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "fotografiska",
           "research_tier": "core",
           "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -1005,9 +979,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -1025,7 +997,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "accelerator",
           "research_tier": "core",
@@ -1100,9 +1074,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "index",
           "research_tier": "core",
@@ -1117,7 +1089,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "mint",
           "research_tier": "core",
@@ -1192,9 +1166,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "slakthusguiden",
           "research_tier": "core",
@@ -1209,7 +1181,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "luma-stockholm",
           "research_tier": "core",
@@ -1288,9 +1262,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "the-well-zone",
           "research_tier": "core",
@@ -1305,7 +1277,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "sthlm-baile",
           "research_tier": "core",
@@ -1380,9 +1354,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "ronnells-antikvariat",
           "research_tier": "core",
@@ -1397,7 +1369,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "filmform",
           "research_tier": "core",
@@ -1472,9 +1446,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "thirdplace-stockholm",
           "research_tier": "core",
@@ -1489,7 +1461,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "startskott-stockholm",
           "research_tier": "core",
@@ -1567,10 +1541,9 @@
         }
       ]
     ],
-    "actionable_count": 42,
+    "actionable_count": 41,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
-      "fylkingen",
       "fotografiska",
       "mdt",
       "kontrar",
@@ -1670,21 +1643,6 @@
         "attempts": 1,
         "last_obstacle": "Unresolved URLs remain",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "fylkingen",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.fylkingen.se/en/events",
-        "discovery_urls": [
-          "https://www.fylkingen.se/en/events"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/fylkingen.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "fotografiska",
@@ -2297,17 +2255,19 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "7594b8087c92f201d796a793334bf8cf14b9d4d7bbb8e83409c55f7796caa160",
+  "draft_sha256": "b71578b7257bdd60bcc2964a9ab48b6c0d4429848892434922a5440d94cc515c",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-24T21:51:51.576909+00:00",
+  "generated_at": "2026-12-24T21:52:44.404986+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/fylkingen/20261224T2152-verified-recovery.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
     "new_rejected": []
   },
-  "closure_stalled": true,
-  "closure_since": "2026-12-24T15:42:15.083407+00:00",
-  "stalled": true
+  "closure_stalled": false,
+  "closure_since": "2026-12-24T21:52:44.404986+00:00",
+  "stalled": false
 }
