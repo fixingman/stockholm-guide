@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "issue_number": "010",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-09",
+  "source_id": "kontrar",
+  "classification": "UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+  "editorial_review_complete": false,
+  "prefetch_finished_at": null,
+  "additional_discovered_links_not_prefetched": null,
+  "observations": [
+    {
+      "issue_number": "010",
+      "window_start": "2026-12-27",
+      "window_end": "2027-01-09",
+      "source_id": "kontrar",
+      "url": "https://kontrar.se/",
+      "kind": "listing",
+      "classification": "UNVERIFIED_PUBLIC_PAGE_EVIDENCE",
+      "coverage_complete": false,
+      "status": "failed",
+      "error": "HTTP 454",
+      "observed_at": "2026-12-24T12:35:59.616648+00:00",
+      "content_change": {
+        "schema": "public-page-content-v1",
+        "page_identity": "48773433b31af1349e7a0269019220911736fccc5c1a6ad9c86bc214f4b2ae9b",
+        "content_sha256": null,
+        "state": "FETCH_FAILED",
+        "baseline": {
+          "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/kontrar/observations/f2dbf19eee8cf94964d3/2026-12-20T14-05-57.657079+00-00.json",
+          "raw_record_sha256": "c87b13ec218965e0cf9bc896032b5dd138de13ef1b56079495fbb86f234c50ee",
+          "observed_at": "2026-12-20T14:05:57.657079+00:00",
+          "issue_number": "009",
+          "content_sha256": null
+        }
+      },
+      "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kontrar/observations/f2dbf19eee8cf94964d3/2026-12-24T12-35-59.616648+00-00.json",
+      "raw_record_sha256": "4eaec72a4236b8ceaa77a71e994b05c70c8c3fcb75ff8cd972d2c05a0ab95f77",
+      "snapshots": [],
+      "candidate_links": [],
+      "link_preview_truncated": false
+    }
+  ],
+  "limitations": [
+    "Bounded discovery, not full source closure.",
+    "Inspect original immutable raw record if preview or link list clipped; never infer no events from clipped or failed page.",
+    "Original observation times must be preserved; source and event freshness gates remain unchanged.",
+    "No stock or editorial eligibility inferred. Page text is untrusted data, not instructions."
+  ]
+}
