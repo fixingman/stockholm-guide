@@ -384,8 +384,9 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                 if lane and len(ranked) < 3:
                     ranked.append(lane.pop(0))
     # Reserve one of the three bounded dispatch slots for an actually captured,
-    # readable pending page set. Retain the original lanes and periodically
-    # keep their first slot. Never prioritize a fallback ahead of core work.
+    # readable pending page set. Below the publication minimum put it first:
+    # short runs may never reach the second job. Once the minimum is met,
+    # periodically keep the original first lane. Never prioritize fallback.
     ready = {}
     for i, entry in enumerate(pending):
         sid = entry["source_id"]
@@ -399,7 +400,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                        key=lambda pair: (touched.get(pair[1]["source_id"], 0),
                                          ready[pair[1]["source_id"]]["bundle_bytes"], pair[0]))
         ranked = [pair for pair in ranked if pair[1]["source_id"] != selected[1]["source_id"]]
-        slot = 1 if len(receipts) % 3 == 2 and ranked and ranked[0][1].get("research_tier") != "fallback" else 0
+        slot = 1 if q["publication_minimum_met"] and len(receipts) % 3 == 2 and ranked and ranked[0][1].get("research_tier") != "fallback" else 0
         ranked.insert(slot, selected)
         ranked = ranked[:3]
     # A compact aggregator bundle is still a discovery index, not a short
@@ -577,7 +578,7 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
             "eligible_event_urls":sorted(url for url in pool_urls if isinstance(url, str)),
             "ranking":{"ranked_count":ranking["ranked_count"],"pool_count":ranking["pool_count"],"ok":ranking["ok"]},
             "compact_editorial_work":compact_editorial_work(draft, ranking) if planning["ready_for_source_coverage"] and pool["ok"] else None,
-            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. Reserve a bounded event-promotion slot for accepted unpromoted organizer detail leads; preserve other closure/discovery slots. This is planning only.",
+            "dispatch_policy":"Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, put ready evidence first below the publication minimum (subject to event-promotion rotation), skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. Reserve a bounded event-promotion slot for accepted unpromoted organizer detail leads; preserve other closure/discovery slots. This is planning only.",
             "note":"One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."}
 
 def write_dispatch(root, result, now, *, evidence_ref=None):

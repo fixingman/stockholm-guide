@@ -216,7 +216,16 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(d["reviewed_count"],0)
         self.assertEqual(d["pending_count"],5)
         draft["research_coverage"]["checkpoint_receipts"]={"one":{"source_id":"c"},"two":{"source_id":"c"}}
-        self.assertEqual([x["source_id"] for x in dispatch()["jobs"]],["a","e","b"])
+        self.assertEqual([x["source_id"] for x in dispatch()["jobs"]],["e","a","b"])
+        # Two receipts are not two closures: below the minimum, put ready
+        # evidence first even on the ordinary rotation turn. Once the
+        # publication threshold is actually met, the ordinary lane can lead.
+        q=plan(draft,registry,now=now)
+        q["publication_minimum_met"]=True
+        rotated=make_dispatch({"queue":q,"action":"RESUME","planned_publication":"2026-12-20T09:00:00+01:00"},draft,json.dumps(draft).encode(),{},registry,now,evidence_bundles={"e":(bundle,1200)})
+        self.assertEqual([x["source_id"] for x in rotated["jobs"]],["a","e","b"])
+        self.assertEqual(rotated["reviewed_count"],0)
+        self.assertEqual(rotated["pending_count"],5)
         q=plan(draft,registry,now=now)
         entry=next(x for x in q["pending_sources"] if x["source_id"]=="e")
         for changed in (dict(bundle,window_end="2027-01-03"),dict(bundle,additional_discovered_links_not_prefetched=1),
