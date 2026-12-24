@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "purpose": "Rolling audit cursor, not a second historical log. Replace prior snapshot; append only verified new repairs or issue outcomes to ISSUE_008_RELIABILITY.md. Never use as release authorization.",
-  "verified_at": "2026-12-20T23:58:35.359Z",
-  "issue": "009",
-  "window_start": "2026-12-20",
-  "window_end": "2027-01-02",
-  "reviewed": 18,
+  "verified_at": "2026-12-24T21:53:19Z",
+  "issue": "010",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-09",
+  "reviewed": 2,
   "registered": 43,
-  "eligible_ranked": 11,
-  "eligible_total": 11,
-  "published_issue": "008",
-  "release_outcome": "late production candidate sealed; owner test verified; subscriber authorization pending",
-  "scope_next_issue": "009 (late recovery)",
-  "editor_run_cursor": "e44659d6-76ac-8323-8a7d-d6b6ddf5fb8f",
-  "dispatch_blob": "896c18af7d8cf93ff0288225f0f4287f386592ed",
+  "eligible_ranked": 0,
+  "eligible_total": 1,
+  "published_issue": "009",
+  "release_outcome": "Issue 010 research in progress; 009 remains published",
+  "scope_next_issue": "010",
+  "editor_run_cursor": "b76884e1-884c-832f-9f7d-554e4c3153cc",
+  "dispatch_blob": "6d27ac9e5f354b734a66e7c8afa3f5c01f81b30b",
   "repair": {
-    "id": "weekly-late-recovery-60",
-    "merge": "ba45776a2f1d2a068fa407b2f87c8aa07713282f",
-    "status": "merged, successful 009 interactive late recovery; unattended acceptance pending",
-    "acceptance": "Weekly test must be delivered and privately verified; no silent skip after Sunday deadline. Check actual stage and recovery without re-sending."
+    "id": "ready-first-before-minimum",
+    "commit": "8c880bbc8576fa5808826c0e29b9478c8a901711",
+    "status": "main deployed, 58 local tests passed, hosted lifecycle 51673304666 success; manual recovery accepted, unattended acceptance pending",
+    "acceptance": "Measure next actual scheduled editor run against 2/43 and 1 eligible event; require new accepted evidence/closure; distinguish manual from scheduled output. Preserve one bounded serial recovery if still stalled."
   },
   "weekly_budget": {
     "previous_editor": 68,
@@ -30,5 +30,19 @@
     "extra_editor_recoveries_max_per_issue": 1,
     "note": "Monday recovery retained at owner request; 30 scheduled AI wakes/week versus 100 original. No additional task. Count, not measured token spending."
   },
-  "last_recovery": null
+  "last_recovery": null,
+  "prior_repair": {
+    "id": "weekly-late-recovery-60",
+    "merge": "ba45776a2f1d2a068fa407b2f87c8aa07713282f",
+    "status": "merged, successful 009 interactive late recovery; unattended acceptance pending",
+    "acceptance": "Weekly test must be delivered and privately verified; no silent skip after Sunday deadline. Check actual stage and recovery without re-sending."
+  },
+  "interval": {
+    "scheduled_editor_wakes_thursday": 5,
+    "pre_intervention_reviewed": 1,
+    "pre_intervention_eligible": 0,
+    "manual_added_reviews": 1,
+    "manual_added_eligible": 1,
+    "manual_packet_commit": "8788023c3f7fdf3c44a842ebc2fb23a629f97138"
+  }
 }
