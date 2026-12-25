@@ -257,6 +257,25 @@
           "note": "Ordinary gallery access; no requirement stated, no live capacity claim."
         }
       }
+    },
+    {
+      "source_id": "fotografiska",
+      "url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
+      "title": "Hilma af Klint – The Temple",
+      "dates": "22 December–7 January, bookable 10:00–19:00",
+      "venue": "Fotografiska, Stadsgårdshamnen 22",
+      "price": "Included in museum admission",
+      "description": "A twelve-minute VR interpretation of Hilma af Klint’s unrealized temple, featuring 193 works.",
+      "booking": "Pre-book admission and a VR time slot through the organizer page; drop-in subject to availability.",
+      "calendar_mode": "multi_day",
+      "visit_start": "2026-12-22",
+      "visit_end": "2027-01-07",
+      "final_review": {
+        "organizer_source_url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
+        "checked_at": "2026-12-25T19:44:27+01:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
     }
   ],
   "unavailable": [],
@@ -408,6 +427,12 @@
         "title": "Maria Bonnier Dahlin Foundation Grant Recipients 2026",
         "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "fotografiska",
+        "title": "Hilma af Klint – The Temple",
+        "url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -484,6 +509,19 @@
           "https://bonnierskonsthall.se/jullov/"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/20261225-0808-complete-publication-review.json"
+      },
+      {
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-25T19:44:27+01:00",
+        "finding": "Official Swedish calendar lists New Year and January 5 photography workshop; homepage lists five current exhibitions. Holiday program confirms museum opening and additional guided activities.",
+        "candidate_urls": [
+          "https://stockholm.fotografiska.com/sv/events",
+          "https://stockholm.fotografiska.com/sv",
+          "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+          "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
+          "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/20261225-194427-holiday.json"
       }
     ],
     "checkpoint_receipts": {
@@ -534,6 +572,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/20261225-194427-holiday.json": {
+        "sha256": "5cd7b0d9e95a923d585ce386eb3be7fbc5d8b3a7062e8c0a1238b858a75d42cf",
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-25T19:44:27+01:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -554,6 +600,10 @@
       "kontrar": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "fotografiska": {
+        "count": 1,
+        "last_obstacle": "Exact exhibition detail URLs and workshop detail remain to be reviewed; live ticket stock unverified."
       }
     },
     "index_checks": {
@@ -695,6 +745,38 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-25T07:07:10Z"
+      },
+      "fotografiska": {
+        "checked_at": "2026-12-25T19:44:27+01:00",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://stockholm.fotografiska.com/sv/events",
+          "https://stockholm.fotografiska.com/sv"
+        ],
+        "finding": "Official Swedish calendar lists New Year and January 5 photography workshop; homepage lists five current exhibitions. Holiday program confirms museum opening and additional guided activities.",
+        "leads": [
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "finding": "Holiday program confirms daily opening 10–23 except Christmas Eve, five exhibitions and holiday activities.",
+            "checked_at": "2026-12-25T19:44:27+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
+            "finding": "Official VR event: December 22–January 7, slots 10–19, included in admission, advance booking advised, age 7+.",
+            "checked_at": "2026-12-25T19:44:27+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+            "finding": "December 31 late party 22–02, advance purchase only, 18+, lunch and dinner sold out.",
+            "checked_at": "2026-12-25T19:44:27+01:00"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://stockholm.fotografiska.com/sv/events",
+          "https://stockholm.fotografiska.com/sv"
+        ],
+        "latest_followup_at": "2026-12-25T19:44:27+01:00"
       }
     }
   },

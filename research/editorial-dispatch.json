@@ -6,8 +6,8 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-25T12:18:53.903337+00:00",
-  "draft_blob_sha": "01c07a2ee41858416e60ddf44e197469228bf2cb",
+  "generated_at": "2026-12-25T18:45:16.498617+00:00",
+  "draft_blob_sha": "58e33345c47aeef5197a4d9cb1d2df6a932a160a",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
   "reviewed_count": 4,
@@ -51,16 +51,160 @@
   ],
   "jobs": [
     {
+      "source_id": "fargfabriken",
+      "official_url": "https://fargfabriken.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://fargfabriken.se/",
+      "discovery_urls": [
+        "https://fargfabriken.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": {
+        "bundle_bytes": 33330,
+        "captured_pages": 6,
+        "oldest_observed_at": "2026-12-25T12:23:04.104000+00:00",
+        "note": "Compact captured page set; editorial inspection required. No source or event verified."
+      },
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 4,
+          "NEW": 2,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 0
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "CHANGED",
+            "url": "https://fargfabriken.se/",
+            "kind": "listing",
+            "observed_at": "2026-12-25T12:23:04.104000+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fargfabriken/observations/2aa768426c516b1cab2c/2026-12-25T12-23-04.104000+00-00.json",
+            "raw_record_sha256": "bd0968471b46ffe0a930431c279cb97c5ca452c4aed1413e5f3a986087763395",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fargfabriken/observations/2aa768426c516b1cab2c/2026-12-17T17-46-56.717992+00-00.json",
+              "raw_record_sha256": "d0335c519a4245044c8e30181d37cc35c8a4c3ce1848a075a10d6867b8c92880",
+              "observed_at": "2026-12-17T17:46:56.717992+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 2,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://fargfabriken.se/sv/pa-gang/internationellt-oppningsprogram/",
+              "https://fargfabriken.se/sv/pa-gang/konstnarssamtal-3/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://fargfabriken.se/sv/besok/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T12:23:07.317115+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fargfabriken/observations/2b8c44f3e9563c8023d6/2026-12-25T12-23-07.317115+00-00.json",
+            "raw_record_sha256": "0ba13dd61c56c82854149304343be80c3adbcc960e80e02a454778d64153d1d4",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fargfabriken/observations/2b8c44f3e9563c8023d6/2026-12-17T17-47-00.807396+00-00.json",
+              "raw_record_sha256": "610f5890a87b4cbce261d37d256026d75b7c2d6ee6f219ed1aa51de0281411c9",
+              "observed_at": "2026-12-17T17:47:00.807396+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://fargfabriken.se/sv/lokal/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T12:23:11.139276+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fargfabriken/observations/38cbb659b5aac6f5bc36/2026-12-25T12-23-11.139276+00-00.json",
+            "raw_record_sha256": "9342e94afbf8c797e2905396fedf97ebb7bf0e0f434651d4105177860cf46471",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fargfabriken/observations/38cbb659b5aac6f5bc36/2026-12-17T17-47-08.214678+00-00.json",
+              "raw_record_sha256": "400e78bf94203f810f9fbea7abcf49f20a23ad07f556e6ee86b87ad1a076409d",
+              "observed_at": "2026-12-17T17:47:08.214678+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://fargfabrikenevenemang.se/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T12:23:23.536278+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fargfabriken/observations/f86b7c54d1437bc73526/2026-12-25T12-23-23.536278+00-00.json",
+            "raw_record_sha256": "222c32dda6955c053b313b3172b31f5651db376dda183dcb842fbff2eb676fa8",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/fargfabriken/observations/f86b7c54d1437bc73526/2026-12-17T17-47-12.171645+00-00.json",
+              "raw_record_sha256": "eae75fabe9e513256e19efe9753cfa12e0972bc67e344bfa3d871cb40303744c",
+              "observed_at": "2026-12-17T17:47:12.171645+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 2,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://fargfabriken.se/sv/pa-gang/internationellt-oppningsprogram/",
+              "https://fargfabriken.se/sv/projekt/arkitekturtriennalen2024/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "NEW",
+            "url": "https://fargfabriken.se/sv/pa-gang/internationellt-oppningsprogram/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T12:23:19.448401+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fargfabriken/observations/122786a79bb58ea4009c/2026-12-25T12-23-19.448401+00-00.json",
+            "raw_record_sha256": "3dd58a101b6f57977c74ca5dffdebd94f7dfd64ff7993c9639021116e3fce09f"
+          },
+          {
+            "state": "NEW",
+            "url": "https://fargfabriken.se/sv/pa-gang/konstnarssamtal-3/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T12:23:15.306307+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fargfabriken/observations/c3f291baad76bcd2dafb/2026-12-25T12-23-15.306307+00-00.json",
+            "raw_record_sha256": "18959be91b008076c48db638de390529ae856d931d074c04618fac46c7f899cc"
+          }
+        ],
+        "omitted_pages": 0,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
+      "event_promotion_hint": null,
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [
+        "https://fargfabriken.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Preserve Färgfabriken as a recurring source. Scan exhibitions, installations, talks and programmed special events every week in addition to the wider aggregator pass; verify dates and booking on original Färgfabriken pages.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/fargfabriken/"
+    },
+    {
       "source_id": "fotografiska",
       "official_url": "https://stockholm.fotografiska.com/en/events",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://stockholm.fotografiska.com/en/events",
+      "first_page_url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
       "discovery_urls": [
         "https://stockholm.fotografiska.com/en/events"
       ],
-      "saved_lead": null,
-      "saved_checked_at": null,
+      "saved_lead": {
+        "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+        "finding": "Holiday program confirms daily opening 10–23 except Christmas Eve, five exhibitions and holiday activities.",
+        "checked_at": "2026-12-25T19:44:27+01:00"
+      },
+      "saved_checked_at": "2026-12-25T19:44:27+01:00",
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
@@ -76,31 +220,33 @@
             "state": "CHANGED",
             "url": "https://stockholm.fotografiska.com/en/events",
             "kind": "listing",
-            "observed_at": "2026-12-24T20:01:57.095404+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/4e3382efab144d3cc900/2026-12-24T20-01-57.095404+00-00.json",
-            "raw_record_sha256": "0be060b8e588c7fb9acab3ae02743dd02f29345b952e62027c61bd6156753141",
+            "observed_at": "2026-12-25T12:19:37.816412+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/4e3382efab144d3cc900/2026-12-25T12-19-37.816412+00-00.json",
+            "raw_record_sha256": "88cf1f854804772f60c7f023772a2f96ab380e4b1e53019cf9f1b6504f2bca3a",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/4e3382efab144d3cc900/2026-12-24T12-35-25.072828+00-00.json",
-              "raw_record_sha256": "bce612cf335abff0e424a037de292cca6dee366d7fe19adc3a6cdc7581f7d220",
-              "observed_at": "2026-12-24T12:35:25.072828+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/4e3382efab144d3cc900/2026-12-24T20-01-57.095404+00-00.json",
+              "raw_record_sha256": "0be060b8e588c7fb9acab3ae02743dd02f29345b952e62027c61bd6156753141",
+              "observed_at": "2026-12-24T20:01:57.095404+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
-            "missing_lead_count": 0,
+            "missing_lead_count": 1,
             "added_leads": [],
-            "missing_leads": []
+            "missing_leads": [
+              "https://stockholm.fotografiska.com/sv/events"
+            ]
           },
           {
             "state": "CHANGED",
             "url": "https://stockholm.fotografiska.com/en/exhibition",
             "kind": "listing",
-            "observed_at": "2026-12-24T20:02:00.220498+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/ba7f7c8056f7307ddfeb/2026-12-24T20-02-00.220498+00-00.json",
-            "raw_record_sha256": "7a502021946661f2c32145a9092a3c57654710b6f33d00bddcff8e05f2571e64",
+            "observed_at": "2026-12-25T12:19:41.399931+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/ba7f7c8056f7307ddfeb/2026-12-25T12-19-41.399931+00-00.json",
+            "raw_record_sha256": "5b3f2044d9a01280bffbee75baba93d352bc8bf647ed2e768bd49ea8da3ef919",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/ba7f7c8056f7307ddfeb/2026-12-24T12-35-28.533269+00-00.json",
-              "raw_record_sha256": "f4e2152e493ebd8cf3c693a2d6eba98849e1185097a5b5e596fb12bc33c2e6cd",
-              "observed_at": "2026-12-24T12:35:28.533269+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/ba7f7c8056f7307ddfeb/2026-12-24T20-02-00.220498+00-00.json",
+              "raw_record_sha256": "7a502021946661f2c32145a9092a3c57654710b6f33d00bddcff8e05f2571e64",
+              "observed_at": "2026-12-24T20:02:00.220498+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -148,13 +294,13 @@
             "state": "CHANGED",
             "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
             "kind": "detail",
-            "observed_at": "2026-12-24T20:02:26.901065+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/e33f0a3da914f7dcef11/2026-12-24T20-02-26.901065+00-00.json",
-            "raw_record_sha256": "7de47d2c0d2757b8d7858fe1523dc4dbbbac11a12d670b907137ce87cdaed7cd",
+            "observed_at": "2026-12-25T12:19:55.635224+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/e33f0a3da914f7dcef11/2026-12-25T12-19-55.635224+00-00.json",
+            "raw_record_sha256": "dc20980b94ae29a231503e0db421ee9bbac6316e2a0be09bf06ad3f37f60c43d",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/e33f0a3da914f7dcef11/2026-12-24T12-35-54.849707+00-00.json",
-              "raw_record_sha256": "07ec9bd06a5f9916ce2e28a7b6cd62f3b101435b582b3da0e4a8a8f788ce8811",
-              "observed_at": "2026-12-24T12:35:54.849707+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/e33f0a3da914f7dcef11/2026-12-24T20-02-26.901065+00-00.json",
+              "raw_record_sha256": "7de47d2c0d2757b8d7858fe1523dc4dbbbac11a12d670b907137ce87cdaed7cd",
+              "observed_at": "2026-12-24T20:02:26.901065+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -166,13 +312,13 @@
             "state": "CHANGED",
             "url": "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
             "kind": "detail",
-            "observed_at": "2026-12-24T20:02:14.999464+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/775175ef03d59e6ecd86/2026-12-24T20-02-14.999464+00-00.json",
-            "raw_record_sha256": "cef93aba0f13c08196cec01c621d8fe84e471f030737e6264ffd900a769a22be",
+            "observed_at": "2026-12-25T12:19:49.844727+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/775175ef03d59e6ecd86/2026-12-25T12-19-49.844727+00-00.json",
+            "raw_record_sha256": "f53404cc0a6c511f066057cb436476a527187b35b7edea178f965738bc7e9de8",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/775175ef03d59e6ecd86/2026-12-24T12-35-43.130954+00-00.json",
-              "raw_record_sha256": "21281c066b9d234daad1d459f9e837bf9da5b7bb57ec74e46170c38c1af66d0d",
-              "observed_at": "2026-12-24T12:35:43.130954+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fotografiska/observations/775175ef03d59e6ecd86/2026-12-24T20-02-14.999464+00-00.json",
+              "raw_record_sha256": "cef93aba0f13c08196cec01c621d8fe84e471f030737e6264ffd900a769a22be",
+              "observed_at": "2026-12-24T20:02:14.999464+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -184,17 +330,34 @@
         "omitted_pages": 12,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
-      "event_promotion_hint": null,
+      "event_promotion_hint": {
+        "checkpoint_path": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/20261225-194427-holiday.json",
+        "checkpoint_sha256": "5cd7b0d9e95a923d585ce386eb3be7fbc5d8b3a7062e8c0a1238b858a75d42cf",
+        "detail_leads": [
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
+            "checked_at": "2026-12-25T19:44:27+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+            "checked_at": "2026-12-25T19:44:27+01:00"
+          }
+        ],
+        "note": "Unpromoted saved detail leads; inspect original evidence and verify event eligibility. Not a verified event or source closure."
+      },
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
         "https://stockholm.fotografiska.com/en/events"
       ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
+      "last_obstacle": "Exact exhibition detail URLs and workshop detail remain to be reviewed; live ticket stock unverified.",
+      "priority_lane": "completion",
       "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "unresolved_count": 2,
+      "remaining_urls": [
+        "https://stockholm.fotografiska.com/sv/events",
+        "https://stockholm.fotografiska.com/sv"
+      ],
+      "next_action": "Read the saved checkpoint and matching bundle; verify individual saved detail leads, write eligible event objects immediately even if the source remains partial, and then continue closure or the next distinct job.",
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/"
     },
     {
@@ -211,36 +374,14 @@
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
-          "CHANGED": 2,
-          "NEW": 2,
+          "CHANGED": 1,
+          "NEW": 0,
           "INCOMPARABLE": 0,
           "FETCH_FAILED": 0,
-          "UNCHANGED": 4
+          "UNCHANGED": 7
         },
         "untracked_or_stale_pages": 0,
         "pages": [
-          {
-            "state": "CHANGED",
-            "url": "https://www.weld.se/",
-            "kind": "listing",
-            "observed_at": "2026-12-24T20:01:17.252966+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-24T20-01-17.252966+00-00.json",
-            "raw_record_sha256": "f8c6b94bbffaedc230fc9f0f873189e056cdab0dcdc503886d58858390aa7840",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-24T12-36-04.112178+00-00.json",
-              "raw_record_sha256": "0722ffd993f42ea2a8c0dcd9d9924d3adf8dd6ecf111e0002f05e191dfe7e3c2",
-              "observed_at": "2026-12-24T12:36:04.112178+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 7,
-            "missing_lead_count": 0,
-            "added_leads": [
-              "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
-              "https://www.weld.se/program/28-30-jan-3-x-bosse-claudia-bosse-de-se/sv/",
-              "https://www.weld.se/program/jan-14-17-infangare-adele-essle-zeiss-alexis-zeiss/sv/"
-            ],
-            "missing_leads": []
-          },
           {
             "state": "CHANGED",
             "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
@@ -260,33 +401,71 @@
             "missing_leads": []
           },
           {
-            "state": "NEW",
-            "url": "https://www.weld.se/program/28-30-jan-3-x-bosse-claudia-bosse-de-se/sv/",
-            "kind": "detail",
-            "observed_at": "2026-12-24T20:01:37.035541+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/b41334235cbcbdf2280d/2026-12-24T20-01-37.035541+00-00.json",
-            "raw_record_sha256": "3b00d9860b9bbbb6131967fcf4123695a33dea6a35f35a4e1a05d492ca4462a9"
+            "state": "UNCHANGED",
+            "url": "https://www.weld.se/",
+            "kind": "listing",
+            "observed_at": "2026-12-25T12:20:06.717973+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-25T12-20-06.717973+00-00.json",
+            "raw_record_sha256": "813726d9e0347c8c6f4dbe42ace61dc66616b05b5e4907774104381f521fca7e",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-24T20-01-17.252966+00-00.json",
+              "raw_record_sha256": "f8c6b94bbffaedc230fc9f0f873189e056cdab0dcdc503886d58858390aa7840",
+              "observed_at": "2026-12-24T20:01:17.252966+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
-            "state": "NEW",
+            "state": "UNCHANGED",
+            "url": "https://www.weld.se/program/28-30-jan-3-x-bosse-claudia-bosse-de-se/sv/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T12:20:27.114597+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/b41334235cbcbdf2280d/2026-12-25T12-20-27.114597+00-00.json",
+            "raw_record_sha256": "e8d1fa94bf2899cf7c76ccf3837bface5a159b7535048a3eb234e0eeb7eb7159",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/b41334235cbcbdf2280d/2026-12-24T20-01-37.035541+00-00.json",
+              "raw_record_sha256": "3b00d9860b9bbbb6131967fcf4123695a33dea6a35f35a4e1a05d492ca4462a9",
+              "observed_at": "2026-12-24T20:01:37.035541+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
             "url": "https://www.weld.se/program/jan-14-17-infangare-adele-essle-zeiss-alexis-zeiss/sv/",
             "kind": "detail",
-            "observed_at": "2026-12-24T20:01:33.995028+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/d1601a1c12254d0ae82a/2026-12-24T20-01-33.995028+00-00.json",
-            "raw_record_sha256": "1192ceca4f8bc29d727dc2ff450f010dbfd94f09d93299de983f375f66c97f49"
+            "observed_at": "2026-12-25T12:20:24.005197+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/d1601a1c12254d0ae82a/2026-12-25T12-20-24.005197+00-00.json",
+            "raw_record_sha256": "375b2c82730dbd7f9db916b8838b9496ce60ca169ec856475fb5a1792fa27385",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/d1601a1c12254d0ae82a/2026-12-24T20-01-33.995028+00-00.json",
+              "raw_record_sha256": "1192ceca4f8bc29d727dc2ff450f010dbfd94f09d93299de983f375f66c97f49",
+              "observed_at": "2026-12-24T20:01:33.995028+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
             "state": "UNCHANGED",
             "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
             "kind": "detail",
-            "observed_at": "2026-12-24T20:01:30.802097+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/84fd24449789aa10e3da/2026-12-24T20-01-30.802097+00-00.json",
-            "raw_record_sha256": "40621380079fe47575253978f61e0ee2464d9f7854b0629ed960caa8368c8d36",
+            "observed_at": "2026-12-25T12:20:20.615371+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/84fd24449789aa10e3da/2026-12-25T12-20-20.615371+00-00.json",
+            "raw_record_sha256": "9baa3e60e5c6b9da07b45e9010936a861a798278293804be64bb1503c582b416",
             "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/84fd24449789aa10e3da/2026-12-17T08-52-12.917493+00-00.json",
-              "raw_record_sha256": "197e3a42252cc573eb0325d4c92fe3f714ea759eaed3a2a9a38b5d9058613159",
-              "observed_at": "2026-12-17T08:52:12.917493+00:00",
-              "issue_number": "009"
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/84fd24449789aa10e3da/2026-12-24T20-01-30.802097+00-00.json",
+              "raw_record_sha256": "40621380079fe47575253978f61e0ee2464d9f7854b0629ed960caa8368c8d36",
+              "observed_at": "2026-12-24T20:01:30.802097+00:00",
+              "issue_number": "010"
             },
             "added_lead_count": 0,
             "missing_lead_count": 0,
@@ -297,14 +476,14 @@
             "state": "UNCHANGED",
             "url": "https://www.weld.se/program/past/sv",
             "kind": "detail",
-            "observed_at": "2026-12-24T20:01:20.411039+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/f08c427dce4288b0d57c/2026-12-24T20-01-20.411039+00-00.json",
-            "raw_record_sha256": "a8044f2df08eb7b47a412de00f724904a168c0f6775cf345fbcf994494d6b06c",
+            "observed_at": "2026-12-25T12:20:10.771797+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/f08c427dce4288b0d57c/2026-12-25T12-20-10.771797+00-00.json",
+            "raw_record_sha256": "b3eabb91cd624b9d120678fd3c1e03c5890c815e570bb8d1f768f72dd31e2d28",
             "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/f08c427dce4288b0d57c/2026-12-17T08-51-59.676247+00-00.json",
-              "raw_record_sha256": "14cb86abadc4f1dcd5b5f07d27352fc068748be39f5a20eee789680fa8738436",
-              "observed_at": "2026-12-17T08:51:59.676247+00:00",
-              "issue_number": "009"
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/f08c427dce4288b0d57c/2026-12-24T20-01-20.411039+00-00.json",
+              "raw_record_sha256": "a8044f2df08eb7b47a412de00f724904a168c0f6775cf345fbcf994494d6b06c",
+              "observed_at": "2026-12-24T20:01:20.411039+00:00",
+              "issue_number": "010"
             },
             "added_lead_count": 0,
             "missing_lead_count": 0,
@@ -327,93 +506,6 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/weld/"
-    },
-    {
-      "source_id": "dansens-hus",
-      "official_url": "https://dansenshus.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://dansenshus.se/",
-      "discovery_urls": [
-        "https://dansenshus.se/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 0,
-          "NEW": 7,
-          "INCOMPARABLE": 2,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 10
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "NEW",
-            "url": "https://dansenshus.se/en/ditt-besok/vanliga-fragor/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:35.044990+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/5b508067dc39efe79858/2026-12-25T00-20-35.044990+00-00.json",
-            "raw_record_sha256": "c93f42dae06a7ea5d0e7c7237dedf140bb6768d34ddc83a8544c845c359d967a"
-          },
-          {
-            "state": "NEW",
-            "url": "https://dansenshus.se/en/program/fredrik-benke-rydman-swe-romeo-julia/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:53.980671+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/f27996b57cb680cd687f/2026-12-25T00-20-53.980671+00-00.json",
-            "raw_record_sha256": "27db5dadc1c249f8e2ff4617486098f284cc95d01da635ff5b031824af98bcb9"
-          },
-          {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/double-bill-ccap-swe-armin-hokmi-irn-swe-underlaget-of-the-heart/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:50.907026+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/1bee31719afb20bebcbd/2026-12-25T00-20-50.907026+00-00.json",
-            "raw_record_sha256": "6007af8ce515bc08cb66a759b4ce60de3ce4baf83400c2ebbbc76678a0cf5697"
-          },
-          {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/eun-me-ahn-kor-post-orientalist-express/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:47.858621+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/9e91813562abf9617bcc/2026-12-25T00-20-47.858621+00-00.json",
-            "raw_record_sha256": "52452f5fe180b00274ca977e902bafbe9cb181b016ab6f7897aa94fe0dcc0f46"
-          },
-          {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/hagar-malin-hellkvist-sellen-swe-driv-hunger/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:38.492563+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/e7f9ab089a8c2ba70acd/2026-12-25T00-20-38.492563+00-00.json",
-            "raw_record_sha256": "7727f4abec238e3f1cc8ec26dde28e9ee20790cf8f5d788f78bd63dc64c949ca"
-          },
-          {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/kompani-giraff-the-pile/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:44.963327+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/90c3614edf9db60206ad/2026-12-25T00-20-44.963327+00-00.json",
-            "raw_record_sha256": "5a564796e851c6127d745bd7338a32359f703e6721de80cfdfb7adf4431642e5"
-          }
-        ],
-        "omitted_pages": 13,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://dansenshus.se/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/dansens-hus/"
     }
   ],
   "publication_minimum_met": false,
@@ -431,11 +523,12 @@
     "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
     "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
     "https://kontrar.se/forestallning/kontrar-julshow-3/",
+    "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
     "https://www.fylkingen.se/en/events/kraftan-ii-lordag"
   ],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 4,
+    "pool_count": 5,
     "ok": false
   },
   "compact_editorial_work": null,
