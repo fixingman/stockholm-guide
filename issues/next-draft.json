@@ -154,6 +154,17 @@
           "https://www.fylkingen.se/en/events/kraftan-ii-lordag"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/fylkingen/20261224T2152-verified-recovery.json"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-25T07:42:00+01:00",
+        "finding": "Official calendar starts with Babytorsdag Jan 7 and children's workshop Jan 9; next dated listing Jan 10. Holiday access closed Dec 27 and Dec 30–Jan 1, open Jan 2–3 noon–18.",
+        "candidate_urls": [
+          "https://bonnierskonsthall.se/kalender/",
+          "https://bonnierskonsthall.se/besok-oss/",
+          "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/20261225-0742-holiday-calendar.json"
       }
     ],
     "checkpoint_receipts": {
@@ -180,6 +191,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/20261225-0742-holiday-calendar.json": {
+        "sha256": "f6e54f951b4a5f3b9684f5f426d0cf4838ee6777af361b1c4f5ff43543f69758",
+        "source_id": "bonniers-konsthall",
+        "checked_at": "2026-12-25T07:42:00+01:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -190,8 +209,8 @@
         "last_obstacle": ""
       },
       "bonniers-konsthall": {
-        "count": 1,
-        "last_obstacle": "Unresolved URLs remain"
+        "count": 2,
+        "last_obstacle": "Exhibition detail and remaining configured listing pages not yet reviewed; baby tour detail still to reconcile."
       },
       "fylkingen": {
         "count": 1,
@@ -218,9 +237,10 @@
         "window_start": "2026-12-27",
         "window_end": "2027-01-09",
         "listing_pages": [
-          "https://bonnierskonsthall.se/kalender/"
+          "https://bonnierskonsthall.se/kalender/",
+          "https://bonnierskonsthall.se/besok-oss/"
         ],
-        "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.",
+        "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.\nOfficial calendar starts with Babytorsdag Jan 7 and children's workshop Jan 9; next dated listing Jan 10. Holiday access closed Dec 27 and Dec 30–Jan 1, open Jan 2–3 noon–18.",
         "leads": [
           {
             "url": "https://bonnierskonsthall.se/kalender/",
@@ -231,14 +251,30 @@
             "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
             "finding": "Jan 9 14:00–17:00 Stockholm, Torsgatan 19: Olle Halvars guides children in making illuminated self-portrait sculptures with reused materials after a tour with adults. Recommended age 9+, children/members free, adult 130 SEK, student/pensioner 100 SEK, exhibition admission included, limited places, booking linked. Workshop children-only after tour. Vendor direct retrieval unavailable in this check; no verified live stock.",
             "checked_at": "2026-12-24T18:16:36Z"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
+            "finding": "Jan 9 14–17, workshop exclusively for children after parent-inclusive tour; recommended age 9+, free children, regular 130 SEK. Exclude from adult-oriented guide.",
+            "checked_at": "2026-12-25T07:42:00+01:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/kalender/",
+            "finding": "Chronological calendar lists Jan 7 baby tour and Jan 9 children's workshop before Jan 10.",
+            "checked_at": "2026-12-25T07:42:00+01:00"
+          },
+          {
+            "url": "https://bonnierskonsthall.se/besok-oss/",
+            "finding": "Holiday closures and reopening Jan 2–3 confirmed; regular Wednesday–Sunday hours thereafter.",
+            "checked_at": "2026-12-25T07:42:00+01:00"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
           "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-          "https://bonnierskonsthall.se/kalender/"
+          "https://bonnierskonsthall.se/kalender/",
+          "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+          "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
         ],
-        "latest_followup_at": "2026-12-24T18:16:36Z"
+        "latest_followup_at": "2026-12-25T07:42:00+01:00"
       },
       "fylkingen": {
         "checked_at": "2026-12-24T20:00:58.318300+00:00",
