@@ -8,7 +8,7 @@
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 27,
+    "reviews_to_milestone": 26,
     "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
@@ -17,11 +17,11 @@
     "window_end": "2027-01-09",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 3,
-    "fresh_reviewed_count": 3,
+    "reviewed_count": 4,
+    "fresh_reviewed_count": 4,
     "freshness_recheck_ids": [],
     "blocked_count": 0,
-    "pending_count": 40,
+    "pending_count": 39,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -59,85 +59,11 @@
     "reviewed_ids": [
       "reimersholme-hotel",
       "fylkingen",
-      "kontrar"
+      "kontrar",
+      "bonniers-konsthall"
     ],
     "blocked_ids": [],
     "next_sources": [
-      {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/",
-          "https://bonnierskonsthall.se/en/calendar/",
-          "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/",
-          "https://bonnierskonsthall.se/besok-oss/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-24T18:16:36Z",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-24T18:16:36Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.\nOfficial calendar starts with Babytorsdag Jan 7 and children's workshop Jan 9; next dated listing Jan 10. Holiday access closed Dec 27 and Dec 30–Jan 1, open Jan 2–3 noon–18.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/kalender/",
-              "finding": "Calendar shows Babytorsdag Jan 7 and Ljushuvet Jan 9, then Jan 10 onward.",
-              "checked_at": "2026-12-24T18:16:36Z"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-              "finding": "Jan 9 14:00–17:00 Stockholm, Torsgatan 19: Olle Halvars guides children in making illuminated self-portrait sculptures with reused materials after a tour with adults. Recommended age 9+, children/members free, adult 130 SEK, student/pensioner 100 SEK, exhibition admission included, limited places, booking linked. Workshop children-only after tour. Vendor direct retrieval unavailable in this check; no verified live stock.",
-              "checked_at": "2026-12-24T18:16:36Z"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-              "finding": "Jan 9 14–17, workshop exclusively for children after parent-inclusive tour; recommended age 9+, free children, regular 130 SEK. Exclude from adult-oriented guide.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/kalender/",
-              "finding": "Chronological calendar lists Jan 7 baby tour and Jan 9 children's workshop before Jan 10.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/besok-oss/",
-              "finding": "Holiday closures and reopening Jan 2–3 confirmed; regular Wednesday–Sunday hours thereafter.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "latest_followup_at": "2026-12-25T07:42:00+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Exhibition detail and remaining configured listing pages not yet reviewed; baby tour detail still to reconcile.",
-        "priority_lane": "completion"
-      },
       {
         "source_id": "fotografiska",
         "research_tier": "core",
@@ -733,81 +659,6 @@
     ],
     "research_batch": [
       {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/",
-          "https://bonnierskonsthall.se/en/calendar/",
-          "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/",
-          "https://bonnierskonsthall.se/besok-oss/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-24T18:16:36Z",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-24T18:16:36Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.\nOfficial calendar starts with Babytorsdag Jan 7 and children's workshop Jan 9; next dated listing Jan 10. Holiday access closed Dec 27 and Dec 30–Jan 1, open Jan 2–3 noon–18.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/kalender/",
-              "finding": "Calendar shows Babytorsdag Jan 7 and Ljushuvet Jan 9, then Jan 10 onward.",
-              "checked_at": "2026-12-24T18:16:36Z"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-              "finding": "Jan 9 14:00–17:00 Stockholm, Torsgatan 19: Olle Halvars guides children in making illuminated self-portrait sculptures with reused materials after a tour with adults. Recommended age 9+, children/members free, adult 130 SEK, student/pensioner 100 SEK, exhibition admission included, limited places, booking linked. Workshop children-only after tour. Vendor direct retrieval unavailable in this check; no verified live stock.",
-              "checked_at": "2026-12-24T18:16:36Z"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-              "finding": "Jan 9 14–17, workshop exclusively for children after parent-inclusive tour; recommended age 9+, free children, regular 130 SEK. Exclude from adult-oriented guide.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/kalender/",
-              "finding": "Chronological calendar lists Jan 7 baby tour and Jan 9 children's workshop before Jan 10.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/besok-oss/",
-              "finding": "Holiday closures and reopening Jan 2–3 confirmed; regular Wednesday–Sunday hours thereafter.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "latest_followup_at": "2026-12-25T07:42:00+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Exhibition detail and remaining configured listing pages not yet reviewed; baby tour detail still to reconcile.",
-        "priority_lane": "completion"
-      },
-      {
         "source_id": "fotografiska",
         "research_tier": "core",
         "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
@@ -884,85 +735,25 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       }
     ],
     "research_waves": [
       [
-        {
-          "source_id": "bonniers-konsthall",
-          "research_tier": "core",
-          "official_calendar_url": "https://bonnierskonsthall.se/",
-          "discovery_urls": [
-            "https://bonnierskonsthall.se/",
-            "https://bonnierskonsthall.se/en/calendar/",
-            "https://bonnierskonsthall.se/en/showings/",
-            "https://bonnierskonsthall.se/en/visit-us/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-24T18:16:36Z",
-            "examined_listing_pages": [
-              "https://bonnierskonsthall.se/kalender/",
-              "https://bonnierskonsthall.se/besok-oss/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-              "https://bonnierskonsthall.se/kalender/",
-              "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-              "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-24T18:16:36Z",
-            "window_start": "2026-12-27",
-            "window_end": "2027-01-09",
-            "listing_pages": [
-              "https://bonnierskonsthall.se/kalender/",
-              "https://bonnierskonsthall.se/besok-oss/"
-            ],
-            "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.\nOfficial calendar starts with Babytorsdag Jan 7 and children's workshop Jan 9; next dated listing Jan 10. Holiday access closed Dec 27 and Dec 30–Jan 1, open Jan 2–3 noon–18.",
-            "leads": [
-              {
-                "url": "https://bonnierskonsthall.se/kalender/",
-                "finding": "Calendar shows Babytorsdag Jan 7 and Ljushuvet Jan 9, then Jan 10 onward.",
-                "checked_at": "2026-12-24T18:16:36Z"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-                "finding": "Jan 9 14:00–17:00 Stockholm, Torsgatan 19: Olle Halvars guides children in making illuminated self-portrait sculptures with reused materials after a tour with adults. Recommended age 9+, children/members free, adult 130 SEK, student/pensioner 100 SEK, exhibition admission included, limited places, booking linked. Workshop children-only after tour. Vendor direct retrieval unavailable in this check; no verified live stock.",
-                "checked_at": "2026-12-24T18:16:36Z"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-                "finding": "Jan 9 14–17, workshop exclusively for children after parent-inclusive tour; recommended age 9+, free children, regular 130 SEK. Exclude from adult-oriented guide.",
-                "checked_at": "2026-12-25T07:42:00+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/kalender/",
-                "finding": "Chronological calendar lists Jan 7 baby tour and Jan 9 children's workshop before Jan 10.",
-                "checked_at": "2026-12-25T07:42:00+01:00"
-              },
-              {
-                "url": "https://bonnierskonsthall.se/besok-oss/",
-                "finding": "Holiday closures and reopening Jan 2–3 confirmed; regular Wednesday–Sunday hours thereafter.",
-                "checked_at": "2026-12-25T07:42:00+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-              "https://bonnierskonsthall.se/kalender/",
-              "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-              "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-            ],
-            "latest_followup_at": "2026-12-25T07:42:00+01:00"
-          },
-          "source_packet": "research/source-packets/bonniers-konsthall.json",
-          "attempts": 2,
-          "last_obstacle": "Exhibition detail and remaining configured listing pages not yet reviewed; baby tour detail still to reconcile.",
-          "priority_lane": "completion"
-        },
         {
           "source_id": "fotografiska",
           "research_tier": "core",
@@ -1040,9 +831,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "fargfabriken",
           "research_tier": "core",
@@ -1057,7 +846,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "sound-of-stockholm",
           "research_tier": "core",
@@ -1132,9 +923,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "lumen-project",
           "research_tier": "core",
@@ -1149,7 +938,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "fallan",
           "research_tier": "core",
@@ -1227,9 +1018,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "tickster-stockholm",
           "research_tier": "core",
@@ -1244,7 +1033,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "kollektivet-livet",
           "research_tier": "core",
@@ -1320,9 +1111,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "varmeverket",
           "research_tier": "core",
@@ -1337,7 +1126,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
@@ -1412,9 +1203,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "frim-stockholm",
           "research_tier": "core",
@@ -1429,7 +1218,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "moderna-museet-stockholm",
           "research_tier": "core",
@@ -1504,9 +1295,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "mdt",
           "research_tier": "fallback",
@@ -1521,7 +1310,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "konstrhall-c",
           "research_tier": "fallback",
@@ -1569,7 +1360,7 @@
         }
       ]
     ],
-    "actionable_count": 40,
+    "actionable_count": 39,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
       "fotografiska",
@@ -1578,7 +1369,6 @@
       "dansens-hus",
       "kulturhuset",
       "accelerator",
-      "bonniers-konsthall",
       "fargfabriken",
       "sound-of-stockholm",
       "andētāg",
@@ -1615,81 +1405,6 @@
     ],
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
-      {
-        "source_id": "bonniers-konsthall",
-        "research_tier": "core",
-        "official_calendar_url": "https://bonnierskonsthall.se/",
-        "discovery_urls": [
-          "https://bonnierskonsthall.se/",
-          "https://bonnierskonsthall.se/en/calendar/",
-          "https://bonnierskonsthall.se/en/showings/",
-          "https://bonnierskonsthall.se/en/visit-us/",
-          "https://bonnierskonsthall.se/besok-oss/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-24T18:16:36Z",
-          "examined_listing_pages": [
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-24T18:16:36Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/besok-oss/"
-          ],
-          "finding": "Partial organizer-page handoff: current Swedish calendar reachable; Jan 9 children's light sculpture workshop is a concrete lead. January 7 Babytorsdag and concurrent exhibition programme remain to inspect; booking availability and event image/final review unresolved. Do not count as source closure.\nOfficial calendar starts with Babytorsdag Jan 7 and children's workshop Jan 9; next dated listing Jan 10. Holiday access closed Dec 27 and Dec 30–Jan 1, open Jan 2–3 noon–18.",
-          "leads": [
-            {
-              "url": "https://bonnierskonsthall.se/kalender/",
-              "finding": "Calendar shows Babytorsdag Jan 7 and Ljushuvet Jan 9, then Jan 10 onward.",
-              "checked_at": "2026-12-24T18:16:36Z"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-              "finding": "Jan 9 14:00–17:00 Stockholm, Torsgatan 19: Olle Halvars guides children in making illuminated self-portrait sculptures with reused materials after a tour with adults. Recommended age 9+, children/members free, adult 130 SEK, student/pensioner 100 SEK, exhibition admission included, limited places, booking linked. Workshop children-only after tour. Vendor direct retrieval unavailable in this check; no verified live stock.",
-              "checked_at": "2026-12-24T18:16:36Z"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/event/jullovsworkshop-ljushuvet/",
-              "finding": "Jan 9 14–17, workshop exclusively for children after parent-inclusive tour; recommended age 9+, free children, regular 130 SEK. Exclude from adult-oriented guide.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/kalender/",
-              "finding": "Chronological calendar lists Jan 7 baby tour and Jan 9 children's workshop before Jan 10.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            },
-            {
-              "url": "https://bonnierskonsthall.se/besok-oss/",
-              "finding": "Holiday closures and reopening Jan 2–3 confirmed; regular Wednesday–Sunday hours thereafter.",
-              "checked_at": "2026-12-25T07:42:00+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://billetto.se/e/jullovsworkshop-ljushuvet-biljetter-2101214",
-            "https://bonnierskonsthall.se/kalender/",
-            "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-            "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/"
-          ],
-          "latest_followup_at": "2026-12-25T07:42:00+01:00"
-        },
-        "source_packet": "research/source-packets/bonniers-konsthall.json",
-        "attempts": 2,
-        "last_obstacle": "Exhibition detail and remaining configured listing pages not yet reviewed; baby tour detail still to reconcile.",
-        "priority_lane": "completion"
-      },
       {
         "source_id": "fotografiska",
         "research_tier": "core",
@@ -2286,12 +2001,12 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "ed997f1930ea42b33c2d9be112f1e84c5fad5999af0cbb55bf7e2f03dd72cee8",
+  "draft_sha256": "ec0fe88cd35e2e341c35f3319de1529f0785bb3f9d16dacae589689e1418d439",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-25T07:08:10.513541+00:00",
+  "generated_at": "2026-12-25T07:09:24.209172+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/010-2026-12-27-to-2027-01-09/kontrar/20261225-0807-publication-recovery.json"
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/20261225-0808-complete-publication-review.json"
     ],
     "rejected": [],
     "normalized": [],
@@ -2299,6 +2014,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-25T07:08:10.513541+00:00",
+  "closure_since": "2026-12-25T07:09:24.209172+00:00",
   "stalled": false
 }
