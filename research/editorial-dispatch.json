@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-25T20:14:01.182059+00:00",
-  "draft_blob_sha": "6125000c7a22f31ba4e8e10307398e9ee92ab4a7",
+  "generated_at": "2026-12-25T20:14:46.143025+00:00",
+  "draft_blob_sha": "477416dd9c473150448322c9cb0c2d944028c63c",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 5,
+  "reviewed_count": 6,
   "registered_count": 43,
-  "fresh_reviewed_count": 5,
+  "fresh_reviewed_count": 6,
   "freshness_recheck_ids": [],
-  "pending_count": 38,
-  "actionable_count": 38,
+  "pending_count": 37,
+  "actionable_count": 37,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -50,6 +50,93 @@
     }
   ],
   "jobs": [
+    {
+      "source_id": "dansens-hus",
+      "official_url": "https://dansenshus.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://dansenshus.se/",
+      "discovery_urls": [
+        "https://dansenshus.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": null,
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 0,
+          "NEW": 7,
+          "INCOMPARABLE": 2,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 10
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "NEW",
+            "url": "https://dansenshus.se/en/ditt-besok/vanliga-fragor/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T00:20:35.044990+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/5b508067dc39efe79858/2026-12-25T00-20-35.044990+00-00.json",
+            "raw_record_sha256": "c93f42dae06a7ea5d0e7c7237dedf140bb6768d34ddc83a8544c845c359d967a"
+          },
+          {
+            "state": "NEW",
+            "url": "https://dansenshus.se/en/program/fredrik-benke-rydman-swe-romeo-julia/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T00:20:53.980671+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/f27996b57cb680cd687f/2026-12-25T00-20-53.980671+00-00.json",
+            "raw_record_sha256": "27db5dadc1c249f8e2ff4617486098f284cc95d01da635ff5b031824af98bcb9"
+          },
+          {
+            "state": "NEW",
+            "url": "https://dansenshus.se/program/double-bill-ccap-swe-armin-hokmi-irn-swe-underlaget-of-the-heart/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T00:20:50.907026+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/1bee31719afb20bebcbd/2026-12-25T00-20-50.907026+00-00.json",
+            "raw_record_sha256": "6007af8ce515bc08cb66a759b4ce60de3ce4baf83400c2ebbbc76678a0cf5697"
+          },
+          {
+            "state": "NEW",
+            "url": "https://dansenshus.se/program/eun-me-ahn-kor-post-orientalist-express/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T00:20:47.858621+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/9e91813562abf9617bcc/2026-12-25T00-20-47.858621+00-00.json",
+            "raw_record_sha256": "52452f5fe180b00274ca977e902bafbe9cb181b016ab6f7897aa94fe0dcc0f46"
+          },
+          {
+            "state": "NEW",
+            "url": "https://dansenshus.se/program/hagar-malin-hellkvist-sellen-swe-driv-hunger/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T00:20:38.492563+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/e7f9ab089a8c2ba70acd/2026-12-25T00-20-38.492563+00-00.json",
+            "raw_record_sha256": "7727f4abec238e3f1cc8ec26dde28e9ee20790cf8f5d788f78bd63dc64c949ca"
+          },
+          {
+            "state": "NEW",
+            "url": "https://dansenshus.se/program/kompani-giraff-the-pile/",
+            "kind": "detail",
+            "observed_at": "2026-12-25T00:20:44.963327+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/90c3614edf9db60206ad/2026-12-25T00-20-44.963327+00-00.json",
+            "raw_record_sha256": "5a564796e851c6127d745bd7338a32359f703e6721de80cfdfb7adf4431642e5"
+          }
+        ],
+        "omitted_pages": 13,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
+      "event_promotion_hint": null,
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [
+        "https://dansenshus.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/dansens-hus/"
+    },
     {
       "source_id": "fotografiska",
       "official_url": "https://stockholm.fotografiska.com/en/events",
@@ -220,245 +307,173 @@
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/"
     },
     {
-      "source_id": "weld",
-      "official_url": "https://www.weld.se/",
+      "source_id": "kulturhuset",
+      "official_url": "https://kulturhusetstadsteatern.se/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://www.weld.se/",
+      "first_page_url": "https://kulturhusetstadsteatern.se/",
       "discovery_urls": [
-        "https://www.weld.se/"
+        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
-          "CHANGED": 1,
+          "CHANGED": 4,
           "NEW": 0,
           "INCOMPARABLE": 0,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 7
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "CHANGED",
-            "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:24.429312+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/dd5bb366ee2eac5065c8/2026-12-25T00-20-24.429312+00-00.json",
-            "raw_record_sha256": "b61894490e84831e26d1fb7aa75bc402e28538c71dc8149805687228b075bd58",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/dd5bb366ee2eac5065c8/2026-12-17T08-52-16.124952+00-00.json",
-              "raw_record_sha256": "ec22095e3bc82ecd648544b6749832d72e67908eb60874e6e442df571677e460",
-              "observed_at": "2026-12-17T08:52:16.124952+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.weld.se/",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:55:59.749639+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-25T19-55-59.749639+00-00.json",
-            "raw_record_sha256": "96f5c0133674a708b71a057a5f62ccf1a8734cb6a3df0d4f9708abe6e3d731dc",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-25T12-20-06.717973+00-00.json",
-              "raw_record_sha256": "813726d9e0347c8c6f4dbe42ace61dc66616b05b5e4907774104381f521fca7e",
-              "observed_at": "2026-12-25T12:20:06.717973+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.weld.se/program/28-30-jan-3-x-bosse-claudia-bosse-de-se/sv/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T19:56:18.552557+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/b41334235cbcbdf2280d/2026-12-25T19-56-18.552557+00-00.json",
-            "raw_record_sha256": "1591f8cc326f75d077989d5f8d9f5fb9b7c9fb1217320cd4b07cbc0094f5c2ea",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/b41334235cbcbdf2280d/2026-12-25T12-20-27.114597+00-00.json",
-              "raw_record_sha256": "e8d1fa94bf2899cf7c76ccf3837bface5a159b7535048a3eb234e0eeb7eb7159",
-              "observed_at": "2026-12-25T12:20:27.114597+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.weld.se/program/jan-14-17-infangare-adele-essle-zeiss-alexis-zeiss/sv/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T19:56:15.528564+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/d1601a1c12254d0ae82a/2026-12-25T19-56-15.528564+00-00.json",
-            "raw_record_sha256": "9678eed3f6ee61e13018669799aa2f6a6bcee18b1a6ab027089c64400413be55",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/d1601a1c12254d0ae82a/2026-12-25T12-20-24.005197+00-00.json",
-              "raw_record_sha256": "375b2c82730dbd7f9db916b8838b9496ce60ca169ec856475fb5a1792fa27385",
-              "observed_at": "2026-12-25T12:20:24.005197+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T19:56:12.334541+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/84fd24449789aa10e3da/2026-12-25T19-56-12.334541+00-00.json",
-            "raw_record_sha256": "159bc7147d7b7156ebecec023aefa31f17a5b36bd03b9e254e56adc26eb8a9c5",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/84fd24449789aa10e3da/2026-12-25T12-20-20.615371+00-00.json",
-              "raw_record_sha256": "9baa3e60e5c6b9da07b45e9010936a861a798278293804be64bb1503c582b416",
-              "observed_at": "2026-12-25T12:20:20.615371+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.weld.se/program/past/sv",
-            "kind": "detail",
-            "observed_at": "2026-12-25T19:56:03.039839+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/f08c427dce4288b0d57c/2026-12-25T19-56-03.039839+00-00.json",
-            "raw_record_sha256": "0b6a6ff74f79187f91e61aef664ee885d84e339613bafcc64c86c57fe6f27c60",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/f08c427dce4288b0d57c/2026-12-25T12-20-10.771797+00-00.json",
-              "raw_record_sha256": "b3eabb91cd624b9d120678fd3c1e03c5890c815e570bb8d1f768f72dd31e2d28",
-              "observed_at": "2026-12-25T12:20:10.771797+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          }
-        ],
-        "omitted_pages": 2,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://www.weld.se/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/weld/"
-    },
-    {
-      "source_id": "dansens-hus",
-      "official_url": "https://dansenshus.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://dansenshus.se/",
-      "discovery_urls": [
-        "https://dansenshus.se/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 0,
-          "NEW": 7,
-          "INCOMPARABLE": 2,
           "FETCH_FAILED": 0,
           "UNCHANGED": 10
         },
         "untracked_or_stale_pages": 0,
         "pages": [
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/en/ditt-besok/vanliga-fragor/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:35.044990+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/5b508067dc39efe79858/2026-12-25T00-20-35.044990+00-00.json",
-            "raw_record_sha256": "c93f42dae06a7ea5d0e7c7237dedf140bb6768d34ddc83a8544c845c359d967a"
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/kalender",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:05.975334+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T19-57-05.975334+00-00.json",
+            "raw_record_sha256": "d31db729923617b238f85b404510aa2392200c1ffd85e50a77e2f5815baad457",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T12-21-18.506204+00-00.json",
+              "raw_record_sha256": "aba2b1aeda8b124e27796abeab084aec20d0a5d86b5347bceae7d781147f5c7c",
+              "observed_at": "2026-12-25T12:21:18.506204+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/en/program/fredrik-benke-rydman-swe-romeo-julia/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:53.980671+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/f27996b57cb680cd687f/2026-12-25T00-20-53.980671+00-00.json",
-            "raw_record_sha256": "27db5dadc1c249f8e2ff4617486098f284cc95d01da635ff5b031824af98bcb9"
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:10.900050+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T19-57-10.900050+00-00.json",
+            "raw_record_sha256": "4d72efce9c53a5052bcedeecae4ba4f9126e70b88547fe4a2180f3374b92c43c",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T12-21-23.490462+00-00.json",
+              "raw_record_sha256": "ff61995454da1482460db99f53c3563f41ecef56ba020f5ac393f46613185f0d",
+              "observed_at": "2026-12-25T12:21:23.490462+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 3,
+            "missing_lead_count": 2,
+            "added_leads": [
+              "https://kulturhusetstadsteatern.se/konserter/anastasia-sjunger-alf-robertson",
+              "https://kulturhusetstadsteatern.se/opera-fran-met-202627",
+              "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel"
+            ],
+            "missing_leads": [
+              "https://kulturhusetstadsteatern.se/konserter/kallsup",
+              "https://kulturhusetstadsteatern.se/konserter/kvaen-wormwood-lomsk"
+            ]
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/double-bill-ccap-swe-armin-hokmi-irn-swe-underlaget-of-the-heart/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:50.907026+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/1bee31719afb20bebcbd/2026-12-25T00-20-50.907026+00-00.json",
-            "raw_record_sha256": "6007af8ce515bc08cb66a759b4ce60de3ce4baf83400c2ebbbc76678a0cf5697"
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/utstallningar",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:20.673027+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T19-57-20.673027+00-00.json",
+            "raw_record_sha256": "6a2bfbbdd76f11cf577fcb8b94293d783a195ceac017b3771311822e93b3024a",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T12-21-34.183213+00-00.json",
+              "raw_record_sha256": "9930adcdf4c2be5ef31db3d97672e2d922366dcd4f454bee2fc0f7a35bfbf0e3",
+              "observed_at": "2026-12-25T12:21:34.183213+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 1,
+            "added_leads": [],
+            "missing_leads": [
+              "https://kulturhusetstadsteatern.se/konserter/kallsup"
+            ]
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/eun-me-ahn-kor-post-orientalist-express/",
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
             "kind": "detail",
-            "observed_at": "2026-12-25T00:20:47.858621+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/9e91813562abf9617bcc/2026-12-25T00-20-47.858621+00-00.json",
-            "raw_record_sha256": "52452f5fe180b00274ca977e902bafbe9cb181b016ab6f7897aa94fe0dcc0f46"
+            "observed_at": "2026-12-25T19:58:03.271539+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T19-58-03.271539+00-00.json",
+            "raw_record_sha256": "f19e0c726ba3bdae9ca14315ae5249d2de44e64b31d3045bfddfb99122c87203",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T12-22-19.277162+00-00.json",
+              "raw_record_sha256": "671217ccd78ad87f7d9778ecdcefe1ee84d3d032d6d787e060c3b78002e7b906",
+              "observed_at": "2026-12-25T12:22:19.277162+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/hagar-malin-hellkvist-sellen-swe-driv-hunger/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:38.492563+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/e7f9ab089a8c2ba70acd/2026-12-25T00-20-38.492563+00-00.json",
-            "raw_record_sha256": "7727f4abec238e3f1cc8ec26dde28e9ee20790cf8f5d788f78bd63dc64c949ca"
+            "state": "UNCHANGED",
+            "url": "https://kulturhusetstadsteatern.se/",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:01.564370+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T19-57-01.564370+00-00.json",
+            "raw_record_sha256": "fbcb362f7fbb08cbb4c6e4abf40e819a7850a9102dab3c24850265cc7ec55227",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T12-21-13.780847+00-00.json",
+              "raw_record_sha256": "71a8973df0f6bababd65c11cb70a3765294248b8a5cda65a8451c7e128722442",
+              "observed_at": "2026-12-25T12:21:13.780847+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/kompani-giraff-the-pile/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:44.963327+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/90c3614edf9db60206ad/2026-12-25T00-20-44.963327+00-00.json",
-            "raw_record_sha256": "5a564796e851c6127d745bd7338a32359f703e6721de80cfdfb7adf4431642e5"
+            "state": "UNCHANGED",
+            "url": "https://kulturhusetstadsteatern.se/konserter",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:15.814990+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T19-57-15.814990+00-00.json",
+            "raw_record_sha256": "5ed730738834cc84c692f103ed969be25a44e726c2a45f20c1403745b1121dc8",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T12-21-28.625308+00-00.json",
+              "raw_record_sha256": "1ab87b83303495933d81f95d52ab4e3fe6a3fb2407cdeed8f53fc4b3383f2a88",
+              "observed_at": "2026-12-25T12:21:28.625308+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           }
         ],
-        "omitted_pages": 13,
+        "omitted_pages": 8,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://dansenshus.se/"
+        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/dansens-hus/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kulturhuset/"
     }
   ],
   "publication_minimum_met": false,
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 25,
+  "reviews_to_milestone": 24,
   "research_stage": "REVIEW",
   "execution_mode": "RESEARCH",
   "release_priority_from": "2026-12-26T18:00:00+01:00",
@@ -472,11 +487,12 @@
     "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
     "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
     "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
-    "https://www.fylkingen.se/en/events/kraftan-ii-lordag"
+    "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+    "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/"
   ],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 7,
+    "pool_count": 8,
     "ok": false
   },
   "compact_editorial_work": null,
