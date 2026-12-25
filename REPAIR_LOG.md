@@ -1,5 +1,9 @@
 # Stockholm Guide — operational repair book
 
+
+> **Historical repair book — reconciled 25 December 2026.** Read [the investigation outcome index in ISSUE_008_RELIABILITY.md](ISSUE_008_RELIABILITY.md#investigation-outcomes--read-first-reconciled-25-december-2026) before using the proposals below. This book retains early observations and decisions; later repository policies supersede historical instructions. In particular: the failure-warning email remains disabled, paid API fallback was superseded by the no-extra-services constraint, current live active-source count replaces historical fixed counts, and completed coverage versus freshness is handled by the later policy. E01's original natural-run result remains unrecovered here; the separate 7 December 98.309s scheduled benchmark demonstrated research/write capability but failed unchanged canonical acceptance. Claude E05 was handoff-ready, not tested; Cloud Work provisioning was blocked before migration acceptance. Preserve these distinctions and do not rerun old experiments solely because their results are dispersed across files.
+
+
 **Opened:** 2026-12-04. **Owner objective:** dependable unattended research and Sunday release, not passing unit tests or manually rescued issues. Append observations and repair outcomes here; keep AUTOMATION_RUNBOOK.md and SUNDAY_RELEASE.md as the operational contracts. This book is an audit/decision ledger, not authorization to send or change a schedule.
 
 ## Rules for repairs
