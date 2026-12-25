@@ -276,6 +276,53 @@
         "event_status": "scheduled",
         "booking_status": "required_unverified"
       }
+    },
+    {
+      "source_id": "fotografiska",
+      "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+      "title": "New Year's Eve afterparty at Fotografiska",
+      "dates": "31 December 22:00–1 January 02:00",
+      "venue": "Fotografiska, Stadsgårdshamnen 22",
+      "price": "Party price not verified",
+      "description": "A New Year's party with a dance floor, two bars and views over Stockholm; 18+. Lunch and dinner are sold out.",
+      "booking": "Advance online ticket only via organizer; admission 22:00–23:30. Live ticket stock unverified.",
+      "event_start": "2026-12-31T22:00:00+01:00",
+      "session_end": "2027-01-01T02:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2026-12-31T22:00:00+01:00",
+          "session_end": "2027-01-01T02:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+        "checked_at": "2026-12-25T19:55:46.664611+00:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
+    },
+    {
+      "source_id": "fotografiska",
+      "url": "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
+      "title": "Her Eye, Your Camera – guided tour and photography workshop",
+      "dates": "5 January 14:00–14:45 confirmed in listing; detail advertises 5–7 January, check other sessions with organizer",
+      "venue": "Fotografiska, Stadsgårdshamnen 22",
+      "price": "195 SEK adult, 165 senior, 135 youth/student; free members",
+      "description": "Explore women photographers and work with portrait photographer Juliana Wolf Garcindo on lighting, posing and composing a group portrait. Bring a phone or camera.",
+      "booking": "Book via organizer ticket link; live availability unverified.",
+      "event_start": "2027-01-05T14:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2027-01-05T14:00:00+01:00",
+          "session_end": "2027-01-05T14:45:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
+        "checked_at": "2026-12-25T19:55:43.851172+00:00",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
     }
   ],
   "unavailable": [],
@@ -460,6 +507,18 @@
         "title": "Hilma af Klint – The Temple",
         "url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "fotografiska",
+        "title": "New Year's Eve afterparty at Fotografiska",
+        "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "fotografiska",
+        "title": "Her Eye, Your Camera – guided tour and photography workshop",
+        "url": "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -563,6 +622,20 @@
           "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/fargfabriken/20261225T1955-manual-window-review.json"
+      },
+      {
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-25T19:55:17.554643+00:00",
+        "finding": "Reconciled prior New Year lead and confirmed Jan 5 workshop against captured organizer calendar and exact details; five exhibition details and additional workshop sessions remain outstanding.",
+        "candidate_urls": [
+          "https://stockholm.fotografiska.com/en/events",
+          "https://stockholm.fotografiska.com/sv/events",
+          "https://stockholm.fotografiska.com/en/exhibition",
+          "https://stockholm.fotografiska.com/en/visit",
+          "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+          "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/20261225T1955-manual-event-followup.json"
       }
     ],
     "checkpoint_receipts": {
@@ -629,6 +702,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/20261225T1955-manual-event-followup.json": {
+        "sha256": "4be77f287c91e91f37c368d3ee86ac850be1adaf300ea2902f35e13a4397df64",
+        "source_id": "fotografiska",
+        "checked_at": "2026-12-25T19:55:17.554643+00:00",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -651,8 +732,8 @@
         "last_obstacle": ""
       },
       "fotografiska": {
-        "count": 1,
-        "last_obstacle": "Exact exhibition detail URLs and workshop detail remain to be reviewed; live ticket stock unverified."
+        "count": 2,
+        "last_obstacle": "Need exact five exhibition pages and holiday programme/homepage full raw evidence; workshop detail spans Jan 5–7 but only Jan 5 individually confirmed, additional sessions and live ticket stock unverified."
       },
       "fargfabriken": {
         "count": 1,
@@ -805,9 +886,11 @@
         "window_end": "2027-01-09",
         "listing_pages": [
           "https://stockholm.fotografiska.com/sv/events",
-          "https://stockholm.fotografiska.com/sv"
+          "https://stockholm.fotografiska.com/sv",
+          "https://stockholm.fotografiska.com/en/events",
+          "https://stockholm.fotografiska.com/en/exhibition"
         ],
-        "finding": "Official Swedish calendar lists New Year and January 5 photography workshop; homepage lists five current exhibitions. Holiday program confirms museum opening and additional guided activities.",
+        "finding": "Official Swedish calendar lists New Year and January 5 photography workshop; homepage lists five current exhibitions. Holiday program confirms museum opening and additional guided activities.\nReconciled prior New Year lead and confirmed Jan 5 workshop against captured organizer calendar and exact details; five exhibition details and additional workshop sessions remain outstanding.",
         "leads": [
           {
             "url": "https://stockholm.fotografiska.com/en/events/december-at-fotografiska-2026",
@@ -823,13 +906,48 @@
             "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
             "finding": "December 31 late party 22–02, advance purchase only, 18+, lunch and dinner sold out.",
             "checked_at": "2026-12-25T19:44:27+01:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events",
+            "finding": "Complete calendar: December holiday programme, Dec 31 New Year, Jan 5 workshop 14:00–14:45; year-course sold out and other dated entries Jan 13 onward.",
+            "checked_at": "2026-12-25T19:55:17.554643+00:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/sv/events",
+            "finding": "Swedish calendar agrees on the Jan 5 workshop and Dec 31 event.",
+            "checked_at": "2026-12-25T19:55:23.754942+00:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/exhibition",
+            "finding": "Five current exhibitions, all closing after Jan 9; exact detail pages still require review.",
+            "checked_at": "2026-12-25T19:55:29.871985+00:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/visit",
+            "finding": "General museum admission SEK 195 adult, 165 senior and 135 youth/student, daily 10–23; weekly guided tours included.",
+            "checked_at": "2026-12-25T19:55:35.924097+00:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+            "finding": "Only New Year's afterparty remains advertised: Dec 31 22:00–Jan 1 02:00, entry until 23:30, 18+, online advance purchase only; dinner/lunch sold out, no party price or live stock stated.",
+            "checked_at": "2026-12-25T19:55:46.664611+00:00"
+          },
+          {
+            "url": "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
+            "finding": "Workshop detail gives Jan 5–7 14:00–14:45; listing specifically confirms Jan 5. Adult 195 SEK, senior 165, youth/student 135, free members; portrait photography workshop with Juliana Wolf Garcindo. Exact other session dates require ticket schedule.",
+            "checked_at": "2026-12-25T19:55:43.851172+00:00"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://stockholm.fotografiska.com/sv/events",
-          "https://stockholm.fotografiska.com/sv"
+          "https://stockholm.fotografiska.com/sv",
+          "https://stockholm.fotografiska.com/sv/exhibitions/kvinnor-bakom-kameran-1848-1968",
+          "https://stockholm.fotografiska.com/sv/exhibitions/donald-bostrom",
+          "https://stockholm.fotografiska.com/sv/exhibitions/diana-markosian-father",
+          "https://stockholm.fotografiska.com/sv/exhibitions/harder-better-faster-stronger",
+          "https://stockholm.fotografiska.com/sv/exhibitions/nils-petter-lofstedt",
+          "https://tickets-stockholm.fotografiska.com/productDetail/246867?lang=en"
         ],
-        "latest_followup_at": "2026-12-25T19:44:27+01:00"
+        "latest_followup_at": "2026-12-25T19:55:17.554643+00:00"
       },
       "fargfabriken": {
         "checked_at": "2026-12-25T19:54:55.012104+00:00",
