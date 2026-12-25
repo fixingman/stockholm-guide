@@ -678,6 +678,29 @@
         "event_status": "scheduled",
         "booking_status": "required_unverified"
       }
+    },
+    {
+      "source_id": "andētāg",
+      "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+      "title": "Art Yoga at andētāg",
+      "dates": "January 6, 17:00–18:00",
+      "venue": "andētāg Museum, Kungsgatan 39, Stockholm",
+      "price": "320 SEK",
+      "description": "A guided yoga session in the museum's immersive art environment.",
+      "booking": "Advance booking via the organizer-linked ticket page; live ticket inventory unverified.",
+      "event_start": "2027-01-06T17:00:00+01:00",
+      "sessions": [
+        {
+          "event_start": "2027-01-06T17:00:00+01:00",
+          "session_end": "2027-01-06T18:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+        "checked_at": "2026-12-25T20:19:21.794Z",
+        "event_status": "scheduled",
+        "booking_status": "required_unverified"
+      }
     }
   ],
   "unavailable": [],
@@ -1107,6 +1130,12 @@
         "title": "God Jul",
         "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
         "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "andētāg",
+        "title": "Art Yoga at andētāg",
+        "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+        "verification_status": "verified_eligible"
       }
     ],
     "registry_count": 49,
@@ -1319,6 +1348,18 @@
           "https://soundofstockholm.se/"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/sound-of-stockholm/20261225T2018-manual-window-review.json"
+      },
+      {
+        "source_id": "andētāg",
+        "checked_at": "2026-12-25T20:19:21.794Z",
+        "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.",
+        "candidate_urls": [
+          "https://www.andetag.museum/en/stockholm/",
+          "https://www.andetag.museum/en/stockholm/art-yoga/",
+          "https://www.andetag.museum/en/stockholm/tickets/",
+          "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261225T2019-manual-yoga.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1441,6 +1482,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261225T2019-manual-yoga.json": {
+        "sha256": "87ea099c5e095f332635a09822c62bee0d438a94373666b407d3e233394024a8",
+        "source_id": "andētāg",
+        "checked_at": "2026-12-25T20:19:21.794Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1489,6 +1538,10 @@
       "sound-of-stockholm": {
         "count": 1,
         "last_obstacle": ""
+      },
+      "andētāg": {
+        "count": 1,
+        "last_obstacle": "General exhibition dated holiday opening slots unavailable in public text; do not infer them from ordinary opening hours."
       }
     },
     "index_checks": {
@@ -2028,6 +2081,33 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-25T20:18:42.482Z"
+      },
+      "andētāg": {
+        "checked_at": "2026-12-25T20:19:21.794Z",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://www.andetag.museum/en/stockholm/",
+          "https://www.andetag.museum/en/stockholm/art-yoga/",
+          "https://www.andetag.museum/en/stockholm/tickets/"
+        ],
+        "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.",
+        "leads": [
+          {
+            "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+            "checked_at": "2026-12-25T20:19:21.794Z",
+            "finding": "Organizer-linked ticket product lists January 6, 17:00–18:00; next January 13 and 20, no December 30; 320 SEK, advance booking. Live ticket inventory not verified."
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/tickets/",
+            "checked_at": "2026-12-25T20:19:21.794Z",
+            "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.andetag.museum/en/stockholm/tickets/"
+        ],
+        "latest_followup_at": "2026-12-25T20:19:21.794Z"
       }
     }
   },

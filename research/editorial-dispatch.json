@@ -6,8 +6,8 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-25T20:19:33.093659+00:00",
-  "draft_blob_sha": "6ba0726d330b4825d2c52f60bbe329014dda0754",
+  "generated_at": "2026-12-25T20:21:18.921492+00:00",
+  "draft_blob_sha": "8c370e1f6707361df3e32e58e78912548e2d7962",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
   "reviewed_count": 10,
@@ -216,32 +216,6 @@
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kulturhuset/"
     },
     {
-      "source_id": "andētāg",
-      "official_url": "https://www.andetag.museum/en/stockholm/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.andetag.museum/en/stockholm/",
-      "discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "page_change_hint": null,
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
-    },
-    {
       "source_id": "visit-stockholm",
       "official_url": "https://www.visitstockholm.com/events/",
       "job_type": "research",
@@ -266,6 +240,36 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/"
+    },
+    {
+      "source_id": "andētāg",
+      "official_url": "https://www.andetag.museum/en/stockholm/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.andetag.museum/en/stockholm/tickets/",
+      "discovery_urls": [
+        "https://www.andetag.museum/en/stockholm/"
+      ],
+      "saved_lead": {
+        "url": "https://www.andetag.museum/en/stockholm/tickets/",
+        "checked_at": "2026-12-25T20:19:21.794Z",
+        "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
+      },
+      "saved_checked_at": "2026-12-25T20:19:21.794Z",
+      "public_evidence_hint": null,
+      "page_change_hint": null,
+      "event_promotion_hint": null,
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [],
+      "last_obstacle": "General exhibition dated holiday opening slots unavailable in public text; do not infer them from ordinary opening hours.",
+      "priority_lane": "completion",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.andetag.museum/en/stockholm/tickets/"
+      ],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
     }
   ],
   "publication_minimum_met": false,
@@ -280,6 +284,7 @@
   "pool_audit_ok": true,
   "pool_audit_errors": [],
   "eligible_event_urls": [
+    "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
     "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
     "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
     "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
@@ -301,7 +306,7 @@
   ],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 18,
+    "pool_count": 19,
     "ok": false
   },
   "compact_editorial_work": null,
