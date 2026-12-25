@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-25T20:17:17.274924+00:00",
-  "draft_blob_sha": "b26d4982bc7481db1e8d5e36dc72583228d5b6e0",
+  "generated_at": "2026-12-25T20:18:05.115617+00:00",
+  "draft_blob_sha": "3ee4c40ffdec05ec791e3d8e6f6f38ae8a7f5286",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 8,
+  "reviewed_count": 9,
   "registered_count": 43,
-  "fresh_reviewed_count": 8,
+  "fresh_reviewed_count": 9,
   "freshness_recheck_ids": [],
-  "pending_count": 35,
-  "actionable_count": 35,
+  "pending_count": 34,
+  "actionable_count": 34,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -51,11 +51,37 @@
   ],
   "jobs": [
     {
+      "source_id": "sound-of-stockholm",
+      "official_url": "https://soundofstockholm.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://soundofstockholm.se/",
+      "discovery_urls": [
+        "https://soundofstockholm.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": null,
+      "page_change_hint": null,
+      "event_promotion_hint": null,
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [
+        "https://soundofstockholm.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/sound-of-stockholm/"
+    },
+    {
       "source_id": "kulturhuset",
       "official_url": "https://kulturhusetstadsteatern.se/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://kulturhusetstadsteatern.se/",
+      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
       "discovery_urls": [
         "https://kulturhusetstadsteatern.se/",
         "https://kulturhusetstadsteatern.se/kalender",
@@ -63,7 +89,7 @@
         "https://kulturhusetstadsteatern.se/konserter"
       ],
       "saved_lead": null,
-      "saved_checked_at": null,
+      "saved_checked_at": "2026-12-25T19:57:01.564370+00:00",
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
@@ -199,174 +225,30 @@
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/kalender"
+      ],
+      "last_obstacle": "Large programme: full calendar and expanded dates on all three accepted detail pages, January programme, performance in Omfamnad and other listings need reconciliation; preserve confirmed dates only.",
+      "priority_lane": "completion",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
+      "unresolved_count": 5,
+      "remaining_urls": [
         "https://kulturhusetstadsteatern.se/kalender",
         "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter"
+        "https://kulturhusetstadsteatern.se/utstallningar",
+        "https://kulturhusetstadsteatern.se/konserter",
+        "https://kulturhusetstadsteatern.se/samtal-debatt"
       ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kulturhuset/"
     },
     {
-      "source_id": "accelerator",
-      "official_url": "https://acceleratorsu.art/",
+      "source_id": "andētāg",
+      "official_url": "https://www.andetag.museum/en/stockholm/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://acceleratorsu.art/",
+      "first_page_url": "https://www.andetag.museum/en/stockholm/",
       "discovery_urls": [
-        "https://acceleratorsu.art/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 0,
-          "NEW": 0,
-          "INCOMPARABLE": 0,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 11
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "UNCHANGED",
-            "url": "https://acceleratorsu.art/",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:58:08.541902+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/5e947244f462616e0be6/2026-12-25T19-58-08.541902+00-00.json",
-            "raw_record_sha256": "ba9834ac66d6f0b0562994895d007f700cdcc7d27d881c8011e71d194b20f8bd",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/5e947244f462616e0be6/2026-12-25T12-22-24.853235+00-00.json",
-              "raw_record_sha256": "189d72d20595a8568bdc30e7c59d658ac271d66221ea7c84f68e591d68788405",
-              "observed_at": "2026-12-25T12:22:24.853235+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://acceleratorsu.art/evenemang/",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:58:16.102779+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/d12be3849b61d2427ba9/2026-12-25T19-58-16.102779+00-00.json",
-            "raw_record_sha256": "8341495a46dcbfc4d748fba20bacf9095297ce6eccb0c8dfd209a213d7f1a614",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/d12be3849b61d2427ba9/2026-12-25T12-22-32.669658+00-00.json",
-              "raw_record_sha256": "b56d533267aea33d3bca00f5058cb43bc58782bfd4ca3ad5c3ffc25bd0ac9e11",
-              "observed_at": "2026-12-25T12:22:32.669658+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://acceleratorsu.art/utstallning/",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:58:12.392284+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/b552d7573a4da49c263c/2026-12-25T19-58-12.392284+00-00.json",
-            "raw_record_sha256": "5c5f74bd70efbf601cd5730c1eb03d93f3b0f69ca1e29807c4eb65f3622c2671",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/b552d7573a4da49c263c/2026-12-25T12-22-28.831171+00-00.json",
-              "raw_record_sha256": "2991c07fb3679cc640d383d1e26a8f40d47ead11dfa0b9a501087c4bb7052188",
-              "observed_at": "2026-12-25T12:22:28.831171+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://acceleratorsu.art/besok-oss/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T19:58:19.869505+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/9bf59b5831c14eb72555/2026-12-25T19-58-19.869505+00-00.json",
-            "raw_record_sha256": "a131b2b4310a3ffc91c87c744de5101f02ff18c2618f028145475e749b9d56a6",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/9bf59b5831c14eb72555/2026-12-25T12-22-36.649364+00-00.json",
-              "raw_record_sha256": "ccb09f5a37053fa5aba55d5e79e7101ade93011797d58d1ceedd624368dab7c5",
-              "observed_at": "2026-12-25T12:22:36.649364+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://acceleratorsu.art/evenemang/?focusArea=curating-art",
-            "kind": "detail",
-            "observed_at": "2026-12-25T19:58:41.126114+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/f03dbb06fb69d9395b8e/2026-12-25T19-58-41.126114+00-00.json",
-            "raw_record_sha256": "8569c75b895abaeeff635db87a28ccd8ce7fc4f05ddba45ead680837ff1c71b1",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/f03dbb06fb69d9395b8e/2026-12-25T12-22-59.091641+00-00.json",
-              "raw_record_sha256": "b65d002282066f6fe67f3bbf87def854c30485bc00847fd8e1bc5a59d1d345ca",
-              "observed_at": "2026-12-25T12:22:59.091641+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://acceleratorsu.art/evenemang/?pastEvents=1",
-            "kind": "detail",
-            "observed_at": "2026-12-25T19:58:37.692600+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/82731c6722adf4cda833/2026-12-25T19-58-37.692600+00-00.json",
-            "raw_record_sha256": "3630d4206a82745cfc48017cb205065ca0703037ab8606e3a0506d769a446bd4",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/82731c6722adf4cda833/2026-12-25T12-22-55.495148+00-00.json",
-              "raw_record_sha256": "9e9c0be59f30567c79d288ededd815aed5099beea09b29902c9fac7ef0abf8e1",
-              "observed_at": "2026-12-25T12:22:55.495148+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          }
-        ],
-        "omitted_pages": 5,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://acceleratorsu.art/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/accelerator/"
-    },
-    {
-      "source_id": "sound-of-stockholm",
-      "official_url": "https://soundofstockholm.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://soundofstockholm.se/",
-      "discovery_urls": [
-        "https://soundofstockholm.se/"
+        "https://www.andetag.museum/en/stockholm/"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
@@ -375,7 +257,7 @@
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://soundofstockholm.se/"
+        "https://www.andetag.museum/en/stockholm/"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
@@ -383,14 +265,14 @@
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/sound-of-stockholm/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
     }
   ],
   "publication_minimum_met": false,
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 22,
+  "reviews_to_milestone": 21,
   "research_stage": "REVIEW",
   "execution_mode": "RESEARCH",
   "release_priority_from": "2026-12-26T18:00:00+01:00",
@@ -403,6 +285,9 @@
     "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
     "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
     "https://kontrar.se/forestallning/kontrar-julshow-3/",
+    "https://kulturhusetstadsteatern.se/teater/god-jul",
+    "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+    "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
     "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
     "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
     "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
@@ -416,7 +301,7 @@
   ],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 15,
+    "pool_count": 18,
     "ok": false
   },
   "compact_editorial_work": null,
