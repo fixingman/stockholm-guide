@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-25T20:14:46.143025+00:00",
-  "draft_blob_sha": "477416dd9c473150448322c9cb0c2d944028c63c",
+  "generated_at": "2026-12-25T20:15:49.871023+00:00",
+  "draft_blob_sha": "904e144d9042e4a9d15de19d1cd530ea8dbaebd0",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 6,
+  "reviewed_count": 7,
   "registered_count": 43,
-  "fresh_reviewed_count": 6,
+  "fresh_reviewed_count": 7,
   "freshness_recheck_ids": [],
-  "pending_count": 37,
-  "actionable_count": 37,
+  "pending_count": 36,
+  "actionable_count": 36,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -51,91 +51,166 @@
   ],
   "jobs": [
     {
-      "source_id": "dansens-hus",
-      "official_url": "https://dansenshus.se/",
+      "source_id": "kulturhuset",
+      "official_url": "https://kulturhusetstadsteatern.se/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://dansenshus.se/",
+      "first_page_url": "https://kulturhusetstadsteatern.se/",
       "discovery_urls": [
-        "https://dansenshus.se/"
+        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
-          "CHANGED": 0,
-          "NEW": 7,
-          "INCOMPARABLE": 2,
+          "CHANGED": 4,
+          "NEW": 0,
+          "INCOMPARABLE": 0,
           "FETCH_FAILED": 0,
           "UNCHANGED": 10
         },
         "untracked_or_stale_pages": 0,
         "pages": [
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/en/ditt-besok/vanliga-fragor/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:35.044990+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/5b508067dc39efe79858/2026-12-25T00-20-35.044990+00-00.json",
-            "raw_record_sha256": "c93f42dae06a7ea5d0e7c7237dedf140bb6768d34ddc83a8544c845c359d967a"
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/kalender",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:05.975334+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T19-57-05.975334+00-00.json",
+            "raw_record_sha256": "d31db729923617b238f85b404510aa2392200c1ffd85e50a77e2f5815baad457",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T12-21-18.506204+00-00.json",
+              "raw_record_sha256": "aba2b1aeda8b124e27796abeab084aec20d0a5d86b5347bceae7d781147f5c7c",
+              "observed_at": "2026-12-25T12:21:18.506204+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/en/program/fredrik-benke-rydman-swe-romeo-julia/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:53.980671+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/f27996b57cb680cd687f/2026-12-25T00-20-53.980671+00-00.json",
-            "raw_record_sha256": "27db5dadc1c249f8e2ff4617486098f284cc95d01da635ff5b031824af98bcb9"
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:10.900050+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T19-57-10.900050+00-00.json",
+            "raw_record_sha256": "4d72efce9c53a5052bcedeecae4ba4f9126e70b88547fe4a2180f3374b92c43c",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T12-21-23.490462+00-00.json",
+              "raw_record_sha256": "ff61995454da1482460db99f53c3563f41ecef56ba020f5ac393f46613185f0d",
+              "observed_at": "2026-12-25T12:21:23.490462+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 3,
+            "missing_lead_count": 2,
+            "added_leads": [
+              "https://kulturhusetstadsteatern.se/konserter/anastasia-sjunger-alf-robertson",
+              "https://kulturhusetstadsteatern.se/opera-fran-met-202627",
+              "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel"
+            ],
+            "missing_leads": [
+              "https://kulturhusetstadsteatern.se/konserter/kallsup",
+              "https://kulturhusetstadsteatern.se/konserter/kvaen-wormwood-lomsk"
+            ]
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/double-bill-ccap-swe-armin-hokmi-irn-swe-underlaget-of-the-heart/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:50.907026+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/1bee31719afb20bebcbd/2026-12-25T00-20-50.907026+00-00.json",
-            "raw_record_sha256": "6007af8ce515bc08cb66a759b4ce60de3ce4baf83400c2ebbbc76678a0cf5697"
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/utstallningar",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:20.673027+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T19-57-20.673027+00-00.json",
+            "raw_record_sha256": "6a2bfbbdd76f11cf577fcb8b94293d783a195ceac017b3771311822e93b3024a",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T12-21-34.183213+00-00.json",
+              "raw_record_sha256": "9930adcdf4c2be5ef31db3d97672e2d922366dcd4f454bee2fc0f7a35bfbf0e3",
+              "observed_at": "2026-12-25T12:21:34.183213+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 1,
+            "added_leads": [],
+            "missing_leads": [
+              "https://kulturhusetstadsteatern.se/konserter/kallsup"
+            ]
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/eun-me-ahn-kor-post-orientalist-express/",
+            "state": "CHANGED",
+            "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
             "kind": "detail",
-            "observed_at": "2026-12-25T00:20:47.858621+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/9e91813562abf9617bcc/2026-12-25T00-20-47.858621+00-00.json",
-            "raw_record_sha256": "52452f5fe180b00274ca977e902bafbe9cb181b016ab6f7897aa94fe0dcc0f46"
+            "observed_at": "2026-12-25T19:58:03.271539+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T19-58-03.271539+00-00.json",
+            "raw_record_sha256": "f19e0c726ba3bdae9ca14315ae5249d2de44e64b31d3045bfddfb99122c87203",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T12-22-19.277162+00-00.json",
+              "raw_record_sha256": "671217ccd78ad87f7d9778ecdcefe1ee84d3d032d6d787e060c3b78002e7b906",
+              "observed_at": "2026-12-25T12:22:19.277162+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/hagar-malin-hellkvist-sellen-swe-driv-hunger/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:38.492563+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/e7f9ab089a8c2ba70acd/2026-12-25T00-20-38.492563+00-00.json",
-            "raw_record_sha256": "7727f4abec238e3f1cc8ec26dde28e9ee20790cf8f5d788f78bd63dc64c949ca"
+            "state": "UNCHANGED",
+            "url": "https://kulturhusetstadsteatern.se/",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:01.564370+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T19-57-01.564370+00-00.json",
+            "raw_record_sha256": "fbcb362f7fbb08cbb4c6e4abf40e819a7850a9102dab3c24850265cc7ec55227",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T12-21-13.780847+00-00.json",
+              "raw_record_sha256": "71a8973df0f6bababd65c11cb70a3765294248b8a5cda65a8451c7e128722442",
+              "observed_at": "2026-12-25T12:21:13.780847+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           },
           {
-            "state": "NEW",
-            "url": "https://dansenshus.se/program/kompani-giraff-the-pile/",
-            "kind": "detail",
-            "observed_at": "2026-12-25T00:20:44.963327+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/dansens-hus/observations/90c3614edf9db60206ad/2026-12-25T00-20-44.963327+00-00.json",
-            "raw_record_sha256": "5a564796e851c6127d745bd7338a32359f703e6721de80cfdfb7adf4431642e5"
+            "state": "UNCHANGED",
+            "url": "https://kulturhusetstadsteatern.se/konserter",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:57:15.814990+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T19-57-15.814990+00-00.json",
+            "raw_record_sha256": "5ed730738834cc84c692f103ed969be25a44e726c2a45f20c1403745b1121dc8",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T12-21-28.625308+00-00.json",
+              "raw_record_sha256": "1ab87b83303495933d81f95d52ab4e3fe6a3fb2407cdeed8f53fc4b3383f2a88",
+              "observed_at": "2026-12-25T12:21:28.625308+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           }
         ],
-        "omitted_pages": 13,
+        "omitted_pages": 8,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://dansenshus.se/"
+        "https://kulturhusetstadsteatern.se/",
+        "https://kulturhusetstadsteatern.se/kalender",
+        "https://kulturhusetstadsteatern.se/stadsteatern",
+        "https://kulturhusetstadsteatern.se/konserter"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/dansens-hus/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kulturhuset/"
     },
     {
       "source_id": "fotografiska",
@@ -307,41 +382,38 @@
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/"
     },
     {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
+      "source_id": "accelerator",
+      "official_url": "https://acceleratorsu.art/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://kulturhusetstadsteatern.se/",
+      "first_page_url": "https://acceleratorsu.art/",
       "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/",
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter"
+        "https://acceleratorsu.art/"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
-          "CHANGED": 4,
+          "CHANGED": 0,
           "NEW": 0,
           "INCOMPARABLE": 0,
           "FETCH_FAILED": 0,
-          "UNCHANGED": 10
+          "UNCHANGED": 11
         },
         "untracked_or_stale_pages": 0,
         "pages": [
           {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/kalender",
+            "state": "UNCHANGED",
+            "url": "https://acceleratorsu.art/",
             "kind": "listing",
-            "observed_at": "2026-12-25T19:57:05.975334+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T19-57-05.975334+00-00.json",
-            "raw_record_sha256": "d31db729923617b238f85b404510aa2392200c1ffd85e50a77e2f5815baad457",
+            "observed_at": "2026-12-25T19:58:08.541902+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/5e947244f462616e0be6/2026-12-25T19-58-08.541902+00-00.json",
+            "raw_record_sha256": "ba9834ac66d6f0b0562994895d007f700cdcc7d27d881c8011e71d194b20f8bd",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T12-21-18.506204+00-00.json",
-              "raw_record_sha256": "aba2b1aeda8b124e27796abeab084aec20d0a5d86b5347bceae7d781147f5c7c",
-              "observed_at": "2026-12-25T12:21:18.506204+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/5e947244f462616e0be6/2026-12-25T12-22-24.853235+00-00.json",
+              "raw_record_sha256": "189d72d20595a8568bdc30e7c59d658ac271d66221ea7c84f68e591d68788405",
+              "observed_at": "2026-12-25T12:22:24.853235+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -350,61 +422,52 @@
             "missing_leads": []
           },
           {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/stadsteatern",
+            "state": "UNCHANGED",
+            "url": "https://acceleratorsu.art/evenemang/",
             "kind": "listing",
-            "observed_at": "2026-12-25T19:57:10.900050+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T19-57-10.900050+00-00.json",
-            "raw_record_sha256": "4d72efce9c53a5052bcedeecae4ba4f9126e70b88547fe4a2180f3374b92c43c",
+            "observed_at": "2026-12-25T19:58:16.102779+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/d12be3849b61d2427ba9/2026-12-25T19-58-16.102779+00-00.json",
+            "raw_record_sha256": "8341495a46dcbfc4d748fba20bacf9095297ce6eccb0c8dfd209a213d7f1a614",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T12-21-23.490462+00-00.json",
-              "raw_record_sha256": "ff61995454da1482460db99f53c3563f41ecef56ba020f5ac393f46613185f0d",
-              "observed_at": "2026-12-25T12:21:23.490462+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 3,
-            "missing_lead_count": 2,
-            "added_leads": [
-              "https://kulturhusetstadsteatern.se/konserter/anastasia-sjunger-alf-robertson",
-              "https://kulturhusetstadsteatern.se/opera-fran-met-202627",
-              "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel"
-            ],
-            "missing_leads": [
-              "https://kulturhusetstadsteatern.se/konserter/kallsup",
-              "https://kulturhusetstadsteatern.se/konserter/kvaen-wormwood-lomsk"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/utstallningar",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:57:20.673027+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T19-57-20.673027+00-00.json",
-            "raw_record_sha256": "6a2bfbbdd76f11cf577fcb8b94293d783a195ceac017b3771311822e93b3024a",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T12-21-34.183213+00-00.json",
-              "raw_record_sha256": "9930adcdf4c2be5ef31db3d97672e2d922366dcd4f454bee2fc0f7a35bfbf0e3",
-              "observed_at": "2026-12-25T12:21:34.183213+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/d12be3849b61d2427ba9/2026-12-25T12-22-32.669658+00-00.json",
+              "raw_record_sha256": "b56d533267aea33d3bca00f5058cb43bc58782bfd4ca3ad5c3ffc25bd0ac9e11",
+              "observed_at": "2026-12-25T12:22:32.669658+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
-            "missing_lead_count": 1,
+            "missing_lead_count": 0,
             "added_leads": [],
-            "missing_leads": [
-              "https://kulturhusetstadsteatern.se/konserter/kallsup"
-            ]
+            "missing_leads": []
           },
           {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
+            "state": "UNCHANGED",
+            "url": "https://acceleratorsu.art/utstallning/",
+            "kind": "listing",
+            "observed_at": "2026-12-25T19:58:12.392284+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/b552d7573a4da49c263c/2026-12-25T19-58-12.392284+00-00.json",
+            "raw_record_sha256": "5c5f74bd70efbf601cd5730c1eb03d93f3b0f69ca1e29807c4eb65f3622c2671",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/b552d7573a4da49c263c/2026-12-25T12-22-28.831171+00-00.json",
+              "raw_record_sha256": "2991c07fb3679cc640d383d1e26a8f40d47ead11dfa0b9a501087c4bb7052188",
+              "observed_at": "2026-12-25T12:22:28.831171+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://acceleratorsu.art/besok-oss/",
             "kind": "detail",
-            "observed_at": "2026-12-25T19:58:03.271539+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T19-58-03.271539+00-00.json",
-            "raw_record_sha256": "f19e0c726ba3bdae9ca14315ae5249d2de44e64b31d3045bfddfb99122c87203",
+            "observed_at": "2026-12-25T19:58:19.869505+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/9bf59b5831c14eb72555/2026-12-25T19-58-19.869505+00-00.json",
+            "raw_record_sha256": "a131b2b4310a3ffc91c87c744de5101f02ff18c2618f028145475e749b9d56a6",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T12-22-19.277162+00-00.json",
-              "raw_record_sha256": "671217ccd78ad87f7d9778ecdcefe1ee84d3d032d6d787e060c3b78002e7b906",
-              "observed_at": "2026-12-25T12:22:19.277162+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/9bf59b5831c14eb72555/2026-12-25T12-22-36.649364+00-00.json",
+              "raw_record_sha256": "ccb09f5a37053fa5aba55d5e79e7101ade93011797d58d1ceedd624368dab7c5",
+              "observed_at": "2026-12-25T12:22:36.649364+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -414,15 +477,15 @@
           },
           {
             "state": "UNCHANGED",
-            "url": "https://kulturhusetstadsteatern.se/",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:57:01.564370+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T19-57-01.564370+00-00.json",
-            "raw_record_sha256": "fbcb362f7fbb08cbb4c6e4abf40e819a7850a9102dab3c24850265cc7ec55227",
+            "url": "https://acceleratorsu.art/evenemang/?focusArea=curating-art",
+            "kind": "detail",
+            "observed_at": "2026-12-25T19:58:41.126114+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/f03dbb06fb69d9395b8e/2026-12-25T19-58-41.126114+00-00.json",
+            "raw_record_sha256": "8569c75b895abaeeff635db87a28ccd8ce7fc4f05ddba45ead680837ff1c71b1",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T12-21-13.780847+00-00.json",
-              "raw_record_sha256": "71a8973df0f6bababd65c11cb70a3765294248b8a5cda65a8451c7e128722442",
-              "observed_at": "2026-12-25T12:21:13.780847+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/f03dbb06fb69d9395b8e/2026-12-25T12-22-59.091641+00-00.json",
+              "raw_record_sha256": "b65d002282066f6fe67f3bbf87def854c30485bc00847fd8e1bc5a59d1d345ca",
+              "observed_at": "2026-12-25T12:22:59.091641+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -432,15 +495,15 @@
           },
           {
             "state": "UNCHANGED",
-            "url": "https://kulturhusetstadsteatern.se/konserter",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:57:15.814990+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T19-57-15.814990+00-00.json",
-            "raw_record_sha256": "5ed730738834cc84c692f103ed969be25a44e726c2a45f20c1403745b1121dc8",
+            "url": "https://acceleratorsu.art/evenemang/?pastEvents=1",
+            "kind": "detail",
+            "observed_at": "2026-12-25T19:58:37.692600+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/82731c6722adf4cda833/2026-12-25T19-58-37.692600+00-00.json",
+            "raw_record_sha256": "3630d4206a82745cfc48017cb205065ca0703037ab8606e3a0506d769a446bd4",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T12-21-28.625308+00-00.json",
-              "raw_record_sha256": "1ab87b83303495933d81f95d52ab4e3fe6a3fb2407cdeed8f53fc4b3383f2a88",
-              "observed_at": "2026-12-25T12:21:28.625308+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/accelerator/observations/82731c6722adf4cda833/2026-12-25T12-22-55.495148+00-00.json",
+              "raw_record_sha256": "9e9c0be59f30567c79d288ededd815aed5099beea09b29902c9fac7ef0abf8e1",
+              "observed_at": "2026-12-25T12:22:55.495148+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -449,31 +512,28 @@
             "missing_leads": []
           }
         ],
-        "omitted_pages": 8,
+        "omitted_pages": 5,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://kulturhusetstadsteatern.se/",
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter"
+        "https://acceleratorsu.art/"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kulturhuset/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/accelerator/"
     }
   ],
   "publication_minimum_met": false,
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 24,
+  "reviews_to_milestone": 23,
   "research_stage": "REVIEW",
   "execution_mode": "RESEARCH",
   "release_priority_from": "2026-12-26T18:00:00+01:00",
@@ -483,6 +543,8 @@
   "eligible_event_urls": [
     "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
     "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+    "https://dansenshus.se/program/fredrik-benke-rydman-swe-romeo-julia/",
+    "https://dansenshus.se/program/gor-jullovet-till-ett-danslov/",
     "https://kontrar.se/forestallning/kontrar-julshow-3/",
     "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
     "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
@@ -492,7 +554,7 @@
   ],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 8,
+    "pool_count": 10,
     "ok": false
   },
   "compact_editorial_work": null,
