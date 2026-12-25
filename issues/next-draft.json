@@ -401,6 +401,33 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "All configured listings and visitor pages examined using public English alternatives; Swedish /kalender/ returned a challenge and is not successful evidence. Homepage and chronological English calendar agree Jan 7 baby tour and Jan 9 children's workshop are the only dated listings before Jan 10; later load-more entries lie beyond Jan 9. Both current exhibitions end Feb 14, 2027. Within issue visiting days are Jan 2–3 and Jan 6–9, following explicit holiday closures and normal hours. Family-only workshop, baby tour and child art activities excluded for adult editorial fit; routine included introductions are visit information."
         }
+      },
+      {
+        "source_id": "fargfabriken",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-25T19:54:55.012104+00:00",
+        "checked_urls": [
+          "https://fargfabriken.se/sv/pa-gang/internationellt-oppningsprogram/",
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/sv/besok/",
+          "https://fargfabriken.se/sv/lokal/",
+          "https://fargfabriken.se/sv/pa-gang/konstnarssamtal-3/",
+          "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/"
+        ],
+        "candidate_urls": [],
+        "finding": "Complete visible art-hall programme lists only future offerings beginning January 30 2027; no eligible dated events in Dec 27–Jan 9. Visitor and linked project/talk/opening/rental pages corroborate scope; venue rental operator is explicitly a separate organization.",
+        "reviewer": "GPT editorial worker (manual recovery)",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://fargfabriken.se/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Full uncropped homepage listing has no pagination controls; earliest advertised exhibition begins Jan 30. All captured linked details read, future talk and triennial programmes excluded by dates. Visitor page describes exhibition-period access only; rental page identifies separate organization. No current art-hall events in window."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -522,6 +549,20 @@
           "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/fotografiska/20261225-194427-holiday.json"
+      },
+      {
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-25T19:54:55.012104+00:00",
+        "finding": "Complete visible art-hall programme lists only future offerings beginning January 30 2027; no eligible dated events in Dec 27–Jan 9. Visitor and linked project/talk/opening/rental pages corroborate scope; venue rental operator is explicitly a separate organization.",
+        "candidate_urls": [
+          "https://fargfabriken.se/",
+          "https://fargfabriken.se/sv/pa-gang/internationellt-oppningsprogram/",
+          "https://fargfabriken.se/sv/besok/",
+          "https://fargfabriken.se/sv/lokal/",
+          "https://fargfabriken.se/sv/pa-gang/konstnarssamtal-3/",
+          "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/fargfabriken/20261225T1955-manual-window-review.json"
       }
     ],
     "checkpoint_receipts": {
@@ -580,6 +621,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/fargfabriken/20261225T1955-manual-window-review.json": {
+        "sha256": "2a5779ad2db4a8d63b5c62a52aff334c492e07f1850c299be914f93ea29587ba",
+        "source_id": "fargfabriken",
+        "checked_at": "2026-12-25T19:54:55.012104+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -604,6 +653,10 @@
       "fotografiska": {
         "count": 1,
         "last_obstacle": "Exact exhibition detail URLs and workshop detail remain to be reviewed; live ticket stock unverified."
+      },
+      "fargfabriken": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -777,6 +830,49 @@
           "https://stockholm.fotografiska.com/sv"
         ],
         "latest_followup_at": "2026-12-25T19:44:27+01:00"
+      },
+      "fargfabriken": {
+        "checked_at": "2026-12-25T19:54:55.012104+00:00",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://fargfabriken.se/"
+        ],
+        "finding": "Complete visible art-hall programme lists only future offerings beginning January 30 2027; no eligible dated events in Dec 27–Jan 9. Visitor and linked project/talk/opening/rental pages corroborate scope; venue rental operator is explicitly a separate organization.",
+        "leads": [
+          {
+            "url": "https://fargfabriken.se/sv/pa-gang/internationellt-oppningsprogram/",
+            "checked_at": "2026-12-25T19:55:09.367843+00:00",
+            "finding": "International opening programme runs April 15–16 2027, outside window."
+          },
+          {
+            "url": "https://fargfabriken.se/",
+            "checked_at": "2026-12-25T19:54:55.012104+00:00",
+            "finding": "Official homepage programme starts Jan 30 2027 with Vinícius dos Santos, exhibition to Mar 14; guided tours Feb 14/28, artist talk Mar 7, April triennial, September exhibition. No December 27–January 9 offering visible."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/besok/",
+            "checked_at": "2026-12-25T19:54:59.038842+00:00",
+            "finding": "Visitor page confirms opening hours apply during exhibition periods; no additional dated exhibition or public event."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/lokal/",
+            "checked_at": "2026-12-25T19:55:02.822571+00:00",
+            "finding": "Rental page identifies Färgfabriken Evenemang as a separate organization operating rentals and its own activities, not the art hall programme."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/pa-gang/konstnarssamtal-3/",
+            "checked_at": "2026-12-25T19:55:06.269612+00:00",
+            "finding": "Artist talk is March 7 2027 in Stora salen, outside window."
+          },
+          {
+            "url": "https://fargfabriken.se/sv/projekt/arkitekturtriennalen-2027/",
+            "checked_at": "2026-12-25T19:55:13.396123+00:00",
+            "finding": "Architecture Triennial exhibition April 17–June 20 2027; opening April 15–16, preparatory workshops listed Oct–Dec with last Dec 9; no in-window programme."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-25T19:54:55.012104+00:00"
       }
     }
   },
