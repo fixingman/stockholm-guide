@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-25T20:18:50.022647+00:00",
-  "draft_blob_sha": "8c8c5a965f1de505b3fe0e4b4707e22b1f400bb3",
+  "generated_at": "2026-12-25T20:19:33.093659+00:00",
+  "draft_blob_sha": "6ba0726d330b4825d2c52f60bbe329014dda0754",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 9,
+  "reviewed_count": 10,
   "registered_count": 43,
-  "fresh_reviewed_count": 9,
+  "fresh_reviewed_count": 10,
   "freshness_recheck_ids": [],
-  "pending_count": 34,
-  "actionable_count": 34,
+  "pending_count": 33,
+  "actionable_count": 33,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -50,32 +50,6 @@
     }
   ],
   "jobs": [
-    {
-      "source_id": "sound-of-stockholm",
-      "official_url": "https://soundofstockholm.se/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://soundofstockholm.se/",
-      "discovery_urls": [
-        "https://soundofstockholm.se/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "page_change_hint": null,
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://soundofstockholm.se/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/sound-of-stockholm/"
-    },
     {
       "source_id": "kulturhuset",
       "official_url": "https://kulturhusetstadsteatern.se/",
@@ -266,13 +240,39 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
+    },
+    {
+      "source_id": "visit-stockholm",
+      "official_url": "https://www.visitstockholm.com/events/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.visitstockholm.com/events/",
+      "discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": null,
+      "page_change_hint": null,
+      "event_promotion_hint": null,
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [
+        "https://www.visitstockholm.com/events/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/"
     }
   ],
   "publication_minimum_met": false,
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 21,
+  "reviews_to_milestone": 20,
   "research_stage": "REVIEW",
   "execution_mode": "RESEARCH",
   "release_priority_from": "2026-12-26T18:00:00+01:00",

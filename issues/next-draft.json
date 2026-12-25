@@ -975,6 +975,28 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Official all-category future list contains no dates before Jan 16, no pagination. Current/future exhibition index complete; explicit venue closure through Jan 12 rules out in-window gallery visits, café closed through Jan 10; archive latest Dec 13. All dates in issue covered without conflating holiday closures and actual exhibition ending."
         }
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-25T20:18:42.482Z",
+        "checked_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "candidate_urls": [],
+        "finding": "Official one-page festival programme explicitly dates Sound of Stockholm 2026 November 19–22 at Fylkingen/Rönnells; every scheduled artist and ticket grouping is on those four days, no Dec 27–Jan 9 programme or future listing.",
+        "reviewer": "GPT editorial worker (manual recovery)",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://soundofstockholm.se/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Official festival homepage header and complete schedule list Nov 19–22 only, including Sunday Baby Rave and Rönnells concert. Artist anchors and ticket links refer to same dated schedule. No pagination or in-window event."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1288,6 +1310,15 @@
           "https://acceleratorsu.art/evenemang/?focusArea=curating-art"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/accelerator/20261225T1958-manual-window-review.json"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "checked_at": "2026-12-25T20:18:42.482Z",
+        "finding": "Official one-page festival programme explicitly dates Sound of Stockholm 2026 November 19–22 at Fylkingen/Rönnells; every scheduled artist and ticket grouping is on those four days, no Dec 27–Jan 9 programme or future listing.",
+        "candidate_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/sound-of-stockholm/20261225T2018-manual-window-review.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1402,6 +1433,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/sound-of-stockholm/20261225T2018-manual-window-review.json": {
+        "sha256": "ef8721137f820c851c47197ce13d60c9505e8b8e0206200524ce9a542aec3eea",
+        "source_id": "sound-of-stockholm",
+        "checked_at": "2026-12-25T20:18:42.482Z",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1444,6 +1483,10 @@
         "last_obstacle": "Large programme: full calendar and expanded dates on all three accepted detail pages, January programme, performance in Omfamnad and other listings need reconciliation; preserve confirmed dates only."
       },
       "accelerator": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "sound-of-stockholm": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -1967,6 +2010,24 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-25T19:58:08.541902+00:00"
+      },
+      "sound-of-stockholm": {
+        "checked_at": "2026-12-25T20:18:42.482Z",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://soundofstockholm.se/"
+        ],
+        "finding": "Official one-page festival programme explicitly dates Sound of Stockholm 2026 November 19–22 at Fylkingen/Rönnells; every scheduled artist and ticket grouping is on those four days, no Dec 27–Jan 9 programme or future listing.",
+        "leads": [
+          {
+            "url": "https://soundofstockholm.se/",
+            "finding": "Official one-page festival programme explicitly dates Sound of Stockholm 2026 November 19–22 at Fylkingen/Rönnells; every scheduled artist and ticket grouping is on those four days, no Dec 27–Jan 9 programme or future listing.",
+            "checked_at": "2026-12-25T20:18:42.482Z"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-25T20:18:42.482Z"
       }
     }
   },
