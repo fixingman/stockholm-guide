@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-25T06:42:54.528835+00:00",
-  "draft_blob_sha": "1d9986088536779f19f5199be4650d3e7b4f1e68",
+  "generated_at": "2026-12-25T07:08:10.513541+00:00",
+  "draft_blob_sha": "214e77cf9f4bdb71f9a587069ef786551905c4e7",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 2,
+  "reviewed_count": 3,
   "registered_count": 43,
-  "fresh_reviewed_count": 2,
+  "fresh_reviewed_count": 3,
   "freshness_recheck_ids": [],
-  "pending_count": 41,
-  "actionable_count": 41,
+  "pending_count": 40,
+  "actionable_count": 40,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -336,62 +336,127 @@
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/bonniers-konsthall/"
     },
     {
-      "source_id": "kontrar",
-      "official_url": "https://kontrar.se/",
+      "source_id": "weld",
+      "official_url": "https://www.weld.se/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://kontrar.se/",
+      "first_page_url": "https://www.weld.se/",
       "discovery_urls": [
-        "https://kontrar.se/"
+        "https://www.weld.se/"
       ],
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
-          "CHANGED": 0,
-          "NEW": 0,
+          "CHANGED": 2,
+          "NEW": 2,
           "INCOMPARABLE": 0,
-          "FETCH_FAILED": 2,
-          "UNCHANGED": 0
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 4
         },
         "untracked_or_stale_pages": 0,
         "pages": [
           {
-            "state": "FETCH_FAILED",
-            "url": "https://kontrar.se/",
+            "state": "CHANGED",
+            "url": "https://www.weld.se/",
             "kind": "listing",
-            "observed_at": "2026-12-25T00:20:16.800969+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kontrar/observations/f2dbf19eee8cf94964d3/2026-12-25T00-20-16.800969+00-00.json",
-            "raw_record_sha256": "6cc0efa19c0f33e29c56eae9381250cc7f1312348cba6b5bfbab0594900dbf75"
+            "observed_at": "2026-12-24T20:01:17.252966+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-24T20-01-17.252966+00-00.json",
+            "raw_record_sha256": "f8c6b94bbffaedc230fc9f0f873189e056cdab0dcdc503886d58858390aa7840",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-24T12-36-04.112178+00-00.json",
+              "raw_record_sha256": "0722ffd993f42ea2a8c0dcd9d9924d3adf8dd6ecf111e0002f05e191dfe7e3c2",
+              "observed_at": "2026-12-24T12:36:04.112178+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 7,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
+              "https://www.weld.se/program/28-30-jan-3-x-bosse-claudia-bosse-de-se/sv/",
+              "https://www.weld.se/program/jan-14-17-infangare-adele-essle-zeiss-alexis-zeiss/sv/"
+            ],
+            "missing_leads": []
           },
           {
-            "state": "FETCH_FAILED",
-            "url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
+            "state": "CHANGED",
+            "url": "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
             "kind": "detail",
-            "observed_at": "2026-12-25T00:20:19.061769+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kontrar/observations/dbb1b48d4c3875e7ab2a/2026-12-25T00-20-19.061769+00-00.json",
-            "raw_record_sha256": "e135e7cb53a3850608a20938b5a4defb9f4df5c978635470d89aaf4f2a39223f"
+            "observed_at": "2026-12-25T00:20:24.429312+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/dd5bb366ee2eac5065c8/2026-12-25T00-20-24.429312+00-00.json",
+            "raw_record_sha256": "b61894490e84831e26d1fb7aa75bc402e28538c71dc8149805687228b075bd58",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/dd5bb366ee2eac5065c8/2026-12-17T08-52-16.124952+00-00.json",
+              "raw_record_sha256": "ec22095e3bc82ecd648544b6749832d72e67908eb60874e6e442df571677e460",
+              "observed_at": "2026-12-17T08:52:16.124952+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "NEW",
+            "url": "https://www.weld.se/program/28-30-jan-3-x-bosse-claudia-bosse-de-se/sv/",
+            "kind": "detail",
+            "observed_at": "2026-12-24T20:01:37.035541+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/b41334235cbcbdf2280d/2026-12-24T20-01-37.035541+00-00.json",
+            "raw_record_sha256": "3b00d9860b9bbbb6131967fcf4123695a33dea6a35f35a4e1a05d492ca4462a9"
+          },
+          {
+            "state": "NEW",
+            "url": "https://www.weld.se/program/jan-14-17-infangare-adele-essle-zeiss-alexis-zeiss/sv/",
+            "kind": "detail",
+            "observed_at": "2026-12-24T20:01:33.995028+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/d1601a1c12254d0ae82a/2026-12-24T20-01-33.995028+00-00.json",
+            "raw_record_sha256": "1192ceca4f8bc29d727dc2ff450f010dbfd94f09d93299de983f375f66c97f49"
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+            "kind": "detail",
+            "observed_at": "2026-12-24T20:01:30.802097+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/84fd24449789aa10e3da/2026-12-24T20-01-30.802097+00-00.json",
+            "raw_record_sha256": "40621380079fe47575253978f61e0ee2464d9f7854b0629ed960caa8368c8d36",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/84fd24449789aa10e3da/2026-12-17T08-52-12.917493+00-00.json",
+              "raw_record_sha256": "197e3a42252cc573eb0325d4c92fe3f714ea759eaed3a2a9a38b5d9058613159",
+              "observed_at": "2026-12-17T08:52:12.917493+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.weld.se/program/past/sv",
+            "kind": "detail",
+            "observed_at": "2026-12-24T20:01:20.411039+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/f08c427dce4288b0d57c/2026-12-24T20-01-20.411039+00-00.json",
+            "raw_record_sha256": "a8044f2df08eb7b47a412de00f724904a168c0f6775cf345fbcf994494d6b06c",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/weld/observations/f08c427dce4288b0d57c/2026-12-17T08-51-59.676247+00-00.json",
+              "raw_record_sha256": "14cb86abadc4f1dcd5b5f07d27352fc068748be39f5a20eee789680fa8738436",
+              "observed_at": "2026-12-17T08:51:59.676247+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
           }
         ],
-        "omitted_pages": 0,
+        "omitted_pages": 2,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
       "event_promotion_hint": null,
-      "prior_event_hints": [
-        {
-          "url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
-          "title": "KONTRÄR JULSHOW",
-          "prior_issue": "009",
-          "previous_section": "top3",
-          "historical_checked_at": "2026-12-20T14:10:31.811Z",
-          "event_identity": "53b02342d3c63e70d9c5bc655d4ee2880ca5c58b2cb97a18be191d515446e620",
-          "historical_event_fact_sha256": "3bb44487c77de2e3d8c4ce9a385a7fc48db3d419494614ed48cbac7a317e3976",
-          "verification": "HISTORICAL_HINT_RECHECK_REQUIRED"
-        }
-      ],
+      "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://kontrar.se/"
+        "https://www.weld.se/"
       ],
       "last_obstacle": null,
       "priority_lane": "discovery",
@@ -399,14 +464,14 @@
       "unresolved_count": 0,
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kontrar/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/weld/"
     }
   ],
   "publication_minimum_met": false,
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 28,
+  "reviews_to_milestone": 27,
   "research_stage": "REVIEW",
   "execution_mode": "RESEARCH",
   "release_priority_from": "2026-12-26T18:00:00+01:00",
@@ -414,11 +479,12 @@
   "pool_audit_ok": true,
   "pool_audit_errors": [],
   "eligible_event_urls": [
+    "https://kontrar.se/forestallning/kontrar-julshow-3/",
     "https://www.fylkingen.se/en/events/kraftan-ii-lordag"
   ],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 1,
+    "pool_count": 2,
     "ok": false
   },
   "compact_editorial_work": null,
