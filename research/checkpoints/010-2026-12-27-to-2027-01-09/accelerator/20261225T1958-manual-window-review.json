@@ -1,0 +1,87 @@
+{
+  "issue_number": "010",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-09",
+  "source_id": "accelerator",
+  "checked_at": "2026-12-25T19:58:08.541902+00:00",
+  "listing_pages": [
+    "https://acceleratorsu.art/",
+    "https://acceleratorsu.art/utstallning/",
+    "https://acceleratorsu.art/evenemang/"
+  ],
+  "finding": "Current all-category calendar and exhibition index exhausted; venue explicitly closed Dec 14–Jan 12, covering entire issue. Both ongoing exhibitions have true February 14 end dates, not December closure; no eligible visit this issue. Upcoming events start Jan 16 and past calendar ends Dec 13.",
+  "leads": [
+    {
+      "url": "https://acceleratorsu.art/",
+      "finding": "Homepage current exhibitions run to Feb 14, but scheduled events resume Jan 16; next exhibitions Mar 13/Apr 17.",
+      "checked_at": "2026-12-25T19:58:08.541902+00:00"
+    },
+    {
+      "url": "https://acceleratorsu.art/utstallning/",
+      "finding": "Complete current/future exhibition listing displays two running to Feb 14, future exhibitions starting March/April.",
+      "checked_at": "2026-12-25T19:58:12.392284+00:00"
+    },
+    {
+      "url": "https://acceleratorsu.art/evenemang/",
+      "finding": "Complete all-category current calendar begins Jan 16, followed by Jan 20, Jan 22–24, Jan 30, Feb 3 and Feb 13. No pagination or in-window event.",
+      "checked_at": "2026-12-25T19:58:16.102779+00:00"
+    },
+    {
+      "url": "https://acceleratorsu.art/besok-oss/",
+      "finding": "Explicit gallery holiday closure Dec 14–Jan 12, last open Dec 13; cafe closed Dec 17–Jan 10. Therefore no exhibition visit overlaps issue, despite February closing dates.",
+      "checked_at": "2026-12-25T19:58:19.869505+00:00"
+    },
+    {
+      "url": "https://acceleratorsu.art/evenemang/?pastEvents=1",
+      "finding": "Latest archive is Dec 12–13, then earlier events; no post-Dec 13 event before Jan 16.",
+      "checked_at": "2026-12-25T19:58:37.692600+00:00"
+    },
+    {
+      "url": "https://acceleratorsu.art/utstallning/?pastExhibitions=1",
+      "finding": "Past exhibitions listing latest ends Oct 18; no hidden continuing exhibit in window.",
+      "checked_at": "2026-12-25T19:58:34.130591+00:00"
+    },
+    {
+      "url": "https://acceleratorsu.art/evenemang/?focusArea=curating-art",
+      "finding": "Current Curating Art category has no visible entries.",
+      "checked_at": "2026-12-25T19:58:41.126114+00:00"
+    }
+  ],
+  "resolved_urls": [
+    "https://acceleratorsu.art/besok-oss/",
+    "https://acceleratorsu.art/evenemang/?pastEvents=1",
+    "https://acceleratorsu.art/utstallning/?pastExhibitions=1",
+    "https://acceleratorsu.art/evenemang/?focusArea=curating-art"
+  ],
+  "unresolved_relevant_leads": [],
+  "source_scan": {
+    "source_id": "accelerator",
+    "status": "reviewed_no_fit",
+    "checked_at": "2026-12-25T19:58:08.541902+00:00",
+    "checked_urls": [
+      "https://acceleratorsu.art/",
+      "https://acceleratorsu.art/utstallning/",
+      "https://acceleratorsu.art/evenemang/",
+      "https://acceleratorsu.art/besok-oss/",
+      "https://acceleratorsu.art/evenemang/?pastEvents=1",
+      "https://acceleratorsu.art/utstallning/?pastExhibitions=1",
+      "https://acceleratorsu.art/evenemang/?focusArea=curating-art"
+    ],
+    "candidate_urls": [],
+    "finding": "Current all-category calendar and exhibition index exhausted; venue explicitly closed Dec 14–Jan 12, covering entire issue. Both ongoing exhibitions have true February 14 end dates, not December closure; no eligible visit this issue. Upcoming events start Jan 16 and past calendar ends Dec 13.",
+    "reviewer": "GPT editorial worker (manual recovery)",
+    "review_method": "public_original_pages",
+    "window_review": {
+      "window_start": "2026-12-27",
+      "window_end": "2027-01-09",
+      "listing_pages": [
+        "https://acceleratorsu.art/",
+        "https://acceleratorsu.art/utstallning/",
+        "https://acceleratorsu.art/evenemang/"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Official all-category future list contains no dates before Jan 16, no pagination. Current/future exhibition index complete; explicit venue closure through Jan 12 rules out in-window gallery visits, café closed through Jan 10; archive latest Dec 13. All dates in issue covered without conflating holiday closures and actual exhibition ending."
+    }
+  }
+}
