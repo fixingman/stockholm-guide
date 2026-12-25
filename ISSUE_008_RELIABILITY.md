@@ -1,6 +1,19 @@
 # Issue 008 reliability register
 
 
+## Mandatory reliability decision gate — 25 December 2026
+
+Applies across editions to interactive troubleshooting, editorial worker and reliability audit whenever proposing a reliability repair or investigation (not routine editorial work). Read this gate and relevant outcome rows BEFORE acting. The owner requires no circular investigations.
+
+- ESTABLISHED: collection, immutable writes, canonical ingestion and interactive editorial completion work in demonstrated cases. Scheduled execution can research/write (98.309s benchmark); no universal short timeout. Neither GPT alone nor our architecture alone is proven responsible. The overall unattended flow remains unreliable.
+- EXHAUSTED WITHOUT NEW EVIDENCE: repeating duration comparisons, basic tool/write capability tests, compact inputs, bounded tasks, grouped bootstrap, scraper redesign, generic prompt strengthening, checkpoint redesign and CPU pilots. Consult the outcome index for exact limitations. Reconfirmation is not a new diagnosis.
+- UNKNOWN: actual scheduled model routing, reasoning/tool budgets, termination reason and why corrective audit execution stops. Saved configuration does not establish actual runtime settings.
+- NEXT FRONTIER: obtain previously unavailable execution traces or a genuinely controlled alternative-executor comparison. Cloud Work was blocked before testing; Claude E05 prepared, not tested. No paid services or competing writer authorized. If evidence/access is unavailable, record BLOCKED and stop diagnostic repetition; continue publication work under existing rules.
+
+Decision requirement: before any reliability experiment state the unresolved question, relevant prior outcome, genuinely new evidence/access or differentiating variable, and measurable acceptance. If none exists, do not initiate it. Concrete current publication/integrity defects may still be repaired with actual evidence. Never count interactive recovery as unattended acceptance.
+
+25 Dec reconfirmation (not a breakthrough): five Friday editor runs lasted 33.101, 6.724, 23.221, 9.948 and 29.337 seconds (102.331s total); audit 18d63edb-1ba4-832f-8b79-b9e9e5fa61a3 lasted 26.199s and explicitly reported omitted receipt verification, baseline write and recovery. Both saved task configurations exposed no explicit model/effort; actual runtime settings unknown. Interactive recovery interval ~26 min, six closures, nine accepted packets, zero normalizations; see matching 25 Dec entry below. These observations reconfirm prior findings, not a causal explanation. No new diagnostic wake or repair authorized by this entry.
+
 ## Investigation outcomes — read first (reconciled 25 December 2026)
 
 This register covers multiple editions despite its historical filename. Start here, then read the linked original investigation before proposing an experiment. This is a navigation and evidence-status summary, not a new operational policy or evidence of reliability acceptance. The chronology below is retained verbatim. Current repository policies and live scope/dispatch are authoritative; research/reliability-baseline.json is the rolling audit cursor, not the complete experiment history.
