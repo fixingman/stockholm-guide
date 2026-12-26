@@ -6,8 +6,8 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-26T00:06:49.272472+00:00",
-  "draft_blob_sha": "8c370e1f6707361df3e32e58e78912548e2d7962",
+  "generated_at": "2026-12-26T09:44:25.696399+00:00",
+  "draft_blob_sha": "fd8442fa6e0efcae2ea0a34a5dec946093136099",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
   "reviewed_count": 10,
@@ -51,42 +51,44 @@
   ],
   "jobs": [
     {
-      "source_id": "kulturhuset",
-      "official_url": "https://kulturhusetstadsteatern.se/",
+      "source_id": "lumen-project",
+      "official_url": "https://lumenproject.se/events/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://kulturhusetstadsteatern.se/kalender",
+      "first_page_url": "https://lumenproject.se/events/",
       "discovery_urls": [
-        "https://kulturhusetstadsteatern.se/",
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/konserter"
+        "https://lumenproject.se/events/"
       ],
       "saved_lead": null,
-      "saved_checked_at": "2026-12-25T19:57:01.564370+00:00",
-      "public_evidence_hint": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": {
+        "bundle_bytes": 32640,
+        "captured_pages": 5,
+        "oldest_observed_at": "2026-12-26T00:10:00.796240+00:00",
+        "note": "Compact captured page set; editorial inspection required. No source or event verified."
+      },
       "page_change_hint": {
         "counts": {
-          "CHANGED": 4,
+          "CHANGED": 0,
           "NEW": 0,
           "INCOMPARABLE": 0,
           "FETCH_FAILED": 0,
-          "UNCHANGED": 10
+          "UNCHANGED": 5
         },
         "untracked_or_stale_pages": 0,
         "pages": [
           {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/kalender",
+            "state": "UNCHANGED",
+            "url": "https://lumenproject.se/events/",
             "kind": "listing",
-            "observed_at": "2026-12-25T19:57:05.975334+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T19-57-05.975334+00-00.json",
-            "raw_record_sha256": "d31db729923617b238f85b404510aa2392200c1ffd85e50a77e2f5815baad457",
+            "observed_at": "2026-12-26T00:10:00.796240+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/bc78f5c51a6c21a4bcca/2026-12-26T00-10-00.796240+00-00.json",
+            "raw_record_sha256": "464866fa520158f5961be99f2df022d1c220b9c7969c0a0b47dd5322bbd1d786",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/b1527111b8fa174ca926/2026-12-25T12-21-18.506204+00-00.json",
-              "raw_record_sha256": "aba2b1aeda8b124e27796abeab084aec20d0a5d86b5347bceae7d781147f5c7c",
-              "observed_at": "2026-12-25T12:21:18.506204+00:00",
-              "issue_number": "010"
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/lumen-project/observations/bc78f5c51a6c21a4bcca/2026-12-17T18-27-41.177665+00-00.json",
+              "raw_record_sha256": "ecd4ce85923bb4d92d602b9d50ab43745452f58ec8c5d3139834877aa69973df",
+              "observed_at": "2026-12-17T18:27:41.177665+00:00",
+              "issue_number": "009"
             },
             "added_lead_count": 0,
             "missing_lead_count": 0,
@@ -94,62 +96,17 @@
             "missing_leads": []
           },
           {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/stadsteatern",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:57:10.900050+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T19-57-10.900050+00-00.json",
-            "raw_record_sha256": "4d72efce9c53a5052bcedeecae4ba4f9126e70b88547fe4a2180f3374b92c43c",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/24142436a17f61afe2d9/2026-12-25T12-21-23.490462+00-00.json",
-              "raw_record_sha256": "ff61995454da1482460db99f53c3563f41ecef56ba020f5ac393f46613185f0d",
-              "observed_at": "2026-12-25T12:21:23.490462+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 3,
-            "missing_lead_count": 2,
-            "added_leads": [
-              "https://kulturhusetstadsteatern.se/konserter/anastasia-sjunger-alf-robertson",
-              "https://kulturhusetstadsteatern.se/opera-fran-met-202627",
-              "https://kulturhusetstadsteatern.se/utstallningar/leif-ericson-retrospektakel"
-            ],
-            "missing_leads": [
-              "https://kulturhusetstadsteatern.se/konserter/kallsup",
-              "https://kulturhusetstadsteatern.se/konserter/kvaen-wormwood-lomsk"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/utstallningar",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:57:20.673027+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T19-57-20.673027+00-00.json",
-            "raw_record_sha256": "6a2bfbbdd76f11cf577fcb8b94293d783a195ceac017b3771311822e93b3024a",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/645d4116d2db11cbf955/2026-12-25T12-21-34.183213+00-00.json",
-              "raw_record_sha256": "9930adcdf4c2be5ef31db3d97672e2d922366dcd4f454bee2fc0f7a35bfbf0e3",
-              "observed_at": "2026-12-25T12:21:34.183213+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 1,
-            "added_leads": [],
-            "missing_leads": [
-              "https://kulturhusetstadsteatern.se/konserter/kallsup"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
+            "state": "UNCHANGED",
+            "url": "https://lumenproject.se/events/lumen-autumn/",
             "kind": "detail",
-            "observed_at": "2026-12-25T19:58:03.271539+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T19-58-03.271539+00-00.json",
-            "raw_record_sha256": "f19e0c726ba3bdae9ca14315ae5249d2de44e64b31d3045bfddfb99122c87203",
+            "observed_at": "2026-12-26T00:10:08.294185+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/eb1f9514b3231724b07f/2026-12-26T00-10-08.294185+00-00.json",
+            "raw_record_sha256": "2034309b054c13d88b2a62bbc6a660d692288ad7fe440d3c75c2483f8775dcba",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/549ff5f694fb6414bfbe/2026-12-25T12-22-19.277162+00-00.json",
-              "raw_record_sha256": "671217ccd78ad87f7d9778ecdcefe1ee84d3d032d6d787e060c3b78002e7b906",
-              "observed_at": "2026-12-25T12:22:19.277162+00:00",
-              "issue_number": "010"
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/lumen-project/observations/eb1f9514b3231724b07f/2026-12-17T18-27-50.335308+00-00.json",
+              "raw_record_sha256": "5b38e5d57baffdbe4f7ccc4f259eb0d13f3f5e0dd2649164b8e4045083101f22",
+              "observed_at": "2026-12-17T18:27:50.335308+00:00",
+              "issue_number": "009"
             },
             "added_lead_count": 0,
             "missing_lead_count": 0,
@@ -158,16 +115,16 @@
           },
           {
             "state": "UNCHANGED",
-            "url": "https://kulturhusetstadsteatern.se/",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:57:01.564370+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T19-57-01.564370+00-00.json",
-            "raw_record_sha256": "fbcb362f7fbb08cbb4c6e4abf40e819a7850a9102dab3c24850265cc7ec55227",
+            "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:10:05.752755+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/74afe67e6405132dbec7/2026-12-26T00-10-05.752755+00-00.json",
+            "raw_record_sha256": "d6518fb790585bbb6402384dde6cfa4eaebfd724b2eaa4a4d1f4bffad9146602",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/05e0803f85c4eef38d57/2026-12-25T12-21-13.780847+00-00.json",
-              "raw_record_sha256": "71a8973df0f6bababd65c11cb70a3765294248b8a5cda65a8451c7e128722442",
-              "observed_at": "2026-12-25T12:21:13.780847+00:00",
-              "issue_number": "010"
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/lumen-project/observations/74afe67e6405132dbec7/2026-12-17T18-27-47.367355+00-00.json",
+              "raw_record_sha256": "4130a7377c59605ae9bbf7a43daaf64d71808030667d3a9e8c454970d2efc887",
+              "observed_at": "2026-12-17T18:27:47.367355+00:00",
+              "issue_number": "009"
             },
             "added_lead_count": 0,
             "missing_lead_count": 0,
@@ -176,16 +133,34 @@
           },
           {
             "state": "UNCHANGED",
-            "url": "https://kulturhusetstadsteatern.se/konserter",
-            "kind": "listing",
-            "observed_at": "2026-12-25T19:57:15.814990+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T19-57-15.814990+00-00.json",
-            "raw_record_sha256": "5ed730738834cc84c692f103ed969be25a44e726c2a45f20c1403745b1121dc8",
+            "url": "https://lumenproject.se/events/lumen-project-spring-222/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:10:11.004279+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/40e64bbd658b4ab12a21/2026-12-26T00-10-11.004279+00-00.json",
+            "raw_record_sha256": "374ffcc5cd981a928a74746c64951b113ed34d2a6606e66beeca56b6b757bb5d",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/kulturhuset/observations/a8d5d94ec105e89d595c/2026-12-25T12-21-28.625308+00-00.json",
-              "raw_record_sha256": "1ab87b83303495933d81f95d52ab4e3fe6a3fb2407cdeed8f53fc4b3383f2a88",
-              "observed_at": "2026-12-25T12:21:28.625308+00:00",
-              "issue_number": "010"
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/lumen-project/observations/40e64bbd658b4ab12a21/2026-12-17T18-27-53.264819+00-00.json",
+              "raw_record_sha256": "1361e9a966a736696b9218a8632ed059557b0b312dab74a123ae8a015c033d06",
+              "observed_at": "2026-12-17T18:27:53.264819+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:10:03.265225+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/54cfad91913b8a29df5e/2026-12-26T00-10-03.265225+00-00.json",
+            "raw_record_sha256": "c0e58be37c2605019c035e0304000d0a2efcca757003af737b371e5742463b94",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/lumen-project/observations/54cfad91913b8a29df5e/2026-12-17T18-27-44.341613+00-00.json",
+              "raw_record_sha256": "5b1a61fc6616e0eee41f974f00d0f044da4f8ca926f06b224cdbf72d3b7dabb9",
+              "observed_at": "2026-12-17T18:27:44.341613+00:00",
+              "issue_number": "009"
             },
             "added_lead_count": 0,
             "missing_lead_count": 0,
@@ -193,27 +168,21 @@
             "missing_leads": []
           }
         ],
-        "omitted_pages": 8,
+        "omitted_pages": 0,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
-        "https://kulturhusetstadsteatern.se/kalender"
+        "https://lumenproject.se/events/"
       ],
-      "last_obstacle": "Large programme: full calendar and expanded dates on all three accepted detail pages, January programme, performance in Omfamnad and other listings need reconciliation; preserve confirmed dates only.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification. The calendar is client-rendered and can falsely show no events in static extraction. Never treat that as a no-fit finding. Use browser-rendered date filters for the actual issue window, official stage and concert listings and all other category listings linked from the homepage (film, exhibitions, literature, dance, talks and workshops); follow original detail pages and cross-check dated sessions in the official ticket search. If date-filtered ticket search is inaccessible, document the exact obstacle and reconcile all category listings and details before claiming full-window closure. Do not hard-code past dates or infer availability.",
-      "unresolved_count": 5,
-      "remaining_urls": [
-        "https://kulturhusetstadsteatern.se/kalender",
-        "https://kulturhusetstadsteatern.se/stadsteatern",
-        "https://kulturhusetstadsteatern.se/utstallningar",
-        "https://kulturhusetstadsteatern.se/konserter",
-        "https://kulturhusetstadsteatern.se/samtal-debatt"
-      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "USER'S FAVORITE STOCKHOLM MUSIC EVENT — top preference signal. Check EVERY Saturday and Sunday even if the prior week had no events; scan the upcoming calendar beyond the normal 14-day window for advance ticket opportunities (e.g. 2–6 months), and mark dates outside the issue range as future leads rather than presenting them as within the current 14 days. Prioritize suitable upcoming Lumen shows when confirmed, including as potential Top 3 after fresh official source, image, date and ticket verification. Do not invent events or assume quarterly means regular dates. Keep coverage of other organizers broad; no filler when Lumen has no event.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kulturhuset/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/"
     },
     {
       "source_id": "visit-stockholm",
@@ -227,7 +196,134 @@
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": null,
-      "page_change_hint": null,
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 5,
+          "NEW": 2,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 0
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "CHANGED",
+            "url": "https://www.visitstockholm.com/events/",
+            "kind": "listing",
+            "observed_at": "2026-12-26T00:08:02.862899+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/bd51bc69b39783ab8f4b/2026-12-26T00-08-02.862899+00-00.json",
+            "raw_record_sha256": "be9fec609f377ce65302815b701780e66dcdbef3ce1fe87444416c0863253da8",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/visit-stockholm/observations/bd51bc69b39783ab8f4b/2026-12-20T10-43-16.895981+00-00.json",
+              "raw_record_sha256": "8a558c1c4ed98c5ff409b5364b0e81644492c91cdc9243422b3f148f6677e8c7",
+              "observed_at": "2026-12-20T10:43:16.895981+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 8,
+            "missing_lead_count": 13,
+            "added_leads": [
+              "https://www.visitstockholm.com/events/a-world-of-tales/next/",
+              "https://www.visitstockholm.com/events/christmas-at-grona-lund/next/",
+              "https://www.visitstockholm.com/events/dromlandet-the-story-of-how-sweden-became-sweden/next/"
+            ],
+            "missing_leads": [
+              "https://www.visitstockholm.com/events/a-beautiful-blur-art-exhibition-by-roberto-garcia/next/",
+              "https://www.visitstockholm.com/events/a-christmas-carol-at-folkoperan/next/",
+              "https://www.visitstockholm.com/events/christmas-in-old-stockholm/next/"
+            ]
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.visitstockholm.com/events/dinos-experience/next/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:13.022829+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/3a27cddc39002c892574/2026-12-26T00-08-13.022829+00-00.json",
+            "raw_record_sha256": "cb442f40c85f8935916155238eb230df1be3b41ceee5e5a5b06ee9ad887cae66",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/visit-stockholm/observations/3a27cddc39002c892574/2026-12-17T21-49-27.536828+00-00.json",
+              "raw_record_sha256": "4cc54381a4469dde33353096f2c7390b8397e874d972e85c34b76446a470c257",
+              "observed_at": "2026-12-17T21:49:27.536828+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.visitstockholm.com/events/dinos-experience/2026-12-26/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:06.315959+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/22bd7ccda3db1b4c7932/2026-12-26T00-08-06.315959+00-00.json",
+            "raw_record_sha256": "94eba6b06d4ed41689644d8bac16398911c7a7866d3d495ac979aa5350dc8113",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/visit-stockholm/observations/22bd7ccda3db1b4c7932/2026-12-20T10-43-26.042458+00-00.json",
+              "raw_record_sha256": "54d5e091a849f8407582ddd56f64d14c5318e4564fe556e265d370c2dd4585f4",
+              "observed_at": "2026-12-20T10:43:26.042458+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/2026-12-26/1000/1800/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.visitstockholm.com/events/stockholmsjul-christmas-lights/next/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:09.907237+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/6172dfdf5ded6e96da55/2026-12-26T00-08-09.907237+00-00.json",
+            "raw_record_sha256": "f6946019ebe381ce338998336f4e4e676621d7177648e6aa0ce76f6e2a9416ce",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/visit-stockholm/observations/6172dfdf5ded6e96da55/2026-12-20T10-43-23.431199+00-00.json",
+              "raw_record_sha256": "8a2922c176326bdc7234201c7ccfd0291b7c1d92e02542b84637a795e767bc83",
+              "observed_at": "2026-12-20T10:43:23.431199+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.visitstockholm.com/events/stockholmsjul-christmas-lights/2026-12-26/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:16.289430+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/32dc4f48ea98e9e5fe56/2026-12-26T00-08-16.289430+00-00.json",
+            "raw_record_sha256": "0e552911e78913a7bdb4446b0e18a9d6549ab5e9679b02cd6f41dc45a5deb58b",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/visit-stockholm/observations/32dc4f48ea98e9e5fe56/2026-12-17T21-49-16.746400+00-00.json",
+              "raw_record_sha256": "4cdba455ff954d856fb038e29b16abc14c046cc2189ca96c245039ee03605b58",
+              "observed_at": "2026-12-17T21:49:16.746400+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/2026-12-29/1900/2115/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "NEW",
+            "url": "https://www.visitstockholm.com/events/nordic-life/next/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:23.412480+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/c10731fc6c7706c4b9fa/2026-12-26T00-08-23.412480+00-00.json",
+            "raw_record_sha256": "ccc21789392e9fd3ea9337dccbcc801272d7fb567507a7e6625c2a16c143eb95"
+          }
+        ],
+        "omitted_pages": 1,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
@@ -257,7 +353,142 @@
       },
       "saved_checked_at": "2026-12-25T20:19:21.794Z",
       "public_evidence_hint": null,
-      "page_change_hint": null,
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 10,
+          "NEW": 0,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 0
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/",
+            "kind": "listing",
+            "observed_at": "2026-12-26T00:08:28.512111+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T00-08-28.512111+00-00.json",
+            "raw_record_sha256": "1cdc90b455183f8b5d08e337a989b550e5f26b1383dea1088bf7c640110e5dea",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/aa9982956ae222a07015/2026-12-20T22-33-27.459510+00-00.json",
+              "raw_record_sha256": "2289e6b37fc581b60c88d25e37fc5e5a12faedef6e3c8e171599e9b19b0a4862",
+              "observed_at": "2026-12-20T22:33:27.459510+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 4,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e?eventId=6614ebbba4cf4217b6ff650a2b043de0",
+              "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e?eventId=c392f65c1d1179a71b8ee0a718979651",
+              "https://andetag.understory.io/checkout/7c07bc40-b7c1-4cfa-9294-8b448fca326e?eventId=f2d246342a6942ecaa46cf6b448afd25"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/cf-day/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:51.861205+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T00-08-51.861205+00-00.json",
+            "raw_record_sha256": "57b80358a572ecef935de02549725be90c4a0d41eb13543e67737b47ec366158",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/7518c945866f92d685c0/2026-12-20T22-33-52.137635+00-00.json",
+              "raw_record_sha256": "0cdac835485d33afb064628d6c7a595f9b3f5177d8f7604c4e8fc2114ee22814",
+              "observed_at": "2026-12-20T22:33:52.137635+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:38.889604+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T00-08-38.889604+00-00.json",
+            "raw_record_sha256": "fc3ba7e5e4c8fd9b013a00f72a794e5fb8e7495fbc0e86cd9e0d158e85d2d23d",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/58b375ac0ce4a396f01e/2026-12-20T22-33-42.442412+00-00.json",
+              "raw_record_sha256": "3680309ac470343b1a78ea535c1d8067d8ecb580ca606579f1345052e7fb45ae",
+              "observed_at": "2026-12-20T22:33:42.442412+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:46.549003+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/b16a9fe7bff9fa477bbd/2026-12-26T00-08-46.549003+00-00.json",
+            "raw_record_sha256": "0edf41105536a415af29bf62a5f95740ddecc0c7dd294a1ddf74c59446da14d4",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/b16a9fe7bff9fa477bbd/2026-12-20T22-33-49.783135+00-00.json",
+              "raw_record_sha256": "a35397e0983ed7109b386e6f051918c3f8aa65d988fdb2e57f0e818e71978d93",
+              "observed_at": "2026-12-20T22:33:49.783135+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:49.055525+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7225d9c17cff4c915c93/2026-12-26T00-08-49.055525+00-00.json",
+            "raw_record_sha256": "4369bf6a3633a65aa38a51a82177c35cd42661271ff2f104f0b205a035ad32e2",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/7225d9c17cff4c915c93/2026-12-20T22-33-35.055634+00-00.json",
+              "raw_record_sha256": "57a718334b0d6ce3d7b53fbabc667a1d0d5ab710114c35ba8f37c3e440053085",
+              "observed_at": "2026-12-20T22:33:35.055634+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/group-bookings/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T00:08:44.049006+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/1ec759a741fbd4502dc7/2026-12-26T00-08-44.049006+00-00.json",
+            "raw_record_sha256": "ad1c154647cd1cc3e94303cee3db4e04a211330bfee1f11e1a6bef2cdcb65cf3",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/1ec759a741fbd4502dc7/2026-12-20T22-33-47.302655+00-00.json",
+              "raw_record_sha256": "758eed834a437617a74cdd0dce04b1b274048a828f9432e4de1b22d01330a576",
+              "observed_at": "2026-12-20T22:33:47.302655+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
+            ],
+            "missing_leads": []
+          }
+        ],
+        "omitted_pages": 4,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [],
