@@ -1,12 +1,12 @@
 # Stockholm Guide — next-issue research handoff
 **Issue 010: 2026-12-27–2027-01-09**
-Public source probe: 2026-12-25T13:49:51.859832+00:00
-**49/49 sources in 7 batches; 1964 UNVERIFIED links; 0 editorial reviews.**
+Public source probe: 2026-12-26T13:03:44.736760+00:00
+**49/49 sources in 7 batches; 1943 UNVERIFIED links; 0 editorial reviews.**
 
 Do not release or describe these links as verified. Work from original organizer pages; save progress incrementally to issues/next-draft.json.
 
 ## Batch 1
-- reimersholme-hotel — 21 links (21 not in last issue); index_reachable
+- reimersholme-hotel — 18 links (18 not in last issue); index_reachable
 - fylkingen — 10 links (10 not in last issue); index_reachable
 - fotografiska — 17 links (17 not in last issue); index_reachable
 - mdt — 3 links (3 not in last issue); index_reachable
@@ -19,7 +19,7 @@ Do not release or describe these links as verified. Work from original organizer
 - accelerator — 13 links (13 not in last issue); index_reachable
 - bonniers-konsthall — 18 links (18 not in last issue); index_reachable
 - fargfabriken — 4 links (4 not in last issue); index_reachable
-- stockholm-filmfestival — 18 links (18 not in last issue); index_reachable
+- stockholm-filmfestival — 6 links (6 not in last issue); index_reachable
 - sound-of-stockholm — 6 links (6 not in last issue); index_reachable
 - andētāg — 21 links (21 not in last issue); index_reachable
 
@@ -30,29 +30,29 @@ Do not release or describe these links as verified. Work from original organizer
 - mint — 81 links (81 not in last issue); index_reachable
 - lumen-project — 34 links (34 not in last issue); index_reachable
 - fallan — 49 links (48 not in last issue); index_reachable
-- nattljud — 129 links (129 not in last issue); index_reachable
+- nattljud — 127 links (127 not in last issue); index_reachable
 
 ## Batch 4
 - resident-advisor — 0 links (0 not in last issue); index_unavailable
-- evenemangstockholm — 109 links (109 not in last issue); index_reachable
+- evenemangstockholm — 102 links (102 not in last issue); index_reachable
 - slakthusguiden — 22 links (22 not in last issue); index_reachable
 - luma-stockholm — 47 links (47 not in last issue); index_reachable
-- meetup-stockholm — 76 links (76 not in last issue); index_reachable
+- meetup-stockholm — 83 links (83 not in last issue); index_reachable
 - tickster-stockholm — 69 links (69 not in last issue); index_reachable
 - stockholm-events-cross-index — 349 links (349 not in last issue); index_reachable
 
 ## Batch 5
-- kollektivet-livet — 30 links (29 not in last issue); index_reachable
+- kollektivet-livet — 31 links (30 not in last issue); index_reachable
 - richter-holtermann — 1 links (1 not in last issue); index_reachable
-- stadsgardsterminalen — 26 links (24 not in last issue); index_reachable
-- bio-fagel-bla — 77 links (77 not in last issue); index_reachable
+- stadsgardsterminalen — 26 links (25 not in last issue); index_reachable
+- bio-fagel-bla — 74 links (74 not in last issue); index_reachable
 - opi-lab — 1 links (1 not in last issue); index_reachable
 - nattoga — 0 links (0 not in last issue); index_unavailable
 - the-well-zone — 4 links (4 not in last issue); index_reachable
 
 ## Batch 6
 - eken-marknad — 0 links (0 not in last issue); index_reachable
-- sthlm-baile — 100 links (100 not in last issue); index_reachable
+- sthlm-baile — 98 links (98 not in last issue); index_reachable
 - varmeverket — 13 links (13 not in last issue); index_reachable
 - klubb-kaprifol — 0 links (0 not in last issue); index_reachable
 - selam-music — 6 links (6 not in last issue); index_reachable
