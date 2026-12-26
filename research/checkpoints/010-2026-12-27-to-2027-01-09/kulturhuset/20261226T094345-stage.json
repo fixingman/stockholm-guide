@@ -1,0 +1,33 @@
+{
+  "issue_number": "010",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-09",
+  "source_id": "kulturhuset",
+  "checked_at": "2026-12-26T10:43:45+01:00",
+  "listing_pages": [
+    "https://kulturhusetstadsteatern.se/stadsteatern",
+    "https://kulturhusetstadsteatern.se/konserter"
+  ],
+  "finding": "Official stage listing includes Stilleben and Jesus Christ Superstar; both detail pages describe productions but ticket widgets omit in-window session dates in extracted text. Concert listing shows January programme but exact dates require detail checks.",
+  "leads": [
+    {
+      "url": "https://kulturhusetstadsteatern.se/teater/stilleben",
+      "finding": "Marie-Louise Ekman surrealist ensemble production; official page shows ticket widget but no in-window sessions in retrieved text."
+    },
+    {
+      "url": "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar",
+      "finding": "Maria Sid directs rock musical; official page has ticket widget but no in-window session dates in retrieved text."
+    }
+  ],
+  "unresolved_relevant_leads": [
+    "https://kulturhusetstadsteatern.se/kalender",
+    "https://kulturhusetstadsteatern.se/stadsteatern",
+    "https://kulturhusetstadsteatern.se/utstallningar",
+    "https://kulturhusetstadsteatern.se/konserter",
+    "https://kulturhusetstadsteatern.se/samtal-debatt",
+    "https://kulturhusetstadsteatern.se/teater/stilleben",
+    "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
+  ],
+  "resolved_urls": [],
+  "last_obstacle": "Official ticket widget session dates not exposed; third-party dates not accepted as organizer verification. Other categories remain outstanding."
+}
