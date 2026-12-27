@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Rolling audit cursor, not a second historical log. Replace prior snapshot; append only verified new repairs or issue outcomes to ISSUE_008_RELIABILITY.md. Never use as release authorization.",
-  "verified_at": "2026-12-27T03:18:44Z",
+  "verified_at": "2026-12-27T03:21:51Z",
   "issue": "010",
   "window_start": "2026-12-27",
   "window_end": "2027-01-09",
@@ -10,7 +10,7 @@
   "eligible_ranked": 29,
   "eligible_total": 29,
   "published_issue": "010",
-  "release_outcome": "Issue 010 subscriber delivery verified and exact sealed issue atomically promoted; no duplicate. Hosted release/calendar/lifecycle acceptance pending.",
+  "release_outcome": "Issue 010 production delivered and exact artifact verified, current issue 010, release and lifecycle workflows passed, calendar successfully deployed after narrow Pages concurrency repair.",
   "scope_next_issue": "010",
   "editor_run_cursor": "8ea5c100-cc04-8333-b853-ad09ed5be46e",
   "dispatch_blob": "20144c967f18b2c727805857ad98e1c5a4dd47f8",
@@ -95,5 +95,6 @@
     "latest_handoff_repair": "985597683f9c879e55991819477a4f0b7ef60b15",
     "hosted_validation": "Pending natural lifecycle; 79 local regression tests passed; code push deliberately skipped CI to protect sealed Issue 010."
   },
-  "publication_commit": "9bacd9e7092cfb2a7daf57fad4b1707f1acd9fa7"
+  "publication_commit": "9bacd9e7092cfb2a7daf57fad4b1707f1acd9fa7",
+  "calendar_deployment_run": 52049833686
 }
