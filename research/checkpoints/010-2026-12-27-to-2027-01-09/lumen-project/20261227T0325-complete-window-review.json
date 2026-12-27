@@ -1,0 +1,67 @@
+{
+  "issue_number": "010",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-09",
+  "source_id": "lumen-project",
+  "checked_at": "2026-12-26T18:55:20.751742+00:00",
+  "listing_pages": [
+    "https://lumenproject.se/events/"
+  ],
+  "finding": "Complete visible organizer events calendar contains 33 dated/year-grouped entries. The only upcoming event is 28 February 2027; all three 2026 details precede the window, and 29 entries are grouped in 2019–2025. No eligible event in the issue window.",
+  "leads": [
+    {
+      "url": "https://lumenproject.se/events/lumen-project-spring-222/",
+      "checked_at": "2026-12-26T18:55:31.345932+00:00",
+      "finding": "22 February 2026, already elapsed before this issue."
+    },
+    {
+      "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+      "checked_at": "2026-12-26T18:55:23.315377+00:00",
+      "finding": "28 February 2027, 15:00–21:00, Eric Ericsonhallen, 350 SEK; outside this issue; official ticket route advertised, stock unknown."
+    },
+    {
+      "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
+      "checked_at": "2026-12-26T18:55:25.886528+00:00",
+      "finding": "15 November 2026, Nordiska museet, already elapsed before this issue."
+    },
+    {
+      "url": "https://lumenproject.se/events/lumen-autumn/",
+      "checked_at": "2026-12-26T18:55:28.986052+00:00",
+      "finding": "18 September 2026, Markuskyrkan, already elapsed before this issue."
+    }
+  ],
+  "unresolved_relevant_leads": [],
+  "resolved_urls": [
+    "https://lumenproject.se/events/lumen-project-spring-222/",
+    "https://lumenproject.se/events/lumen-project-spring-282/",
+    "https://lumenproject.se/events/lumen-project-autumn-1511/",
+    "https://lumenproject.se/events/lumen-autumn/"
+  ],
+  "last_obstacle": null,
+  "source_scan": {
+    "source_id": "lumen-project",
+    "status": "reviewed_no_fit",
+    "checked_at": "2026-12-26T18:55:20.751742+00:00",
+    "checked_urls": [
+      "https://lumenproject.se/events/lumen-project-spring-222/",
+      "https://lumenproject.se/events/lumen-project-spring-282/",
+      "https://lumenproject.se/events/lumen-project-autumn-1511/",
+      "https://lumenproject.se/events/",
+      "https://lumenproject.se/events/lumen-autumn/"
+    ],
+    "candidate_urls": [],
+    "finding": "Complete visible organizer events calendar contains 33 dated/year-grouped entries. The only upcoming event is 28 February 2027; all three 2026 details precede the window, and 29 entries are grouped in 2019–2025. No eligible event in the issue window.",
+    "reviewer": "Stockholm Guide editorial worker (interactive)",
+    "review_method": "public_browser",
+    "window_review": {
+      "window_start": "2026-12-27",
+      "window_end": "2027-01-09",
+      "listing_pages": [
+        "https://lumenproject.se/events/"
+      ],
+      "pagination_status": "not_applicable",
+      "unresolved_relevant_leads": [],
+      "completion_evidence": "Reviewed the complete uncropped original Chromium capture of the events index and all four 2026/2027 event details. No pagination controls or unprefetched discovered links; all older entries are under explicit 2019–2025 headings. The single upcoming event is February 28 2027, after Jan 9."
+    }
+  }
+}
