@@ -123,8 +123,37 @@ jobs:
           git config user.email "stockholm-guide-bot@users.noreply.github.com"
           git add latest-minimal-email.html issues/retained-exhibition-closings.json
           if ! git diff --cached --quiet; then
+            base=$(git rev-parse HEAD)
             git commit -m "Publish rendered minimal issue [skip ci]"
-            git push origin HEAD:main
+            generated=$(git rev-parse HEAD)
+            if ! git push origin HEAD:main; then
+              # Lifecycle and audit write to main concurrently. Retain the already
+              # checked calendar only if every intervening change is audit/draft
+              # bookkeeping; never publish from a stale calendar input.
+              tmp=$(mktemp -d)
+              trap 'git worktree remove --force "$tmp/retry" 2>/dev/null || true; rmdir "$tmp" 2>/dev/null || true' EXIT
+              pushed=false
+              for attempt in 1 2 3; do
+                git fetch origin main
+                remote=$(git rev-parse FETCH_HEAD)
+                if ! git diff --quiet "$base" "$remote" -- . \
+                  ':(exclude)research/**' ':(exclude)issues/next-draft.json' \
+                  ':(exclude)issues/archive/**' ':(exclude)ISSUE_008_RELIABILITY.md' \
+                  ':(exclude)REPAIR_LOG.md'; then
+                  echo "Calendar or preview inputs may have changed; stop rather than deploy stale output."
+                  exit 1
+                fi
+                git worktree add --detach "$tmp/retry" "$remote"
+                git -C "$tmp/retry" cherry-pick "$generated"
+                if git -C "$tmp/retry" push origin HEAD:main; then
+                  pushed=true
+                  break
+                fi
+                git worktree remove --force "$tmp/retry"
+                sleep 2
+              done
+              test "$pushed" = true
+            fi
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
