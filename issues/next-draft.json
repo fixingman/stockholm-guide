@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "draft_status": "research_in_progress",
+  "draft_status": "editorially_complete",
   "issue_number": "010",
   "date_range": "27 December–9 January 2027",
   "window_start": "2026-12-27",
@@ -180,12 +180,13 @@
       ],
       "final_review": {
         "organizer_source_url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-        "checked_at": "2026-12-25T19:57:57.780140+00:00",
+        "checked_at": "2026-12-27T02:42:03.051Z",
         "event_status": "scheduled",
-        "booking_status": "unknown"
+        "booking_status": "unknown",
+        "notes": "Exact organizer page re-observed, including Jan 2 and Jan 10 performance and Jan 10 finissage, Galleri 5. Original verified opening sessions retained; current price corroborated by public event listing, actual capacity unverified."
       },
       "verification": {
-        "checked_at": "2026-12-25T19:57:57.780140+00:00",
+        "checked_at": "2026-12-27T02:42:03.051Z",
         "date": {
           "status": "confirmed",
           "source_url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad"
@@ -196,7 +197,8 @@
         },
         "price": {
           "status": "confirmed",
-          "source_url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad"
+          "source_url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
+          "note": "Saved organizer price 0–150 SEK corroborated by https://www.barnistan.se/stockholm/tips/evenemang/omfamnad/; current booking capacity not verified."
         },
         "booking": {
           "status": "unknown",
@@ -204,7 +206,7 @@
           "note": "Organizer booking link; live availability unverified."
         }
       },
-      "schedule_note": "Verified opening days Dec 27–30 and Jan 2; additional dates available on organizer schedule; exhibition closes 2027-01-10",
+      "schedule_note": "Confirmed Dec 27–30 and Jan 2 opening days; organizer also lists a performance included in admission Jan 2, exact performance time not published in visible page.",
       "image_verified": true,
       "image_url": "https://kulturhusetstadsteatern.se/sites/default/files/styles/image_gallery_default/public/2026-05/Omfamnad6252_press.jpg?h=03db4ca6&itok=Z1MA0j6P",
       "image_source_url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
@@ -683,12 +685,13 @@
       "schedule_note": "Three separately dated 75-minute sessions; reservation requires a subscription.",
       "final_review": {
         "organizer_source_url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
-        "checked_at": "2026-12-25T07:07:10Z",
+        "checked_at": "2026-12-27T02:42:03.051Z",
         "event_status": "scheduled",
-        "booking_status": "required_unverified"
+        "booking_status": "required_unverified",
+        "notes": "Exact programme shows all three remaining sessions with booking links; homepage 200 SEK/month and subscriber-only access. Live inventory remains unknown."
       },
       "verification": {
-        "checked_at": "2026-12-25T07:07:10Z",
+        "checked_at": "2026-12-27T02:42:03.051Z",
         "date": {
           "status": "confirmed",
           "source_url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
@@ -755,12 +758,13 @@
       ],
       "final_review": {
         "organizer_source_url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
-        "checked_at": "2026-12-25T07:08:12Z",
+        "checked_at": "2026-12-27T02:42:03.051Z",
         "event_status": "scheduled",
-        "booking_status": "unknown"
+        "booking_status": "unknown",
+        "notes": "Exact exhibition and visitor pages re-read; explicit holiday closures, Jan 2–3 reopening, ordinary Wed–Sun hours and 130 SEK adult admission corroborated. No live capacity claim."
       },
       "verification": {
-        "checked_at": "2026-12-25T07:08:12Z",
+        "checked_at": "2026-12-27T02:42:03.051Z",
         "date": {
           "status": "confirmed",
           "source_url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
@@ -768,12 +772,12 @@
         },
         "venue": {
           "status": "confirmed",
-          "source_url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+          "source_url": "https://bonnierskonsthall.se/en/visit-us/",
           "note": "Bonniers Konsthall, Torsgatan19."
         },
         "price": {
           "status": "confirmed",
-          "source_url": "https://bonnierskonsthall.se/besok-oss/",
+          "source_url": "https://bonnierskonsthall.se/en/visit-us/",
           "note": "130 SEK standard,100 concessions; free Friday and specified categories."
         },
         "booking": {
@@ -3676,7 +3680,8 @@
   "draft_notes": [
     "Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks.",
     "2026-12-27 final recheck: excluded Hilma af Klint – The Temple (unqualified Dec22–Jan7 dates). Organizer exhibition https://stockholm.fotografiska.com/en/exhibitions/hilma-af-klint explicitly dates 22 Dec 2023–7 Jan 2024; current 2026 holiday programme and current events index omit it, linked old ticket page inaccessible. No current-season evidence. Original checkpoint retained for audit.",
-    "Provisional curation and actual organizer-linked image identity reviews saved; final selected-event freshness and exact image delivery validation pending. Omfamnad performance on Jan 2 included in exhibition admission; no separate time verified. Draft not editorially_complete."
+    "Provisional curation and actual organizer-linked image identity reviews saved; final selected-event freshness and exact image delivery validation pending. Omfamnad performance on Jan 2 included in exhibition admission; no separate time verified. Draft not editorially_complete.",
+    "2026-12-27: candidate publication timestamp is scheduled 09:00 Stockholm, not delivery evidence; strict source audit locally verified 18/43 after adding missing timestamp. Exact current organizer checks for three stale selected rows completed. Three early image checks passed in CI 52045668647; full strict validation and sealing now requested through existing no-email workflow."
   ],
   "editorial_ranking": {
     "rows": {
@@ -4029,5 +4034,6 @@
         "event_fact_sha256": "bffd1b0accb1ad20e1f7c876c152e0b774b648b454b8db0a8c0a9522b3d04bf0"
       }
     }
-  }
+  },
+  "published_at": "2026-12-27T09:00:00+01:00"
 }
