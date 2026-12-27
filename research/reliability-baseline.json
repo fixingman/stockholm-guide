@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Rolling audit cursor, not a second historical log. Replace prior snapshot; append only verified new repairs or issue outcomes to ISSUE_008_RELIABILITY.md. Never use as release authorization.",
-  "verified_at": "2026-12-27T03:12:16Z",
+  "verified_at": "2026-12-27T03:18:44Z",
   "issue": "010",
   "window_start": "2026-12-27",
   "window_end": "2027-01-09",
@@ -9,8 +9,8 @@
   "registered": 43,
   "eligible_ranked": 29,
   "eligible_total": 29,
-  "published_issue": "009",
-  "release_outcome": "Issue 010 sealed production candidate; owner-only test verified; AWAITING_SUBSCRIBER_APPROVAL. No subscriber send or publication.",
+  "published_issue": "010",
+  "release_outcome": "Issue 010 subscriber delivery verified and exact sealed issue atomically promoted; no duplicate. Hosted release/calendar/lifecycle acceptance pending.",
   "scope_next_issue": "010",
   "editor_run_cursor": "8ea5c100-cc04-8333-b853-ad09ed5be46e",
   "dispatch_blob": "20144c967f18b2c727805857ad98e1c5a4dd47f8",
@@ -90,9 +90,10 @@
   "next_acceptance": {
     "status": "PENDING_NATURAL_RESEARCH_RUNS",
     "requires": "At least 3 actual unattended RESEARCH executions with accepted receipts and at least 2 genuine new full closures collectively, then complete next weekly edition at deadline without interactive rescue.",
-    "rule": "Current RELEASE_READINESS has zero discovery jobs intentionally. Never mark quiet/readiness-only runs as failed research or credit manually completed 18 as unattended. Preserve separate approval gate and one serial recovery maximum.",
+    "rule": "Preserve actual delivery and verified staging; next genuine RESEARCH preparation window is earliest valid acceptance. Do not treat quiet/readiness-only runs as failed research or credit manually completed 18 as unattended.",
     "runtime_trace": "BLOCKED — no backend termination, routing, reasoning/tool budget traces available",
     "latest_handoff_repair": "985597683f9c879e55991819477a4f0b7ef60b15",
     "hosted_validation": "Pending natural lifecycle; 79 local regression tests passed; code push deliberately skipped CI to protect sealed Issue 010."
-  }
+  },
+  "publication_commit": "9bacd9e7092cfb2a7daf57fad4b1707f1acd9fa7"
 }
