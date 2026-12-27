@@ -78,6 +78,84 @@
     "blocked_ids": [],
     "next_sources": [
       {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-27T02:32:19Z",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+            "https://kollektivetlivet.se/hallen/",
+            "https://kollektivetlivet.se/galleri-wc/",
+            "https://kollektivetlivet.se/workshop/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-27T02:32:19Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+            "https://kollektivetlivet.se/hallen/",
+            "https://kollektivetlivet.se/galleri-wc/",
+            "https://kollektivetlivet.se/workshop/"
+          ],
+          "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy.",
+          "leads": [
+            {
+              "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 29 December 19:00–20:30 (doors 16:00); Free; Free entry; no reservation requirement stated."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 31 December 22:00 early entry; 1 January 00:00 ordinary entry, detailed programme until 05:00; 195–370 SEK; 20+ (18+ with advance ticket); early entry 22:00, ordinary midnight; stock not verified."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2026-12-31 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2027-01-01 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/bangers-i-slottet/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2027-01-02 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/367611",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Nortic official linked checkout confirms Dec31 22:00, from 195 SEK, same detailed running order through 05:00; stock requires choosing date, not verified."
+            },
+            {
+              "url": "https://kollektivetlivet.se/hitta-hit/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer directions specify Stadsgårdshamnen 6, Stadsgårdsterminalen, near Slussen."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-27T02:32:19Z"
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 1,
+        "last_obstacle": "Source closure deferred: configured discovery index missing",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -233,6 +311,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -279,21 +372,6 @@
         "attempts": 1,
         "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "evenemangstockholm",
@@ -354,22 +432,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "research_tier": "core",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kollektivet-livet.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -632,6 +694,84 @@
     ],
     "research_batch": [
       {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-27T02:32:19Z",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+            "https://kollektivetlivet.se/hallen/",
+            "https://kollektivetlivet.se/galleri-wc/",
+            "https://kollektivetlivet.se/workshop/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-27T02:32:19Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+            "https://kollektivetlivet.se/hallen/",
+            "https://kollektivetlivet.se/galleri-wc/",
+            "https://kollektivetlivet.se/workshop/"
+          ],
+          "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy.",
+          "leads": [
+            {
+              "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 29 December 19:00–20:30 (doors 16:00); Free; Free entry; no reservation requirement stated."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 31 December 22:00 early entry; 1 January 00:00 ordinary entry, detailed programme until 05:00; 195–370 SEK; 20+ (18+ with advance ticket); early entry 22:00, ordinary midnight; stock not verified."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2026-12-31 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2027-01-01 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/bangers-i-slottet/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2027-01-02 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/367611",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Nortic official linked checkout confirms Dec31 22:00, from 195 SEK, same detailed running order through 05:00; stock requires choosing date, not verified."
+            },
+            {
+              "url": "https://kollektivetlivet.se/hitta-hit/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer directions specify Stadsgårdshamnen 6, Stadsgårdsterminalen, near Slussen."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-27T02:32:19Z"
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 1,
+        "last_obstacle": "Source closure deferred: configured discovery index missing",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -787,6 +927,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -835,21 +990,6 @@
         "priority_lane": "completion"
       },
       {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
         "source_id": "evenemangstockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.evenemangstockholm.se/karta",
@@ -863,25 +1003,88 @@
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
-      },
-      {
-        "source_id": "slakthusguiden",
-        "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
-        "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       }
     ],
     "research_waves": [
       [
+        {
+          "source_id": "kollektivet-livet",
+          "research_tier": "core",
+          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+          "discovery_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-27T02:32:19Z",
+            "examined_listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+              "https://kollektivetlivet.se/hallen/",
+              "https://kollektivetlivet.se/galleri-wc/",
+              "https://kollektivetlivet.se/workshop/"
+            ],
+            "unresolved_relevant_leads": [],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-27T02:32:19Z",
+            "window_start": "2026-12-27",
+            "window_end": "2027-01-09",
+            "listing_pages": [
+              "https://kollektivetlivet.se/evenemang-biljetter/",
+              "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+              "https://kollektivetlivet.se/hallen/",
+              "https://kollektivetlivet.se/galleri-wc/",
+              "https://kollektivetlivet.se/workshop/"
+            ],
+            "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy.",
+            "leads": [
+              {
+                "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+                "checked_at": "2026-12-27T02:32:19Z",
+                "finding": "Organizer detail: 29 December 19:00–20:30 (doors 16:00); Free; Free entry; no reservation requirement stated."
+              },
+              {
+                "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+                "checked_at": "2026-12-27T02:32:19Z",
+                "finding": "Organizer detail: 31 December 22:00 early entry; 1 January 00:00 ordinary entry, detailed programme until 05:00; 195–370 SEK; 20+ (18+ with advance ticket); early entry 22:00, ordinary midnight; stock not verified."
+              },
+              {
+                "url": "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+                "checked_at": "2026-12-27T02:32:19Z",
+                "finding": "Organizer detail: 2026-12-31 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+              },
+              {
+                "url": "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+                "checked_at": "2026-12-27T02:32:19Z",
+                "finding": "Organizer detail: 2027-01-01 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+              },
+              {
+                "url": "https://kollektivetlivet.se/event/bangers-i-slottet/",
+                "checked_at": "2026-12-27T02:32:19Z",
+                "finding": "Organizer detail: 2027-01-02 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+              },
+              {
+                "url": "https://tickets.nortic.se/ticket/show/367611",
+                "checked_at": "2026-12-27T02:32:19Z",
+                "finding": "Nortic official linked checkout confirms Dec31 22:00, from 195 SEK, same detailed running order through 05:00; stock requires choosing date, not verified."
+              },
+              {
+                "url": "https://kollektivetlivet.se/hitta-hit/",
+                "checked_at": "2026-12-27T02:32:19Z",
+                "finding": "Organizer directions specify Stadsgårdshamnen 6, Stadsgårdsterminalen, near Slussen."
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-27T02:32:19Z"
+          },
+          "source_packet": "research/source-packets/kollektivet-livet.json",
+          "attempts": 1,
+          "last_obstacle": "Source closure deferred: configured discovery index missing",
+          "priority_lane": "completion"
+        },
         {
           "source_id": "kulturhuset",
           "research_tier": "core",
@@ -1038,6 +1241,21 @@
           "priority_lane": "completion"
         },
         {
+          "source_id": "nattljud",
+          "research_tier": "core",
+          "official_calendar_url": "https://nattljud.se/en",
+          "discovery_urls": [
+            "https://nattljud.se/en"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/nattljud.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "visit-stockholm",
           "research_tier": "core",
           "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -1086,21 +1304,6 @@
           "priority_lane": "completion"
         },
         {
-          "source_id": "nattljud",
-          "research_tier": "core",
-          "official_calendar_url": "https://nattljud.se/en",
-          "discovery_urls": [
-            "https://nattljud.se/en"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/nattljud.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
           "official_calendar_url": "https://www.evenemangstockholm.se/karta",
@@ -1114,7 +1317,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "slakthusguiden",
           "research_tier": "core",
@@ -1129,9 +1334,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "luma-stockholm",
           "research_tier": "core",
@@ -1161,22 +1364,6 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/tickster-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "kollektivet-livet",
-          "research_tier": "core",
-          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-          "discovery_urls": [
-            "https://kollektivetlivet.se/evenemang-biljetter/",
-            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/kollektivet-livet.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1477,6 +1664,84 @@
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
       {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-27T02:32:19Z",
+          "examined_listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+            "https://kollektivetlivet.se/hallen/",
+            "https://kollektivetlivet.se/galleri-wc/",
+            "https://kollektivetlivet.se/workshop/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-27T02:32:19Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+            "https://kollektivetlivet.se/hallen/",
+            "https://kollektivetlivet.se/galleri-wc/",
+            "https://kollektivetlivet.se/workshop/"
+          ],
+          "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy.",
+          "leads": [
+            {
+              "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 29 December 19:00–20:30 (doors 16:00); Free; Free entry; no reservation requirement stated."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 31 December 22:00 early entry; 1 January 00:00 ordinary entry, detailed programme until 05:00; 195–370 SEK; 20+ (18+ with advance ticket); early entry 22:00, ordinary midnight; stock not verified."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2026-12-31 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2027-01-01 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://kollektivetlivet.se/event/bangers-i-slottet/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer detail: 2027-01-02 22:00–03:00 next day; Free; Free first-come entry, 20+ from 22:00."
+            },
+            {
+              "url": "https://tickets.nortic.se/ticket/show/367611",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Nortic official linked checkout confirms Dec31 22:00, from 195 SEK, same detailed running order through 05:00; stock requires choosing date, not verified."
+            },
+            {
+              "url": "https://kollektivetlivet.se/hitta-hit/",
+              "checked_at": "2026-12-27T02:32:19Z",
+              "finding": "Organizer directions specify Stadsgårdshamnen 6, Stadsgårdsterminalen, near Slussen."
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-27T02:32:19Z"
+        },
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 1,
+        "last_obstacle": "Source closure deferred: configured discovery index missing",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "kulturhuset",
         "research_tier": "core",
         "official_calendar_url": "https://kulturhusetstadsteatern.se/",
@@ -1632,6 +1897,21 @@
         "priority_lane": "completion"
       },
       {
+        "source_id": "nattljud",
+        "research_tier": "core",
+        "official_calendar_url": "https://nattljud.se/en",
+        "discovery_urls": [
+          "https://nattljud.se/en"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/nattljud.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "visit-stockholm",
         "research_tier": "core",
         "official_calendar_url": "https://www.visitstockholm.com/events/",
@@ -1678,21 +1958,6 @@
         "attempts": 1,
         "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
         "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
       },
       {
         "source_id": "evenemangstockholm",
@@ -1753,22 +2018,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/tickster-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "kollektivet-livet",
-        "research_tier": "core",
-        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-        "discovery_urls": [
-          "https://kollektivetlivet.se/evenemang-biljetter/",
-          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/kollektivet-livet.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2032,16 +2281,22 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "38dc1d405e02a3b85bc2c84d8a4d5199270bdc2632bb1050433f899d46e14964",
+  "draft_sha256": "74807d5c3ef2c0a684a1d404c89f1211dac4f80f209c8c44931abe2d2f02052a",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-27T02:31:54.062065+00:00",
+  "generated_at": "2026-12-27T02:32:48.322439+00:00",
   "checkpoint_inbox": {
     "accepted": [
-      "research/checkpoints/010-2026-12-27-to-2027-01-09/fallan/20261227T0336-window-review.json"
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/kollektivet-livet/20261227T0337-window-review.json"
     ],
     "rejected": [],
     "normalized": [],
-    "closure_deferred": [],
+    "closure_deferred": [
+      {
+        "path": "research/checkpoints/010-2026-12-27-to-2027-01-09/kollektivet-livet/20261227T0337-window-review.json",
+        "source_id": "kollektivet-livet",
+        "error": "configured discovery index missing"
+      }
+    ],
     "new_rejected": []
   },
   "closure_stalled": false,

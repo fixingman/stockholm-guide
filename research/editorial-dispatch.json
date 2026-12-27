@@ -6,8 +6,8 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-27T02:31:54.062065+00:00",
-  "draft_blob_sha": "2f658e2f8a86aeb07397aed8dca9a520814dc365",
+  "generated_at": "2026-12-27T02:32:48.322439+00:00",
+  "draft_blob_sha": "14c49914fa3e3ccc84ca3d4869dea022453a0ad2",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
   "reviewed_count": 17,
@@ -50,6 +50,33 @@
     }
   ],
   "jobs": [
+    {
+      "source_id": "kollektivet-livet",
+      "official_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+      "discovery_urls": [
+        "https://kollektivetlivet.se/evenemang-biljetter/",
+        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": "2026-12-27T02:32:19Z",
+      "public_evidence_hint": null,
+      "page_change_hint": null,
+      "event_promotion_hint": null,
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [
+        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+      ],
+      "last_obstacle": "Source closure deferred: configured discovery index missing",
+      "priority_lane": "completion",
+      "editorial_instructions": "Review the full rolling 14-day programme during Saturday preparation and fresh Sunday research, including load-more/pagination beyond the first listings. Verify individual organizer event pages and linked official ticket sellers, including Tickster and Nortic. Distinguish Stora Scen, Lilla Scen, Hallen and other rooms; deduplicate across venue and ticketing indexes. Prioritize genuinely engaging unusual experiences over generic concerts or routine attractions; inclusion is by fit, not automatic. Record sold-out and uncertain inventory honestly, verify authentic featured photos, dates, room, prices and age limits. The venue FAQ says concert times generally indicate DOORS, not actual stage start: label doors explicitly and never invent a performance start.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kollektivet-livet/"
+    },
     {
       "source_id": "andētāg",
       "official_url": "https://www.andetag.museum/en/stockholm/",
@@ -210,177 +237,6 @@
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
     },
     {
-      "source_id": "visit-stockholm",
-      "official_url": "https://www.visitstockholm.com/events/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.visitstockholm.com/events/",
-      "discovery_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-26T18:55:47.512145Z",
-      "public_evidence_hint": null,
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 6,
-          "NEW": 5,
-          "INCOMPARABLE": 0,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 2
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "CHANGED",
-            "url": "https://www.visitstockholm.com/events/",
-            "kind": "listing",
-            "observed_at": "2026-12-26T18:55:35.446870+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/bd51bc69b39783ab8f4b/2026-12-26T18-55-35.446870+00-00.json",
-            "raw_record_sha256": "60ebb7a894a91f80fe97bed2118b08295f77764cc02689fc206a16354dea1a0f",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/bd51bc69b39783ab8f4b/2026-12-26T11-45-41.779030+00-00.json",
-              "raw_record_sha256": "09a7d5da43afb7fa97551b1d72ebd2f5e3b2a8bd4416fb520ae7caf4b49da624",
-              "observed_at": "2026-12-26T11:45:41.779030+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://www.visitstockholm.com/events/klubb-dod-juldagsdeppen-missiles-principe-valiente/next/"
-            ],
-            "missing_leads": [
-              "https://www.visitstockholm.com/events/the-house-holiday-afterparty/next/"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.visitstockholm.com/events/dinos-experience/next/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:45.078439+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/3a27cddc39002c892574/2026-12-26T18-55-45.078439+00-00.json",
-            "raw_record_sha256": "640dfb05c53c9bc92dc490f35bd8263dd43f285c078485df2aa9c053ef93d216",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/3a27cddc39002c892574/2026-12-26T11-45-50.284777+00-00.json",
-              "raw_record_sha256": "91b0494df1d01f518a2eff533fdcb3287c32247f63beeb39df06a2d61169b100",
-              "observed_at": "2026-12-26T11:45:50.284777+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://www.visitstockholm.com/events/dinos-experience/2026-12-26/"
-            ],
-            "missing_leads": [
-              "https://www.visitstockholm.com/events/dinos-experience/2026-12-22/"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.visitstockholm.com/events/harry-potter-experience-at-westfield-mall-of-scand/next/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:44:15.414112+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/5df9b5ff86c57eb35963/2026-12-26T23-44-15.414112+00-00.json",
-            "raw_record_sha256": "f74578b0032870d6bb21321754c0c6342466446f0c935f61bb325a1a6b8f1339",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/5df9b5ff86c57eb35963/2026-12-26T11-45-53.619476+00-00.json",
-              "raw_record_sha256": "8486086dafb1cfd4ec36a7f04255224428ae811872799f3c5abbb0fe9c20de09",
-              "observed_at": "2026-12-26T11:45:53.619476+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://www.visitstockholm.com/events/harry-potter-experience-at-westfield-mall-of-scand/2026-12-27/"
-            ],
-            "missing_leads": [
-              "https://www.visitstockholm.com/events/harry-potter-experience-at-westfield-mall-of-scand/2026-12-22/"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.visitstockholm.com/events/nordic-life/next/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:53.568499+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/c10731fc6c7706c4b9fa/2026-12-26T18-55-53.568499+00-00.json",
-            "raw_record_sha256": "b9c19c75d14a0c68123f5ec090667c17727ed4e4668a2420fc35d87ea1b041dd",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/c10731fc6c7706c4b9fa/2026-12-26T11-46-00.089177+00-00.json",
-              "raw_record_sha256": "481a855f4d0fe838876845aa0e08eadbbe0f796a19be776c00456a37290c193a",
-              "observed_at": "2026-12-26T11:46:00.089177+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://www.visitstockholm.com/events/nordic-life/2026-12-26/"
-            ],
-            "missing_leads": [
-              "https://www.visitstockholm.com/events/nordic-life/2026-12-22/"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.visitstockholm.com/events/shul-the-old-towns-synagogue/next/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:50.263176+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/5cc5e934179bdabd3ad9/2026-12-26T18-55-50.263176+00-00.json",
-            "raw_record_sha256": "fd500365689a1a8afb0eb73b8c0b3fe2b532dc63ec4cf59fb4ae480e5da8c1fe",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/5cc5e934179bdabd3ad9/2026-12-26T11-45-57.480699+00-00.json",
-              "raw_record_sha256": "6d2964f7a158f249426b64263e64963a765ea62bb28899e4a201949c57ffed35",
-              "observed_at": "2026-12-26T11:45:57.480699+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://www.visitstockholm.com/events/shul-the-old-towns-synagogue/2026-12-24/"
-            ],
-            "missing_leads": [
-              "https://www.visitstockholm.com/events/shul-the-old-towns-synagogue/2026-12-26/"
-            ]
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.visitstockholm.com/events/stockholmsjul-christmas-lights/next/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:41.632934+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/6172dfdf5ded6e96da55/2026-12-26T18-55-41.632934+00-00.json",
-            "raw_record_sha256": "9cb02fc480367e7f57b30e814dee9b5d96196e4c8a08d4ef02a53a00a6442aa3",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/visit-stockholm/observations/6172dfdf5ded6e96da55/2026-12-26T11-45-47.293140+00-00.json",
-              "raw_record_sha256": "3d64b4a92122ee4f1d66e62099ba5fd2bd8db1859469f1cf2f8fd807f9e6553f",
-              "observed_at": "2026-12-26T11:45:47.293140+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 1,
-            "missing_lead_count": 1,
-            "added_leads": [
-              "https://www.visitstockholm.com/events/stockholmsjul-christmas-lights/2026-12-26/"
-            ],
-            "missing_leads": [
-              "https://www.visitstockholm.com/events/stockholmsjul-christmas-lights/2026-12-24/"
-            ]
-          }
-        ],
-        "omitted_pages": 7,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Scan English and Swedish calendars across all categories and future announcements, including science & tech and participatory one-offs. Use for DISCOVERY ONLY, verify individual events on current official organizers' pages before editorial inclusion; follow discovery links beyond this index.",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.visitstockholm.com/events/"
-      ],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/"
-    },
-    {
       "source_id": "nattljud",
       "official_url": "https://nattljud.se/en",
       "job_type": "research",
@@ -427,6 +283,11 @@
     "https://frim-stockholm.se/en/events/jonas-kullhammar-sax-max-agnas-p-mauritz-agnas-b-nils-agnas-dr",
     "https://frim-stockholm.se/en/events/liam-elion-kvartett-ft-fredrik-ljungkvist",
     "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+    "https://kollektivetlivet.se/event/bangers-i-slottet/",
+    "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+    "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+    "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+    "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
     "https://kontrar.se/forestallning/kontrar-julshow-3/",
     "https://kulturhusetstadsteatern.se/teater/god-jul",
     "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
@@ -447,7 +308,7 @@
   ],
   "ranking": {
     "ranked_count": 0,
-    "pool_count": 25,
+    "pool_count": 30,
     "ok": false
   },
   "compact_editorial_work": null,
