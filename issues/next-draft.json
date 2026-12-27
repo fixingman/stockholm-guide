@@ -701,6 +701,66 @@
         "event_status": "scheduled",
         "booking_status": "required_unverified"
       }
+    },
+    {
+      "source_id": "index",
+      "url": "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+      "title": "JJJJJerome Ellis: An unfinished calendar that commemorates slaves escaping their enslavers, 1673–1886",
+      "description": "A sound installation and evolving visual calendar use archival material and daily ceremonial drawings to reflect on histories of escape, freedom and commemoration.",
+      "dates": "7–9 January 2027 within this guide; exhibition through 14 February 2027",
+      "venue": "Index – The Swedish Contemporary Art Foundation, Kungsbrostrand 19, Stockholm",
+      "price": "Free",
+      "booking": "Free ordinary gallery admission; check organizer before visiting.",
+      "booking_url": "https://indexfoundation.se/visit",
+      "experience_type": "exhibition",
+      "calendar_mode": "multi_day",
+      "visit_start": "2027-01-07",
+      "visit_end": "2027-01-09",
+      "exhibition_close_date": "2027-02-14",
+      "schedule_note": "Closed 19 December–6 January; reopened January 7. Thu/Fri 12–18, Sat 12–16.",
+      "sessions": [
+        {
+          "event_start": "2027-01-07T12:00:00+01:00",
+          "session_end": "2027-01-07T18:00:00+01:00"
+        },
+        {
+          "event_start": "2027-01-08T12:00:00+01:00",
+          "session_end": "2027-01-08T18:00:00+01:00"
+        },
+        {
+          "event_start": "2027-01-09T12:00:00+01:00",
+          "session_end": "2027-01-09T16:00:00+01:00"
+        }
+      ],
+      "final_review": {
+        "organizer_source_url": "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+        "checked_at": "2026-12-26T18:57:40.066037+00:00",
+        "event_status": "scheduled",
+        "booking_status": "unknown"
+      },
+      "verification": {
+        "checked_at": "2026-12-26T18:57:40.066037+00:00",
+        "date": {
+          "status": "verified",
+          "source_url": "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+          "note": "Actual exhibition dates; explicit holiday closure separately checked."
+        },
+        "venue": {
+          "status": "verified",
+          "source_url": "https://indexfoundation.se/",
+          "note": "Index, Kungsbrostrand 19, Stockholm"
+        },
+        "price": {
+          "status": "verified",
+          "source_url": "https://indexfoundation.se/visit",
+          "note": "Admission to exhibitions always free."
+        },
+        "booking": {
+          "status": "unknown",
+          "source_url": "https://indexfoundation.se/visit",
+          "note": "Normal gallery visiting hours, no live capacity claim."
+        }
+      }
     }
   ],
   "unavailable": [],
@@ -1046,6 +1106,45 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Reviewed the complete uncropped original Chromium capture of the events index and all four 2026/2027 event details. No pagination controls or unprefetched discovered links; all older entries are under explicit 2019–2025 headings. The single upcoming event is February 28 2027, after Jan 9."
         }
+      },
+      {
+        "source_id": "index",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-26T18:57:26.420465+00:00",
+        "checked_urls": [
+          "https://indexfoundation.se/talks-and-events",
+          "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+          "https://indexfoundation.se/",
+          "https://indexfoundation.se/exhibitions",
+          "https://indexfoundation.se/etc/index-teen-advisory-board-awarded-the-lava-prize-for-literature-2026",
+          "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+          "https://indexfoundation.se/exhibitions/archive",
+          "https://indexfoundation.se/visit",
+          "https://indexfoundation.se/exhibitions/pontus-pettersson-air",
+          "https://indexfoundation.se/exhibitions/preview",
+          "https://indexfoundation.se/etc/jjjjjerome-ellis-in-frieze-forthcoming-exhibition-at-index",
+          "https://indexfoundation.se/etc/isabella-tjaeder-at-sapieha-palace-symposium-2026"
+        ],
+        "candidate_urls": [
+          "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886"
+        ],
+        "finding": "Current programme features JJJJJerome Ellis 20 Nov–14 Feb, with the gallery explicitly closed 19 Dec–6 Jan and reopening Thu 7 Jan. Free regular hours Thu/Fri 12–18, Sat/Sun 12–16. Talks/current and exhibition preview have no listed forthcoming public sessions; archive is historical. AIR is a year-long residency/exhibition framework with intermittent encounters, not a separately advertised visit or dated public performance. News, awards, digital publication and offsite Vilnius symposium are not Stockholm event listings.",
+        "reviewer": "Stockholm Guide editorial worker (interactive)",
+        "review_method": "public_browser",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://indexfoundation.se/",
+            "https://indexfoundation.se/exhibitions",
+            "https://indexfoundation.se/talks-and-events",
+            "https://indexfoundation.se/exhibitions/preview",
+            "https://indexfoundation.se/exhibitions/archive"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Complete visible home/current exhibitions/talks/preview/archive pages, no pagination controls or unprefetched candidate links. Reviewed current exhibition and residency details, explicit winter break and visiting-hours/access page. Archive dates are past; current talks/preview empty; press and nonlocal news excluded. Optional exhibition essay PDF failed capture, but full original HTML has exhibition dates/content and no separate event or access dependency."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1161,6 +1260,12 @@
         "source_id": "andētāg",
         "title": "Art Yoga at andētāg",
         "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
+        "verification_status": "verified_eligible"
+      },
+      {
+        "source_id": "index",
+        "title": "JJJJJerome Ellis: An unfinished calendar that commemorates slaves escaping their enslavers, 1673–1886",
+        "url": "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
         "verification_status": "verified_eligible"
       }
     ],
@@ -1446,6 +1551,26 @@
           "https://lumenproject.se/events/lumen-autumn/"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/20261227T0325-complete-window-review.json"
+      },
+      {
+        "source_id": "index",
+        "checked_at": "2026-12-26T18:57:26.420465+00:00",
+        "finding": "Current programme features JJJJJerome Ellis 20 Nov–14 Feb, with the gallery explicitly closed 19 Dec–6 Jan and reopening Thu 7 Jan. Free regular hours Thu/Fri 12–18, Sat/Sun 12–16. Talks/current and exhibition preview have no listed forthcoming public sessions; archive is historical. AIR is a year-long residency/exhibition framework with intermittent encounters, not a separately advertised visit or dated public performance. News, awards, digital publication and offsite Vilnius symposium are not Stockholm event listings.",
+        "candidate_urls": [
+          "https://indexfoundation.se/",
+          "https://indexfoundation.se/exhibitions",
+          "https://indexfoundation.se/talks-and-events",
+          "https://indexfoundation.se/exhibitions/preview",
+          "https://indexfoundation.se/exhibitions/archive",
+          "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+          "https://indexfoundation.se/etc/index-teen-advisory-board-awarded-the-lava-prize-for-literature-2026",
+          "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+          "https://indexfoundation.se/visit",
+          "https://indexfoundation.se/exhibitions/pontus-pettersson-air",
+          "https://indexfoundation.se/etc/jjjjjerome-ellis-in-frieze-forthcoming-exhibition-at-index",
+          "https://indexfoundation.se/etc/isabella-tjaeder-at-sapieha-palace-symposium-2026"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/index/20261227T0327-complete-window-review.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1616,6 +1741,14 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/index/20261227T0327-complete-window-review.json": {
+        "sha256": "5194549b52a94673e6b24bb9264da21dbfc8eefed401ccd2047df7577f1b9521",
+        "source_id": "index",
+        "checked_at": "2026-12-26T18:57:26.420465+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1676,6 +1809,10 @@
       "visit-stockholm": {
         "count": 1,
         "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked."
+      },
+      "index": {
+        "count": 1,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -2334,6 +2471,58 @@
           "https://www.visitstockholm.com/events/"
         ],
         "latest_followup_at": "2026-12-26T18:55:47.512145Z"
+      },
+      "index": {
+        "checked_at": "2026-12-26T18:57:26.420465+00:00",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://indexfoundation.se/",
+          "https://indexfoundation.se/exhibitions",
+          "https://indexfoundation.se/talks-and-events",
+          "https://indexfoundation.se/exhibitions/preview",
+          "https://indexfoundation.se/exhibitions/archive"
+        ],
+        "finding": "Current programme features JJJJJerome Ellis 20 Nov–14 Feb, with the gallery explicitly closed 19 Dec–6 Jan and reopening Thu 7 Jan. Free regular hours Thu/Fri 12–18, Sat/Sun 12–16. Talks/current and exhibition preview have no listed forthcoming public sessions; archive is historical. AIR is a year-long residency/exhibition framework with intermittent encounters, not a separately advertised visit or dated public performance. News, awards, digital publication and offsite Vilnius symposium are not Stockholm event listings.",
+        "leads": [
+          {
+            "url": "https://indexfoundation.se/special/index-is-closed-19-december-2026-6-january-2027",
+            "checked_at": "2026-12-26T18:57:33.842682+00:00",
+            "finding": "Explicit winter closure 19 December–6 January; reopen Thursday 7 January."
+          },
+          {
+            "url": "https://indexfoundation.se/etc/index-teen-advisory-board-awarded-the-lava-prize-for-literature-2026",
+            "checked_at": "2026-12-26T18:57:56.273769+00:00",
+            "finding": "News item documenting a past award, not a public event."
+          },
+          {
+            "url": "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886",
+            "checked_at": "2026-12-26T18:57:40.066037+00:00",
+            "finding": "Official detail dates the sound installation and visual calendar 20 November 2026–14 February 2027; daily drawing placement on public open days."
+          },
+          {
+            "url": "https://indexfoundation.se/visit",
+            "checked_at": "2026-12-26T18:57:37.008902+00:00",
+            "finding": "Free exhibition admission and Thu/Fri 12–18, Sat/Sun 12–16 public visiting hours."
+          },
+          {
+            "url": "https://indexfoundation.se/exhibitions/pontus-pettersson-air",
+            "checked_at": "2026-12-26T18:57:43.210536+00:00",
+            "finding": "Year-long residency/exhibition framework, 19 February 2026–19 February 2027; no separately advertised in-window performance or visit schedule."
+          },
+          {
+            "url": "https://indexfoundation.se/etc/jjjjjerome-ellis-in-frieze-forthcoming-exhibition-at-index",
+            "checked_at": "2026-12-26T23:45:07.884498+00:00",
+            "finding": "Press interview about the already listed Ellis exhibition, not a separate event."
+          },
+          {
+            "url": "https://indexfoundation.se/etc/isabella-tjaeder-at-sapieha-palace-symposium-2026",
+            "checked_at": "2026-12-26T23:45:11.311941+00:00",
+            "finding": "Symposium in Vilnius, not a Stockholm event."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-26T18:57:26.420465+00:00"
       }
     }
   },
