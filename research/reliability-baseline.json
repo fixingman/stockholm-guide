@@ -115,5 +115,29 @@
     ],
     "scope": "ALREADY_PUBLISHED",
     "note": "Exclude these two post-publication wakes from research throughput. Result bodies unavailable; not proof of correct internal execution."
+  },
+  "notification_reconciliation": {
+    "from": "2026-12-20",
+    "through_latest_notification_utc": "2026-12-27T03:18:59Z",
+    "messages": 12,
+    "failed_run_ids": [
+      52049616733,
+      50697163374,
+      50697163384,
+      50697163482,
+      50697160473,
+      50688889443,
+      50688886950,
+      50688883628,
+      50688880335,
+      50673702852,
+      50635584586
+    ],
+    "historical_watchdog_issue": 57,
+    "latest_repair_commit": "fb776f5a83c0ccfa6c433167f64df6f1680abbda",
+    "hosted_regression_run": 52102807717,
+    "hosted_regression_job": 161107477498,
+    "hosted_tests_passed": 133,
+    "acceptance": "Actual scheduled/manual prefetch retry on snapshot race not yet observed; no scope bypass. Existing audit notification reconciliation prompt verified; cadence unchanged."
   }
 }
