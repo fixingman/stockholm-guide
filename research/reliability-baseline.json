@@ -139,5 +139,14 @@
     "hosted_regression_job": 161107477498,
     "hosted_tests_passed": 133,
     "acceptance": "Actual scheduled/manual prefetch retry on snapshot race not yet observed; no scope bypass. Existing audit notification reconciliation prompt verified; cadence unchanged."
+  },
+  "execution_visibility": {
+    "status": "DEPLOYED_CONTRACT_NATURAL_ACCEPTANCE_PENDING",
+    "runbook_commit": "dc18760aa85cf39065f8bf859d8f8a8a02b458e1",
+    "skill_commit": "e9eeeaf99916ed883e2a9fae5044378487f9b2f1",
+    "marker_path": "research/execution-markers/",
+    "scope": "all future active editions",
+    "acceptance": "Independent marker/packet/canonical attribution, action-first existing recovery or exact blocker; existing next_acceptance unchanged",
+    "limitation": "No natural marker, recovery or internal runtime traces yet; no synthetic marker or extra wake; measure overhead"
   }
 }
