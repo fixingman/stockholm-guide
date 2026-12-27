@@ -15,6 +15,9 @@ def project(issue, manifest, private):
     if channel not in ("smoke", "production"):
         raise ValueError("Invalid channel")
     errors = verify_release(manifest, issue, channel=channel)
+    staging = channel == "production" and private.get("production_staging") is True
+    if staging and (issue.get("release_mode") != "production" or issue.get("rehearsal") is not False or issue.get("visual_test") is not False):
+        errors.append("Production staging requires a sealed non-rehearsal candidate")
     receipt = private.get("receipt") or {}
     owner = clean_address(private.get("owner", ""))
     source, digest = manifest.get("source_commit_sha"), manifest.get("html_sha256")
@@ -28,7 +31,7 @@ def project(issue, manifest, private):
         errors.append("Receipt issue mismatch")
     if not owner:
         errors.append("Missing verified owner")
-    if channel == "smoke":
+    if channel == "smoke" or staging:
         errors += verify_test_delivery(manifest, owner=owner, to=receipt.get("to", []),
             cc=receipt.get("cc", []), bcc=receipt.get("bcc", []),
             message_id=receipt.get("message_id"), received_html_sha256=receipt.get("received_html_sha256"),
@@ -68,6 +71,10 @@ def project(issue, manifest, private):
               "html_sha256": digest, "delivery_verified": True}
     if channel == "production" and artifact_commit:
         record["artifact_commit_sha"] = artifact_commit
+    if staging:
+        # A staging receipt is neither smoke coverage nor production delivery.
+        # Do not promote featured history before the actual subscriber send.
+        return {"channel": "production-staging", "record": record, "featured": []}
     kind = "owner-only-test" if channel == "smoke" else "production-sent"
     featured = [{"title": e["title"], "url": e["url"], "issue": issue["issue_number"],
                  "kind": kind, "window_start": issue["window_start"], "window_end": issue["window_end"],
@@ -78,9 +85,10 @@ def merge(projection, owner_history, featured_history, production_history=None):
     """Replay-safe merge; no recipient, message ID, private receipt or MIME retained."""
     owner_history, featured_history = copy.deepcopy(owner_history), copy.deepcopy(featured_history)
     production_history = copy.deepcopy(production_history or {"schema_version":1,"records":[]})
-    target = owner_history if projection["channel"] == "smoke" else production_history
+    staging = projection["channel"] == "production-staging"
+    target = owner_history if projection["channel"] == "smoke" or staging else production_history
     r = projection["record"]
-    records = target.setdefault("records", [])
+    records = target.setdefault("production_staging_records" if staging else "records", [])
     key = lambda row: (row["issue_number"], row["window_start"], row["window_end"], row["html_sha256"])
     if projection["channel"] == "production" and any(
             key(old)[:3] == key(r)[:3] and key(old) != key(r) for old in records):

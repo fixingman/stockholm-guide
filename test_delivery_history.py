@@ -50,6 +50,29 @@ class DeliveryHistoryTests(unittest.TestCase):
         self.assertEqual(result["record"]["artifact_commit_sha"],"e"*40)
         self.assertNotIn("subscriber@example.org",json.dumps(result))
 
+    def test_production_staging_is_verified_but_not_smoke_or_production(self):
+        self.issue.update(issue_number="010", release_mode="production", rehearsal=False, visual_test=False)
+        self.manifest.update(issue_number="010", release_channel="production")
+        self.private["production_staging"]=True
+        self.private["receipt"].update(issue_number="010", artifact_commit_sha="e"*40)
+        projected=project(self.issue,self.manifest,self.private)
+        result=merge(projected,self.owner,self.featured)
+        self.assertEqual(projected["channel"],"production-staging")
+        self.assertEqual(result["owner_history"]["production_staging_records"][0]["artifact_commit_sha"],"e"*40)
+        self.assertEqual(result["owner_history"]["records"],[])
+        self.assertEqual(result["production_history"]["records"],[])
+        self.assertEqual(result["featured_history"],self.featured)
+        self.assertEqual(result,merge(projected,result["owner_history"],result["featured_history"],result["production_history"]))
+        self.assertNotIn("owner@example.org",json.dumps(result))
+        self.private["receipt"]["bcc"]=["subscriber@example.org"]
+        with self.assertRaises(ValueError):project(self.issue,self.manifest,self.private)
+        self.private["receipt"]["bcc"]=[]
+        self.private["receipt"]["inbox_label_verified"]=False
+        with self.assertRaises(ValueError):project(self.issue,self.manifest,self.private)
+        self.private["receipt"]["inbox_label_verified"]=True
+        self.private["receipt"].pop("artifact_commit_sha")
+        with self.assertRaises(ValueError):project(self.issue,self.manifest,self.private)
+
     def test_production_receipt_recovery_is_separate_and_conflicts_block(self):
         self.issue.update(release_mode="production",rehearsal=False)
         self.manifest["release_channel"]="production"
