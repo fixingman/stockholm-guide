@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "purpose": "Rolling audit cursor, not a second historical log. Replace prior snapshot; append only verified new repairs or issue outcomes to ISSUE_008_RELIABILITY.md. Never use as release authorization.",
-  "verified_at": "2026-12-27T03:21:51Z",
+  "verified_at": "2026-12-27T11:19:29Z",
   "issue": "010",
   "window_start": "2026-12-27",
   "window_end": "2027-01-09",
@@ -12,13 +12,13 @@
   "published_issue": "010",
   "release_outcome": "Issue 010 production delivered and exact artifact verified, current issue 010, release and lifecycle workflows passed, calendar successfully deployed after narrow Pages concurrency repair.",
   "scope_next_issue": "010",
-  "editor_run_cursor": "8ea5c100-cc04-8333-b853-ad09ed5be46e",
+  "editor_run_cursor": "97fb744c-824c-832f-8faf-3766930d698c",
   "dispatch_blob": "20144c967f18b2c727805857ad98e1c5a4dd47f8",
   "repair": {
     "id": "ready-first-before-minimum",
     "commit": "8c880bbc8576fa5808826c0e29b9478c8a901711",
     "status": "Main deployed, 58 local tests passed, hosted lifecycle 51673304666 success. Issue 010 cumulative one run-correlated full closure across 15 scheduled wakes, 17 interactive; unattended acceptance unmet.",
-    "acceptance": "See next_acceptance and interval. No additional recovery while exact current candidate awaits separate subscriber approval; next eligible natural research window is the measurement period."
+    "acceptance": "See next_acceptance and interval. Issue 010 already published; no recovery or resend; next eligible natural research window is measurement period."
   },
   "weekly_budget": {
     "previous_editor": 68,
@@ -93,8 +93,27 @@
     "rule": "Preserve actual delivery and verified staging; next genuine RESEARCH preparation window is earliest valid acceptance. Do not treat quiet/readiness-only runs as failed research or credit manually completed 18 as unattended.",
     "runtime_trace": "BLOCKED — no backend termination, routing, reasoning/tool budget traces available",
     "latest_handoff_repair": "985597683f9c879e55991819477a4f0b7ef60b15",
-    "hosted_validation": "Pending natural lifecycle; 79 local regression tests passed; code push deliberately skipped CI to protect sealed Issue 010."
+    "hosted_validation": "Lifecycle 52049616749 (132 tests, including no-scan partial assessment and exact missing-index error) and release 52049616731 (160 tests, including delivery history) passed. Owner preflight-specific tests passed locally but no new hosted owner-preflight run for the code after sealing; existing owner-issue006-preflight workflow runs its dedicated suite on relevant future changes.",
+    "eligible_window": "Next sequential edition's live scope RESEARCH only; verify actual scope after lifecycle opens it; never count published/quiet or manual runs."
   },
   "publication_commit": "9bacd9e7092cfb2a7daf57fad4b1707f1acd9fa7",
-  "calendar_deployment_run": 52049833686
+  "calendar_deployment_run": 52049833686,
+  "post_publication": {
+    "editor_runs": [
+      {
+        "id": "97fb744c-824c-832f-8faf-3766930d698c",
+        "scheduled_for": "2026-12-27T09:45:00Z",
+        "recorded_status": "completed",
+        "result_available": false
+      },
+      {
+        "id": "d6037e2d-ab8c-832f-9ad9-e5eedb05d56f",
+        "scheduled_for": "2026-12-27T06:45:00Z",
+        "recorded_status": "completed",
+        "result_available": false
+      }
+    ],
+    "scope": "ALREADY_PUBLISHED",
+    "note": "Exclude these two post-publication wakes from research throughput. Result bodies unavailable; not proof of correct internal execution."
+  }
 }
