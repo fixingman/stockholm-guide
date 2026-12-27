@@ -1145,6 +1145,55 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Complete visible home/current exhibitions/talks/preview/archive pages, no pagination controls or unprefetched candidate links. Reviewed current exhibition and residency details, explicit winter break and visiting-hours/access page. Archive dates are past; current talks/preview empty; press and nonlocal news excluded. Optional exhibition essay PDF failed capture, but full original HTML has exhibition dates/content and no separate event or access dependency."
         }
+      },
+      {
+        "source_id": "varmeverket",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-27T02:28:03Z",
+        "checked_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "candidate_urls": [],
+        "finding": "Organizer homepage explicitly confirms premises closed from 1 September 2026 for redevelopment, all programme, venues, studios and community services closed, reopening planned autumn 2027. Historical carousel is headed past activities (most recent 20 November 2026), not a current programme. No in-window event is listed.",
+        "reviewer": "Stockholm Guide editorial worker (interactive)",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://www.varmeverket.com/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Official full homepage timeline says building closed for construction Sept 1 2026, reopening autumn 2027. All venue/programme categories marked closed; past-activity archive and redevelopment articles are not forthcoming events; no upcoming calendar."
+        }
+      },
+      {
+        "source_id": "selam-music",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-27T02:28:25Z",
+        "checked_urls": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events",
+          "https://selamstockholm.com/",
+          "https://selam.se/events/selam-stockholms-oppningshelg/"
+        ],
+        "candidate_urls": [],
+        "finding": "Swedish and English organizer upcoming-event indexes show exactly one event, the 5–7 March 2027 opening weekend, and an empty December 2026 calendar. Linked venue website confirms March 5 opening date and lists only March 5–7, 11, 17 and 19 concerts. No announcement in Dec 27–Jan 9.",
+        "reviewer": "Stockholm Guide editorial worker (interactive)",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://selam.se/events/",
+            "https://selam.se/eng/events",
+            "https://selamstockholm.com/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Reviewed the complete top-level upcoming Event listings in Swedish and English, the only listed event detail, and linked venue's complete upcoming 2027 programme; no pagination of upcoming items and all listed dates outside the window. December calendar empty; separate calendar widget is not the basis for January exclusion, rather the unrestricted upcoming list and venue programme."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1571,6 +1620,27 @@
           "https://indexfoundation.se/etc/isabella-tjaeder-at-sapieha-palace-symposium-2026"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/index/20261227T0327-complete-window-review.json"
+      },
+      {
+        "source_id": "varmeverket",
+        "checked_at": "2026-12-27T02:28:03Z",
+        "finding": "Organizer homepage explicitly confirms premises closed from 1 September 2026 for redevelopment, all programme, venues, studios and community services closed, reopening planned autumn 2027. Historical carousel is headed past activities (most recent 20 November 2026), not a current programme. No in-window event is listed.",
+        "candidate_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/varmeverket/20261227T0330-closure.json"
+      },
+      {
+        "source_id": "selam-music",
+        "checked_at": "2026-12-27T02:28:25Z",
+        "finding": "Swedish and English organizer upcoming-event indexes show exactly one event, the 5–7 March 2027 opening weekend, and an empty December 2026 calendar. Linked venue website confirms March 5 opening date and lists only March 5–7, 11, 17 and 19 concerts. No announcement in Dec 27–Jan 9.",
+        "candidate_urls": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events",
+          "https://selamstockholm.com/",
+          "https://selam.se/events/selam-stockholms-oppningshelg/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/selam-music/20261227T0331-closure.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1749,6 +1819,22 @@
         "full_review_submitted": true,
         "full_review_accepted": true,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/varmeverket/20261227T0330-closure.json": {
+        "sha256": "5efd8faba307ca30e76056ad9f7a913b41c8b8d91880850b192c1c2a846a0594",
+        "source_id": "varmeverket",
+        "checked_at": "2026-12-27T02:28:03Z",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/selam-music/20261227T0331-closure.json": {
+        "sha256": "9e49f99c0cf6d559f5d41fa019b2f819dcff10af20223735a157975cb4cd0430",
+        "source_id": "selam-music",
+        "checked_at": "2026-12-27T02:28:25Z",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1811,6 +1897,14 @@
         "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked."
       },
       "index": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "varmeverket": {
+        "count": 1,
+        "last_obstacle": ""
+      },
+      "selam-music": {
         "count": 1,
         "last_obstacle": ""
       }
@@ -2523,6 +2617,44 @@
         ],
         "unresolved_relevant_leads": [],
         "latest_followup_at": "2026-12-26T18:57:26.420465+00:00"
+      },
+      "varmeverket": {
+        "checked_at": "2026-12-27T02:28:03Z",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://www.varmeverket.com/"
+        ],
+        "finding": "Organizer homepage explicitly confirms premises closed from 1 September 2026 for redevelopment, all programme, venues, studios and community services closed, reopening planned autumn 2027. Historical carousel is headed past activities (most recent 20 November 2026), not a current programme. No in-window event is listed.",
+        "leads": [
+          {
+            "url": "https://www.varmeverket.com/",
+            "finding": "Organizer homepage explicitly confirms premises closed from 1 September 2026 for redevelopment, all programme, venues, studios and community services closed, reopening planned autumn 2027. Historical carousel is headed past activities (most recent 20 November 2026), not a current programme. No in-window event is listed.",
+            "checked_at": "2026-12-27T02:28:03Z"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-27T02:28:03Z"
+      },
+      "selam-music": {
+        "checked_at": "2026-12-27T02:28:25Z",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://selam.se/events/",
+          "https://selam.se/eng/events",
+          "https://selamstockholm.com/"
+        ],
+        "finding": "Swedish and English organizer upcoming-event indexes show exactly one event, the 5–7 March 2027 opening weekend, and an empty December 2026 calendar. Linked venue website confirms March 5 opening date and lists only March 5–7, 11, 17 and 19 concerts. No announcement in Dec 27–Jan 9.",
+        "leads": [
+          {
+            "url": "https://selam.se/events/selam-stockholms-oppningshelg/",
+            "checked_at": "2026-12-27T02:28:25Z",
+            "finding": "Official event detail confirms opening weekend Mar 5–7 2027, Marievik, outside issue."
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-27T02:28:25Z"
       }
     }
   },

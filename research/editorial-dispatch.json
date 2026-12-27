@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-27T02:26:58.606775+00:00",
-  "draft_blob_sha": "b5e3995d727bb762598523b928c23e3ed3cd6420",
+  "generated_at": "2026-12-27T02:28:32.034095+00:00",
+  "draft_blob_sha": "58e4c26457dc966768da7ce7ca4b8156ec18486d",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 12,
+  "reviewed_count": 14,
   "registered_count": 43,
-  "fresh_reviewed_count": 12,
+  "fresh_reviewed_count": 14,
   "freshness_recheck_ids": [],
-  "pending_count": 31,
-  "actionable_count": 31,
+  "pending_count": 29,
+  "actionable_count": 29,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -50,6 +50,165 @@
     }
   ],
   "jobs": [
+    {
+      "source_id": "andētāg",
+      "official_url": "https://www.andetag.museum/en/stockholm/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+      "discovery_urls": [
+        "https://www.andetag.museum/en/stockholm/"
+      ],
+      "saved_lead": {
+        "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+        "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
+        "checked_at": "2026-12-26T18:56:10.176888Z"
+      },
+      "saved_checked_at": "2026-12-25T20:19:21.794Z",
+      "public_evidence_hint": null,
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 3,
+          "NEW": 1,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 9
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/",
+            "kind": "listing",
+            "observed_at": "2026-12-26T18:55:57.675049+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T18-55-57.675049+00-00.json",
+            "raw_record_sha256": "8b0373033c2b61cfd4dc6de16a763705d2e8526519327bb7cbd6118c1cf786c9",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T11-46-04.214084+00-00.json",
+              "raw_record_sha256": "2a11ad70daf24d638d9bd1fde50d29e826faa27fb7450ce94acff182ee8195da",
+              "observed_at": "2026-12-26T11:46:04.214084+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/sv/stockholm/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T23:44:29.730535+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/b052074695f5a2d42da9/2026-12-26T23-44-29.730535+00-00.json",
+            "raw_record_sha256": "e34740640a2ab38b2daa5e7cdd749ad16bfce9c1c9471564df2c45a0e353e026",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/b052074695f5a2d42da9/2026-12-20T14-34-34.274012+00-00.json",
+              "raw_record_sha256": "4d529418ec1f1685b060036ef12e0ece4739d9a560a1f670890012a1e8715c52",
+              "observed_at": "2026-12-20T14:34:34.274012+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 3,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/sv/stockholm/art-yoga/",
+              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
+              "https://www.andetag.museum/sv/stockholm/jul/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/sv/stockholm/oppettider/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T23:44:27.018242+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/3e3252480d67b4013e65/2026-12-26T23-44-27.018242+00-00.json",
+            "raw_record_sha256": "f5dee310ab29b88d1bbe061479cf4c64bffbd17d500b1d2d910e751e920ada91",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/3e3252480d67b4013e65/2026-12-20T22-33-37.516044+00-00.json",
+              "raw_record_sha256": "e0bf177ccba48ad6258e2e7d89c4ccf99343fdf0013d7cd9cf39293f278b1efe",
+              "observed_at": "2026-12-20T22:33:37.516044+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 3,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/sv/stockholm/art-yoga/",
+              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
+              "https://www.andetag.museum/sv/stockholm/jul/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "NEW",
+            "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T23:44:32.406384+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/020f5bc1847f4883ea36/2026-12-26T23-44-32.406384+00-00.json",
+            "raw_record_sha256": "11da6a7ef19c3f1d5b6025e98d03a9f4997e657fb4428d8e8abd2dc363627d1d"
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/cf-day/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T18:56:20.294605+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T18-56-20.294605+00-00.json",
+            "raw_record_sha256": "9ec164ac74285ee271b1fa6bd6842c288d1bc7ac31bad6424907d8b712ae4b6f",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T11-46-26.723946+00-00.json",
+              "raw_record_sha256": "d3998f5446fd6bae4f54310c97133bf2e30db83aa3583c9179435a8da465ac20",
+              "observed_at": "2026-12-26T11:46:26.723946+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T18:56:07.735297+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T18-56-07.735297+00-00.json",
+            "raw_record_sha256": "e80b8ee14d6cf2f4a646a007c1aa609c09896403f26a8e4a863e613cbafb770a",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T11-46-13.971922+00-00.json",
+              "raw_record_sha256": "1ad913ba3fd147b7955c3b4407223861f446147a28add4bc1030439829bbb884",
+              "observed_at": "2026-12-26T11:46:13.971922+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          }
+        ],
+        "omitted_pages": 7,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
+      "event_promotion_hint": {
+        "checkpoint_path": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json",
+        "checkpoint_sha256": "bb5b88949023fac7ab6a16152be0c7f4cdb8e60ba5e0cfe3f96959eab3c96b99",
+        "detail_leads": [
+          {
+            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+            "checked_at": "2026-12-26T18:56:10.176888+00:00"
+          }
+        ],
+        "note": "Unpromoted saved detail leads; inspect original evidence and verify event eligibility. Not a verified event or source closure."
+      },
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [],
+      "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
+      "priority_lane": "completion",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.andetag.museum/en/stockholm/art-yoga/"
+      ],
+      "next_action": "Read the saved checkpoint and matching bundle; verify individual saved detail leads, write eligible event objects immediately even if the source remains partial, and then continue closure or the next distinct job.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
+    },
     {
       "source_id": "visit-stockholm",
       "official_url": "https://www.visitstockholm.com/events/",
@@ -222,165 +381,6 @@
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/"
     },
     {
-      "source_id": "andētāg",
-      "official_url": "https://www.andetag.museum/en/stockholm/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-      "discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
-      ],
-      "saved_lead": {
-        "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-        "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
-        "checked_at": "2026-12-26T18:56:10.176888Z"
-      },
-      "saved_checked_at": "2026-12-25T20:19:21.794Z",
-      "public_evidence_hint": null,
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 3,
-          "NEW": 1,
-          "INCOMPARABLE": 0,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 9
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "CHANGED",
-            "url": "https://www.andetag.museum/en/stockholm/",
-            "kind": "listing",
-            "observed_at": "2026-12-26T18:55:57.675049+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T18-55-57.675049+00-00.json",
-            "raw_record_sha256": "8b0373033c2b61cfd4dc6de16a763705d2e8526519327bb7cbd6118c1cf786c9",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T11-46-04.214084+00-00.json",
-              "raw_record_sha256": "2a11ad70daf24d638d9bd1fde50d29e826faa27fb7450ce94acff182ee8195da",
-              "observed_at": "2026-12-26T11:46:04.214084+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.andetag.museum/sv/stockholm/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:44:29.730535+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/b052074695f5a2d42da9/2026-12-26T23-44-29.730535+00-00.json",
-            "raw_record_sha256": "e34740640a2ab38b2daa5e7cdd749ad16bfce9c1c9471564df2c45a0e353e026",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/b052074695f5a2d42da9/2026-12-20T14-34-34.274012+00-00.json",
-              "raw_record_sha256": "4d529418ec1f1685b060036ef12e0ece4739d9a560a1f670890012a1e8715c52",
-              "observed_at": "2026-12-20T14:34:34.274012+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 3,
-            "missing_lead_count": 0,
-            "added_leads": [
-              "https://www.andetag.museum/sv/stockholm/art-yoga/",
-              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
-              "https://www.andetag.museum/sv/stockholm/jul/"
-            ],
-            "missing_leads": []
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.andetag.museum/sv/stockholm/oppettider/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:44:27.018242+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/3e3252480d67b4013e65/2026-12-26T23-44-27.018242+00-00.json",
-            "raw_record_sha256": "f5dee310ab29b88d1bbe061479cf4c64bffbd17d500b1d2d910e751e920ada91",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/3e3252480d67b4013e65/2026-12-20T22-33-37.516044+00-00.json",
-              "raw_record_sha256": "e0bf177ccba48ad6258e2e7d89c4ccf99343fdf0013d7cd9cf39293f278b1efe",
-              "observed_at": "2026-12-20T22:33:37.516044+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 3,
-            "missing_lead_count": 0,
-            "added_leads": [
-              "https://www.andetag.museum/sv/stockholm/art-yoga/",
-              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
-              "https://www.andetag.museum/sv/stockholm/jul/"
-            ],
-            "missing_leads": []
-          },
-          {
-            "state": "NEW",
-            "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:44:32.406384+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/020f5bc1847f4883ea36/2026-12-26T23-44-32.406384+00-00.json",
-            "raw_record_sha256": "11da6a7ef19c3f1d5b6025e98d03a9f4997e657fb4428d8e8abd2dc363627d1d"
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.andetag.museum/en/stockholm/cf-day/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:56:20.294605+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T18-56-20.294605+00-00.json",
-            "raw_record_sha256": "9ec164ac74285ee271b1fa6bd6842c288d1bc7ac31bad6424907d8b712ae4b6f",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T11-46-26.723946+00-00.json",
-              "raw_record_sha256": "d3998f5446fd6bae4f54310c97133bf2e30db83aa3583c9179435a8da465ac20",
-              "observed_at": "2026-12-26T11:46:26.723946+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:56:07.735297+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T18-56-07.735297+00-00.json",
-            "raw_record_sha256": "e80b8ee14d6cf2f4a646a007c1aa609c09896403f26a8e4a863e613cbafb770a",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T11-46-13.971922+00-00.json",
-              "raw_record_sha256": "1ad913ba3fd147b7955c3b4407223861f446147a28add4bc1030439829bbb884",
-              "observed_at": "2026-12-26T11:46:13.971922+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          }
-        ],
-        "omitted_pages": 7,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
-      "event_promotion_hint": {
-        "checkpoint_path": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json",
-        "checkpoint_sha256": "bb5b88949023fac7ab6a16152be0c7f4cdb8e60ba5e0cfe3f96959eab3c96b99",
-        "detail_leads": [
-          {
-            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-            "checked_at": "2026-12-26T18:56:10.176888+00:00"
-          }
-        ],
-        "note": "Unpromoted saved detail leads; inspect original evidence and verify event eligibility. Not a verified event or source closure."
-      },
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.andetag.museum/en/stockholm/art-yoga/"
-      ],
-      "next_action": "Read the saved checkpoint and matching bundle; verify individual saved detail leads, write eligible event objects immediately even if the source remains partial, and then continue closure or the next distinct job.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
-    },
-    {
       "source_id": "mint",
       "official_url": "https://m-i-n-t.se/en/programme/",
       "job_type": "research",
@@ -502,7 +502,7 @@
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 18,
+  "reviews_to_milestone": 16,
   "research_stage": "REVIEW",
   "execution_mode": "RESEARCH",
   "release_priority_from": "2026-12-26T18:00:00+01:00",
