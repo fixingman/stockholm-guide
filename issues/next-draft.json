@@ -1372,6 +1372,41 @@
           "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/kulturhuset/20261226T094345-stage.json"
+      },
+      {
+        "source_id": "lumen-project",
+        "checked_at": "2026-12-26T18:55:20.751742Z",
+        "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.",
+        "candidate_urls": [
+          "https://lumenproject.se/events/",
+          "https://lumenproject.se/events/lumen-project-spring-282/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/20261227T031800-01.json"
+      },
+      {
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-26T18:55:47.512145Z",
+        "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
+        "candidate_urls": [
+          "https://www.visitstockholm.com/events/",
+          "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+          "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/20261227T031800-01.json"
+      },
+      {
+        "source_id": "andētāg",
+        "checked_at": "2026-12-26T23:44:32.406384Z",
+        "finding": "Reviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
+        "candidate_urls": [
+          "https://www.andetag.museum/en/stockholm/",
+          "https://www.andetag.museum/en/stockholm/event-stockholm/",
+          "https://www.andetag.museum/en/stockholm/exhibition-stockholm/",
+          "https://www.andetag.museum/en/stockholm/art-yoga/",
+          "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+          "https://www.andetag.museum/en/stockholm/tickets/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1510,6 +1545,30 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/20261227T031800-01.json": {
+        "sha256": "1cd8b3a526671906289dfdbd8e562542eb31a816dd0386bbf2fb3513cd6fee1a",
+        "source_id": "lumen-project",
+        "checked_at": "2026-12-26T18:55:20.751742Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/20261227T031800-01.json": {
+        "sha256": "eaf7baaf202a311a26e328c249fa80c1e0dad5c8a35b8f58e6c5f05a7b5659ac",
+        "source_id": "visit-stockholm",
+        "checked_at": "2026-12-26T18:55:47.512145Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json": {
+        "sha256": "bb5b88949023fac7ab6a16152be0c7f4cdb8e60ba5e0cfe3f96959eab3c96b99",
+        "source_id": "andētāg",
+        "checked_at": "2026-12-26T23:44:32.406384Z",
+        "full_review_submitted": false,
+        "full_review_accepted": false,
+        "normalizations": []
       }
     }
   },
@@ -1560,8 +1619,16 @@
         "last_obstacle": ""
       },
       "andētāg": {
+        "count": 2,
+        "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed."
+      },
+      "lumen-project": {
         "count": 1,
-        "last_obstacle": "General exhibition dated holiday opening slots unavailable in public text; do not infer them from ordinary opening hours."
+        "last_obstacle": "No in-window event appears in the complete visible events index. The future 28 February event is outside this edition and must not be added to its eligible pool."
+      },
+      "visit-stockholm": {
+        "count": 1,
+        "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked."
       }
     },
     "index_checks": {
@@ -2121,9 +2188,11 @@
         "listing_pages": [
           "https://www.andetag.museum/en/stockholm/",
           "https://www.andetag.museum/en/stockholm/art-yoga/",
-          "https://www.andetag.museum/en/stockholm/tickets/"
+          "https://www.andetag.museum/en/stockholm/tickets/",
+          "https://www.andetag.museum/en/stockholm/event-stockholm/",
+          "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
         ],
-        "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.",
+        "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
         "leads": [
           {
             "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
@@ -2134,12 +2203,70 @@
             "url": "https://www.andetag.museum/en/stockholm/tickets/",
             "checked_at": "2026-12-25T20:19:21.794Z",
             "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
+            "checked_at": "2026-12-26T18:56:17.790189Z"
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+            "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
+            "checked_at": "2026-12-26T18:56:10.176888Z"
+          },
+          {
+            "url": "https://www.andetag.museum/en/stockholm/tickets/",
+            "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
+            "checked_at": "2026-12-26T18:56:00.268760Z"
           }
         ],
         "unresolved_relevant_leads": [
-          "https://www.andetag.museum/en/stockholm/tickets/"
+          "https://www.andetag.museum/en/stockholm/art-yoga/"
         ],
-        "latest_followup_at": "2026-12-25T20:19:21.794Z"
+        "latest_followup_at": "2026-12-26T23:44:32.406384Z"
+      },
+      "lumen-project": {
+        "checked_at": "2026-12-26T18:55:20.751742Z",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://lumenproject.se/events/"
+        ],
+        "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.",
+        "leads": [
+          {
+            "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+            "finding": "Official detail confirms Sunday 28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, admission 350 SEK; outside Issue 010 but relevant as an advance ticket opportunity.",
+            "checked_at": "2026-12-26T18:55:23.315377Z"
+          }
+        ],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2026-12-26T18:55:20.751742Z"
+      },
+      "visit-stockholm": {
+        "checked_at": "2026-12-26T18:55:47.512145Z",
+        "window_start": "2026-12-27",
+        "window_end": "2027-01-09",
+        "listing_pages": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
+        "leads": [
+          {
+            "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+            "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
+            "checked_at": "2026-12-26T18:55:47.512145Z"
+          },
+          {
+            "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
+            "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
+            "checked_at": "2026-12-26T18:55:38.519996Z"
+          }
+        ],
+        "unresolved_relevant_leads": [
+          "https://www.visitstockholm.com/events/"
+        ],
+        "latest_followup_at": "2026-12-26T18:55:47.512145Z"
       }
     }
   },

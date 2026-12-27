@@ -167,10 +167,12 @@
           "examined_listing_pages": [
             "https://www.andetag.museum/en/stockholm/",
             "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
@@ -181,9 +183,11 @@
           "listing_pages": [
             "https://www.andetag.museum/en/stockholm/",
             "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
           ],
-          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.",
+          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
           "leads": [
             {
               "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
@@ -194,16 +198,31 @@
               "url": "https://www.andetag.museum/en/stockholm/tickets/",
               "checked_at": "2026-12-25T20:19:21.794Z",
               "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
+              "checked_at": "2026-12-26T18:56:17.790189Z"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+              "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
+              "checked_at": "2026-12-26T18:56:10.176888Z"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/tickets/",
+              "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
+              "checked_at": "2026-12-26T18:56:00.268760Z"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
-          "latest_followup_at": "2026-12-25T20:19:21.794Z"
+          "latest_followup_at": "2026-12-26T23:44:32.406384Z"
         },
         "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "General exhibition dated holiday opening slots unavailable in public text; do not infer them from ordinary opening hours.",
+        "attempts": 2,
+        "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
         "priority_lane": "completion"
       },
       {
@@ -213,13 +232,46 @@
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-26T18:55:47.512145Z",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-26T18:55:47.512145Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+              "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
+              "checked_at": "2026-12-26T18:55:47.512145Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
+              "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
+              "checked_at": "2026-12-26T18:55:38.519996Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "latest_followup_at": "2026-12-26T18:55:47.512145Z"
+        },
         "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
+        "attempts": 1,
+        "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "index",
@@ -237,6 +289,45 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-26T18:55:20.751742Z",
+          "examined_listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-26T18:55:20.751742Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.",
+          "leads": [
+            {
+              "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+              "finding": "Official detail confirms Sunday 28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, admission 350 SEK; outside Issue 010 but relevant as an advance ticket opportunity.",
+              "checked_at": "2026-12-26T18:55:23.315377Z"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-26T18:55:20.751742Z"
+        },
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 1,
+        "last_obstacle": "No in-window event appears in the complete visible events index. The future 28 February event is outside this edition and must not be added to its eligible pool.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -247,21 +338,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "lumen-project",
-        "research_tier": "core",
-        "official_calendar_url": "https://lumenproject.se/events/",
-        "discovery_urls": [
-          "https://lumenproject.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/lumen-project.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -774,10 +850,12 @@
           "examined_listing_pages": [
             "https://www.andetag.museum/en/stockholm/",
             "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
@@ -788,9 +866,11 @@
           "listing_pages": [
             "https://www.andetag.museum/en/stockholm/",
             "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
           ],
-          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.",
+          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
           "leads": [
             {
               "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
@@ -801,16 +881,31 @@
               "url": "https://www.andetag.museum/en/stockholm/tickets/",
               "checked_at": "2026-12-25T20:19:21.794Z",
               "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
+              "checked_at": "2026-12-26T18:56:17.790189Z"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+              "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
+              "checked_at": "2026-12-26T18:56:10.176888Z"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/tickets/",
+              "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
+              "checked_at": "2026-12-26T18:56:00.268760Z"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
-          "latest_followup_at": "2026-12-25T20:19:21.794Z"
+          "latest_followup_at": "2026-12-26T23:44:32.406384Z"
         },
         "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "General exhibition dated holiday opening slots unavailable in public text; do not infer them from ordinary opening hours.",
+        "attempts": 2,
+        "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
         "priority_lane": "completion"
       },
       {
@@ -820,13 +915,46 @@
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-26T18:55:47.512145Z",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-26T18:55:47.512145Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+              "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
+              "checked_at": "2026-12-26T18:55:47.512145Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
+              "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
+              "checked_at": "2026-12-26T18:55:38.519996Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "latest_followup_at": "2026-12-26T18:55:47.512145Z"
+        },
         "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
+        "attempts": 1,
+        "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "index",
@@ -844,6 +972,45 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-26T18:55:20.751742Z",
+          "examined_listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-26T18:55:20.751742Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.",
+          "leads": [
+            {
+              "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+              "finding": "Official detail confirms Sunday 28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, admission 350 SEK; outside Issue 010 but relevant as an advance ticket opportunity.",
+              "checked_at": "2026-12-26T18:55:23.315377Z"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-26T18:55:20.751742Z"
+        },
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 1,
+        "last_obstacle": "No in-window event appears in the complete visible events index. The future 28 February event is outside this edition and must not be added to its eligible pool.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -854,21 +1021,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "lumen-project",
-        "research_tier": "core",
-        "official_calendar_url": "https://lumenproject.se/events/",
-        "discovery_urls": [
-          "https://lumenproject.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/lumen-project.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -973,10 +1125,12 @@
             "examined_listing_pages": [
               "https://www.andetag.museum/en/stockholm/",
               "https://www.andetag.museum/en/stockholm/art-yoga/",
-              "https://www.andetag.museum/en/stockholm/tickets/"
+              "https://www.andetag.museum/en/stockholm/tickets/",
+              "https://www.andetag.museum/en/stockholm/event-stockholm/",
+              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
             ],
             "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/tickets/"
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
             ],
             "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
           },
@@ -987,9 +1141,11 @@
             "listing_pages": [
               "https://www.andetag.museum/en/stockholm/",
               "https://www.andetag.museum/en/stockholm/art-yoga/",
-              "https://www.andetag.museum/en/stockholm/tickets/"
+              "https://www.andetag.museum/en/stockholm/tickets/",
+              "https://www.andetag.museum/en/stockholm/event-stockholm/",
+              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
             ],
-            "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.",
+            "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
             "leads": [
               {
                 "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
@@ -1000,16 +1156,31 @@
                 "url": "https://www.andetag.museum/en/stockholm/tickets/",
                 "checked_at": "2026-12-25T20:19:21.794Z",
                 "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+                "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
+                "checked_at": "2026-12-26T18:56:17.790189Z"
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+                "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
+                "checked_at": "2026-12-26T18:56:10.176888Z"
+              },
+              {
+                "url": "https://www.andetag.museum/en/stockholm/tickets/",
+                "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
+                "checked_at": "2026-12-26T18:56:00.268760Z"
               }
             ],
             "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/tickets/"
+              "https://www.andetag.museum/en/stockholm/art-yoga/"
             ],
-            "latest_followup_at": "2026-12-25T20:19:21.794Z"
+            "latest_followup_at": "2026-12-26T23:44:32.406384Z"
           },
           "source_packet": "research/source-packets/andētāg.json",
-          "attempts": 1,
-          "last_obstacle": "General exhibition dated holiday opening slots unavailable in public text; do not infer them from ordinary opening hours.",
+          "attempts": 2,
+          "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
           "priority_lane": "completion"
         },
         {
@@ -1019,13 +1190,46 @@
           "discovery_urls": [
             "https://www.visitstockholm.com/events/"
           ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-26T18:55:47.512145Z",
+            "examined_listing_pages": [
+              "https://www.visitstockholm.com/events/"
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.visitstockholm.com/events/"
+            ],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-26T18:55:47.512145Z",
+            "window_start": "2026-12-27",
+            "window_end": "2027-01-09",
+            "listing_pages": [
+              "https://www.visitstockholm.com/events/"
+            ],
+            "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
+            "leads": [
+              {
+                "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+                "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
+                "checked_at": "2026-12-26T18:55:47.512145Z"
+              },
+              {
+                "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
+                "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
+                "checked_at": "2026-12-26T18:55:38.519996Z"
+              }
+            ],
+            "unresolved_relevant_leads": [
+              "https://www.visitstockholm.com/events/"
+            ],
+            "latest_followup_at": "2026-12-26T18:55:47.512145Z"
+          },
           "source_packet": "research/source-packets/visit-stockholm.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
+          "attempts": 1,
+          "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
+          "priority_lane": "completion"
         },
         {
           "source_id": "index",
@@ -1043,6 +1247,45 @@
           "priority_lane": "discovery"
         },
         {
+          "source_id": "lumen-project",
+          "research_tier": "core",
+          "official_calendar_url": "https://lumenproject.se/events/",
+          "discovery_urls": [
+            "https://lumenproject.se/events/"
+          ],
+          "reason": "partial review",
+          "resume_hint": {
+            "checked_at": "2026-12-26T18:55:20.751742Z",
+            "examined_listing_pages": [
+              "https://lumenproject.se/events/"
+            ],
+            "unresolved_relevant_leads": [],
+            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+          },
+          "prior_index_check": {
+            "checked_at": "2026-12-26T18:55:20.751742Z",
+            "window_start": "2026-12-27",
+            "window_end": "2027-01-09",
+            "listing_pages": [
+              "https://lumenproject.se/events/"
+            ],
+            "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.",
+            "leads": [
+              {
+                "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+                "finding": "Official detail confirms Sunday 28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, admission 350 SEK; outside Issue 010 but relevant as an advance ticket opportunity.",
+                "checked_at": "2026-12-26T18:55:23.315377Z"
+              }
+            ],
+            "unresolved_relevant_leads": [],
+            "latest_followup_at": "2026-12-26T18:55:20.751742Z"
+          },
+          "source_packet": "research/source-packets/lumen-project.json",
+          "attempts": 1,
+          "last_obstacle": "No in-window event appears in the complete visible events index. The future 28 February event is outside this edition and must not be added to its eligible pool.",
+          "priority_lane": "completion"
+        },
+        {
           "source_id": "mint",
           "research_tier": "core",
           "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -1053,21 +1296,6 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/mint.json",
-          "attempts": 0,
-          "last_obstacle": null,
-          "priority_lane": "discovery"
-        },
-        {
-          "source_id": "lumen-project",
-          "research_tier": "core",
-          "official_calendar_url": "https://lumenproject.se/events/",
-          "discovery_urls": [
-            "https://lumenproject.se/events/"
-          ],
-          "reason": "unreviewed",
-          "resume_hint": null,
-          "prior_index_check": null,
-          "source_packet": "research/source-packets/lumen-project.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1629,10 +1857,12 @@
           "examined_listing_pages": [
             "https://www.andetag.museum/en/stockholm/",
             "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
           "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
         },
@@ -1643,9 +1873,11 @@
           "listing_pages": [
             "https://www.andetag.museum/en/stockholm/",
             "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/tickets/",
+            "https://www.andetag.museum/en/stockholm/event-stockholm/",
+            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
           ],
-          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.",
+          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
           "leads": [
             {
               "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
@@ -1656,16 +1888,31 @@
               "url": "https://www.andetag.museum/en/stockholm/tickets/",
               "checked_at": "2026-12-25T20:19:21.794Z",
               "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+              "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
+              "checked_at": "2026-12-26T18:56:17.790189Z"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+              "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
+              "checked_at": "2026-12-26T18:56:10.176888Z"
+            },
+            {
+              "url": "https://www.andetag.museum/en/stockholm/tickets/",
+              "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
+              "checked_at": "2026-12-26T18:56:00.268760Z"
             }
           ],
           "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/tickets/"
+            "https://www.andetag.museum/en/stockholm/art-yoga/"
           ],
-          "latest_followup_at": "2026-12-25T20:19:21.794Z"
+          "latest_followup_at": "2026-12-26T23:44:32.406384Z"
         },
         "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 1,
-        "last_obstacle": "General exhibition dated holiday opening slots unavailable in public text; do not infer them from ordinary opening hours.",
+        "attempts": 2,
+        "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
         "priority_lane": "completion"
       },
       {
@@ -1675,13 +1922,46 @@
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
         ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-26T18:55:47.512145Z",
+          "examined_listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-26T18:55:47.512145Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
+          "leads": [
+            {
+              "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
+              "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
+              "checked_at": "2026-12-26T18:55:47.512145Z"
+            },
+            {
+              "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
+              "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
+              "checked_at": "2026-12-26T18:55:38.519996Z"
+            }
+          ],
+          "unresolved_relevant_leads": [
+            "https://www.visitstockholm.com/events/"
+          ],
+          "latest_followup_at": "2026-12-26T18:55:47.512145Z"
+        },
         "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
+        "attempts": 1,
+        "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
+        "priority_lane": "completion"
       },
       {
         "source_id": "index",
@@ -1699,6 +1979,45 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "partial review",
+        "resume_hint": {
+          "checked_at": "2026-12-26T18:55:20.751742Z",
+          "examined_listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "unresolved_relevant_leads": [],
+          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
+        },
+        "prior_index_check": {
+          "checked_at": "2026-12-26T18:55:20.751742Z",
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.",
+          "leads": [
+            {
+              "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+              "finding": "Official detail confirms Sunday 28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, admission 350 SEK; outside Issue 010 but relevant as an advance ticket opportunity.",
+              "checked_at": "2026-12-26T18:55:23.315377Z"
+            }
+          ],
+          "unresolved_relevant_leads": [],
+          "latest_followup_at": "2026-12-26T18:55:20.751742Z"
+        },
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 1,
+        "last_obstacle": "No in-window event appears in the complete visible events index. The future 28 February event is outside this edition and must not be added to its eligible pool.",
+        "priority_lane": "completion"
+      },
+      {
         "source_id": "mint",
         "research_tier": "core",
         "official_calendar_url": "https://m-i-n-t.se/en/programme/",
@@ -1709,21 +2028,6 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/mint.json",
-        "attempts": 0,
-        "last_obstacle": null,
-        "priority_lane": "discovery"
-      },
-      {
-        "source_id": "lumen-project",
-        "research_tier": "core",
-        "official_calendar_url": "https://lumenproject.se/events/",
-        "discovery_urls": [
-          "https://lumenproject.se/events/"
-        ],
-        "reason": "unreviewed",
-        "resume_hint": null,
-        "prior_index_check": null,
-        "source_packet": "research/source-packets/lumen-project.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -2141,11 +2445,15 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "cd4661ff232f8dcbad39ef32e45d0545d7d1d40cb15d364889e7cb1732488011",
+  "draft_sha256": "af850704a895b87b11d6fa699d7541faf19ca96455e563419af61f54b245a3cb",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-26T23:43:18.924583+00:00",
+  "generated_at": "2026-12-27T02:20:28.095639+00:00",
   "checkpoint_inbox": {
-    "accepted": [],
+    "accepted": [
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/20261227T031800-01.json",
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/20261227T031800-01.json",
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json"
+    ],
     "rejected": [],
     "normalized": [],
     "closure_deferred": [],
