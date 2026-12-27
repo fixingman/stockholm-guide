@@ -260,25 +260,6 @@
     },
     {
       "source_id": "fotografiska",
-      "url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
-      "title": "Hilma af Klint – The Temple",
-      "dates": "22 December–7 January, bookable 10:00–19:00",
-      "venue": "Fotografiska, Stadsgårdshamnen 22",
-      "price": "Included in museum admission",
-      "description": "A twelve-minute VR interpretation of Hilma af Klint’s unrealized temple, featuring 193 works.",
-      "booking": "Pre-book admission and a VR time slot through the organizer page; drop-in subject to availability.",
-      "calendar_mode": "multi_day",
-      "visit_start": "2026-12-22",
-      "visit_end": "2027-01-07",
-      "final_review": {
-        "organizer_source_url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
-        "checked_at": "2026-12-25T19:44:27+01:00",
-        "event_status": "scheduled",
-        "booking_status": "required_unverified"
-      }
-    },
-    {
-      "source_id": "fotografiska",
       "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
       "title": "New Year's Eve afterparty at Fotografiska",
       "dates": "31 December 22:00–1 January 02:00",
@@ -1708,12 +1689,6 @@
         "source_id": "bonniers-konsthall",
         "title": "Maria Bonnier Dahlin Foundation Grant Recipients 2026",
         "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
-        "verification_status": "verified_eligible"
-      },
-      {
-        "source_id": "fotografiska",
-        "title": "Hilma af Klint – The Temple",
-        "url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
         "verification_status": "verified_eligible"
       },
       {
@@ -3529,7 +3504,8 @@
     }
   },
   "draft_notes": [
-    "Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks."
+    "Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks.",
+    "2026-12-27 final recheck: excluded Hilma af Klint – The Temple (unqualified Dec22–Jan7 dates). Organizer exhibition https://stockholm.fotografiska.com/en/exhibitions/hilma-af-klint explicitly dates 22 Dec 2023–7 Jan 2024; current 2026 holiday programme and current events index omit it, linked old ticket page inaccessible. No current-season evidence. Original checkpoint retained for audit."
   ],
   "editorial_ranking": {
     "rows": {
@@ -3580,18 +3556,6 @@
         ],
         "reason": "Distinctive emerging Swedish artists and found materials; long-running exhibition.",
         "event_fact_sha256": "a5edfdd6b44c093ec923230aa26cae468be1ca3dcbc3fda560c0046495aa2bac"
-      },
-      "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday": {
-        "scores": [
-          5,
-          5,
-          5,
-          4,
-          3,
-          4
-        ],
-        "reason": "Immersive interpretation of a major artist’s unrealized temple; ends within window.",
-        "event_fact_sha256": "0da7335ca220df881274cbc923b2e158b61e21b7182a1295a5cf654b50e563a3"
       },
       "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026": {
         "scores": [
@@ -3820,6 +3784,78 @@
         ],
         "reason": "Support independent artists and gallery through a broad benefit exhibition; holiday exception uncertain.",
         "event_fact_sha256": "b95404d4e70a84491abc0399dd5f8aff749de330d785cecf9de07fac292bd179"
+      },
+      "https://www.fallan.nu/whats-on/nye-fest---6femnoll---blockula---augenblick": {
+        "scores": [
+          4,
+          4,
+          5,
+          4,
+          2,
+          5
+        ],
+        "reason": "Distinctive underground collectives collaborate across several floors; timely but stock and price unknown; previous issue coverage.",
+        "event_fact_sha256": "9fdffa38a84c95e680da06d4e003965d6634a1ab0fc126f12a0618d22387d7d2"
+      },
+      "https://kollektivetlivet.se/event/powerpoints-langburk-2/": {
+        "scores": [
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ],
+        "reason": "Unusual audience-led short talks with free access; previous issue coverage makes it a worthwhile repeat.",
+        "event_fact_sha256": "aa38f3ec553e8e3fc1806cea59c07f0a56523139a72c2de456060bc7ae1989b5"
+      },
+      "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/": {
+        "scores": [
+          4,
+          4,
+          5,
+          4,
+          3,
+          5
+        ],
+        "reason": "Participatory genre-specific New Year club night with karaoke and games.",
+        "event_fact_sha256": "61c512c7d0795bf9a2917776fc79baa5f6a135015bac5ea09c80b1c3c89adb17"
+      },
+      "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/": {
+        "scores": [
+          3,
+          3,
+          5,
+          3,
+          5,
+          5
+        ],
+        "reason": "Free indie New Year party with named DJs, timely but conventional club format.",
+        "event_fact_sha256": "a412d8d6cf2cd4a00d02b92237ad1d8e5d7f7a72d5b8b7c4b2914257207f998e"
+      },
+      "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/": {
+        "scores": [
+          2,
+          2,
+          4,
+          2,
+          5,
+          4
+        ],
+        "reason": "Free seasonal club night, broad generic party format.",
+        "event_fact_sha256": "98b6187e417255a123a3a5f18f0e3aadf317ea0df4f3ca8f9dc7de30991f9040"
+      },
+      "https://kollektivetlivet.se/event/bangers-i-slottet/": {
+        "scores": [
+          2,
+          2,
+          3,
+          2,
+          5,
+          3
+        ],
+        "reason": "Free weekend pop/indie/disco night; less distinctive than competing cultural events.",
+        "event_fact_sha256": "bffd1b0accb1ad20e1f7c876c152e0b774b648b454b8db0a8c0a9522b3d04bf0"
       }
     }
   }
