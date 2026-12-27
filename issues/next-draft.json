@@ -1636,6 +1636,53 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Reviewed complete unclipped ALL-category listing, no pagination controls; only Dec31 within window; 42 additional detail links are outside issue per chronological dated listing and linked tickets. Detail and immediate post-window events examined; stock/price uncertainty separate."
         }
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "status": "reviewed_leads",
+        "checked_at": "2026-12-27T02:33:34Z",
+        "checked_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+          "https://kollektivetlivet.se/hallen/",
+          "https://kollektivetlivet.se/galleri-wc/",
+          "https://kollektivetlivet.se/workshop/",
+          "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+          "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+          "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+          "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+          "https://kollektivetlivet.se/event/bangers-i-slottet/",
+          "https://tickets.nortic.se/ticket/show/367611",
+          "https://kollektivetlivet.se/hitta-hit/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+          "https://kollektivetlivet.se/"
+        ],
+        "candidate_urls": [
+          "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+          "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+          "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+          "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+          "https://kollektivetlivet.se/event/bangers-i-slottet/"
+        ],
+        "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy. Configured organizer Tickster index now independently checked via fresh public observation: only Feb 5 concert. No additional eligible event; all five already canonically accepted.",
+        "reviewer": "Stockholm Guide editorial worker (interactive)",
+        "review_method": "public_original_pages",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+            "https://kollektivetlivet.se/hallen/",
+            "https://kollektivetlivet.se/galleri-wc/",
+            "https://kollektivetlivet.se/workshop/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+            "https://kollektivetlivet.se/"
+          ],
+          "pagination_status": "window_exhausted",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Chronological first page through Jan29, second offset page starts Jan30, venue Hallen and separate Galleri WC and Anyô pages carry no further scheduled in-window activities. Five detailed event pages and one linked official ticket product checked, address verified. All in-window entries saved as distinct actual occurrences. Exact configured Tickster calendar checked, one Feb5 listing, no pagination. Venue home independently checked and reconciled with earlier accepted packet. No new events or duplicates."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -2206,6 +2253,28 @@
           "https://kollektivetlivet.se/hitta-hit/"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/kollektivet-livet/20261227T0337-window-review.json"
+      },
+      {
+        "source_id": "kollektivet-livet",
+        "checked_at": "2026-12-27T02:33:34Z",
+        "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy. Configured organizer Tickster index now independently checked via fresh public observation: only Feb 5 concert. No additional eligible event; all five already canonically accepted.",
+        "candidate_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
+          "https://kollektivetlivet.se/hallen/",
+          "https://kollektivetlivet.se/galleri-wc/",
+          "https://kollektivetlivet.se/workshop/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+          "https://kollektivetlivet.se/",
+          "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+          "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+          "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+          "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+          "https://kollektivetlivet.se/event/bangers-i-slottet/",
+          "https://tickets.nortic.se/ticket/show/367611",
+          "https://kollektivetlivet.se/hitta-hit/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/kollektivet-livet/20261227T0339-configured-index-closure.json"
       }
     ],
     "checkpoint_receipts": {
@@ -2433,6 +2502,14 @@
         "full_review_accepted": false,
         "normalizations": [],
         "closure_error": "configured discovery index missing"
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/kollektivet-livet/20261227T0339-configured-index-closure.json": {
+        "sha256": "beea124f085e1c11ceb3e8d88984af533ad02ba10bf53650ecfa1569d2f71958",
+        "source_id": "kollektivet-livet",
+        "checked_at": "2026-12-27T02:33:34Z",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -2519,8 +2596,8 @@
         "last_obstacle": ""
       },
       "kollektivet-livet": {
-        "count": 1,
-        "last_obstacle": "Source closure deferred: configured discovery index missing"
+        "count": 2,
+        "last_obstacle": ""
       }
     },
     "index_checks": {
@@ -3394,9 +3471,11 @@
           "https://kollektivetlivet.se/evenemang-biljetter/?offset=12",
           "https://kollektivetlivet.se/hallen/",
           "https://kollektivetlivet.se/galleri-wc/",
-          "https://kollektivetlivet.se/workshop/"
+          "https://kollektivetlivet.se/workshop/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+          "https://kollektivetlivet.se/"
         ],
-        "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy.",
+        "finding": "Current chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy.\nCurrent chronological venue index lists Dec26 (elapsed), five distinct in-window events Dec29, Dec31 twice, Jan1, Jan2, then resumes Jan15. Offset 12 starts Jan30, confirming window exhausted. Hallen, Galleri WC and Anyô workshop pages checked: no separately dated exhibition/workshop beyond main event list; standing amenity descriptions only. All five events individually verified; seller confirms Emo detailed schedule despite header discrepancy. Configured organizer Tickster index now independently checked via fresh public observation: only Feb 5 concert. No additional eligible event; all five already canonically accepted.",
         "leads": [
           {
             "url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
@@ -3432,10 +3511,20 @@
             "url": "https://kollektivetlivet.se/hitta-hit/",
             "checked_at": "2026-12-27T02:32:19Z",
             "finding": "Organizer directions specify Stadsgårdshamnen 6, Stadsgårdsterminalen, near Slussen."
+          },
+          {
+            "url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
+            "checked_at": "2026-12-27T02:33:34Z",
+            "finding": "Current exact organizer Tickster calendar has only Taake + Svartkonst Feb 5 2027, outside issue; no pagination. No additional event."
+          },
+          {
+            "url": "https://kollektivetlivet.se/",
+            "checked_at": "2026-12-27T02:33:34Z",
+            "finding": "Venue homepage confirms same holiday events and links to full official calendar; featured March and June shows outside window."
           }
         ],
         "unresolved_relevant_leads": [],
-        "latest_followup_at": "2026-12-27T02:32:19Z"
+        "latest_followup_at": "2026-12-27T02:33:34Z"
       }
     }
   },

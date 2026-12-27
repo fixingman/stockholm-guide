@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-27T02:32:48.322439+00:00",
-  "draft_blob_sha": "14c49914fa3e3ccc84ca3d4869dea022453a0ad2",
+  "generated_at": "2026-12-27T02:34:01.088725+00:00",
+  "draft_blob_sha": "25a58a8b0321df40f4f898711703f6fb7c3da15b",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 17,
+  "reviewed_count": 18,
   "registered_count": 43,
-  "fresh_reviewed_count": 17,
+  "fresh_reviewed_count": 18,
   "freshness_recheck_ids": [],
-  "pending_count": 26,
-  "actionable_count": 26,
+  "pending_count": 25,
+  "actionable_count": 25,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -49,227 +49,14 @@
       "reason": "retired"
     }
   ],
-  "jobs": [
-    {
-      "source_id": "kollektivet-livet",
-      "official_url": "https://kollektivetlivet.se/evenemang-biljetter/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet",
-      "discovery_urls": [
-        "https://kollektivetlivet.se/evenemang-biljetter/",
-        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": "2026-12-27T02:32:19Z",
-      "public_evidence_hint": null,
-      "page_change_hint": null,
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
-      ],
-      "last_obstacle": "Source closure deferred: configured discovery index missing",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the full rolling 14-day programme during Saturday preparation and fresh Sunday research, including load-more/pagination beyond the first listings. Verify individual organizer event pages and linked official ticket sellers, including Tickster and Nortic. Distinguish Stora Scen, Lilla Scen, Hallen and other rooms; deduplicate across venue and ticketing indexes. Prioritize genuinely engaging unusual experiences over generic concerts or routine attractions; inclusion is by fit, not automatic. Record sold-out and uncertain inventory honestly, verify authentic featured photos, dates, room, prices and age limits. The venue FAQ says concert times generally indicate DOORS, not actual stage start: label doors explicitly and never invent a performance start.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/kollektivet-livet/"
-    },
-    {
-      "source_id": "andētāg",
-      "official_url": "https://www.andetag.museum/en/stockholm/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-      "discovery_urls": [
-        "https://www.andetag.museum/en/stockholm/"
-      ],
-      "saved_lead": {
-        "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-        "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
-        "checked_at": "2026-12-26T18:56:10.176888Z"
-      },
-      "saved_checked_at": "2026-12-25T20:19:21.794Z",
-      "public_evidence_hint": null,
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 3,
-          "NEW": 1,
-          "INCOMPARABLE": 0,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 9
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "CHANGED",
-            "url": "https://www.andetag.museum/en/stockholm/",
-            "kind": "listing",
-            "observed_at": "2026-12-26T18:55:57.675049+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T18-55-57.675049+00-00.json",
-            "raw_record_sha256": "8b0373033c2b61cfd4dc6de16a763705d2e8526519327bb7cbd6118c1cf786c9",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T11-46-04.214084+00-00.json",
-              "raw_record_sha256": "2a11ad70daf24d638d9bd1fde50d29e826faa27fb7450ce94acff182ee8195da",
-              "observed_at": "2026-12-26T11:46:04.214084+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.andetag.museum/sv/stockholm/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:44:29.730535+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/b052074695f5a2d42da9/2026-12-26T23-44-29.730535+00-00.json",
-            "raw_record_sha256": "e34740640a2ab38b2daa5e7cdd749ad16bfce9c1c9471564df2c45a0e353e026",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/b052074695f5a2d42da9/2026-12-20T14-34-34.274012+00-00.json",
-              "raw_record_sha256": "4d529418ec1f1685b060036ef12e0ece4739d9a560a1f670890012a1e8715c52",
-              "observed_at": "2026-12-20T14:34:34.274012+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 3,
-            "missing_lead_count": 0,
-            "added_leads": [
-              "https://www.andetag.museum/sv/stockholm/art-yoga/",
-              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
-              "https://www.andetag.museum/sv/stockholm/jul/"
-            ],
-            "missing_leads": []
-          },
-          {
-            "state": "CHANGED",
-            "url": "https://www.andetag.museum/sv/stockholm/oppettider/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:44:27.018242+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/3e3252480d67b4013e65/2026-12-26T23-44-27.018242+00-00.json",
-            "raw_record_sha256": "f5dee310ab29b88d1bbe061479cf4c64bffbd17d500b1d2d910e751e920ada91",
-            "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/3e3252480d67b4013e65/2026-12-20T22-33-37.516044+00-00.json",
-              "raw_record_sha256": "e0bf177ccba48ad6258e2e7d89c4ccf99343fdf0013d7cd9cf39293f278b1efe",
-              "observed_at": "2026-12-20T22:33:37.516044+00:00",
-              "issue_number": "009"
-            },
-            "added_lead_count": 3,
-            "missing_lead_count": 0,
-            "added_leads": [
-              "https://www.andetag.museum/sv/stockholm/art-yoga/",
-              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
-              "https://www.andetag.museum/sv/stockholm/jul/"
-            ],
-            "missing_leads": []
-          },
-          {
-            "state": "NEW",
-            "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:44:32.406384+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/020f5bc1847f4883ea36/2026-12-26T23-44-32.406384+00-00.json",
-            "raw_record_sha256": "11da6a7ef19c3f1d5b6025e98d03a9f4997e657fb4428d8e8abd2dc363627d1d"
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.andetag.museum/en/stockholm/cf-day/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:56:20.294605+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T18-56-20.294605+00-00.json",
-            "raw_record_sha256": "9ec164ac74285ee271b1fa6bd6842c288d1bc7ac31bad6424907d8b712ae4b6f",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T11-46-26.723946+00-00.json",
-              "raw_record_sha256": "d3998f5446fd6bae4f54310c97133bf2e30db83aa3583c9179435a8da465ac20",
-              "observed_at": "2026-12-26T11:46:26.723946+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:56:07.735297+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T18-56-07.735297+00-00.json",
-            "raw_record_sha256": "e80b8ee14d6cf2f4a646a007c1aa609c09896403f26a8e4a863e613cbafb770a",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T11-46-13.971922+00-00.json",
-              "raw_record_sha256": "1ad913ba3fd147b7955c3b4407223861f446147a28add4bc1030439829bbb884",
-              "observed_at": "2026-12-26T11:46:13.971922+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          }
-        ],
-        "omitted_pages": 7,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
-      "event_promotion_hint": {
-        "checkpoint_path": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json",
-        "checkpoint_sha256": "bb5b88949023fac7ab6a16152be0c7f4cdb8e60ba5e0cfe3f96959eab3c96b99",
-        "detail_leads": [
-          {
-            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-            "checked_at": "2026-12-26T18:56:10.176888+00:00"
-          }
-        ],
-        "note": "Unpromoted saved detail leads; inspect original evidence and verify event eligibility. Not a verified event or source closure."
-      },
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [],
-      "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
-      "priority_lane": "completion",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 1,
-      "remaining_urls": [
-        "https://www.andetag.museum/en/stockholm/art-yoga/"
-      ],
-      "next_action": "Read the saved checkpoint and matching bundle; verify individual saved detail leads, write eligible event objects immediately even if the source remains partial, and then continue closure or the next distinct job.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
-    },
-    {
-      "source_id": "nattljud",
-      "official_url": "https://nattljud.se/en",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://nattljud.se/en",
-      "discovery_urls": [
-        "https://nattljud.se/en"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "page_change_hint": null,
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://nattljud.se/en"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Discovery only: find lesser-known candidate events and organizer calendars, then click through and independently verify on the ORIGINAL organizer's official event page or ticket seller for times, venue, price, booking and photographs. Never treat aggregator listings as definitive live availability or image identity proof; deduplicate against other discovery sources. Check the two exact date-slice listing attempts in the evidence bundle. The default listing has a result cap; compare the actual site count, unique event links and date span. Do not equate 200 displayed results or a date query with exhaustive coverage. Resolve remaining relevant organizer leads.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/nattljud/"
-    }
-  ],
-  "publication_minimum_met": false,
+  "jobs": [],
+  "publication_minimum_met": true,
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 13,
+  "reviews_to_milestone": 12,
   "research_stage": "REVIEW",
-  "execution_mode": "RESEARCH",
+  "execution_mode": "RELEASE_READINESS",
   "release_priority_from": "2026-12-26T18:00:00+01:00",
   "target_reviewed_count": 43,
   "pool_audit_ok": true,
@@ -311,7 +98,159 @@
     "pool_count": 30,
     "ok": false
   },
-  "compact_editorial_work": null,
+  "compact_editorial_work": {
+    "ranking_batch": [
+      {
+        "url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+        "title": "KRÄFTAN II – Saturday",
+        "description": "A standalone sequel to Felicia Nielsen's surreal free-jazz musical, combining live music, acting and dance as the transformed Bengt returns.",
+        "venue": "Fylkingen, Saltmätargatan 2, Stockholm",
+        "dates": "Saturday 9 January 2027, doors 19:00",
+        "price": "150 SEK; 80 SEK members and friends",
+        "booking": "Organizer links to Tickster; live availability not verified (session-cookie error).",
+        "event_identity": "abe43439ea72a4a3b3bd3ea912fff4b4ae22af74c9f630807b9b273d7bf12240",
+        "event_fact_sha256": "40b8985783d6372c347a75111dc6cc752a7dae7a528044a5f5d32a0042507c77",
+        "occurrence_count": 1,
+        "occurrence_ids": [
+          "5f0ee3682b3c1de6d0f8d5a7ea4a3a3d744a40ed1e8760daf22168e80b2cdf4d"
+        ],
+        "work_reason": "UNRANKED"
+      },
+      {
+        "url": "https://kontrar.se/forestallning/kontrar-julshow-3/",
+        "title": "KONTRÄR JULSHOW",
+        "description": "A provocative Christmas stage show with adult content.",
+        "venue": "Konträr, Östgötagatan 33, Stockholm",
+        "dates": "27, 28 and 29 December 2026, 19:00–20:15",
+        "price": "Subscription required: 200 SEK/month; subscriber reservation 0 SEK.",
+        "booking": "Subscriber-only reservation; all three official session forms inspected. Live ticket availability not verified.",
+        "event_identity": "53b02342d3c63e70d9c5bc655d4ee2880ca5c58b2cb97a18be191d515446e620",
+        "event_fact_sha256": "32ab2701cd69b965ee4c20440558b2ca47d8cf78f8be56b81423c75fc97baaa3",
+        "occurrence_count": 3,
+        "occurrence_ids": [
+          "4f46fca8186289820715a3b846c50140bffbd9eda6a36515749b5ec46e3f4ea8",
+          "e38bf88f45472069669d27900d6b71a351c3bd244932c4f273bc46d4ce2dac57",
+          "7818eeef9b00a21b6bbf837a176913755a960a724b9e8816ce111fe265664d1d"
+        ],
+        "work_reason": "UNRANKED"
+      },
+      {
+        "url": "https://bonnierskonsthall.se/en/utstallning/keith-haring-for-maria/",
+        "title": "Keith Haring / For Maria",
+        "description": "The complete memorial painting Haring made for Maria Bonnier in 1985.",
+        "venue": "Bonniers Konsthall, Torsgatan 19, Stockholm",
+        "dates": "2–3 and 6–9 January 2027 within this guide; exhibition ends 14 February 2027",
+        "price": "130 SEK; students/seniors100 SEK; under26, jobseekers and members free; Friday free.",
+        "booking": "Ordinary gallery admission; no advance reservation requirement stated. Check organizer for current access.",
+        "event_identity": "bda38f64cb570ec30bd917cafbd25a06cc526b610c048c456a931d0645028312",
+        "event_fact_sha256": "bcf33fdbe59809abb0ee3ae557e4476278afd1ccedc71dbcf1bdaacde93f4de6",
+        "occurrence_count": 6,
+        "occurrence_ids": [
+          "a63d66e790caf3158b1b33dead2de95d201c8484e73baea0abb0edbcdfd15615",
+          "2a11554b7263ec798df091eb3c742bbfa2839344d1273dc65565b5520fadb6dd",
+          "a4445c8fbb7d6acc70c87b414f03b2632638db0767bfa4af1eb28e389b8fed77",
+          "13f5abe69c3fa446ce80514c25716464dc575590d4a180ae653c96fc0dd2da41",
+          "0d7ec89bceedcba346665d91c5f8354822ba9c0573becc6b892c145216f8de47",
+          "f319940d72ff20ad6fa9e5a859142a267623971431a55b2ab26bc76abde2898c"
+        ],
+        "work_reason": "UNRANKED"
+      },
+      {
+        "url": "https://bonnierskonsthall.se/en/utstallning/maria-bonnier-dahlin-foundation-grant-recipients-2026-01/",
+        "title": "Maria Bonnier Dahlin Foundation Grant Recipients 2026",
+        "description": "Sculptures and transformed found materials by Rakel and Tekla Bergman Fröberg and Henrik Jonsson.",
+        "venue": "Bonniers Konsthall, Torsgatan 19, Stockholm",
+        "dates": "2–3 and 6–9 January 2027 within this guide; exhibition ends 14 February 2027",
+        "price": "130 SEK; students/seniors100 SEK; under26, jobseekers and members free; Friday free.",
+        "booking": "Ordinary gallery admission; no advance reservation requirement stated. Check organizer for current access.",
+        "event_identity": "29984414ddb9a0d82c3bca1603a427a93ee542f96c8796e75ff8e8da39f85229",
+        "event_fact_sha256": "a5edfdd6b44c093ec923230aa26cae468be1ca3dcbc3fda560c0046495aa2bac",
+        "occurrence_count": 6,
+        "occurrence_ids": [
+          "c695f2cac6ab0aaebf17e2121c640b2ad0a69e64841a451f327d704961c95368",
+          "9c7e2745d0082039e3af2d282f784af69a2d9994f098ffb2fe40919f3bc30d6b",
+          "ec821617a9e644505c9f01f662dec69d57ec769b87b54e582a86e8e78cd305b1",
+          "fcd1c9f56f488a46fab9fc205d2f5f5872d5bf62ad9f492e30c85701fbae8ea4",
+          "e17db7177de83c661b96ef230fe1485d6943298cfe958b94648db696520c68c1",
+          "1bf5808263538eb055362b8c356973c0f64df69d178078ad68f733ea17e2bd98"
+        ],
+        "work_reason": "UNRANKED"
+      },
+      {
+        "url": "https://stockholm.fotografiska.com/en/events/experience-hilma-af-klint-in-vr-on-christmas-holiday",
+        "title": "Hilma af Klint – The Temple",
+        "description": "A twelve-minute VR interpretation of Hilma af Klint’s unrealized temple, featuring 193 works.",
+        "venue": "Fotografiska, Stadsgårdshamnen 22",
+        "dates": "22 December–7 January, bookable 10:00–19:00",
+        "price": "Included in museum admission",
+        "booking": "Pre-book admission and a VR time slot through the organizer page; drop-in subject to availability.",
+        "event_identity": "cd4a4ba39d8e90f12bc89209f754224ba0c1a39a1aae3db5a27accc40e5bc965",
+        "event_fact_sha256": "0da7335ca220df881274cbc923b2e158b61e21b7182a1295a5cf654b50e563a3",
+        "occurrence_count": 1,
+        "occurrence_ids": [
+          "a81364e5c8ed43765d50bdddf6a4800efbc3a6041731a3ff309d27e4e8de9fab"
+        ],
+        "work_reason": "UNRANKED"
+      },
+      {
+        "url": "https://stockholm.fotografiska.com/sv/events/nyar-pa-fotografiska-2026",
+        "title": "New Year's Eve afterparty at Fotografiska",
+        "description": "A New Year's party with a dance floor, two bars and views over Stockholm; 18+. Lunch and dinner are sold out.",
+        "venue": "Fotografiska, Stadsgårdshamnen 22",
+        "dates": "31 December 22:00–1 January 02:00",
+        "price": "Party price not verified",
+        "booking": "Advance online ticket only via organizer; admission 22:00–23:30. Live ticket stock unverified.",
+        "event_identity": "8c47ede27c7474f747d365f1ce95ce7869b4fcf3d8bac49a6ba7b72540e09ac4",
+        "event_fact_sha256": "0a8a549967562beef6bf5ce3a7a45131d4824fbebf0e1b546373d21af982a7fe",
+        "occurrence_count": 1,
+        "occurrence_ids": [
+          "88875da1008174ad3cea13232d9810f5de9a7afb3d73d3c307571bd4c81fb24c"
+        ],
+        "work_reason": "UNRANKED"
+      },
+      {
+        "url": "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
+        "title": "Her Eye, Your Camera – guided tour and photography workshop",
+        "description": "Explore women photographers and work with portrait photographer Juliana Wolf Garcindo on lighting, posing and composing a group portrait. Bring a phone or camera.",
+        "venue": "Fotografiska, Stadsgårdshamnen 22",
+        "dates": "5, 6 and 7 January, 14:00–14:45",
+        "price": "195 SEK adult, 165 senior, 135 youth/student; free members",
+        "booking": "Book via organizer ticket link; ticket product confirms all three dates and Swedish-language workshop. Live availability",
+        "event_identity": "cb9315e625bcf256b8466e1caa08cd1c9344e310c6b04d0bc18f5acc0748943d",
+        "event_fact_sha256": "1297c659c9f1a995ef885d463e55e84b80f9d6589342fa4776b0f77b2ac539c7",
+        "occurrence_count": 3,
+        "occurrence_ids": [
+          "fc762f3faf90f3e9ba300db0ae2794c5dc72b2e0b5328007f83b78935c1e0e42",
+          "91a13f4c00dc9864435122f0c7900bcd4541c1883d5499e273a78e5944c3dc04",
+          "18ee469a464fd6292145ace0d42bedb3f9a19351b472db46a7e2ad9e4916ca55"
+        ],
+        "work_reason": "UNRANKED"
+      },
+      {
+        "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+        "title": "Observatören – Josip Kresović",
+        "description": "A series of site-specific installations drawing on a year of observation, notes, photographs and recordings within Weld's spaces, exploring the relationship between artists, staff, audiences and the venue.",
+        "venue": "Weld, Norrtullsgatan 7",
+        "dates": "8 January 17:00–22:00 (vernissage); 9 January 11:00–22:00; final day 10 January 11:00–16:00 (outside this edition)",
+        "price": "Not published on event page",
+        "booking": "See the organizer's event page; Weld advertises general ticket booking at book.weld.se, but the installation's booking r",
+        "event_identity": "586cf406bf098034c91bb96f05405389b885ff19d9a821201612be827da4af03",
+        "event_fact_sha256": "c892e50d78b13a131f5dc67f904281bd1d706387b342da5649f1d743e11264dd",
+        "occurrence_count": 3,
+        "occurrence_ids": [
+          "08057b1bac5226cf88db29f0bad4ca566ecc344263e9127e8587306d32b6a7b6",
+          "3122c8df5d0442ed70d8edefefde91aac77c4662781255385d14e4aec3d9dc29",
+          "6074042251b11ace0ab9007dd56d226fff46d440f93d57e182f968a740c32a8a"
+        ],
+        "work_reason": "UNRANKED"
+      }
+    ],
+    "possible_alias_groups": [],
+    "remaining_unranked": 22,
+    "changed_ranked_count": 0,
+    "remaining_alias_groups": 0,
+    "note": "Advisory only: score verified missing rows in a single batch; inspect aliases, preserve distinct sessions and evidence. No automatic merging."
+  },
   "dispatch_policy": "Core before fallback; reserve one slot for a recent intact bounded public evidence set when available; prefer untouched evidence, put ready evidence first below the publication minimum (subject to event-promotion rotation), skip already examined URL sets with saved obstacles, retain completion/discovery rotation. Below the milestone, prevent all-aggregator dispatch when a promising core organizer remains pending. Reserve a bounded event-promotion slot for accepted unpromoted organizer detail leads; preserve other closure/discovery slots. This is planning only.",
   "note": "One durable page-set checkpoint is the first milestone, not a run cap. Continue if possible. No publication authorization."
 }
