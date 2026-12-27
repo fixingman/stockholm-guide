@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "purpose": "Rolling audit cursor, not a second historical log. Replace prior snapshot; append only verified new repairs or issue outcomes to ISSUE_008_RELIABILITY.md. Never use as release authorization.",
-  "verified_at": "2026-12-24T21:53:19Z",
+  "verified_at": "2026-12-27T03:12:16Z",
   "issue": "010",
   "window_start": "2026-12-27",
   "window_end": "2027-01-09",
-  "reviewed": 2,
+  "reviewed": 18,
   "registered": 43,
-  "eligible_ranked": 0,
-  "eligible_total": 1,
+  "eligible_ranked": 29,
+  "eligible_total": 29,
   "published_issue": "009",
-  "release_outcome": "Issue 010 research in progress; 009 remains published",
+  "release_outcome": "Issue 010 sealed production candidate; owner-only test verified; AWAITING_SUBSCRIBER_APPROVAL. No subscriber send or publication.",
   "scope_next_issue": "010",
-  "editor_run_cursor": "b76884e1-884c-832f-9f7d-554e4c3153cc",
-  "dispatch_blob": "6d27ac9e5f354b734a66e7c8afa3f5c01f81b30b",
+  "editor_run_cursor": "8ea5c100-cc04-8333-b853-ad09ed5be46e",
+  "dispatch_blob": "20144c967f18b2c727805857ad98e1c5a4dd47f8",
   "repair": {
     "id": "ready-first-before-minimum",
     "commit": "8c880bbc8576fa5808826c0e29b9478c8a901711",
-    "status": "main deployed, 58 local tests passed, hosted lifecycle 51673304666 success; manual recovery accepted, unattended acceptance pending",
-    "acceptance": "Measure next actual scheduled editor run against 2/43 and 1 eligible event; require new accepted evidence/closure; distinguish manual from scheduled output. Preserve one bounded serial recovery if still stalled."
+    "status": "Main deployed, 58 local tests passed, hosted lifecycle 51673304666 success. Issue 010 cumulative one run-correlated full closure across 15 scheduled wakes, 17 interactive; unattended acceptance unmet.",
+    "acceptance": "See next_acceptance and interval. No additional recovery while exact current candidate awaits separate subscriber approval; next eligible natural research window is the measurement period."
   },
   "weekly_budget": {
     "previous_editor": 68,
@@ -38,11 +38,61 @@
     "acceptance": "Weekly test must be delivered and privately verified; no silent skip after Sunday deadline. Check actual stage and recovery without re-sending."
   },
   "interval": {
-    "scheduled_editor_wakes_thursday": 5,
-    "pre_intervention_reviewed": 1,
-    "pre_intervention_eligible": 0,
-    "manual_added_reviews": 1,
-    "manual_added_eligible": 1,
-    "manual_packet_commit": "8788023c3f7fdf3c44a842ebc2fb23a629f97138"
+    "prior_verified_at": "2026-12-24T21:53:19Z",
+    "prior_editor_run_cursor": "b76884e1-884c-832f-9f7d-554e4c3153cc",
+    "scheduled_editor_wakes_since_baseline": 10,
+    "prior_reviewed": 2,
+    "current_reviewed": 18,
+    "manual_added_reviews": 16,
+    "scheduled_verified_new_full_reviews": 0,
+    "scheduled_verified_partial_receipts": 3,
+    "scope_cumulative": {
+      "scheduled_run_correlated_full_reviews": 1,
+      "interactive_full_reviews": 17,
+      "recorded_editor_wakes": 15,
+      "scheduled_run_correlated_partial_receipts": 3
+    },
+    "attribution_basis": "Actual GitHub commit timestamps inside recorded natural execution windows, exact immutable packet hashes matched against canonical receipts, and recorded interactive recovery commits; correlation does not expose backend execution trace. No new scheduled full reviews since previous baseline; partials do not count as closures.",
+    "scheduled_receipts": [
+      {
+        "source_id": "reimersholme-hotel",
+        "commit": "74a84ba58d6aa98a647578e46981c7866469b7e8",
+        "run_id": "5fd39a35-b51c-832f-bb3b-0c80ae3b86a6",
+        "full_review_accepted": true,
+        "sha256_verified": true
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "commit": "f4e7d362f09ed1bc812061e3355103d598cd1fd2",
+        "run_id": "f349f338-d218-832b-a747-428af72f035b",
+        "full_review_accepted": false,
+        "sha256_verified": true
+      },
+      {
+        "source_id": "fotografiska",
+        "commit": "2cef01622fbf847c060dec860e502c1e788972c1",
+        "run_id": "33e75015-8f4c-8327-a07b-62eac92ea79d",
+        "full_review_accepted": false,
+        "sha256_verified": true
+      },
+      {
+        "source_id": "kulturhuset",
+        "commit": "97b841556f115bfe05a91f1c74d3f0eff4e27c5a",
+        "run_id": "99039d7f-0f24-8323-8d11-91094db0b913",
+        "full_review_accepted": false,
+        "sha256_verified": true
+      }
+    ]
+  },
+  "canonical_draft_blob": "8a1be8dd9f0e91372f814f2678945c66bce5a990",
+  "receipt_count": 29,
+  "audit_run_cursor": "fcaff000-2380-8327-9851-5d6149ec3c82",
+  "next_acceptance": {
+    "status": "PENDING_NATURAL_RESEARCH_RUNS",
+    "requires": "At least 3 actual unattended RESEARCH executions with accepted receipts and at least 2 genuine new full closures collectively, then complete next weekly edition at deadline without interactive rescue.",
+    "rule": "Current RELEASE_READINESS has zero discovery jobs intentionally. Never mark quiet/readiness-only runs as failed research or credit manually completed 18 as unattended. Preserve separate approval gate and one serial recovery maximum.",
+    "runtime_trace": "BLOCKED — no backend termination, routing, reasoning/tool budget traces available",
+    "latest_handoff_repair": "985597683f9c879e55991819477a4f0b7ef60b15",
+    "hosted_validation": "Pending natural lifecycle; 79 local regression tests passed; code push deliberately skipped CI to protect sealed Issue 010."
   }
 }
