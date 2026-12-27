@@ -174,7 +174,24 @@ jobs:
           set -euo pipefail
           git fetch origin editorial-evidence
           git worktree add --detach /tmp/stockholm-page-evidence FETCH_HEAD
-          result=$(python3 editorial_evidence.py --worktree /tmp/stockholm-page-evidence --plan)
+          # A direct draft update can land after prepare and before this
+          # checkout. Retry only the proven snapshot-race error; never bypass
+          # load_scope's exact draft/dispatch binding.
+          for attempt in 1 2 3; do
+            if result=$(python3 editorial_evidence.py --worktree /tmp/stockholm-page-evidence --plan 2>&1); then
+              break
+            else
+              rc=$?
+              printf '%s\n' "$result" >&2
+              if [[ "$result" != *"ValueError: Draft blob does not match scope and dispatch"* || "$attempt" -eq 3 ]]; then
+                exit "$rc"
+              fi
+              echo "Draft advanced before scope/dispatch refresh; retry matching main ($attempt/3)"
+              sleep 10
+              git fetch origin main
+              git reset --hard FETCH_HEAD
+            fi
+          done
           printf '%s\n' "$result"
           if [[ "$result" == PREFETCH_NEEDED* ]]; then
             echo "needed=true" >> "$GITHUB_OUTPUT"

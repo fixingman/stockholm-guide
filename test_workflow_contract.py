@@ -1,4 +1,6 @@
 """Structural regression for unattended release/notification workflow scripts."""
+import os
+import tempfile
 import subprocess
 import unittest
 from pathlib import Path
@@ -61,6 +63,42 @@ class ReleaseWorkflowTests(unittest.TestCase):
         self.assertNotIn("release_authorization.py", text)
         add_lines = [line for line in text.splitlines() if "git add " in line]
         self.assertFalse(any("current.json" in line for line in add_lines))
+
+    def test_prefetch_retries_only_exact_snapshot_race(self):
+        path = ROOT / ".github/workflows/editorial-lifecycle.yml"
+        plan = next(s for s in bash_blocks(path) if "editorial_evidence.py" in s and "--plan" in s)
+        mock = r'''
+git() { :; }
+sleep() { :; }
+python3() {
+    n=$(cat "$COUNTER" 2>/dev/null || echo 0)
+    n=$((n+1))
+    echo "$n" > "$COUNTER"
+    case "$MODE" in
+      transient) if [ "$n" -gt 1 ]; then echo "PREFETCH_NEEDED fixture"; return 0; fi ;;
+      inactive) echo "NO_ACTIVE_SCOPE"; return 0 ;;
+      unrelated) echo "ValueError: unsafe other failure" >&2; return 2 ;;
+    esac
+    echo "ValueError: Draft blob does not match scope and dispatch" >&2
+    return 1
+}
+'''
+        for mode, count, status, needed in (
+            ("transient", 2, 0, "needed=true"),
+            ("persistent", 3, 1, None),
+            ("unrelated", 1, 2, None),
+            ("inactive", 1, 0, "needed=false"),
+        ):
+            with self.subTest(mode=mode), tempfile.TemporaryDirectory() as d:
+                counter, output = Path(d)/"count", Path(d)/"output"
+                env = dict(os.environ, MODE=mode, COUNTER=str(counter), GITHUB_OUTPUT=str(output))
+                run = subprocess.run(["bash"], input=mock+plan, text=True, capture_output=True, env=env)
+                self.assertEqual(run.returncode, status, run.stderr)
+                self.assertEqual(counter.read_text().strip(), str(count))
+                if needed is None:
+                    self.assertFalse(output.exists())
+                else:
+                    self.assertEqual(output.read_text().strip(), needed)
 
     def test_failure_notification_is_separate_from_private_subscriber_send(self):
         text = (ROOT / ".github/workflows/newsletter-watchdog.yml").read_text()
