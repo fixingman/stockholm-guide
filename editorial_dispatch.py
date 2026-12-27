@@ -507,21 +507,29 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
         # evidence is fresh and no genuine listing/detail work is outstanding.
         repair = None
         obstacle = entry.get("last_obstacle") or ""
-        if hints and not unresolved and not unexamined and obstacle.startswith("Source closure deferred: "):
+        # A no-scan partial with all configured pages accounted for can also
+        # be ready for editorial closure assessment (e.g. a no-fit calendar).
+        # Never infer exhaustion, eligibility or completion from this hint.
+        if hints and hints.get("unresolved_relevant_leads") == [] and not unexamined:
             matches = []
             for path, receipt in receipts.items():
                 observed = timestamp(receipt.get("checked_at"))
-                if (receipt.get("source_id") == sid
-                    and receipt.get("closure_error")
-                    and obstacle == "Source closure deferred: " + receipt["closure_error"]
-                    and receipt.get("sha256") and observed
-                    and timedelta(0) <= now-observed <= timedelta(hours=72)):
+                if (receipt.get("source_id") == sid and receipt.get("sha256")
+                    and observed and timedelta(0) <= now-observed <= timedelta(hours=72)):
                     matches.append((observed, path, receipt))
             if matches:
                 _, path, receipt = max(matches, key=lambda x: (x[0], x[1]))
-                repair = {"path": path, "sha256": receipt["sha256"],
-                          "error": receipt["closure_error"],
-                          "checked_at": receipt["checked_at"]}
+                error = receipt.get("closure_error")
+                if error and obstacle == "Source closure deferred: " + error:
+                    repair = {"path": path, "sha256": receipt["sha256"],
+                              "error": error, "checked_at": receipt["checked_at"]}
+                elif (receipt.get("full_review_submitted") is False
+                      and receipt.get("full_review_accepted") is False
+                      and not receipt.get("closure_error")):
+                    repair = {"path": path, "sha256": receipt["sha256"],
+                              "error": "source_scan not submitted; assess saved evidence for genuine full-window closure",
+                              "checked_at": receipt["checked_at"],
+                              "assessment_only": True}
         captured_bundle = (evidence_bundles or {}).get(sid)
         change_hint = page_change_hint(captured_bundle[0], entry, q, now) if captured_bundle and not repair else None
         promotion_hint = promotion.get(sid) if not repair else None
@@ -541,7 +549,9 @@ def make_dispatch(result, draft, raw, current, registry, now, *, root=None, evid
                      "priority_lane":entry.get("priority_lane", "discovery"),
                      "editorial_instructions":by_id[sid].get("editorial_instructions",""),
                      "unresolved_count":len(unresolved), "remaining_urls":unresolved,
-                     "next_action":("Read repair_packet first. Correct only the named closure gap using actual saved evidence and original timestamps. Retrieve pages only for missing or stale facts; write a new immutable correction, never edit the original."
+                     "next_action":(("Read repair_packet and saved original observations first. Confirm full-window listing/pagination exhaustion and reconcile all relevant leads/events; if genuinely complete submit source_scan with original evidence timestamps in a new immutable packet. Otherwise resolve the specific remaining gap; no inferred completion."
+                                     if repair.get("assessment_only") else
+                                     "Read repair_packet first. Correct only the named closure gap using actual saved evidence and original timestamps. Retrieve pages only for missing or stale facts; write a new immutable correction, never edit the original.")
                                     if repair else ("Read the saved checkpoint and matching bundle; verify individual saved detail leads, write eligible event objects immediately even if the source remains partial, and then continue closure or the next distinct job." if promotion_hint else "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.")),
                      "packet_directory":f"research/checkpoints/{q['issue_number']}-{q['window_start']}-to-{q['window_end']}/{sid}/"})
     planning = source_audit(dict(draft, published_at=now.isoformat()), registry, strict=True, as_of=now)

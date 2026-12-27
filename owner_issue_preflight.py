@@ -6,17 +6,24 @@ Never treat a green GitHub smoke check as authority to send BCC recipients.
 """
 import argparse
 import json
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from source_coverage import audit as coverage_audit
+from source_coverage import audit as coverage_audit, timestamp
 from editorial_pool_audit import audit as pool_audit
 
 REQUIRED_IMAGE_REVIEW = ("event_match", "source_page", "reviewer", "checked_at")
 
 
-def assess(issue, registry, *, previously_sent=None, owner_history=()):
-    coverage = coverage_audit(issue, registry, strict=True)
+def assess(issue, registry, *, previously_sent=None, owner_history=(), now=None):
+    now = now or datetime.now(timezone.utc)
+    coverage = coverage_audit(issue, registry, strict=True, as_of=now)
+    # Research drafts intentionally have no publication timestamp. Keep the
+    # actual strict audit fail-closed, but report a separate planning count
+    # rather than telling the editor to redo valid reviews.
+    missing_clock = timestamp(issue.get("published_at")) is None
+    planning = (coverage_audit(dict(issue, published_at=now.isoformat()), registry,
+                              strict=True, as_of=now) if missing_clock else coverage)
     pool = pool_audit(issue)
     target = str(issue.get("issue_number", ""))
     errors = []
@@ -54,21 +61,29 @@ def assess(issue, registry, *, previously_sent=None, owner_history=()):
         photos = event.get("image_identity_review") or {}
         if not all(photos.get(field) for field in REQUIRED_IMAGE_REVIEW):
             errors.append("Missing image identity-review evidence: " + str(event.get("title")))
-    if not coverage["ready_for_source_coverage"]:
-        errors.append(f"Source coverage incomplete: {coverage['reviewed_count']}/{coverage['registered_count']} genuine full-window reviews; minimum {coverage['minimum_reviewed_count']}")
+    if missing_clock:
+        errors.append("Missing timezone-aware candidate published_at; "
+                      f"{planning['reviewed_count']}/{planning['registered_count']} genuine reviews pass the planning audit. "
+                      "Set the intended candidate publication timestamp at finalization; strict release remains blocked.")
+    if not planning["ready_for_source_coverage"]:
+        errors.append(f"Source coverage incomplete: {planning['reviewed_count']}/{planning['registered_count']} genuine full-window reviews; minimum {planning['minimum_reviewed_count']}")
     if not pool["ok"]:
         errors.append("Verified eligible-event pool does not reconcile to email/calendar")
     return {
         "issue_number": target,
         "date_range": issue.get("date_range"),
         "source_count": coverage["registered_count"],
-        "reviewed_source_count": coverage["reviewed_count"],
+        "reviewed_source_count": planning["reviewed_count"],
+        "strict_reviewed_source_count": coverage["reviewed_count"],
+        "source_count_basis": "planning_only_missing_published_at" if missing_clock else "strict",
+        "publication_timestamp_required": missing_clock,
         "blocked_source_count": coverage["blocked_count"],
         "missing_source_count": coverage["not_checked_count"],
         "eligible_verified_event_count": pool["eligible_verified"],
         "newsletter_event_count": pool["newsletter"],
         "calendar_only_count": pool["calendar_only"],
         "coverage": coverage,
+        "planning_coverage": planning if missing_clock else None,
         "event_pool": pool,
         "preflight_ready_for_strict_release_validation": not errors,
         "owner_email_allowed": False,

@@ -28,6 +28,32 @@ class OwnerIssuePreflightTests(unittest.TestCase):
         self.assertNotIn("Expected Issue", " | ".join(result["errors"]))
         self.assertNotIn("14-day editorial window", " | ".join(result["errors"]))
 
+    def test_missing_candidate_timestamp_reports_planning_reviews_without_relaxing_release(self):
+        from datetime import datetime
+        now=datetime.fromisoformat("2026-12-05T12:00:00+01:00")
+        self.issue.pop("published_at")
+        self.issue["research_coverage"]["source_scans"]=[{
+            "source_id":"venue","checked_at":now.isoformat(),"status":"reviewed_no_fit",
+            "checked_urls":["https://example.org/events"],"reviewer":"Fixture editor",
+            "review_method":"public_original_pages","finding":"Complete fixture programme contains no in-window events.",
+            "window_review":{"window_start":"2026-12-06","window_end":"2026-12-19",
+                             "listing_pages":["https://example.org/events"],
+                             "pagination_status":"window_exhausted","unresolved_relevant_leads":[],
+                             "completion_evidence":"All fixture programme pages and date boundaries examined."}}]
+        result=assess(self.issue,self.registry,previously_sent=self.previous,now=now)
+        self.assertEqual(result["reviewed_source_count"],1)
+        self.assertEqual(result["strict_reviewed_source_count"],0)
+        self.assertEqual(result["source_count_basis"],"planning_only_missing_published_at")
+        self.assertTrue(result["publication_timestamp_required"])
+        self.assertIn("Missing timezone-aware candidate published_at"," | ".join(result["errors"]))
+        self.assertFalse(result["preflight_ready_for_strict_release_validation"])
+        self.assertNotIn("published_at",self.issue)
+        self.issue["published_at"]="2026-12-06T09:00:00+01:00"
+        result=assess(self.issue,self.registry,previously_sent=self.previous,now=now)
+        self.assertEqual(result["reviewed_source_count"],1)
+        self.assertEqual(result["strict_reviewed_source_count"],1)
+        self.assertFalse(result["publication_timestamp_required"])
+
     def test_verified_owner_window_advances_next_issue_without_public_promotion(self):
         self.issue.update(issue_number="008", window_start="2026-12-13", window_end="2026-12-26")
         records = [{"issue_number":"007", "window_start":"2026-12-06",

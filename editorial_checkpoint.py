@@ -77,7 +77,8 @@ def close_source(d, coverage, scan, sid, source, index, outstanding, now):
     # same-window closure is not subsequently invalidated by age alone.
     checked(scan.get("checked_at"), now)
     checked_urls = urls(scan.get("checked_urls"), "source_scan.checked_urls")
-    require(set(discovery_urls(source)) <= set(checked_urls), "configured discovery index missing")
+    missing = [url for url in discovery_urls(source) if url not in checked_urls]
+    require(not missing, "configured discovery index missing: " + ", ".join(missing))
     window_review = scan.get("window_review")
     require(isinstance(window_review, dict), "missing full-window review evidence")
     pages = urls(window_review.get("listing_pages"), "source_scan.window_review.listing_pages")

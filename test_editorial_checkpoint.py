@@ -105,6 +105,23 @@ class CheckpointTests(unittest.TestCase):
             self.assertIn("closure_error",receipt)
             self.assertIn("Source closure deferred",d["review_progress"]["attempts"]["a"]["last_obstacle"])
 
+    def test_missing_configured_index_names_exact_url_and_preserves_partial(self):
+        missing="https://a.example/organizer-ticket-index"
+        self.registry["sources"][0]["organizer_ticket_calendar_url"]=missing
+        scan=self.valid_scan()
+        packet=dict(self.p,source_scan=scan,unresolved_relevant_leads=[],resolved_urls=[self.url])
+        d,_=self.apply(packet)
+        receipt=d["research_coverage"]["checkpoint_receipts"]["test"]
+        self.assertEqual(receipt["closure_error"],"configured discovery index missing: "+missing)
+        self.assertFalse(receipt["full_review_accepted"])
+        self.assertEqual(d["research_coverage"]["source_scans"],[])
+        self.assertEqual(len(d["research_coverage"]["partial_reviews"]),1)
+        scan["checked_urls"].append(missing)
+        scan["window_review"]["listing_pages"].append(missing)
+        d,_=self.apply(dict(packet,listing_pages=[missing],source_scan=scan),d,rid="repair",digest="new")
+        self.assertTrue(d["research_coverage"]["checkpoint_receipts"]["repair"]["full_review_accepted"])
+        self.assertEqual(len(d["research_coverage"]["source_scans"]),1)
+
     def test_wrong_scan_scope_still_rejected(self):
         scan=self.valid_scan()
         scan["window_review"]["window_start"]="2026-11-29"

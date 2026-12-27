@@ -187,6 +187,40 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(job()["job_type"],"research")
         self.assertIsNone(job()["repair_packet"])
 
+    def test_no_scan_partial_requests_assessment_not_repeated_listing(self):
+        from editorial_checkpoint import apply_packet
+        now = datetime.fromisoformat("2026-12-26T19:55:00+01:00")
+        primary = "https://a.example/events"
+        path = "research/checkpoints/010-2026-12-27-to-2027-01-09/a/partial.json"
+        registry = {"sources":[{"id":"a","official_calendar_url":primary}]}
+        draft = {"issue_number":"010","window_start":"2026-12-27","window_end":"2027-01-09",
+                 "research_coverage":{"source_scans":[],"eligible_verified_events":[]},
+                 "review_progress":{"index_checks":{},"attempts":{}}}
+        packet = {**{k:draft[k] for k in ("issue_number","window_start","window_end")},
+                  "source_id":"a","checked_at":now.isoformat(),
+                  "listing_pages":[primary],"unresolved_relevant_leads":[],
+                  "finding":"Complete visible calendar has no event in the issue window."}
+        draft,_ = apply_packet(draft,registry,packet,path,"a"*64,now)
+        def job():
+            q=plan(draft,registry,now=now)
+            self.assertEqual(q["reviewed_count"],0)
+            r={"queue":q,"action":"RESUME","planned_publication":"2026-12-27T09:00:00+01:00"}
+            return make_dispatch(r,draft,json.dumps(draft).encode(),{},registry,now)["jobs"][0]
+        self.assertEqual(job()["job_type"],"repair_saved_closure")
+        self.assertTrue(job()["repair_packet"]["assessment_only"])
+        self.assertEqual(job()["repair_packet"]["path"],path)
+        self.assertIsNone(job()["first_page_url"])
+        self.assertIn("pagination exhaustion",job()["next_action"])
+        check=draft["review_progress"]["index_checks"]["a"]
+        check["unresolved_relevant_leads"]=["https://a.example/unresolved"]
+        self.assertEqual(job()["job_type"],"research")
+        check["unresolved_relevant_leads"]=None
+        self.assertEqual(job()["job_type"],"research")
+        check["unresolved_relevant_leads"]=[]
+        registry["sources"][0]["organizer_ticket_calendar_url"]="https://a.example/tickets"
+        self.assertEqual(job()["first_page_url"],"https://a.example/tickets")
+        self.assertIsNone(job()["repair_packet"])
+
     def test_ready_evidence_slot_is_advisory_and_preserves_rotation(self):
         now=datetime.fromisoformat("2026-12-17T20:00:00+00:00")
         registry={"sources":[{"id":k,"official_calendar_url":f"https://{k}.example/events"} for k in ("a","b","c","d","e")]}
