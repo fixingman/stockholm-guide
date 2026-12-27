@@ -6,16 +6,16 @@
   "planned_publication": "2026-12-27T09:00:00+01:00",
   "active_until": "2026-12-28T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-27T02:21:19.129449+00:00",
-  "draft_blob_sha": "7a42bdd5e01367631d86c78cdc58701065e42d9f",
+  "generated_at": "2026-12-27T02:26:14.256286+00:00",
+  "draft_blob_sha": "8dd7381610898e8743641b52e6be97313d2e5f50",
   "current_window_start": "2026-12-20",
   "current_window_end": "2027-01-02",
-  "reviewed_count": 10,
+  "reviewed_count": 11,
   "registered_count": 43,
-  "fresh_reviewed_count": 10,
+  "fresh_reviewed_count": 11,
   "freshness_recheck_ids": [],
-  "pending_count": 33,
-  "actionable_count": 33,
+  "pending_count": 32,
+  "actionable_count": 32,
   "historical_registry_count": 49,
   "policy_deferred_sources": [
     {
@@ -51,86 +51,112 @@
   ],
   "jobs": [
     {
-      "source_id": "index",
-      "official_url": "https://indexfoundation.se/",
+      "source_id": "andētāg",
+      "official_url": "https://www.andetag.museum/en/stockholm/",
       "job_type": "research",
       "repair_packet": null,
-      "first_page_url": "https://indexfoundation.se/",
+      "first_page_url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
       "discovery_urls": [
-        "https://indexfoundation.se/"
+        "https://www.andetag.museum/en/stockholm/"
       ],
-      "saved_lead": null,
-      "saved_checked_at": null,
+      "saved_lead": {
+        "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+        "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
+        "checked_at": "2026-12-26T18:56:10.176888Z"
+      },
+      "saved_checked_at": "2026-12-25T20:19:21.794Z",
       "public_evidence_hint": null,
       "page_change_hint": {
         "counts": {
-          "CHANGED": 2,
-          "NEW": 0,
+          "CHANGED": 3,
+          "NEW": 1,
           "INCOMPARABLE": 0,
-          "FETCH_FAILED": 1,
-          "UNCHANGED": 10
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 9
         },
         "untracked_or_stale_pages": 0,
         "pages": [
           {
             "state": "CHANGED",
-            "url": "https://indexfoundation.se/etc/isabella-tjaeder-at-sapieha-palace-symposium-2026",
-            "kind": "detail",
-            "observed_at": "2026-12-26T23:45:11.311941+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/df32449b7d89c16ff828/2026-12-26T23-45-11.311941+00-00.json",
-            "raw_record_sha256": "b4b55aa70f87105446ca6b50ce7be6838f7ee0ede840651cb6afc6b1bee6eab2",
+            "url": "https://www.andetag.museum/en/stockholm/",
+            "kind": "listing",
+            "observed_at": "2026-12-26T18:55:57.675049+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T18-55-57.675049+00-00.json",
+            "raw_record_sha256": "8b0373033c2b61cfd4dc6de16a763705d2e8526519327bb7cbd6118c1cf786c9",
             "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/index/observations/df32449b7d89c16ff828/2026-12-17T21-49-42.483365+00-00.json",
-              "raw_record_sha256": "9d70676f2f8d4210d595fdfebcb9f22e1163a781b38875674247c9f2a16defc6",
-              "observed_at": "2026-12-17T21:49:42.483365+00:00",
-              "issue_number": "009"
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/aa9982956ae222a07015/2026-12-26T11-46-04.214084+00-00.json",
+              "raw_record_sha256": "2a11ad70daf24d638d9bd1fde50d29e826faa27fb7450ce94acff182ee8195da",
+              "observed_at": "2026-12-26T11:46:04.214084+00:00",
+              "issue_number": "010"
             },
             "added_lead_count": 0,
-            "missing_lead_count": 1,
+            "missing_lead_count": 0,
             "added_leads": [],
-            "missing_leads": [
-              "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886"
-            ]
+            "missing_leads": []
           },
           {
             "state": "CHANGED",
-            "url": "https://indexfoundation.se/etc/jjjjjerome-ellis-in-frieze-forthcoming-exhibition-at-index",
+            "url": "https://www.andetag.museum/sv/stockholm/",
             "kind": "detail",
-            "observed_at": "2026-12-26T23:45:07.884498+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/2da58262e43e59dc6e85/2026-12-26T23-45-07.884498+00-00.json",
-            "raw_record_sha256": "50bea04e41f154356a66ce60e41bff65410353e641dfb5e9495538d96a8c476e",
+            "observed_at": "2026-12-26T23:44:29.730535+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/b052074695f5a2d42da9/2026-12-26T23-44-29.730535+00-00.json",
+            "raw_record_sha256": "e34740640a2ab38b2daa5e7cdd749ad16bfce9c1c9471564df2c45a0e353e026",
             "baseline": {
-              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/index/observations/2da58262e43e59dc6e85/2026-12-17T21-49-39.295066+00-00.json",
-              "raw_record_sha256": "240cd264d05c2b4171936008e2bba510c04dbb0ad94250907a1c7505109e559b",
-              "observed_at": "2026-12-17T21:49:39.295066+00:00",
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/b052074695f5a2d42da9/2026-12-20T14-34-34.274012+00-00.json",
+              "raw_record_sha256": "4d529418ec1f1685b060036ef12e0ece4739d9a560a1f670890012a1e8715c52",
+              "observed_at": "2026-12-20T14:34:34.274012+00:00",
               "issue_number": "009"
             },
-            "added_lead_count": 0,
-            "missing_lead_count": 1,
-            "added_leads": [],
-            "missing_leads": [
-              "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886"
-            ]
+            "added_lead_count": 3,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/sv/stockholm/art-yoga/",
+              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
+              "https://www.andetag.museum/sv/stockholm/jul/"
+            ],
+            "missing_leads": []
           },
           {
-            "state": "FETCH_FAILED",
-            "url": "https://indexfoundation.se/media/jjjjjerome_ellis_exhibition_text_english_final.pdf",
+            "state": "CHANGED",
+            "url": "https://www.andetag.museum/sv/stockholm/oppettider/",
             "kind": "detail",
-            "observed_at": "2026-12-26T23:45:13.318010+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/465b96b58d27b5bd3fe4/2026-12-26T23-45-13.318010+00-00.json",
-            "raw_record_sha256": "94da1d5938253f5ddb0d7b30a752078f9cda3fcc1726cf37e09d315a9c37ac13"
+            "observed_at": "2026-12-26T23:44:27.018242+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/3e3252480d67b4013e65/2026-12-26T23-44-27.018242+00-00.json",
+            "raw_record_sha256": "f5dee310ab29b88d1bbe061479cf4c64bffbd17d500b1d2d910e751e920ada91",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/andētāg/observations/3e3252480d67b4013e65/2026-12-20T22-33-37.516044+00-00.json",
+              "raw_record_sha256": "e0bf177ccba48ad6258e2e7d89c4ccf99343fdf0013d7cd9cf39293f278b1efe",
+              "observed_at": "2026-12-20T22:33:37.516044+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 3,
+            "missing_lead_count": 0,
+            "added_leads": [
+              "https://www.andetag.museum/sv/stockholm/art-yoga/",
+              "https://www.andetag.museum/sv/stockholm/gruppbokning/",
+              "https://www.andetag.museum/sv/stockholm/jul/"
+            ],
+            "missing_leads": []
+          },
+          {
+            "state": "NEW",
+            "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T23:44:32.406384+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/020f5bc1847f4883ea36/2026-12-26T23-44-32.406384+00-00.json",
+            "raw_record_sha256": "11da6a7ef19c3f1d5b6025e98d03a9f4997e657fb4428d8e8abd2dc363627d1d"
           },
           {
             "state": "UNCHANGED",
-            "url": "https://indexfoundation.se/",
-            "kind": "listing",
-            "observed_at": "2026-12-26T18:57:26.420465+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/24d76df397adb3fd78a5/2026-12-26T18-57-26.420465+00-00.json",
-            "raw_record_sha256": "f04f8519eb1d8b038d81a2e95358e4b13289ec40a21ce019576cc7d60351eb41",
+            "url": "https://www.andetag.museum/en/stockholm/cf-day/",
+            "kind": "detail",
+            "observed_at": "2026-12-26T18:56:20.294605+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T18-56-20.294605+00-00.json",
+            "raw_record_sha256": "9ec164ac74285ee271b1fa6bd6842c288d1bc7ac31bad6424907d8b712ae4b6f",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/24d76df397adb3fd78a5/2026-12-26T11-47-31.625520+00-00.json",
-              "raw_record_sha256": "ec822d90645b3c71abef69bd8056e3944fcedc9ae310420823faa66379946433",
-              "observed_at": "2026-12-26T11:47:31.625520+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/7518c945866f92d685c0/2026-12-26T11-46-26.723946+00-00.json",
+              "raw_record_sha256": "d3998f5446fd6bae4f54310c97133bf2e30db83aa3583c9179435a8da465ac20",
+              "observed_at": "2026-12-26T11:46:26.723946+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -140,33 +166,15 @@
           },
           {
             "state": "UNCHANGED",
-            "url": "https://indexfoundation.se/exhibitions",
-            "kind": "listing",
-            "observed_at": "2026-12-26T18:57:30.633891+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/348dd4188ce440e02bc2/2026-12-26T18-57-30.633891+00-00.json",
-            "raw_record_sha256": "ef56636e926af23c5a31fe3e5cf1d365775c6d19c7743ed48a46968d9e33053f",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/348dd4188ce440e02bc2/2026-12-26T11-47-34.916554+00-00.json",
-              "raw_record_sha256": "fac691634412ff4f990168d254540f146361379d818decabd963c2cef06a41a0",
-              "observed_at": "2026-12-26T11:47:34.916554+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://indexfoundation.se/etc/index-teen-advisory-board-awarded-the-lava-prize-for-literature-2026",
+            "url": "https://www.andetag.museum/en/stockholm/corporate-events/",
             "kind": "detail",
-            "observed_at": "2026-12-26T18:57:56.273769+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/375ffe34b7451934a1d5/2026-12-26T18-57-56.273769+00-00.json",
-            "raw_record_sha256": "28c12cfa1c0f8a4b6c47f17671d21a33f3c667dbe8091d45bd826ab77ea00bf5",
+            "observed_at": "2026-12-26T18:56:07.735297+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T18-56-07.735297+00-00.json",
+            "raw_record_sha256": "e80b8ee14d6cf2f4a646a007c1aa609c09896403f26a8e4a863e613cbafb770a",
             "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/375ffe34b7451934a1d5/2026-12-26T11-48-00.553047+00-00.json",
-              "raw_record_sha256": "4c927793acc148817f2b31e97f656c6bafd026bd75f1d7e0d472ffce9374765b",
-              "observed_at": "2026-12-26T11:48:00.553047+00:00",
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/andētāg/observations/58b375ac0ce4a396f01e/2026-12-26T11-46-13.971922+00-00.json",
+              "raw_record_sha256": "1ad913ba3fd147b7955c3b4407223861f446147a28add4bc1030439829bbb884",
+              "observed_at": "2026-12-26T11:46:13.971922+00:00",
               "issue_number": "010"
             },
             "added_lead_count": 0,
@@ -178,164 +186,28 @@
         "omitted_pages": 7,
         "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
       },
-      "event_promotion_hint": null,
-      "prior_event_hints": [],
-      "unexamined_discovery_urls": [
-        "https://indexfoundation.se/"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/index/"
-    },
-    {
-      "source_id": "lumen-project",
-      "official_url": "https://lumenproject.se/events/",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://lumenproject.se/events/lumen-project-spring-282/",
-      "discovery_urls": [
-        "https://lumenproject.se/events/"
-      ],
-      "saved_lead": {
-        "url": "https://lumenproject.se/events/lumen-project-spring-282/",
-        "finding": "Official detail confirms Sunday 28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, admission 350 SEK; outside Issue 010 but relevant as an advance ticket opportunity.",
-        "checked_at": "2026-12-26T18:55:23.315377Z"
-      },
-      "saved_checked_at": "2026-12-26T18:55:20.751742Z",
-      "public_evidence_hint": {
-        "bundle_bytes": 32640,
-        "captured_pages": 5,
-        "oldest_observed_at": "2026-12-26T18:55:20.751742+00:00",
-        "note": "Compact captured page set; editorial inspection required. No source or event verified."
-      },
-      "page_change_hint": {
-        "counts": {
-          "CHANGED": 0,
-          "NEW": 0,
-          "INCOMPARABLE": 0,
-          "FETCH_FAILED": 0,
-          "UNCHANGED": 5
-        },
-        "untracked_or_stale_pages": 0,
-        "pages": [
-          {
-            "state": "UNCHANGED",
-            "url": "https://lumenproject.se/events/",
-            "kind": "listing",
-            "observed_at": "2026-12-26T18:55:20.751742+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/bc78f5c51a6c21a4bcca/2026-12-26T18-55-20.751742+00-00.json",
-            "raw_record_sha256": "c833c1c50325d6dd056c4079fdf49af9ae04a9fdfd0d6cc04d59084e89262504",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/bc78f5c51a6c21a4bcca/2026-12-26T11-45-25.866497+00-00.json",
-              "raw_record_sha256": "15fce44439a73301285692bf0ee1732d276e64ec04c993b3f3ace694b0e8734e",
-              "observed_at": "2026-12-26T11:45:25.866497+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://lumenproject.se/events/lumen-autumn/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:28.986052+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/eb1f9514b3231724b07f/2026-12-26T18-55-28.986052+00-00.json",
-            "raw_record_sha256": "79e86960337c64a3aab41d0fd5d628177ef063aec83bd21150dd14c37b154af3",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/eb1f9514b3231724b07f/2026-12-26T11-45-33.375231+00-00.json",
-              "raw_record_sha256": "b61730cb1e367fd4a23ff406027199c33ee603a5f24bf3cf1c410e71c6f26e13",
-              "observed_at": "2026-12-26T11:45:33.375231+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:25.886528+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/74afe67e6405132dbec7/2026-12-26T18-55-25.886528+00-00.json",
-            "raw_record_sha256": "7b3e911509306e0cc20b8a747207a5b87ae39baebd917e8dc7a092cd48e31a1c",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/74afe67e6405132dbec7/2026-12-26T11-45-30.951307+00-00.json",
-              "raw_record_sha256": "773c897c286a590fa20bdef00f52d29f62ae9d7daf8329004542fd8028d61e3c",
-              "observed_at": "2026-12-26T11:45:30.951307+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://lumenproject.se/events/lumen-project-spring-222/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:31.345932+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/40e64bbd658b4ab12a21/2026-12-26T18-55-31.345932+00-00.json",
-            "raw_record_sha256": "6c839d67c56e932a886a939cc8d61d0b7470c9da24d7a2cbca36a9c03c2017d3",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/40e64bbd658b4ab12a21/2026-12-26T11-45-35.757008+00-00.json",
-              "raw_record_sha256": "6d39f8215f63da6766b25351ab30a0370c7337629618a0481adc05fd5fff9462",
-              "observed_at": "2026-12-26T11:45:35.757008+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          },
-          {
-            "state": "UNCHANGED",
-            "url": "https://lumenproject.se/events/lumen-project-spring-282/",
-            "kind": "detail",
-            "observed_at": "2026-12-26T18:55:23.315377+00:00",
-            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/54cfad91913b8a29df5e/2026-12-26T18-55-23.315377+00-00.json",
-            "raw_record_sha256": "c984f03fccf147cc1bf2c95da6c77fa36027212a4e141204b20b71d4862c57d3",
-            "baseline": {
-              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/lumen-project/observations/54cfad91913b8a29df5e/2026-12-26T11-45-28.540810+00-00.json",
-              "raw_record_sha256": "235b0c253d213b18f1c24208ebbb8ed2e60bbea272cb21be599321c8d3379fe7",
-              "observed_at": "2026-12-26T11:45:28.540810+00:00",
-              "issue_number": "010"
-            },
-            "added_lead_count": 0,
-            "missing_lead_count": 0,
-            "added_leads": [],
-            "missing_leads": []
-          }
-        ],
-        "omitted_pages": 0,
-        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
-      },
       "event_promotion_hint": {
-        "checkpoint_path": "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/20261227T031800-01.json",
-        "checkpoint_sha256": "1cd8b3a526671906289dfdbd8e562542eb31a816dd0386bbf2fb3513cd6fee1a",
+        "checkpoint_path": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json",
+        "checkpoint_sha256": "bb5b88949023fac7ab6a16152be0c7f4cdb8e60ba5e0cfe3f96959eab3c96b99",
         "detail_leads": [
           {
-            "url": "https://lumenproject.se/events/lumen-project-spring-282/",
-            "checked_at": "2026-12-26T18:55:23.315377+00:00"
+            "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
+            "checked_at": "2026-12-26T18:56:10.176888+00:00"
           }
         ],
         "note": "Unpromoted saved detail leads; inspect original evidence and verify event eligibility. Not a verified event or source closure."
       },
       "prior_event_hints": [],
       "unexamined_discovery_urls": [],
-      "last_obstacle": "No in-window event appears in the complete visible events index. The future 28 February event is outside this edition and must not be added to its eligible pool.",
+      "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
       "priority_lane": "completion",
-      "editorial_instructions": "USER'S FAVORITE STOCKHOLM MUSIC EVENT — top preference signal. Check EVERY Saturday and Sunday even if the prior week had no events; scan the upcoming calendar beyond the normal 14-day window for advance ticket opportunities (e.g. 2–6 months), and mark dates outside the issue range as future leads rather than presenting them as within the current 14 days. Prioritize suitable upcoming Lumen shows when confirmed, including as potential Top 3 after fresh official source, image, date and ticket verification. Do not invent events or assume quarterly means regular dates. Keep coverage of other organizers broad; no filler when Lumen has no event.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 1,
+      "remaining_urls": [
+        "https://www.andetag.museum/en/stockholm/art-yoga/"
+      ],
       "next_action": "Read the saved checkpoint and matching bundle; verify individual saved detail leads, write eligible event objects immediately even if the source remains partial, and then continue closure or the next distinct job.",
-      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/"
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/"
     },
     {
       "source_id": "visit-stockholm",
@@ -507,13 +379,154 @@
       ],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
       "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/visit-stockholm/"
+    },
+    {
+      "source_id": "index",
+      "official_url": "https://indexfoundation.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://indexfoundation.se/",
+      "discovery_urls": [
+        "https://indexfoundation.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": null,
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 2,
+          "NEW": 0,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 1,
+          "UNCHANGED": 10
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "CHANGED",
+            "url": "https://indexfoundation.se/etc/isabella-tjaeder-at-sapieha-palace-symposium-2026",
+            "kind": "detail",
+            "observed_at": "2026-12-26T23:45:11.311941+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/df32449b7d89c16ff828/2026-12-26T23-45-11.311941+00-00.json",
+            "raw_record_sha256": "b4b55aa70f87105446ca6b50ce7be6838f7ee0ede840651cb6afc6b1bee6eab2",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/index/observations/df32449b7d89c16ff828/2026-12-17T21-49-42.483365+00-00.json",
+              "raw_record_sha256": "9d70676f2f8d4210d595fdfebcb9f22e1163a781b38875674247c9f2a16defc6",
+              "observed_at": "2026-12-17T21:49:42.483365+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 1,
+            "added_leads": [],
+            "missing_leads": [
+              "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886"
+            ]
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://indexfoundation.se/etc/jjjjjerome-ellis-in-frieze-forthcoming-exhibition-at-index",
+            "kind": "detail",
+            "observed_at": "2026-12-26T23:45:07.884498+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/2da58262e43e59dc6e85/2026-12-26T23-45-07.884498+00-00.json",
+            "raw_record_sha256": "50bea04e41f154356a66ce60e41bff65410353e641dfb5e9495538d96a8c476e",
+            "baseline": {
+              "raw_path": "research/page-evidence/009-2026-12-20-to-2027-01-02/index/observations/2da58262e43e59dc6e85/2026-12-17T21-49-39.295066+00-00.json",
+              "raw_record_sha256": "240cd264d05c2b4171936008e2bba510c04dbb0ad94250907a1c7505109e559b",
+              "observed_at": "2026-12-17T21:49:39.295066+00:00",
+              "issue_number": "009"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 1,
+            "added_leads": [],
+            "missing_leads": [
+              "https://indexfoundation.se/exhibitions/jjjjjerome-ellis-an-unfinished-calendar-that-commemorates-slaves-escaping-their-enslavers-1673-1886"
+            ]
+          },
+          {
+            "state": "FETCH_FAILED",
+            "url": "https://indexfoundation.se/media/jjjjjerome_ellis_exhibition_text_english_final.pdf",
+            "kind": "detail",
+            "observed_at": "2026-12-26T23:45:13.318010+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/465b96b58d27b5bd3fe4/2026-12-26T23-45-13.318010+00-00.json",
+            "raw_record_sha256": "94da1d5938253f5ddb0d7b30a752078f9cda3fcc1726cf37e09d315a9c37ac13"
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://indexfoundation.se/",
+            "kind": "listing",
+            "observed_at": "2026-12-26T18:57:26.420465+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/24d76df397adb3fd78a5/2026-12-26T18-57-26.420465+00-00.json",
+            "raw_record_sha256": "f04f8519eb1d8b038d81a2e95358e4b13289ec40a21ce019576cc7d60351eb41",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/24d76df397adb3fd78a5/2026-12-26T11-47-31.625520+00-00.json",
+              "raw_record_sha256": "ec822d90645b3c71abef69bd8056e3944fcedc9ae310420823faa66379946433",
+              "observed_at": "2026-12-26T11:47:31.625520+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://indexfoundation.se/exhibitions",
+            "kind": "listing",
+            "observed_at": "2026-12-26T18:57:30.633891+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/348dd4188ce440e02bc2/2026-12-26T18-57-30.633891+00-00.json",
+            "raw_record_sha256": "ef56636e926af23c5a31fe3e5cf1d365775c6d19c7743ed48a46968d9e33053f",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/348dd4188ce440e02bc2/2026-12-26T11-47-34.916554+00-00.json",
+              "raw_record_sha256": "fac691634412ff4f990168d254540f146361379d818decabd963c2cef06a41a0",
+              "observed_at": "2026-12-26T11:47:34.916554+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://indexfoundation.se/etc/index-teen-advisory-board-awarded-the-lava-prize-for-literature-2026",
+            "kind": "detail",
+            "observed_at": "2026-12-26T18:57:56.273769+00:00",
+            "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/375ffe34b7451934a1d5/2026-12-26T18-57-56.273769+00-00.json",
+            "raw_record_sha256": "28c12cfa1c0f8a4b6c47f17671d21a33f3c667dbe8091d45bd826ab77ea00bf5",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/index/observations/375ffe34b7451934a1d5/2026-12-26T11-48-00.553047+00-00.json",
+              "raw_record_sha256": "4c927793acc148817f2b31e97f656c6bafd026bd75f1d7e0d472ffce9374765b",
+              "observed_at": "2026-12-26T11:48:00.553047+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          }
+        ],
+        "omitted_pages": 7,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
+      "event_promotion_hint": null,
+      "prior_event_hints": [],
+      "unexamined_discovery_urls": [
+        "https://indexfoundation.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/010-2026-12-27-to-2027-01-09/index/"
     }
   ],
   "publication_minimum_met": false,
   "minimum_reviewed_count": 18,
   "operational_review_milestone": 30,
   "operational_milestone_met": false,
-  "reviews_to_milestone": 20,
+  "reviews_to_milestone": 19,
   "research_stage": "REVIEW",
   "execution_mode": "RESEARCH",
   "release_priority_from": "2026-12-26T18:00:00+01:00",

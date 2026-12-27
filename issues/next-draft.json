@@ -1020,6 +1020,32 @@
           "unresolved_relevant_leads": [],
           "completion_evidence": "Official festival homepage header and complete schedule list Nov 19–22 only, including Sunday Baby Rave and Rönnells concert. Artist anchors and ticket links refer to same dated schedule. No pagination or in-window event."
         }
+      },
+      {
+        "source_id": "lumen-project",
+        "status": "reviewed_no_fit",
+        "checked_at": "2026-12-26T18:55:20.751742+00:00",
+        "checked_urls": [
+          "https://lumenproject.se/events/lumen-project-spring-222/",
+          "https://lumenproject.se/events/lumen-project-spring-282/",
+          "https://lumenproject.se/events/lumen-project-autumn-1511/",
+          "https://lumenproject.se/events/",
+          "https://lumenproject.se/events/lumen-autumn/"
+        ],
+        "candidate_urls": [],
+        "finding": "Complete visible organizer events calendar contains 33 dated/year-grouped entries. The only upcoming event is 28 February 2027; all three 2026 details precede the window, and 29 entries are grouped in 2019–2025. No eligible event in the issue window.",
+        "reviewer": "Stockholm Guide editorial worker (interactive)",
+        "review_method": "public_browser",
+        "window_review": {
+          "window_start": "2026-12-27",
+          "window_end": "2027-01-09",
+          "listing_pages": [
+            "https://lumenproject.se/events/"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Reviewed the complete uncropped original Chromium capture of the events index and all four 2026/2027 event details. No pagination controls or unprefetched discovered links; all older entries are under explicit 2019–2025 headings. The single upcoming event is February 28 2027, after Jan 9."
+        }
       }
     ],
     "eligible_verified_events": [
@@ -1407,6 +1433,19 @@
           "https://www.andetag.museum/en/stockholm/tickets/"
         ],
         "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/andētāg/20261227T031800-01.json"
+      },
+      {
+        "source_id": "lumen-project",
+        "checked_at": "2026-12-26T18:55:20.751742+00:00",
+        "finding": "Complete visible organizer events calendar contains 33 dated/year-grouped entries. The only upcoming event is 28 February 2027; all three 2026 details precede the window, and 29 entries are grouped in 2019–2025. No eligible event in the issue window.",
+        "candidate_urls": [
+          "https://lumenproject.se/events/",
+          "https://lumenproject.se/events/lumen-project-spring-222/",
+          "https://lumenproject.se/events/lumen-project-spring-282/",
+          "https://lumenproject.se/events/lumen-project-autumn-1511/",
+          "https://lumenproject.se/events/lumen-autumn/"
+        ],
+        "checkpoint_id": "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/20261227T0325-complete-window-review.json"
       }
     ],
     "checkpoint_receipts": {
@@ -1569,6 +1608,14 @@
         "full_review_submitted": false,
         "full_review_accepted": false,
         "normalizations": []
+      },
+      "research/checkpoints/010-2026-12-27-to-2027-01-09/lumen-project/20261227T0325-complete-window-review.json": {
+        "sha256": "712d16326627b913e6896f62079043b04bc96f4cc1bf49388253fdf4d698d3ca",
+        "source_id": "lumen-project",
+        "checked_at": "2026-12-26T18:55:20.751742+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
       }
     }
   },
@@ -1623,8 +1670,8 @@
         "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed."
       },
       "lumen-project": {
-        "count": 1,
-        "last_obstacle": "No in-window event appears in the complete visible events index. The future 28 February event is outside this edition and must not be added to its eligible pool."
+        "count": 2,
+        "last_obstacle": ""
       },
       "visit-stockholm": {
         "count": 1,
@@ -2232,12 +2279,32 @@
         "listing_pages": [
           "https://lumenproject.se/events/"
         ],
-        "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.",
+        "finding": "The official Lumen events index lists one upcoming event: LUMEN PROJECT // SPRING 28.2 on 28 February 2027, 15:00–21:00 at Eric Ericsonhallen, admission 350 SEK. All other listed events in the visible index are dated in 2026 or earlier. No Lumen event is listed within the 27 December–9 January issue window. The February event is retained as a future lead, not an eligible Issue 010 event.\nComplete visible organizer events calendar contains 33 dated/year-grouped entries. The only upcoming event is 28 February 2027; all three 2026 details precede the window, and 29 entries are grouped in 2019–2025. No eligible event in the issue window.",
         "leads": [
           {
             "url": "https://lumenproject.se/events/lumen-project-spring-282/",
             "finding": "Official detail confirms Sunday 28 February 2027, 15:00–21:00, Eric Ericsonhallen, Stockholm, admission 350 SEK; outside Issue 010 but relevant as an advance ticket opportunity.",
             "checked_at": "2026-12-26T18:55:23.315377Z"
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-project-spring-222/",
+            "checked_at": "2026-12-26T18:55:31.345932+00:00",
+            "finding": "22 February 2026, already elapsed before this issue."
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-project-spring-282/",
+            "checked_at": "2026-12-26T18:55:23.315377+00:00",
+            "finding": "28 February 2027, 15:00–21:00, Eric Ericsonhallen, 350 SEK; outside this issue; official ticket route advertised, stock unknown."
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-project-autumn-1511/",
+            "checked_at": "2026-12-26T18:55:25.886528+00:00",
+            "finding": "15 November 2026, Nordiska museet, already elapsed before this issue."
+          },
+          {
+            "url": "https://lumenproject.se/events/lumen-autumn/",
+            "checked_at": "2026-12-26T18:55:28.986052+00:00",
+            "finding": "18 September 2026, Markuskyrkan, already elapsed before this issue."
           }
         ],
         "unresolved_relevant_leads": [],
