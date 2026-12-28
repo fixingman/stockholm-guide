@@ -160,5 +160,16 @@
     "repair_log_commit": "dd603721e7bd67cf805d2f49557d9c064bffd1a0",
     "finding": "Actual samples: upstream differences before ingestion; 3 scheduled partials had no full scan, 1 scheduled full accepted; manual also left Kulturhuset partial. Bonniers real HTTP403 vs Fotografiska current useful pre-run raw detail. Same packet yielded identical canonical receipt under both code versions.",
     "next": "On natural active run compare actual marker/dispatch/raw capture availability and packet/receipt, identify missing work vs real rejected scan; no repeat of same replay or scraper redesign. Internal termination unknown."
+  },
+  "audit_failure_observation": {
+    "run_id": "8341bbaa-7b24-832b-8d7d-fdf1538a6a13",
+    "scheduled_for": "2026-12-28T19:15:00Z",
+    "started_at": "2026-12-28T20:05:48.582984Z",
+    "completed_at": "2026-12-28T20:05:57.498537Z",
+    "recorded_status": "completed",
+    "functional_outcome": "FAILED_BEFORE_BASELINE_READ_REPORTED",
+    "scope": "OUTSIDE_WINDOW target 011, no recovery eligible",
+    "trace": "Unavailable; no explicit connector error; interactive baseline read succeeded; do not infer cause",
+    "acceptance": "No successful audit cursor credit; prior acceptance unchanged; preserve for platform trace/support"
   }
 }
