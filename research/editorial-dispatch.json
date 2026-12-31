@@ -2,11 +2,11 @@
   "issue_number": "011",
   "window_start": "2027-01-03",
   "window_end": "2027-01-16",
-  "action": "INITIALIZED",
+  "action": "RESUME",
   "planned_publication": "2027-01-03T09:00:00+01:00",
   "active_until": "2027-01-04T00:00:00+01:00",
   "late_recovery": false,
-  "generated_at": "2026-12-31T13:11:59.547773+00:00",
+  "generated_at": "2026-12-31T20:56:57.248082+00:00",
   "draft_blob_sha": "2c4c1d80ac7abf1b4f24297c9153edf58eb73b56",
   "current_window_start": "2026-12-27",
   "current_window_end": "2027-01-09",
@@ -51,6 +51,83 @@
   ],
   "jobs": [
     {
+      "source_id": "weld",
+      "official_url": "https://www.weld.se/",
+      "job_type": "research",
+      "repair_packet": null,
+      "first_page_url": "https://www.weld.se/",
+      "discovery_urls": [
+        "https://www.weld.se/"
+      ],
+      "saved_lead": null,
+      "saved_checked_at": null,
+      "public_evidence_hint": {
+        "bundle_bytes": 3339,
+        "captured_pages": 1,
+        "oldest_observed_at": "2026-12-31T13:14:36.281255+00:00",
+        "note": "Compact captured page set; editorial inspection required. No source or event verified."
+      },
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 1,
+          "NEW": 0,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 0
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "CHANGED",
+            "url": "https://www.weld.se/",
+            "kind": "listing",
+            "observed_at": "2026-12-31T13:14:36.281255+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/weld/observations/784a03a70aa34a345c81/2026-12-31T13-14-36.281255+00-00.json",
+            "raw_record_sha256": "4bbcf60eb4ec0cd5e6d19224b9b25dbe4cf87acc2f9f9ab3662db7f402940b00",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/weld/observations/784a03a70aa34a345c81/2026-12-25T19-55-59.749639+00-00.json",
+              "raw_record_sha256": "96f5c0133674a708b71a057a5f62ccf1a8734cb6a3df0d4f9708abe6e3d731dc",
+              "observed_at": "2026-12-25T19:55:59.749639+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 7,
+            "added_leads": [],
+            "missing_leads": [
+              "https://www.weld.se/program/23-jan-full-circle-awakening-cosmologies-rebecca-chentinell/sv/",
+              "https://www.weld.se/program/28-30-jan-3-x-bosse-claudia-bosse-de-se/sv/",
+              "https://www.weld.se/program/jan-14-17-infangare-adele-essle-zeiss-alexis-zeiss/sv/"
+            ]
+          }
+        ],
+        "omitted_pages": 0,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
+      "event_promotion_hint": null,
+      "prior_event_hints": [
+        {
+          "url": "https://www.weld.se/program/jan-8-10-observatoren-josip-kresovic-hr-se/sv/",
+          "title": "Observatören – Josip Kresović",
+          "prior_issue": "010",
+          "previous_section": "calendar_only_events",
+          "historical_checked_at": "2026-12-25T19:56:12.334541+00:00",
+          "event_identity": "586cf406bf098034c91bb96f05405389b885ff19d9a821201612be827da4af03",
+          "historical_event_fact_sha256": "c892e50d78b13a131f5dc67f904281bd1d706387b342da5649f1d743e11264dd",
+          "verification": "HISTORICAL_HINT_RECHECK_REQUIRED"
+        }
+      ],
+      "unexamined_discovery_urls": [
+        "https://www.weld.se/"
+      ],
+      "last_obstacle": null,
+      "priority_lane": "discovery",
+      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
+      "unresolved_count": 0,
+      "remaining_urls": [],
+      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
+      "packet_directory": "research/checkpoints/011-2027-01-03-to-2027-01-16/weld/"
+    },
+    {
       "source_id": "reimersholme-hotel",
       "official_url": "https://reimersholmehotel.se/evenemang/",
       "job_type": "research",
@@ -64,7 +141,120 @@
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": null,
-      "page_change_hint": null,
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 3,
+          "NEW": 2,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 4
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "CHANGED",
+            "url": "https://reimersholmehotel.se/en/upcoming-events/",
+            "kind": "listing",
+            "observed_at": "2026-12-31T13:12:45.128875+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/reimersholme-hotel/observations/5ebdc165dc1910cf4aa3/2026-12-31T13-12-45.128875+00-00.json",
+            "raw_record_sha256": "c37dfbc9f6eb99cccdc81e8cf317085d735d438c85f1556b7ab21cea8e170697",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/reimersholme-hotel/observations/5ebdc165dc1910cf4aa3/2026-12-24T12-34-17.615396+00-00.json",
+              "raw_record_sha256": "0fd77a6138d90ef6d1f145226f7745b595c674a26c14ba2634d3313b0d752d79",
+              "observed_at": "2026-12-24T12:34:17.615396+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 1,
+            "added_leads": [
+              "https://reimersholmehotel.se/en/event/dodsbabs-och-tuk-tuk-rally/"
+            ],
+            "missing_leads": [
+              "https://reimersholmehotel.se/en/event/reimers-akademiska-julkabinett/"
+            ]
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://reimersholmehotel.se/evenemang/",
+            "kind": "listing",
+            "observed_at": "2026-12-31T13:12:38.809896+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/reimersholme-hotel/observations/be7e2bf607060662d7b9/2026-12-31T13-12-38.809896+00-00.json",
+            "raw_record_sha256": "ef26412224df382804a5b5ab507cbb26fbea58b0c5394b4d385b6565ae585170",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/reimersholme-hotel/observations/be7e2bf607060662d7b9/2026-12-24T12-34-10.561519+00-00.json",
+              "raw_record_sha256": "3883446c2f3b7aaa82cf6bc02d0bf9bc777672a50fba87e7bd12d860219506cf",
+              "observed_at": "2026-12-24T12:34:10.561519+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 1,
+            "added_leads": [
+              "https://reimersholmehotel.se/event/dodsbabs-och-tuk-tuk-rally/"
+            ],
+            "missing_leads": [
+              "https://reimersholmehotel.se/event/reimers-akademiska-julkabinett/"
+            ]
+          },
+          {
+            "state": "CHANGED",
+            "url": "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel",
+            "kind": "listing",
+            "observed_at": "2026-12-31T13:12:48.006630+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/reimersholme-hotel/observations/478f945febc9b5d8e2cf/2026-12-31T13-12-48.006630+00-00.json",
+            "raw_record_sha256": "d18a6bd18e622e18efa7783e2e010e64c83dae9f00faf5e17e86b373a7c48936",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/reimersholme-hotel/observations/478f945febc9b5d8e2cf/2026-12-24T12-34-20.511417+00-00.json",
+              "raw_record_sha256": "9923ac41a7aa265e3e3e6e20252b51395f98837856a51eeb1f67c9cfeda5a9d4",
+              "observed_at": "2026-12-24T12:34:20.511417+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 1,
+            "missing_lead_count": 1,
+            "added_leads": [
+              "https://www.tickster.com/se/sv/events/16ymk37krlrn182/2027-02-06/dodsbabs-och-tuk-tuk-rally"
+            ],
+            "missing_leads": [
+              "https://www.tickster.com/se/sv/events/p922unrmghn2ret/2026-12-25/reimers-akademiska-julkabinett"
+            ]
+          },
+          {
+            "state": "NEW",
+            "url": "https://reimersholmehotel.se/en/event/dodsbabs-och-tuk-tuk-rally/",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:13:19.660829+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/reimersholme-hotel/observations/03f8d764df82ea2238be/2026-12-31T13-13-19.660829+00-00.json",
+            "raw_record_sha256": "bba764d315f67d06da8ede4f9593074e2602f90fcbba402a1d598f131e7a43c5"
+          },
+          {
+            "state": "NEW",
+            "url": "https://reimersholmehotel.se/event/dodsbabs-och-tuk-tuk-rally/",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:12:58.570746+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/reimersholme-hotel/observations/19b0b7daa83851483cb8/2026-12-31T13-12-58.570746+00-00.json",
+            "raw_record_sha256": "83c4d2516bcac73e3fb1cbc858e0137cdacd59fab4a007da19db3e18ac777d35"
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://reimersholmehotel.se/en/event/den-stora-vinterfesten-med-cover-conspiracy/",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:13:14.063241+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/reimersholme-hotel/observations/a993d3d774f135284894/2026-12-31T13-13-14.063241+00-00.json",
+            "raw_record_sha256": "62aa235c298d745af963d83c44020dc54c86a113e2e01cebdf85105602c1f6c0",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/reimersholme-hotel/observations/a993d3d774f135284894/2026-12-24T12-34-59.538291+00-00.json",
+              "raw_record_sha256": "68c2fa8e681ca4622aa8771006b3766cf67278f6d1db95b9670f4edcbfd6811c",
+              "observed_at": "2026-12-24T12:34:59.538291+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          }
+        ],
+        "omitted_pages": 3,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
       "event_promotion_hint": null,
       "prior_event_hints": [],
       "unexamined_discovery_urls": [
@@ -92,7 +282,118 @@
       "saved_lead": null,
       "saved_checked_at": null,
       "public_evidence_hint": null,
-      "page_change_hint": null,
+      "page_change_hint": {
+        "counts": {
+          "CHANGED": 0,
+          "NEW": 1,
+          "INCOMPARABLE": 0,
+          "FETCH_FAILED": 0,
+          "UNCHANGED": 7
+        },
+        "untracked_or_stale_pages": 0,
+        "pages": [
+          {
+            "state": "NEW",
+            "url": "https://www.fylkingen.se/en/events/fyra-bord-elsy-and-the-needle-as-good-as-it-gets",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:13:44.834023+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/fylkingen/observations/22403b4a477aaa230656/2026-12-31T13-13-44.834023+00-00.json",
+            "raw_record_sha256": "c6bf5046f7026043019d254e72a5240016496e06fab6c0e6f030dfdcaa270701"
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.fylkingen.se/en/events",
+            "kind": "listing",
+            "observed_at": "2026-12-31T13:13:24.918185+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/fylkingen/observations/aacef6f7106c617114a4/2026-12-31T13-13-24.918185+00-00.json",
+            "raw_record_sha256": "23d569970a13cd187696a472fbb63d97009585606aa7188828233e59254a4f2b",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fylkingen/observations/aacef6f7106c617114a4/2026-12-24T20-00-55.417699+00-00.json",
+              "raw_record_sha256": "c356e80addfa8a39ff10eda4b5e5887c66278c34e55665a729c9368d3b8d7117",
+              "observed_at": "2026-12-24T20:00:55.417699+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.fylkingen.se/en/events/cone-of-confusion-mycket-hander-igen",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:13:39.404872+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/fylkingen/observations/60dcd158ca14d3575bcc/2026-12-31T13-13-39.404872+00-00.json",
+            "raw_record_sha256": "bf71698ba9262cbe9c6da785a33d0c5f34f5e8fccfc345fc185a8fb86e396377",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fylkingen/observations/60dcd158ca14d3575bcc/2026-12-24T20-01-09.735073+00-00.json",
+              "raw_record_sha256": "81acd89c1e48479e5f1b0af5dd51df8f5b3fcb99f9e3ff51868801fa9c4c7197",
+              "observed_at": "2026-12-24T20:01:09.735073+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.fylkingen.se/en/events/kelman-duran-ans-m",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:13:42.008644+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/fylkingen/observations/aefb87d090faec1b05bd/2026-12-31T13-13-42.008644+00-00.json",
+            "raw_record_sha256": "3f33eaf634f462d8663a2213a6d10794171c069278f85754f0bee135a677720b",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fylkingen/observations/aefb87d090faec1b05bd/2026-12-24T20-01-12.582243+00-00.json",
+              "raw_record_sha256": "03c1d87eb14e36e6e51691e0f1b845f7a8702fac22d6cdc98264ee7e2243545c",
+              "observed_at": "2026-12-24T20:01:12.582243+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.fylkingen.se/en/events/kraftan-ii-lordag",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:13:27.455244+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/fylkingen/observations/314c5948ceefc85c44a3/2026-12-31T13-13-27.455244+00-00.json",
+            "raw_record_sha256": "c573e3efce2256ffe12e2bd83d143e06c5c71279096e85d82d4ddc5d9d6af918",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fylkingen/observations/314c5948ceefc85c44a3/2026-12-24T20-00-58.318300+00-00.json",
+              "raw_record_sha256": "913a0ba4a58fe8690d783f166874e0c833d1b2f196833d2bcd6eea0380137c29",
+              "observed_at": "2026-12-24T20:00:58.318300+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          },
+          {
+            "state": "UNCHANGED",
+            "url": "https://www.fylkingen.se/en/events/kraftan-ii-sondag",
+            "kind": "detail",
+            "observed_at": "2026-12-31T13:13:31.162242+00:00",
+            "raw_path": "research/page-evidence/011-2027-01-03-to-2027-01-16/fylkingen/observations/3e90ffe7370197a3fb45/2026-12-31T13-13-31.162242+00-00.json",
+            "raw_record_sha256": "a7d4e962df3c3f3522d09cc5c6888104ee4b4a6a71584bb396abdbe339fbb373",
+            "baseline": {
+              "raw_path": "research/page-evidence/010-2026-12-27-to-2027-01-09/fylkingen/observations/3e90ffe7370197a3fb45/2026-12-24T20-01-01.095555+00-00.json",
+              "raw_record_sha256": "5a24d44e70819f848882a7b7717e8ca8196742fdfbcc264a2e145d7ad26250bc",
+              "observed_at": "2026-12-24T20:01:01.095555+00:00",
+              "issue_number": "010"
+            },
+            "added_lead_count": 0,
+            "missing_lead_count": 0,
+            "added_leads": [],
+            "missing_leads": []
+          }
+        ],
+        "omitted_pages": 2,
+        "note": "Review new/changed/missing leads first using original saved evidence. Unchanged observed content is not verified event availability or full-window coverage; retain all mandatory pages and unresolved leads. Never drop an event from a missing lead alone."
+      },
       "event_promotion_hint": null,
       "prior_event_hints": [
         {
@@ -116,63 +417,6 @@
       "remaining_urls": [],
       "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
       "packet_directory": "research/checkpoints/011-2027-01-03-to-2027-01-16/fylkingen/"
-    },
-    {
-      "source_id": "fotografiska",
-      "official_url": "https://stockholm.fotografiska.com/en/events",
-      "job_type": "research",
-      "repair_packet": null,
-      "first_page_url": "https://stockholm.fotografiska.com/en/events",
-      "discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "saved_lead": null,
-      "saved_checked_at": null,
-      "public_evidence_hint": null,
-      "page_change_hint": null,
-      "event_promotion_hint": null,
-      "prior_event_hints": [
-        {
-          "url": "https://stockholm.fotografiska.com/en/events/guided-tour-and-workshop-her-eye-your-camera",
-          "title": "Her Eye, Your Camera – guided tour and photography workshop",
-          "prior_issue": "010",
-          "previous_section": "new_discoveries",
-          "historical_checked_at": "2026-12-27T02:39:46.879Z",
-          "event_identity": "cb9315e625bcf256b8466e1caa08cd1c9344e310c6b04d0bc18f5acc0748943d",
-          "historical_event_fact_sha256": "1297c659c9f1a995ef885d463e55e84b80f9d6589342fa4776b0f77b2ac539c7",
-          "verification": "HISTORICAL_HINT_RECHECK_REQUIRED"
-        },
-        {
-          "url": "https://stockholm.fotografiska.com/en/exhibitions/harder-better-faster-stronger",
-          "title": "Harder Better Faster Stronger – Are Men OK?",
-          "prior_issue": "010",
-          "previous_section": "calendar_only_events",
-          "historical_checked_at": "2026-12-25T20:16:45.488Z",
-          "event_identity": "cb814c9764e239b8adf53ac32d985773beb2127110eb46c10cf24b3c121d88d9",
-          "historical_event_fact_sha256": "271827ea5478d4111ad9af78f412ca2ce191f83ff3020f46bb8f6d77ddfe2b8f",
-          "verification": "HISTORICAL_HINT_RECHECK_REQUIRED"
-        },
-        {
-          "url": "https://stockholm.fotografiska.com/en/exhibitions/women-behind-the-camera-1848-1968",
-          "title": "Women Behind the Camera, 1848–1968",
-          "prior_issue": "010",
-          "previous_section": "calendar_only_events",
-          "historical_checked_at": "2026-12-25T20:16:45.488Z",
-          "event_identity": "b225afdef5906857b6699cb47a17fd72268055fe2a83c3bef5138031d7ac11bf",
-          "historical_event_fact_sha256": "f1cd04c36d5c37e9bfc2adc73c3ff471d0af2ac9b7137763f45005e15f826afb",
-          "verification": "HISTORICAL_HINT_RECHECK_REQUIRED"
-        }
-      ],
-      "unexamined_discovery_urls": [
-        "https://stockholm.fotografiska.com/en/events"
-      ],
-      "last_obstacle": null,
-      "priority_lane": "discovery",
-      "editorial_instructions": "Review the current 14-day calendar both Saturday and Sunday. Discover candidate experiences only; individually validate exact organizer event page, date/time, booking status, prices, image identity and actuality. Do not fill quotas or insert generic events merely to increase venue count. Calendar homepage is not event verification.",
-      "unresolved_count": 0,
-      "remaining_urls": [],
-      "next_action": "Open first_page_url and persist actual new evidence before more research. Include independently verified eligible events in the first checkpoint even if source closure remains pending.",
-      "packet_directory": "research/checkpoints/011-2027-01-03-to-2027-01-16/fotografiska/"
     }
   ],
   "publication_minimum_met": false,
