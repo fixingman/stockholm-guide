@@ -1,27 +1,28 @@
 {
-  "window_start": "2026-12-27",
-  "window_end": "2027-01-09",
-  "planned_publication": "2026-12-27T09:00:00+01:00",
+  "window_start": "2027-01-03",
+  "window_end": "2027-01-16",
+  "planned_publication": "2027-01-03T09:00:00+01:00",
   "late_recovery": false,
-  "active_until": "2026-12-28T00:00:00+01:00",
-  "action": "RESUME",
+  "active_until": "2027-01-04T00:00:00+01:00",
+  "action": "INITIALIZED",
+  "archive": "issues/archive/issue-010-2026-12-27-to-2027-01-09.json",
   "queue": {
     "operational_review_milestone": 30,
     "operational_milestone_met": false,
-    "reviews_to_milestone": 12,
-    "publication_minimum_met": true,
+    "reviews_to_milestone": 30,
+    "publication_minimum_met": false,
     "minimum_reviewed_count": 18,
     "target_reviewed_count": 43,
-    "issue_number": "010",
-    "window_start": "2026-12-27",
-    "window_end": "2027-01-09",
+    "issue_number": "011",
+    "window_start": "2027-01-03",
+    "window_end": "2027-01-16",
     "stage": "REVIEW",
     "registry_count": 43,
-    "reviewed_count": 18,
-    "fresh_reviewed_count": 18,
+    "reviewed_count": 0,
+    "fresh_reviewed_count": 0,
     "freshness_recheck_ids": [],
     "blocked_count": 0,
-    "pending_count": 25,
+    "pending_count": 43,
     "historical_registry_count": 49,
     "policy_deferred_count": 6,
     "policy_deferred_sources": [
@@ -56,28 +57,101 @@
         "reason": "retired"
       }
     ],
-    "reviewed_ids": [
-      "reimersholme-hotel",
-      "fylkingen",
-      "fotografiska",
-      "kontrar",
-      "weld",
-      "dansens-hus",
-      "accelerator",
-      "bonniers-konsthall",
-      "fargfabriken",
-      "sound-of-stockholm",
-      "index",
-      "mint",
-      "lumen-project",
-      "fallan",
-      "kollektivet-livet",
-      "varmeverket",
-      "selam-music",
-      "frim-stockholm"
-    ],
+    "reviewed_ids": [],
     "blocked_ids": [],
     "next_sources": [
+      {
+        "source_id": "reimersholme-hotel",
+        "research_tier": "core",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
+        "discovery_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fylkingen",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fylkingen.se/en/events",
+        "discovery_urls": [
+          "https://www.fylkingen.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fylkingen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fotografiska",
+        "research_tier": "core",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "discovery_urls": [
+          "https://stockholm.fotografiska.com/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "dansens-hus",
+        "research_tier": "core",
+        "official_calendar_url": "https://dansenshus.se/",
+        "discovery_urls": [
+          "https://dansenshus.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
       {
         "source_id": "kulturhuset",
         "research_tier": "core",
@@ -88,79 +162,77 @@
           "https://kulturhusetstadsteatern.se/stadsteatern",
           "https://kulturhusetstadsteatern.se/konserter"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-25T19:57:01.564370+00:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/samtal-debatt",
-            "https://kulturhusetstadsteatern.se/teater/stilleben",
-            "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-25T19:57:01.564370+00:00",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter"
-          ],
-          "finding": "Initial official listings and three exact detail pages reviewed, preserving individually verified in-window sessions for two exhibitions and seasonal theatre. Wider calendar, remaining programme and expanded individual schedules require review.\nOfficial stage listing includes Stilleben and Jesus Christ Superstar; both detail pages describe productions but ticket widgets omit in-window session dates in extracted text. Concert listing shows January programme but exact dates require detail checks.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "checked_at": "2026-12-25T19:57:52.830375+00:00",
-              "finding": "First major Swedish exhibition of Saul Leiter's photographs and paintings, 3 Dec–7 Mar, 0–150 SEK, Gallery 3, five dated openings visible; further date inventory hidden."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "checked_at": "2026-12-25T19:57:57.780140+00:00",
-              "finding": "Immersive installation with four Swedish artists, 9 May–10 Jan, Gallery 5, 0–150 SEK; visible openings Dec 27–30 and Jan 2, other dates hidden; Jan 2 performance listed at 13:00, exact performance detail outstanding."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
-              "checked_at": "2026-12-25T19:58:03.271539+00:00",
-              "finding": "Satirical theatre comedy; Stora scen, 250–495 SEK, 105 min; in-window times Dec 27/29/30 13:00 and Jan 5 19:00, five further times hidden."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/stilleben",
-              "finding": "Marie-Louise Ekman surrealist ensemble production; official page shows ticket widget but no in-window sessions in retrieved text.",
-              "checked_at": "2026-12-26T10:43:45+01:00"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar",
-              "finding": "Maria Sid directs rock musical; official page has ticket widget but no in-window session dates in retrieved text.",
-              "checked_at": "2026-12-26T10:43:45+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/samtal-debatt",
-            "https://kulturhusetstadsteatern.se/teater/stilleben",
-            "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-          ],
-          "latest_followup_at": "2026-12-26T10:43:45+01:00"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 2,
-        "last_obstacle": "Official ticket widget session dates not exposed; third-party dates not accepted as organizer verification. Other categories remain outstanding.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "accelerator",
+        "research_tier": "core",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "andētāg",
@@ -169,69 +241,13 @@
         "discovery_urls": [
           "https://www.andetag.museum/en/stockholm/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-25T20:19:21.794Z",
-          "examined_listing_pages": [
-            "https://www.andetag.museum/en/stockholm/",
-            "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-25T20:19:21.794Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://www.andetag.museum/en/stockholm/",
-            "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
-          "leads": [
-            {
-              "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
-              "checked_at": "2026-12-25T20:19:21.794Z",
-              "finding": "Organizer-linked ticket product lists January 6, 17:00–18:00; next January 13 and 20, no December 30; 320 SEK, advance booking. Live ticket inventory not verified."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "checked_at": "2026-12-25T20:19:21.794Z",
-              "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
-              "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
-              "checked_at": "2026-12-26T18:56:17.790189Z"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-              "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
-              "checked_at": "2026-12-26T18:56:10.176888Z"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
-              "checked_at": "2026-12-26T18:56:00.268760Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ],
-          "latest_followup_at": "2026-12-26T23:44:32.406384Z"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 2,
-        "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "visit-stockholm",
@@ -240,46 +256,73 @@
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-26T18:55:47.512145Z",
-          "examined_listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-26T18:55:47.512145Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
-          "leads": [
-            {
-              "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
-              "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
-              "checked_at": "2026-12-26T18:55:47.512145Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
-              "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
-              "checked_at": "2026-12-26T18:55:38.519996Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "latest_followup_at": "2026-12-26T18:55:47.512145Z"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "index",
+        "research_tier": "core",
+        "official_calendar_url": "https://indexfoundation.se/",
+        "discovery_urls": [
+          "https://indexfoundation.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/index.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "nattljud",
@@ -360,6 +403,22 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "stadsgardsterminalen",
         "research_tier": "core",
         "official_calendar_url": "https://stadsgardsterminalen.com/program/",
@@ -420,6 +479,21 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "varmeverket",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.varmeverket.com/",
+        "discovery_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -430,6 +504,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/selam-music.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -475,6 +564,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -617,255 +721,193 @@
     ],
     "research_batch": [
       {
-        "source_id": "kulturhuset",
+        "source_id": "reimersholme-hotel",
         "research_tier": "core",
-        "official_calendar_url": "https://kulturhusetstadsteatern.se/",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
         "discovery_urls": [
-          "https://kulturhusetstadsteatern.se/",
-          "https://kulturhusetstadsteatern.se/kalender",
-          "https://kulturhusetstadsteatern.se/stadsteatern",
-          "https://kulturhusetstadsteatern.se/konserter"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-25T19:57:01.564370+00:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/samtal-debatt",
-            "https://kulturhusetstadsteatern.se/teater/stilleben",
-            "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-25T19:57:01.564370+00:00",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter"
-          ],
-          "finding": "Initial official listings and three exact detail pages reviewed, preserving individually verified in-window sessions for two exhibitions and seasonal theatre. Wider calendar, remaining programme and expanded individual schedules require review.\nOfficial stage listing includes Stilleben and Jesus Christ Superstar; both detail pages describe productions but ticket widgets omit in-window session dates in extracted text. Concert listing shows January programme but exact dates require detail checks.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "checked_at": "2026-12-25T19:57:52.830375+00:00",
-              "finding": "First major Swedish exhibition of Saul Leiter's photographs and paintings, 3 Dec–7 Mar, 0–150 SEK, Gallery 3, five dated openings visible; further date inventory hidden."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "checked_at": "2026-12-25T19:57:57.780140+00:00",
-              "finding": "Immersive installation with four Swedish artists, 9 May–10 Jan, Gallery 5, 0–150 SEK; visible openings Dec 27–30 and Jan 2, other dates hidden; Jan 2 performance listed at 13:00, exact performance detail outstanding."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
-              "checked_at": "2026-12-25T19:58:03.271539+00:00",
-              "finding": "Satirical theatre comedy; Stora scen, 250–495 SEK, 105 min; in-window times Dec 27/29/30 13:00 and Jan 5 19:00, five further times hidden."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/stilleben",
-              "finding": "Marie-Louise Ekman surrealist ensemble production; official page shows ticket widget but no in-window sessions in retrieved text.",
-              "checked_at": "2026-12-26T10:43:45+01:00"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar",
-              "finding": "Maria Sid directs rock musical; official page has ticket widget but no in-window session dates in retrieved text.",
-              "checked_at": "2026-12-26T10:43:45+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/samtal-debatt",
-            "https://kulturhusetstadsteatern.se/teater/stilleben",
-            "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-          ],
-          "latest_followup_at": "2026-12-26T10:43:45+01:00"
-        },
-        "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 2,
-        "last_obstacle": "Official ticket widget session dates not exposed; third-party dates not accepted as organizer verification. Other categories remain outstanding.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "andētāg",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.andetag.museum/en/stockholm/",
-        "discovery_urls": [
-          "https://www.andetag.museum/en/stockholm/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-25T20:19:21.794Z",
-          "examined_listing_pages": [
-            "https://www.andetag.museum/en/stockholm/",
-            "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-25T20:19:21.794Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://www.andetag.museum/en/stockholm/",
-            "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
-          "leads": [
-            {
-              "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
-              "checked_at": "2026-12-25T20:19:21.794Z",
-              "finding": "Organizer-linked ticket product lists January 6, 17:00–18:00; next January 13 and 20, no December 30; 320 SEK, advance booking. Live ticket inventory not verified."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "checked_at": "2026-12-25T20:19:21.794Z",
-              "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
-              "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
-              "checked_at": "2026-12-26T18:56:17.790189Z"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-              "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
-              "checked_at": "2026-12-26T18:56:10.176888Z"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
-              "checked_at": "2026-12-26T18:56:00.268760Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ],
-          "latest_followup_at": "2026-12-26T23:44:32.406384Z"
-        },
-        "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 2,
-        "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "visit-stockholm",
-        "research_tier": "core",
-        "official_calendar_url": "https://www.visitstockholm.com/events/",
-        "discovery_urls": [
-          "https://www.visitstockholm.com/events/"
-        ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-26T18:55:47.512145Z",
-          "examined_listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-26T18:55:47.512145Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
-          "leads": [
-            {
-              "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
-              "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
-              "checked_at": "2026-12-26T18:55:47.512145Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
-              "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
-              "checked_at": "2026-12-26T18:55:38.519996Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "latest_followup_at": "2026-12-26T18:55:47.512145Z"
-        },
-        "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
-        "priority_lane": "completion"
-      },
-      {
-        "source_id": "nattljud",
-        "research_tier": "core",
-        "official_calendar_url": "https://nattljud.se/en",
-        "discovery_urls": [
-          "https://nattljud.se/en"
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/nattljud.json",
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
       },
       {
-        "source_id": "evenemangstockholm",
+        "source_id": "fylkingen",
         "research_tier": "core",
-        "official_calendar_url": "https://www.evenemangstockholm.se/karta",
+        "official_calendar_url": "https://www.fylkingen.se/en/events",
         "discovery_urls": [
-          "https://www.evenemangstockholm.se/karta"
+          "https://www.fylkingen.se/en/events"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/evenemangstockholm.json",
+        "source_packet": "research/source-packets/fylkingen.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
       },
       {
-        "source_id": "slakthusguiden",
+        "source_id": "fotografiska",
         "research_tier": "core",
-        "official_calendar_url": "https://slakthusguiden.se/en/evenemang",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
         "discovery_urls": [
-          "https://slakthusguiden.se/en/evenemang"
+          "https://stockholm.fotografiska.com/en/events"
         ],
         "reason": "unreviewed",
         "resume_hint": null,
         "prior_index_check": null,
-        "source_packet": "research/source-packets/slakthusguiden.json",
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "dansens-hus",
+        "research_tier": "core",
+        "official_calendar_url": "https://dansenshus.se/",
+        "discovery_urls": [
+          "https://dansenshus.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
       }
     ],
     "research_waves": [
+      [
+        {
+          "source_id": "reimersholme-hotel",
+          "research_tier": "core",
+          "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
+          "discovery_urls": [
+            "https://reimersholmehotel.se/evenemang/",
+            "https://reimersholmehotel.se/en/upcoming-events/",
+            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/reimersholme-hotel.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fylkingen",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.fylkingen.se/en/events",
+          "discovery_urls": [
+            "https://www.fylkingen.se/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fylkingen.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fotografiska",
+          "research_tier": "core",
+          "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+          "discovery_urls": [
+            "https://stockholm.fotografiska.com/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fotografiska.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "kontrar",
+          "research_tier": "core",
+          "official_calendar_url": "https://kontrar.se/",
+          "discovery_urls": [
+            "https://kontrar.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/kontrar.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "weld",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.weld.se/",
+          "discovery_urls": [
+            "https://www.weld.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/weld.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "dansens-hus",
+          "research_tier": "core",
+          "official_calendar_url": "https://dansenshus.se/",
+          "discovery_urls": [
+            "https://dansenshus.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/dansens-hus.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
       [
         {
           "source_id": "kulturhuset",
@@ -877,79 +919,77 @@
             "https://kulturhusetstadsteatern.se/stadsteatern",
             "https://kulturhusetstadsteatern.se/konserter"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-25T19:57:01.564370+00:00",
-            "examined_listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/stadsteatern",
-              "https://kulturhusetstadsteatern.se/utstallningar",
-              "https://kulturhusetstadsteatern.se/konserter"
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/stadsteatern",
-              "https://kulturhusetstadsteatern.se/utstallningar",
-              "https://kulturhusetstadsteatern.se/konserter",
-              "https://kulturhusetstadsteatern.se/samtal-debatt",
-              "https://kulturhusetstadsteatern.se/teater/stilleben",
-              "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-25T19:57:01.564370+00:00",
-            "window_start": "2026-12-27",
-            "window_end": "2027-01-09",
-            "listing_pages": [
-              "https://kulturhusetstadsteatern.se/",
-              "https://kulturhusetstadsteatern.se/stadsteatern",
-              "https://kulturhusetstadsteatern.se/utstallningar",
-              "https://kulturhusetstadsteatern.se/konserter"
-            ],
-            "finding": "Initial official listings and three exact detail pages reviewed, preserving individually verified in-window sessions for two exhibitions and seasonal theatre. Wider calendar, remaining programme and expanded individual schedules require review.\nOfficial stage listing includes Stilleben and Jesus Christ Superstar; both detail pages describe productions but ticket widgets omit in-window session dates in extracted text. Concert listing shows January programme but exact dates require detail checks.",
-            "leads": [
-              {
-                "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-                "checked_at": "2026-12-25T19:57:52.830375+00:00",
-                "finding": "First major Swedish exhibition of Saul Leiter's photographs and paintings, 3 Dec–7 Mar, 0–150 SEK, Gallery 3, five dated openings visible; further date inventory hidden."
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-                "checked_at": "2026-12-25T19:57:57.780140+00:00",
-                "finding": "Immersive installation with four Swedish artists, 9 May–10 Jan, Gallery 5, 0–150 SEK; visible openings Dec 27–30 and Jan 2, other dates hidden; Jan 2 performance listed at 13:00, exact performance detail outstanding."
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
-                "checked_at": "2026-12-25T19:58:03.271539+00:00",
-                "finding": "Satirical theatre comedy; Stora scen, 250–495 SEK, 105 min; in-window times Dec 27/29/30 13:00 and Jan 5 19:00, five further times hidden."
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/teater/stilleben",
-                "finding": "Marie-Louise Ekman surrealist ensemble production; official page shows ticket widget but no in-window sessions in retrieved text.",
-                "checked_at": "2026-12-26T10:43:45+01:00"
-              },
-              {
-                "url": "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar",
-                "finding": "Maria Sid directs rock musical; official page has ticket widget but no in-window session dates in retrieved text.",
-                "checked_at": "2026-12-26T10:43:45+01:00"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://kulturhusetstadsteatern.se/kalender",
-              "https://kulturhusetstadsteatern.se/stadsteatern",
-              "https://kulturhusetstadsteatern.se/utstallningar",
-              "https://kulturhusetstadsteatern.se/konserter",
-              "https://kulturhusetstadsteatern.se/samtal-debatt",
-              "https://kulturhusetstadsteatern.se/teater/stilleben",
-              "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-            ],
-            "latest_followup_at": "2026-12-26T10:43:45+01:00"
-          },
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
           "source_packet": "research/source-packets/kulturhuset.json",
-          "attempts": 2,
-          "last_obstacle": "Official ticket widget session dates not exposed; third-party dates not accepted as organizer verification. Other categories remain outstanding.",
-          "priority_lane": "completion"
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "accelerator",
+          "research_tier": "core",
+          "official_calendar_url": "https://acceleratorsu.art/",
+          "discovery_urls": [
+            "https://acceleratorsu.art/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/accelerator.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "bonniers-konsthall",
+          "research_tier": "core",
+          "official_calendar_url": "https://bonnierskonsthall.se/",
+          "discovery_urls": [
+            "https://bonnierskonsthall.se/",
+            "https://bonnierskonsthall.se/en/calendar/",
+            "https://bonnierskonsthall.se/en/showings/",
+            "https://bonnierskonsthall.se/en/visit-us/",
+            "https://bonnierskonsthall.se/besok-oss/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/bonniers-konsthall.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fargfabriken",
+          "research_tier": "core",
+          "official_calendar_url": "https://fargfabriken.se/",
+          "discovery_urls": [
+            "https://fargfabriken.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fargfabriken.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "sound-of-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://soundofstockholm.se/",
+          "discovery_urls": [
+            "https://soundofstockholm.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/sound-of-stockholm.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
           "source_id": "andētāg",
@@ -958,70 +998,16 @@
           "discovery_urls": [
             "https://www.andetag.museum/en/stockholm/"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-25T20:19:21.794Z",
-            "examined_listing_pages": [
-              "https://www.andetag.museum/en/stockholm/",
-              "https://www.andetag.museum/en/stockholm/art-yoga/",
-              "https://www.andetag.museum/en/stockholm/tickets/",
-              "https://www.andetag.museum/en/stockholm/event-stockholm/",
-              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/art-yoga/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-25T20:19:21.794Z",
-            "window_start": "2026-12-27",
-            "window_end": "2027-01-09",
-            "listing_pages": [
-              "https://www.andetag.museum/en/stockholm/",
-              "https://www.andetag.museum/en/stockholm/art-yoga/",
-              "https://www.andetag.museum/en/stockholm/tickets/",
-              "https://www.andetag.museum/en/stockholm/event-stockholm/",
-              "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-            ],
-            "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
-            "leads": [
-              {
-                "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
-                "checked_at": "2026-12-25T20:19:21.794Z",
-                "finding": "Organizer-linked ticket product lists January 6, 17:00–18:00; next January 13 and 20, no December 30; 320 SEK, advance booking. Live ticket inventory not verified."
-              },
-              {
-                "url": "https://www.andetag.museum/en/stockholm/tickets/",
-                "checked_at": "2026-12-25T20:19:21.794Z",
-                "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
-              },
-              {
-                "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
-                "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
-                "checked_at": "2026-12-26T18:56:17.790189Z"
-              },
-              {
-                "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-                "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
-                "checked_at": "2026-12-26T18:56:10.176888Z"
-              },
-              {
-                "url": "https://www.andetag.museum/en/stockholm/tickets/",
-                "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
-                "checked_at": "2026-12-26T18:56:00.268760Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.andetag.museum/en/stockholm/art-yoga/"
-            ],
-            "latest_followup_at": "2026-12-26T23:44:32.406384Z"
-          },
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
           "source_packet": "research/source-packets/andētāg.json",
-          "attempts": 2,
-          "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
-          "priority_lane": "completion"
-        },
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
         {
           "source_id": "visit-stockholm",
           "research_tier": "core",
@@ -1029,46 +1015,73 @@
           "discovery_urls": [
             "https://www.visitstockholm.com/events/"
           ],
-          "reason": "partial review",
-          "resume_hint": {
-            "checked_at": "2026-12-26T18:55:47.512145Z",
-            "examined_listing_pages": [
-              "https://www.visitstockholm.com/events/"
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.visitstockholm.com/events/"
-            ],
-            "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-          },
-          "prior_index_check": {
-            "checked_at": "2026-12-26T18:55:47.512145Z",
-            "window_start": "2026-12-27",
-            "window_end": "2027-01-09",
-            "listing_pages": [
-              "https://www.visitstockholm.com/events/"
-            ],
-            "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
-            "leads": [
-              {
-                "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
-                "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
-                "checked_at": "2026-12-26T18:55:47.512145Z"
-              },
-              {
-                "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
-                "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
-                "checked_at": "2026-12-26T18:55:38.519996Z"
-              }
-            ],
-            "unresolved_relevant_leads": [
-              "https://www.visitstockholm.com/events/"
-            ],
-            "latest_followup_at": "2026-12-26T18:55:47.512145Z"
-          },
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
           "source_packet": "research/source-packets/visit-stockholm.json",
-          "attempts": 1,
-          "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
-          "priority_lane": "completion"
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "index",
+          "research_tier": "core",
+          "official_calendar_url": "https://indexfoundation.se/",
+          "discovery_urls": [
+            "https://indexfoundation.se/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/index.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "mint",
+          "research_tier": "core",
+          "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+          "discovery_urls": [
+            "https://m-i-n-t.se/en/programme/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/mint.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "lumen-project",
+          "research_tier": "core",
+          "official_calendar_url": "https://lumenproject.se/events/",
+          "discovery_urls": [
+            "https://lumenproject.se/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/lumen-project.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "fallan",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.fallan.nu/whats-on",
+          "discovery_urls": [
+            "https://www.fallan.nu/whats-on"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/fallan.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
         },
         {
           "source_id": "nattljud",
@@ -1084,7 +1097,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "evenemangstockholm",
           "research_tier": "core",
@@ -1114,9 +1129,7 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
         {
           "source_id": "luma-stockholm",
           "research_tier": "core",
@@ -1151,6 +1164,22 @@
           "priority_lane": "discovery"
         },
         {
+          "source_id": "kollektivet-livet",
+          "research_tier": "core",
+          "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+          "discovery_urls": [
+            "https://kollektivetlivet.se/evenemang-biljetter/",
+            "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/kollektivet-livet.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
           "source_id": "stadsgardsterminalen",
           "research_tier": "core",
           "official_calendar_url": "https://stadsgardsterminalen.com/program/",
@@ -1164,7 +1193,9 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        },
+        }
+      ],
+      [
         {
           "source_id": "bio-fagel-bla",
           "research_tier": "core",
@@ -1209,9 +1240,22 @@
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
-        }
-      ],
-      [
+        },
+        {
+          "source_id": "varmeverket",
+          "research_tier": "core",
+          "official_calendar_url": "https://www.varmeverket.com/",
+          "discovery_urls": [
+            "https://www.varmeverket.com/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/varmeverket.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
         {
           "source_id": "klubb-kaprifol",
           "research_tier": "core",
@@ -1227,6 +1271,23 @@
           "last_obstacle": null,
           "priority_lane": "discovery"
         },
+        {
+          "source_id": "selam-music",
+          "research_tier": "core",
+          "official_calendar_url": "https://selam.se/events/",
+          "discovery_urls": [
+            "https://selam.se/events/"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/selam-music.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        }
+      ],
+      [
         {
           "source_id": "cyklopen",
           "research_tier": "core",
@@ -1268,6 +1329,21 @@
           "resume_hint": null,
           "prior_index_check": null,
           "source_packet": "research/source-packets/filmform.json",
+          "attempts": 0,
+          "last_obstacle": null,
+          "priority_lane": "discovery"
+        },
+        {
+          "source_id": "frim-stockholm",
+          "research_tier": "core",
+          "official_calendar_url": "https://frim-stockholm.se/en/events",
+          "discovery_urls": [
+            "https://frim-stockholm.se/en/events"
+          ],
+          "reason": "unreviewed",
+          "resume_hint": null,
+          "prior_index_check": null,
+          "source_packet": "research/source-packets/frim-stockholm.json",
           "attempts": 0,
           "last_obstacle": null,
           "priority_lane": "discovery"
@@ -1413,29 +1489,47 @@
         }
       ]
     ],
-    "actionable_count": 25,
+    "actionable_count": 43,
     "attempted_this_run_ids": [],
     "remaining_review_ids": [
+      "reimersholme-hotel",
+      "fylkingen",
+      "fotografiska",
       "mdt",
+      "kontrar",
+      "weld",
+      "dansens-hus",
       "kulturhuset",
+      "accelerator",
+      "bonniers-konsthall",
+      "fargfabriken",
+      "sound-of-stockholm",
       "andētāg",
       "visit-stockholm",
       "konstrhall-c",
+      "index",
+      "mint",
+      "lumen-project",
+      "fallan",
       "nattljud",
       "evenemangstockholm",
       "slakthusguiden",
       "luma-stockholm",
       "tickster-stockholm",
+      "kollektivet-livet",
       "richter-holtermann",
       "stadsgardsterminalen",
       "bio-fagel-bla",
       "opi-lab",
       "the-well-zone",
       "sthlm-baile",
+      "varmeverket",
       "klubb-kaprifol",
+      "selam-music",
       "cyklopen",
       "ronnells-antikvariat",
       "filmform",
+      "frim-stockholm",
       "moderna-museet-stockholm",
       "arkdes-events",
       "cinemateket-stockholm",
@@ -1444,6 +1538,98 @@
     ],
     "batch_note": "Execute all actionable waves. Reload the canonical draft after each checkpoint. Retired, out-of-season and validated fallback-blocked sources are explicitly deferred; they are not completed reviews.",
     "pending_sources": [
+      {
+        "source_id": "reimersholme-hotel",
+        "research_tier": "core",
+        "official_calendar_url": "https://reimersholmehotel.se/evenemang/",
+        "discovery_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/reimersholme-hotel.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fylkingen",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fylkingen.se/en/events",
+        "discovery_urls": [
+          "https://www.fylkingen.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fylkingen.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fotografiska",
+        "research_tier": "core",
+        "official_calendar_url": "https://stockholm.fotografiska.com/en/events",
+        "discovery_urls": [
+          "https://stockholm.fotografiska.com/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fotografiska.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "kontrar",
+        "research_tier": "core",
+        "official_calendar_url": "https://kontrar.se/",
+        "discovery_urls": [
+          "https://kontrar.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kontrar.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "weld",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.weld.se/",
+        "discovery_urls": [
+          "https://www.weld.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/weld.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "dansens-hus",
+        "research_tier": "core",
+        "official_calendar_url": "https://dansenshus.se/",
+        "discovery_urls": [
+          "https://dansenshus.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/dansens-hus.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
       {
         "source_id": "kulturhuset",
         "research_tier": "core",
@@ -1454,79 +1640,77 @@
           "https://kulturhusetstadsteatern.se/stadsteatern",
           "https://kulturhusetstadsteatern.se/konserter"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-25T19:57:01.564370+00:00",
-          "examined_listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter"
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/samtal-debatt",
-            "https://kulturhusetstadsteatern.se/teater/stilleben",
-            "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-25T19:57:01.564370+00:00",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://kulturhusetstadsteatern.se/",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter"
-          ],
-          "finding": "Initial official listings and three exact detail pages reviewed, preserving individually verified in-window sessions for two exhibitions and seasonal theatre. Wider calendar, remaining programme and expanded individual schedules require review.\nOfficial stage listing includes Stilleben and Jesus Christ Superstar; both detail pages describe productions but ticket widgets omit in-window session dates in extracted text. Concert listing shows January programme but exact dates require detail checks.",
-          "leads": [
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/saul-leiter-assemblages",
-              "checked_at": "2026-12-25T19:57:52.830375+00:00",
-              "finding": "First major Swedish exhibition of Saul Leiter's photographs and paintings, 3 Dec–7 Mar, 0–150 SEK, Gallery 3, five dated openings visible; further date inventory hidden."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/utstallningar/omfamnad",
-              "checked_at": "2026-12-25T19:57:57.780140+00:00",
-              "finding": "Immersive installation with four Swedish artists, 9 May–10 Jan, Gallery 5, 0–150 SEK; visible openings Dec 27–30 and Jan 2, other dates hidden; Jan 2 performance listed at 13:00, exact performance detail outstanding."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/god-jul",
-              "checked_at": "2026-12-25T19:58:03.271539+00:00",
-              "finding": "Satirical theatre comedy; Stora scen, 250–495 SEK, 105 min; in-window times Dec 27/29/30 13:00 and Jan 5 19:00, five further times hidden."
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/stilleben",
-              "finding": "Marie-Louise Ekman surrealist ensemble production; official page shows ticket widget but no in-window sessions in retrieved text.",
-              "checked_at": "2026-12-26T10:43:45+01:00"
-            },
-            {
-              "url": "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar",
-              "finding": "Maria Sid directs rock musical; official page has ticket widget but no in-window session dates in retrieved text.",
-              "checked_at": "2026-12-26T10:43:45+01:00"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://kulturhusetstadsteatern.se/kalender",
-            "https://kulturhusetstadsteatern.se/stadsteatern",
-            "https://kulturhusetstadsteatern.se/utstallningar",
-            "https://kulturhusetstadsteatern.se/konserter",
-            "https://kulturhusetstadsteatern.se/samtal-debatt",
-            "https://kulturhusetstadsteatern.se/teater/stilleben",
-            "https://kulturhusetstadsteatern.se/teater/jesus-christ-superstar"
-          ],
-          "latest_followup_at": "2026-12-26T10:43:45+01:00"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/kulturhuset.json",
-        "attempts": 2,
-        "last_obstacle": "Official ticket widget session dates not exposed; third-party dates not accepted as organizer verification. Other categories remain outstanding.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "accelerator",
+        "research_tier": "core",
+        "official_calendar_url": "https://acceleratorsu.art/",
+        "discovery_urls": [
+          "https://acceleratorsu.art/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/accelerator.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "bonniers-konsthall",
+        "research_tier": "core",
+        "official_calendar_url": "https://bonnierskonsthall.se/",
+        "discovery_urls": [
+          "https://bonnierskonsthall.se/",
+          "https://bonnierskonsthall.se/en/calendar/",
+          "https://bonnierskonsthall.se/en/showings/",
+          "https://bonnierskonsthall.se/en/visit-us/",
+          "https://bonnierskonsthall.se/besok-oss/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/bonniers-konsthall.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fargfabriken",
+        "research_tier": "core",
+        "official_calendar_url": "https://fargfabriken.se/",
+        "discovery_urls": [
+          "https://fargfabriken.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fargfabriken.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "sound-of-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://soundofstockholm.se/",
+        "discovery_urls": [
+          "https://soundofstockholm.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/sound-of-stockholm.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "andētāg",
@@ -1535,69 +1719,13 @@
         "discovery_urls": [
           "https://www.andetag.museum/en/stockholm/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-25T20:19:21.794Z",
-          "examined_listing_pages": [
-            "https://www.andetag.museum/en/stockholm/",
-            "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-25T20:19:21.794Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://www.andetag.museum/en/stockholm/",
-            "https://www.andetag.museum/en/stockholm/art-yoga/",
-            "https://www.andetag.museum/en/stockholm/tickets/",
-            "https://www.andetag.museum/en/stockholm/event-stockholm/",
-            "https://www.andetag.museum/en/stockholm/exhibition-stockholm/"
-          ],
-          "finding": "Current official museum homepage links to a dated ticket product for Art Yoga. General exhibition holiday hours explicitly depend on the booking calendar; its available times were not exposed. The older yoga page's summer-break note is superseded for the concrete dated session by the current linked ticket product.\nReviewed the saved official ANDETAG Stockholm pages for visit, exhibition, tickets, opening hours, Art Yoga, events and group bookings. The permanent immersive exhibition is a ticketed visit rather than a dated event. Art Yoga is advertised every Wednesday at 17:00 and may fall within the issue window, but exact holiday-week session dates and bookable availability are not established by the saved pages. Listening Evenings begin 15 January 2027, outside Issue 010.",
-          "leads": [
-            {
-              "url": "https://andetag.understory.io/experience/cc2f4ed4e1709b93a454a1e5abad6595",
-              "checked_at": "2026-12-25T20:19:21.794Z",
-              "finding": "Organizer-linked ticket product lists January 6, 17:00–18:00; next January 13 and 20, no December 30; 320 SEK, advance booking. Live ticket inventory not verified."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "checked_at": "2026-12-25T20:19:21.794Z",
-              "finding": "General exhibition ticket calendar did not expose actual holiday opening slots in retrieved evidence."
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/art-yoga/",
-              "finding": "Official page describes Art Yoga every Wednesday at 17:00, booking online, at ANDETAG in Stockholm. Exact sessions during 27 Dec–9 Jan and holiday exceptions require the booking calendar.",
-              "checked_at": "2026-12-26T18:56:17.790189Z"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/listening-evenings/pink-floyd-dark-side-of-the-moon-2027/",
-              "finding": "Official page confirms Pink Floyd The Dark Side of the Moon listening evening Friday 15 January 2027 at 20:00, 43 minutes, 20 places, at ANDETAG, Kungsgatan 39; regular admission 240 SEK. Outside Issue 010.",
-              "checked_at": "2026-12-26T18:56:10.176888Z"
-            },
-            {
-              "url": "https://www.andetag.museum/en/stockholm/tickets/",
-              "finding": "Official ticket page lists regular admission 240 SEK, daytime 190 SEK, student/senior 200 SEK, youth 125 SEK, under 8 free; timed booking, with door purchase subject to availability.",
-              "checked_at": "2026-12-26T18:56:00.268760Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.andetag.museum/en/stockholm/art-yoga/"
-          ],
-          "latest_followup_at": "2026-12-26T23:44:32.406384Z"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/andētāg.json",
-        "attempts": 2,
-        "last_obstacle": "Need inspect actual booking calendar for exact Art Yoga sessions during the issue window and holiday exceptions. The 15 January listening event is outside this edition. No event has been promoted or source closure claimed.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "visit-stockholm",
@@ -1606,46 +1734,73 @@
         "discovery_urls": [
           "https://www.visitstockholm.com/events/"
         ],
-        "reason": "partial review",
-        "resume_hint": {
-          "checked_at": "2026-12-26T18:55:47.512145Z",
-          "examined_listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "instruction": "Reuse actual same-window facts; resolve outstanding leads and missing discovery pages first. Recheck mutable booking/status and final freshness as required."
-        },
-        "prior_index_check": {
-          "checked_at": "2026-12-26T18:55:47.512145Z",
-          "window_start": "2026-12-27",
-          "window_end": "2027-01-09",
-          "listing_pages": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "finding": "Reviewed the saved official Visit Stockholm listing and detail snapshots. The Nutcracker is listed at Cirkus from 29 December to 9 January, with multiple dated sessions; Gingerbread House 2026 at ArkDes runs 26 December to 10 January. These are useful leads, but organizer-level details and the remaining listing inventory are not yet fully reconciled.",
-          "leads": [
-            {
-              "url": "https://www.visitstockholm.com/events/the-nutcracker-with-the-royal-swedish-ballet/next/",
-              "finding": "Visit Stockholm lists The Nutcracker feat. the Royal Swedish Ballet at Cirkus, 29 Dec–9 Jan 2027, 19:00–21:15; the page links to the Royal Swedish Opera ticket/event page for organizer-level verification.",
-              "checked_at": "2026-12-26T18:55:47.512145Z"
-            },
-            {
-              "url": "https://www.visitstockholm.com/events/gingerbread-house-2024-by-arkdes/next/",
-              "finding": "Visit Stockholm lists Gingerbread House 2026 by ArkDes at ArkDes, 26 Dec–10 Jan 2027, 10:00–18:00; event title and dates are visible, but organizer detail and admission price need verification.",
-              "checked_at": "2026-12-26T18:55:38.519996Z"
-            }
-          ],
-          "unresolved_relevant_leads": [
-            "https://www.visitstockholm.com/events/"
-          ],
-          "latest_followup_at": "2026-12-26T18:55:47.512145Z"
-        },
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
         "source_packet": "research/source-packets/visit-stockholm.json",
-        "attempts": 1,
-        "last_obstacle": "This is a partial evidence packet from saved public snapshots, not a full source review. The captured listing reports 13 additional discovered links not prefetched; the relevant inventory and organizer-level event details remain to be checked.",
-        "priority_lane": "completion"
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "index",
+        "research_tier": "core",
+        "official_calendar_url": "https://indexfoundation.se/",
+        "discovery_urls": [
+          "https://indexfoundation.se/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/index.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "mint",
+        "research_tier": "core",
+        "official_calendar_url": "https://m-i-n-t.se/en/programme/",
+        "discovery_urls": [
+          "https://m-i-n-t.se/en/programme/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/mint.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "lumen-project",
+        "research_tier": "core",
+        "official_calendar_url": "https://lumenproject.se/events/",
+        "discovery_urls": [
+          "https://lumenproject.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/lumen-project.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "fallan",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.fallan.nu/whats-on",
+        "discovery_urls": [
+          "https://www.fallan.nu/whats-on"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/fallan.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
       },
       {
         "source_id": "nattljud",
@@ -1726,6 +1881,22 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "kollektivet-livet",
+        "research_tier": "core",
+        "official_calendar_url": "https://kollektivetlivet.se/evenemang-biljetter/",
+        "discovery_urls": [
+          "https://kollektivetlivet.se/evenemang-biljetter/",
+          "https://www.tickster.com/se/sv/events/by/xbkctx6vlrp1jhe/kollektivet-livet"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/kollektivet-livet.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "stadsgardsterminalen",
         "research_tier": "core",
         "official_calendar_url": "https://stadsgardsterminalen.com/program/",
@@ -1786,6 +1957,21 @@
         "priority_lane": "discovery"
       },
       {
+        "source_id": "varmeverket",
+        "research_tier": "core",
+        "official_calendar_url": "https://www.varmeverket.com/",
+        "discovery_urls": [
+          "https://www.varmeverket.com/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/varmeverket.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
         "source_id": "klubb-kaprifol",
         "research_tier": "core",
         "official_calendar_url": "https://klubb-kaprifol.se/",
@@ -1796,6 +1982,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/klubb-kaprifol.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "selam-music",
+        "research_tier": "core",
+        "official_calendar_url": "https://selam.se/events/",
+        "discovery_urls": [
+          "https://selam.se/events/"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/selam-music.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1841,6 +2042,21 @@
         "resume_hint": null,
         "prior_index_check": null,
         "source_packet": "research/source-packets/filmform.json",
+        "attempts": 0,
+        "last_obstacle": null,
+        "priority_lane": "discovery"
+      },
+      {
+        "source_id": "frim-stockholm",
+        "research_tier": "core",
+        "official_calendar_url": "https://frim-stockholm.se/en/events",
+        "discovery_urls": [
+          "https://frim-stockholm.se/en/events"
+        ],
+        "reason": "unreviewed",
+        "resume_hint": null,
+        "prior_index_check": null,
+        "source_packet": "research/source-packets/frim-stockholm.json",
         "attempts": 0,
         "last_obstacle": null,
         "priority_lane": "discovery"
@@ -1984,9 +2200,9 @@
     "coverage_complete": false,
     "note": "Planning only: release requires the unchanged strict source and event-pool audits, real image review and delivery validation."
   },
-  "draft_sha256": "3feeb7a830da335827f76d2c291e584380f31aee4116e0cdff13c5269b4fb867",
+  "draft_sha256": "76eda6fb04a0545cd32d577e1cacab51d7a2c91ad4871d2c87ed9abf656fcd4a",
   "registry_sha256": "0cd9500b3a15cc76cf2d3431aedeac6ed16c744aa93b8d8dd2cec130d1567cd9",
-  "generated_at": "2026-12-27T02:42:37.340668+00:00",
+  "generated_at": "2026-12-31T13:11:59.547773+00:00",
   "checkpoint_inbox": {
     "accepted": [],
     "rejected": [],
@@ -1995,6 +2211,6 @@
     "new_rejected": []
   },
   "closure_stalled": false,
-  "closure_since": "2026-12-27T02:34:01.088725+00:00",
+  "closure_since": "2026-12-31T13:11:59.547773+00:00",
   "stalled": false
 }
