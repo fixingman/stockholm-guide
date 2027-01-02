@@ -17,14 +17,83 @@
   "calendar_only_events": [],
   "unavailable": [],
   "research_coverage": {
-    "source_scans": [],
+    "source_scans": [
+      {
+        "source_id": "reimersholme-hotel",
+        "status": "reviewed_no_fit",
+        "checked_at": "2027-01-01T21:27:49.007540+00:00",
+        "checked_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "candidate_urls": [],
+        "finding": "Both official language calendars and organizer Tickster listing show four events, earliest 22 January 2027, then 6 February, 13 March and 29 May. No listed event overlaps 3–16 January. Complete visible listings have no pagination controls.",
+        "reviewer": "editorial worker",
+        "review_method": "public_browser",
+        "window_review": {
+          "window_start": "2027-01-03",
+          "window_end": "2027-01-16",
+          "listing_pages": [
+            "https://reimersholmehotel.se/evenemang/",
+            "https://reimersholmehotel.se/en/upcoming-events/",
+            "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+          ],
+          "pagination_status": "not_applicable",
+          "unresolved_relevant_leads": [],
+          "completion_evidence": "Both official language calendars and organizer Tickster listing show four events, earliest 22 January 2027, then 6 February, 13 March and 29 May. No listed event overlaps 3–16 January. Complete visible listings have no pagination controls."
+        }
+      }
+    ],
     "eligible_verified_events": [],
     "registry_count": 49,
-    "partial_reviews": []
+    "partial_reviews": [
+      {
+        "source_id": "reimersholme-hotel",
+        "checked_at": "2027-01-01T21:27:49.007540+00:00",
+        "finding": "Both official language calendars and organizer Tickster listing show four events, earliest 22 January 2027, then 6 February, 13 March and 29 May. No listed event overlaps 3–16 January. Complete visible listings have no pagination controls.",
+        "candidate_urls": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "checkpoint_id": "research/checkpoints/011-2027-01-03-to-2027-01-16/reimersholme-hotel/20270102T094609-listings.json"
+      }
+    ],
+    "checkpoint_receipts": {
+      "research/checkpoints/011-2027-01-03-to-2027-01-16/reimersholme-hotel/20270102T094609-listings.json": {
+        "sha256": "4e6af2891e74d0fe141b30dc494f761a787c31ed110caff117faebd921522622",
+        "source_id": "reimersholme-hotel",
+        "checked_at": "2027-01-01T21:27:49.007540+00:00",
+        "full_review_submitted": true,
+        "full_review_accepted": true,
+        "normalizations": []
+      }
+    }
   },
   "review_progress": {
-    "attempts": {},
-    "index_checks": {}
+    "attempts": {
+      "reimersholme-hotel": {
+        "count": 1,
+        "last_obstacle": ""
+      }
+    },
+    "index_checks": {
+      "reimersholme-hotel": {
+        "checked_at": "2027-01-01T21:27:49.007540+00:00",
+        "window_start": "2027-01-03",
+        "window_end": "2027-01-16",
+        "listing_pages": [
+          "https://reimersholmehotel.se/evenemang/",
+          "https://reimersholmehotel.se/en/upcoming-events/",
+          "https://www.tickster.com/se/sv/events/by/6ezv08cafvf0dn1/reimersholme-hotel"
+        ],
+        "finding": "Both official language calendars and organizer Tickster listing show four events, earliest 22 January 2027, then 6 February, 13 March and 29 May. No listed event overlaps 3–16 January. Complete visible listings have no pagination controls.",
+        "leads": [],
+        "unresolved_relevant_leads": [],
+        "latest_followup_at": "2027-01-01T21:27:49.007540+00:00"
+      }
+    }
   },
   "draft_notes": [
     "Fresh edition; no inherited review evidence. Publication time and editorial completeness require actual release checks."
